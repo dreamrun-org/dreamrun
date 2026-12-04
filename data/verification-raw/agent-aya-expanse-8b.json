@@ -2,7 +2,7 @@
  "stack": "agent-aya-expanse-8b",
  "repo": "bartowski/aya-expanse-8b-GGUF",
  "revision": "f9d62ed0c58e6f2ae17975df990b1b8a4013b596",
- "fetchedAt": "2026-12-03T21:59:47.564Z",
+ "fetchedAt": "2026-12-04T11:51:37.467Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/aya-expanse-8b-GGUF/tree/f9d62ed0c58e6f2ae17975df990b1b8a4013b596?recursive=true",
@@ -364,7 +364,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 10024,
+    "downloads": 10442,
     "likes": 47,
     "modelId": "bartowski/aya-expanse-8b-GGUF",
     "author": "bartowski",
@@ -537,16 +537,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/aya-expanse-8b-GGUF/blob/f9d62ed0c58e6f2ae17975df990b1b8a4013b596/aya-expanse-8b-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/aya-expanse-8b-GGUF/resolve/f9d62ed0c58e6f2ae17975df990b1b8a4013b596/aya-expanse-8b-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/aya-expanse-8b-GGUF/resolve/f9d62ed0c58e6f2ae17975df990b1b8a4013b596/aya-expanse-8b-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -554,7 +554,7 @@
    "detail": "GGUF v3: 37 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 37 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/bartowski/aya-expanse-8b-GGUF/blob/f9d62ed0c58e6f2ae17975df990b1b8a4013b596/aya-expanse-8b-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/CohereForAI/aya-expanse-8b",

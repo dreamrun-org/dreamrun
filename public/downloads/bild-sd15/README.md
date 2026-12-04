@@ -66,7 +66,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – Safetensors container – not a pickle format (evidence: https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/blob/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/v1-5-pruned-emaonly.safetensors)
 - hf_security_scan: failed – Hugging Face scan reports issues in v1-5-pruned.ckpt, v1-5-pruned-emaonly.ckpt (evidence: https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/blob/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/v1-5-pruned.ckpt)
-- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of v1-5-pruned-emaonly.safetensors from the LFS metadata (evidence: 6ce0161689b3853acaa03779ec93eafe75a02f4ced659bee03f50797806fa2fa)
 - license: passed – creativeml-openrail-m – licence of the uploaded model (evidence: https://huggingface.co/spaces/CompVis/stable-diffusion-license)

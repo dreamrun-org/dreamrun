@@ -1,7 +1,8 @@
-picklescan 1.0.4
+picklescan 1.0.5
 file=https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/kokoro-v1_0.pth
 
 ----------- SCAN SUMMARY -----------
 Scanned files: 1
 Infected files: 0
+Suspicious globals: 0
 Dangerous globals: 0

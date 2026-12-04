@@ -2,7 +2,7 @@
  "stack": "doc-jina-de",
  "repo": "jinaai/jina-embeddings-v2-base-de",
  "revision": "3f9eede875721714945b6a99a3198299243cf2be",
- "fetchedAt": "2026-12-03T22:00:12.651Z",
+ "fetchedAt": "2026-12-04T11:51:50.354Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/jinaai/jina-embeddings-v2-base-de/tree/3f9eede875721714945b6a99a3198299243cf2be?recursive=true",
@@ -193,7 +193,7 @@
      "text-embeddings-inference",
      "region:eu"
     ],
-    "downloads": 135205,
+    "downloads": 130597,
     "likes": 85,
     "modelId": "jinaai/jina-embeddings-v2-base-de",
     "author": "jinaai",
@@ -14289,8 +14289,8 @@
      "MetAInoia/metainoia",
      "kazutab/mindmap-studio",
      "AFischer1985/BERUFENET.AI",
-     "pngwn/df_scroll_bug_repo",
      "pngwn/df_scroll_bug_fix",
+     "pngwn/df_scroll_bug_repo",
      "pngwn/df_scroll_bug_fix-two",
      "Kadi-IAM/KadiChat",
      "Arrcttacsrks/Chat_X",
@@ -14319,23 +14319,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/jinaai/jina-embeddings-v2-base-de/blob/3f9eede875721714945b6a99a3198299243cf2be/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/jinaai/jina-embeddings-v2-base-de/resolve/3f9eede875721714945b6a99a3198299243cf2be/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/jinaai/jina-embeddings-v2-base-de/resolve/3f9eede875721714945b6a99a3198299243cf2be/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

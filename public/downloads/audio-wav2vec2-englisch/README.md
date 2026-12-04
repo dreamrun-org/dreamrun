@@ -64,7 +64,7 @@ Install the runtime named in `dream.yaml` and follow its documentation.
 
 - format: failed – Pickle container (Torch ZIP) in a .bin file – loading it can execute code (evidence: https://huggingface.co/facebook/wav2vec2-large-960h/blob/bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab/pytorch_model.bin)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/facebook/wav2vec2-large-960h/blob/bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab/pytorch_model.bin)
-- dreamrun_scan: passed – Own picklescan: no dangerous globals in data.pkl inside the archive (evidence: picklescan 1.0.4 · infected=0 · dangerous=0 · 2026-12-03)
+- dreamrun_scan: passed – Own picklescan: no dangerous globals in data.pkl inside the archive (evidence: picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of pytorch_model.bin from the LFS metadata (evidence: 7aef99395c7b7ab5b78b6d00bdf71aebd93a7340b72d614303d598de8f94a10f)
 - license: passed – apache-2.0 – licence of the uploaded model (evidence: https://www.apache.org/licenses/LICENSE-2.0)

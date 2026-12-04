@@ -2,7 +2,7 @@
  "stack": "doc-e5-base",
  "repo": "intfloat/e5-base-v2",
  "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
- "fetchedAt": "2026-12-03T22:00:12.078Z",
+ "fetchedAt": "2026-12-04T11:51:49.468Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/intfloat/e5-base-v2/tree/f52bf8ec8c7124536f0efb74aca902b2995e5bcd?recursive=true",
@@ -246,7 +246,7 @@
      "deploy:sagemaker",
      "region:us"
     ],
-    "downloads": 949636,
+    "downloads": 945307,
     "likes": 159,
     "modelId": "intfloat/e5-base-v2",
     "author": "intfloat",
@@ -12184,7 +12184,16 @@
     ],
     "securityRepoStatus": {
      "scansDone": false,
-     "filesWithIssues": []
+     "filesWithIssues": [
+      {
+       "path": "modules.json",
+       "level": "error"
+      },
+      {
+       "path": "sentence_bert_config.json",
+       "level": "error"
+      }
+     ]
     },
     "spaces": [
      "nickmuchi/semantic-search-with-retrieve-and-rerank",
@@ -12306,23 +12315,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/intfloat/e5-base-v2/blob/f52bf8ec8c7124536f0efb74aca902b2995e5bcd/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/intfloat/e5-base-v2/resolve/f52bf8ec8c7124536f0efb74aca902b2995e5bcd/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/intfloat/e5-base-v2/resolve/f52bf8ec8c7124536f0efb74aca902b2995e5bcd/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

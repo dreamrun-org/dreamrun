@@ -2,7 +2,7 @@
  "stack": "doc-bge-base",
  "repo": "BAAI/bge-base-en-v1.5",
  "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
- "fetchedAt": "2026-12-03T22:00:09.668Z",
+ "fetchedAt": "2026-12-04T11:51:48.974Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/BAAI/bge-base-en-v1.5/tree/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a?recursive=true",
@@ -159,8 +159,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 8651750,
-    "likes": 462,
+    "downloads": 8635668,
+    "likes": 463,
     "modelId": "BAAI/bge-base-en-v1.5",
     "author": "BAAI",
     "sha": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
@@ -12072,6 +12072,7 @@
      "embedl/hfviewer",
      "uv-scripts/run-on-jobs",
      "GSMS-B/indian-legal-rag",
+     "hammad986/video-qa-rag",
      "HuggingFaceFW/finephrase",
      "cin-model/kotaemon-demo",
      "Ekimetrics/climate-question-answering",
@@ -12164,8 +12165,7 @@
      "Firaas1/personal-rag-backend",
      "GabeA/chatbench-leaderboard",
      "vijayyh/VedyamChatBot1.0.0",
-     "riteshraj31/medical-rag-chatbot",
-     "anjanatiha2024/Rag-Agent"
+     "riteshraj31/medical-rag-chatbot"
     ],
     "createdAt": "2023-09-11T15:04:22.000Z",
     "safetensors": {
@@ -12185,23 +12185,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/BAAI/bge-base-en-v1.5/blob/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

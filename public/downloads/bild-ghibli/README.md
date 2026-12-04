@@ -66,7 +66,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – Safetensors container – not a pickle format (evidence: https://huggingface.co/nitrosocke/Ghibli-Diffusion/blob/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of unet/diffusion_pytorch_model.safetensors from the LFS metadata (evidence: 0e6d20caba1b8bc114634617c5bb2b730ea67138cc980478d3c0068782357b6e)
 - license: passed – creativeml-openrail-m – licence of the uploaded model (evidence: https://huggingface.co/spaces/CompVis/stable-diffusion-license)

@@ -2,7 +2,7 @@
  "stack": "code-yi-9b",
  "repo": "bartowski/Yi-Coder-9B-Chat-GGUF",
  "revision": "2f28bfc370a5457310f3880202b2ed577e2bcbd8",
- "fetchedAt": "2026-12-03T22:00:09.048Z",
+ "fetchedAt": "2026-12-04T11:51:49.217Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Yi-Coder-9B-Chat-GGUF/tree/2f28bfc370a5457310f3880202b2ed577e2bcbd8?recursive=true",
@@ -344,7 +344,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 3974,
+    "downloads": 4049,
     "likes": 20,
     "modelId": "bartowski/Yi-Coder-9B-Chat-GGUF",
     "author": "bartowski",
@@ -485,16 +485,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/Yi-Coder-9B-Chat-GGUF/blob/2f28bfc370a5457310f3880202b2ed577e2bcbd8/Yi-Coder-9B-Chat-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Yi-Coder-9B-Chat-GGUF/resolve/2f28bfc370a5457310f3880202b2ed577e2bcbd8/Yi-Coder-9B-Chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Yi-Coder-9B-Chat-GGUF/resolve/2f28bfc370a5457310f3880202b2ed577e2bcbd8/Yi-Coder-9B-Chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -502,7 +502,7 @@
    "detail": "GGUF v3: 35 metadata entries, chat template checked (477 characters)",
    "evidence": "GGUF v3 · template=477 chars · suspicious=none",
    "evidenceNote": "https://huggingface.co/bartowski/Yi-Coder-9B-Chat-GGUF/blob/2f28bfc370a5457310f3880202b2ed577e2bcbd8/Yi-Coder-9B-Chat-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/01-ai/Yi-Coder-9B-Chat",

@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/Yi-Coder-9B-Chat-Q4_K_M.gguf" --ctx-size 81
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/Yi-Coder-9B-Chat-GGUF/blob/2f28bfc370a5457310f3880202b2ed577e2bcbd8/Yi-Coder-9B-Chat-Q4_K_M.gguf)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/bartowski/Yi-Coder-9B-Chat-GGUF/blob/2f28bfc370a5457310f3880202b2ed577e2bcbd8/Yi-Coder-9B-Chat-Q4_K_M.gguf)
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 35 metadata entries, chat template checked (477 characters) (evidence: GGUF v3 · template=477 chars · suspicious=none)
 - checksum: passed – SHA256 of Yi-Coder-9B-Chat-Q4_K_M.gguf from the LFS metadata (evidence: 251cc196e3813d149694f362bb0f8f154f3320abe44724eebe58c23dc54f201d)
 - license: passed – apache-2.0 – licence of the base model 01-ai/Yi-Coder-9B-Chat (evidence: https://www.apache.org/licenses/LICENSE-2.0)

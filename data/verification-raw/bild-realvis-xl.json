@@ -2,7 +2,7 @@
  "stack": "bild-realvis-xl",
  "repo": "SG161222/RealVisXL_V4.0",
  "revision": "26dfe44930964cd70d0a817b6d1cc945c130e38d",
- "fetchedAt": "2026-12-03T21:59:39.050Z",
+ "fetchedAt": "2026-12-04T11:51:32.216Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/SG161222/RealVisXL_V4.0/tree/26dfe44930964cd70d0a817b6d1cc945c130e38d?recursive=true",
@@ -276,7 +276,7 @@
      "diffusers:StableDiffusionXLPipeline",
      "region:us"
     ],
-    "downloads": 137352,
+    "downloads": 139621,
     "likes": 302,
     "modelId": "SG161222/RealVisXL_V4.0",
     "author": "SG161222",
@@ -463,8 +463,8 @@
      "w1ms/novelo",
      "bala0o8o0/Omost",
      "cocktailpeanut/PhotoMaker-V2",
-     "eCoreAI/PhotoReal",
      "vampayr/fluxSG161222-RealVisXL_V4.0",
+     "eCoreAI/PhotoReal",
      "yliyli/EncoreStory",
      "FlexTheAi/Flexstorydiff",
      "TheWeirdo69/SG161222-RealVisXL_V4.0",
@@ -492,23 +492,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/SG161222/RealVisXL_V4.0/blob/26dfe44930964cd70d0a817b6d1cc945c130e38d/unet/diffusion_pytorch_model.fp16.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/SG161222/RealVisXL_V4.0/resolve/26dfe44930964cd70d0a817b6d1cc945c130e38d/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/SG161222/RealVisXL_V4.0/resolve/26dfe44930964cd70d0a817b6d1cc945c130e38d/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

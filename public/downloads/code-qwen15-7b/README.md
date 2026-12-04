@@ -67,7 +67,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/blob/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 23 metadata entries, chat template checked (327 characters) (evidence: GGUF v3 · template=327 chars · suspicious=none)
 - checksum: passed – SHA256 of CodeQwen1.5-7B-Chat-Q4_K_M.gguf from the LFS metadata (evidence: 377d950f7f0b42662f84b19308e1939fd39b0bac82f486c73c89327cff07403b)
 - license: passed – tongyi-qianwen – licence of the uploaded model (evidence: https://huggingface.co/Qwen/CodeQwen1.5-7B-Chat/blob/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/LICENSE)

@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/Phi-3.5-mini-instruct-Q4_K_M.gguf" --ctx-si
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/blob/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 40 metadata entries, chat template checked (430 characters) (evidence: GGUF v3 · template=430 chars · suspicious=none)
 - checksum: passed – SHA256 of Phi-3.5-mini-instruct-Q4_K_M.gguf from the LFS metadata (evidence: e4165e3a71af97f1b4820da61079826d8752a2088e313af0c7d346796c38eff5)
 - license: passed – mit – licence of the base model microsoft/Phi-3.5-mini-instruct (evidence: https://huggingface.co/microsoft/Phi-3.5-mini-instruct/blob/2fe192450127e6a83f7441aef6e3ca586c338b77/LICENSE)

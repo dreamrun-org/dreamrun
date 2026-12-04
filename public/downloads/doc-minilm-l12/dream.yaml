@@ -66,40 +66,40 @@ spec:
         detail: Safetensors container – not a pickle format
         evidence: https://huggingface.co/sentence-transformers/all-MiniLM-L12-v2/blob/a50ef00143b4d5391434df20ae11632588ac25be/model.safetensors
         evidenceNote: magic=safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: passed
         detail: Hugging Face security scan completed – no issues found
         evidence: https://huggingface.co/sentence-transformers/all-MiniLM-L12-v2/blob/a50ef00143b4d5391434df20ae11632588ac25be/model.safetensors
         evidenceNote: "securityRepoStatus: {\"scansDone\":true,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: Safetensors file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/sentence-transformers/all-MiniLM-L12-v2/blob/a50ef00143b4d5391434df20ae11632588ac25be/model.safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: unavailable
         detail: Not a GGUF file – no embedded chat template to inspect
         evidence: null
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of model.safetensors from the LFS metadata
         evidence: d2d541e5f101695ae495eacd867a8d025ecfe8f9674fb23aa6cf93cdb60a5542
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: mit – licence of the base model microsoft/MiniLM-L12-H384-uncased
         evidence: https://opensource.org/license/mit
         evidenceNote: "base model: microsoft/MiniLM-L12-H384-uncased"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision a50ef00143b4 pinned
         evidence: https://huggingface.co/sentence-transformers/all-MiniLM-L12-v2/commit/a50ef00143b4d5391434df20ae11632588ac25be
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

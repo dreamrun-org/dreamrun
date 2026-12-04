@@ -68,7 +68,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/Falcon3-7B-Instruct-GGUF/blob/808173089c283af58de6ca926db1e591fc89f2ea/Falcon3-7B-Instruct-Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 43 metadata entries, no embedded chat template (evidence: GGUF v3 · 43 metadata entries · template=none)
 - checksum: passed – SHA256 of Falcon3-7B-Instruct-Q4_K_M.gguf from the LFS metadata (evidence: f25718c3305af9a8b7b3298b6761c4fcc9eebabb5ac4fc3ddb07c8223b8204ea)
 - license: passed – falcon-llm-license – licence of the base model tiiuae/Falcon3-7B-Instruct (evidence: https://falconllm.tii.ae/falcon-terms-and-conditions.html)

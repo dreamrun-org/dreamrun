@@ -2,7 +2,7 @@
  "stack": "chat-llama32-1b",
  "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
  "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
- "fetchedAt": "2026-12-03T21:59:26.321Z",
+ "fetchedAt": "2026-12-04T11:51:25.049Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Llama-3.2-1B-Instruct-GGUF/tree/067b946cf014b7c697f3654f621d577a3e3afd1c?recursive=true",
@@ -282,7 +282,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 309151,
+    "downloads": 310853,
     "likes": 196,
     "modelId": "bartowski/Llama-3.2-1B-Instruct-GGUF",
     "author": "bartowski",
@@ -494,16 +494,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/Llama-3.2-1B-Instruct-GGUF/blob/067b946cf014b7c697f3654f621d577a3e3afd1c/Llama-3.2-1B-Instruct-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Llama-3.2-1B-Instruct-GGUF/resolve/067b946cf014b7c697f3654f621d577a3e3afd1c/Llama-3.2-1B-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Llama-3.2-1B-Instruct-GGUF/resolve/067b946cf014b7c697f3654f621d577a3e3afd1c/Llama-3.2-1B-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -511,7 +511,7 @@
    "detail": "GGUF v3: 35 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 35 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/bartowski/Llama-3.2-1B-Instruct-GGUF/blob/067b946cf014b7c697f3654f621d577a3e3afd1c/Llama-3.2-1B-Instruct-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/meta-llama/Llama-3.2-1B-Instruct",

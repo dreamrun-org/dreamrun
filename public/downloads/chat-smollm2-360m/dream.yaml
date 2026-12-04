@@ -66,41 +66,41 @@ spec:
         detail: GGUF container – not a pickle format
         evidence: https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/blob/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf
         evidenceNote: magic=gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: unavailable
         detail: Hugging Face has not finished a scan for this repository yet
         evidence: null
         evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: GGUF file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/blob/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: passed
         detail: "GGUF v3: 37 metadata entries, chat template checked (368 characters)"
         evidence: GGUF v3 · template=368 chars · suspicious=none
         evidenceNote: https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/blob/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of SmolLM2-360M-Instruct-Q4_K_M.gguf from the LFS metadata
         evidence: 2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: apache-2.0 – licence of the base model HuggingFaceTB/SmolLM2-360M-Instruct
         evidence: https://www.apache.org/licenses/LICENSE-2.0
         evidenceNote: "base model: HuggingFaceTB/SmolLM2-360M-Instruct"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 7be6f65f1db7 pinned
         evidence: https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/commit/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

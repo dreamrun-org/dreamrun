@@ -2,7 +2,7 @@
  "stack": "audio-whisper-large-v3-turbo",
  "repo": "openai/whisper-large-v3-turbo",
  "revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
- "fetchedAt": "2026-12-03T21:59:44.710Z",
+ "fetchedAt": "2026-12-04T11:51:35.757Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/openai/whisper-large-v3-turbo/tree/41f01f3fe87f28c78e2fbf8b568835947dd65ed9?recursive=true",
@@ -220,7 +220,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 4291802,
+    "downloads": 4314105,
     "likes": 3496,
     "modelId": "openai/whisper-large-v3-turbo",
     "author": "openai",
@@ -489,6 +489,7 @@
      "DataDiva88/AutomatedProblemSolver_Final_Assignment",
      "LEMAS-Project/LEMAS-TTS",
      "build-small-hackathon/bharat_voice_assistant",
+     "harmonyshoes/OmniVoice",
      "capacit-ai/saga2-danish-asr",
      "mrfakename/drama-3",
      "mrfakename/ming-3.0-tts-0.5b",
@@ -503,7 +504,6 @@
      "nikravan/OmniVoice",
      "Yash030/claude-code-proxy",
      "build-small-hackathon/lightloom",
-     "harmonyshoes/OmniVoice",
      "saja55/smart-advisor",
      "Staticaliza/Transcribe",
      "LVKinyanjui/Whisper3-Turbo",
@@ -543,23 +543,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/openai/whisper-large-v3-turbo/blob/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/openai/whisper-large-v3",

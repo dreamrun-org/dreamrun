@@ -2,7 +2,7 @@
  "stack": "stimme",
  "repo": "hexgrad/Kokoro-82M",
  "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
- "fetchedAt": "2026-12-03T21:59:47.676Z",
+ "fetchedAt": "2026-12-04T11:51:36.856Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987?recursive=true",
@@ -848,7 +848,7 @@
      "region:us"
     ],
     "downloads": 13923369,
-    "likes": 7397,
+    "likes": 7399,
     "modelId": "hexgrad/Kokoro-82M",
     "author": "hexgrad",
     "sha": "f3ff3571791e39611d31c381e3a41a3af07b4987",
@@ -1090,11 +1090,10 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "hexgrad/Kokoro-TTS",
      "hf-audio/open_tts_leaderboard",
+     "hexgrad/Kokoro-TTS",
      "Dhshshd/Ninqggoai",
      "embedl/hfviewer",
-     "Ashwintaibu/posecoach",
      "KelvinMMXV/explore-zambia-voice",
      "Pendrokar/TTS-Spaces-Arena",
      "remsky/Kokoro-TTS-Zero",
@@ -1189,7 +1188,8 @@
      "dcmyyds/hexgrad-Kokoro-82M",
      "blio/Kokoro-TTS",
      "Zulqarnainhub/Kokoro-TTS",
-     "rahul7star/infinitetalk"
+     "rahul7star/infinitetalk",
+     "mrfakename/Kokoro-API-3"
     ],
     "createdAt": "2024-12-26T00:20:08.000Z",
     "inference": "warm",
@@ -1202,23 +1202,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own picklescan: no dangerous globals in data.pkl inside the archive",
-    "evidence": "picklescan 1.0.4 · infected=0 · dangerous=0 · 2026-12-03",
+    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-04",
     "evidenceNote": "https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/kokoro-v1_0.pth · data.pkl extracted via HTTP ranges",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "tool=picklescan 1.0.4\nmagic=zip\nfile=https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/kokoro-v1_0.pth\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nDangerous globals: 0\n"
+   "raw": "tool=picklescan 1.0.5\nmagic=zip\nfile=https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/kokoro-v1_0.pth\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/yl4579/StyleTTS2-LJSpeech",

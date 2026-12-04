@@ -64,41 +64,41 @@ spec:
         detail: GGUF container – not a pickle format
         evidence: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/blob/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf
         evidenceNote: magic=gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: passed
         detail: Hugging Face security scan completed – no issues found
         evidence: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/blob/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf
         evidenceNote: "securityRepoStatus: {\"scansDone\":true,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: GGUF file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/blob/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: passed
         detail: "GGUF v3: 26 metadata entries, no embedded chat template"
         evidence: GGUF v3 · 26 metadata entries · template=none
         evidenceNote: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/blob/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of qwen2.5-0.5b-instruct-q4_k_m.gguf from the LFS metadata
         evidence: 74a4da8c9fdbcd15bd1f6d01d621410d31c6fc00986f5eb687824e7b93d7a9db
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: apache-2.0 – licence of the base model Qwen/Qwen2.5-0.5B-Instruct
         evidence: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct/blob/7ae557604adf67be50417f59c2c2f167def9a775/LICENSE
         evidenceNote: "base model: Qwen/Qwen2.5-0.5B-Instruct"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 9217f5db79a2 pinned
         evidence: https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/commit/9217f5db79a29953eb74d5343926648285ec7e67
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

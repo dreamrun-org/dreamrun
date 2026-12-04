@@ -66,7 +66,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – Safetensors container – not a pickle format (evidence: https://huggingface.co/prompthero/openjourney/blob/f4572661b028c732b2b97c8fbdc32fa5db3afe03/mdjrny-v4.safetensors)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of mdjrny-v4.safetensors from the LFS metadata (evidence: aba96b389d00943360a82d4b955c85a44baefec493a96bbd9d521258e6e467a0)
 - license: passed – creativeml-openrail-m – licence of the uploaded model (evidence: https://huggingface.co/spaces/CompVis/stable-diffusion-license)

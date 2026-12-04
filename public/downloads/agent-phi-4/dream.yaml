@@ -66,41 +66,41 @@ spec:
         detail: GGUF container – not a pickle format
         evidence: https://huggingface.co/bartowski/phi-4-GGUF/blob/19cd65f97c2f1712a81c506611d3f9c94b16a1e1/phi-4-Q4_K_M.gguf
         evidenceNote: magic=gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: passed
         detail: Hugging Face security scan completed – no issues found
         evidence: https://huggingface.co/bartowski/phi-4-GGUF/blob/19cd65f97c2f1712a81c506611d3f9c94b16a1e1/phi-4-Q4_K_M.gguf
         evidenceNote: "securityRepoStatus: {\"scansDone\":true,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: GGUF file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/bartowski/phi-4-GGUF/blob/19cd65f97c2f1712a81c506611d3f9c94b16a1e1/phi-4-Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: passed
         detail: "GGUF v3: 37 metadata entries, chat template checked (462 characters)"
         evidence: GGUF v3 · template=462 chars · suspicious=none
         evidenceNote: https://huggingface.co/bartowski/phi-4-GGUF/blob/19cd65f97c2f1712a81c506611d3f9c94b16a1e1/phi-4-Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of phi-4-Q4_K_M.gguf from the LFS metadata
         evidence: 009aba717c09d4a35890c7d35eb59d54e1dba884c7c526e7197d9c13ab5911d9
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: mit – licence of the base model microsoft/phi-4
         evidence: https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/LICENSE
         evidenceNote: "base model: microsoft/phi-4"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 19cd65f97c2f pinned
         evidence: https://huggingface.co/bartowski/phi-4-GGUF/commit/19cd65f97c2f1712a81c506611d3f9c94b16a1e1
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

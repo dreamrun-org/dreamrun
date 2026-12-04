@@ -2,7 +2,7 @@
  "stack": "lokaler-chat",
  "repo": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
  "revision": "9217f5db79a29953eb74d5343926648285ec7e67",
- "fetchedAt": "2026-12-03T21:59:33.455Z",
+ "fetchedAt": "2026-12-04T11:51:29.040Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct-GGUF/tree/9217f5db79a29953eb74d5343926648285ec7e67?recursive=true",
@@ -159,7 +159,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 616517,
+    "downloads": 639430,
     "likes": 165,
     "modelId": "Qwen/Qwen2.5-0.5B-Instruct-GGUF",
     "author": "Qwen",
@@ -358,16 +358,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/blob/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/resolve/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -375,7 +375,7 @@
    "detail": "GGUF v3: 26 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 26 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/Qwen/Qwen2.5-0.5B-Instruct-GGUF/blob/9217f5db79a29953eb74d5343926648285ec7e67/qwen2.5-0.5b-instruct-q4_k_m.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-0.5B-Instruct",

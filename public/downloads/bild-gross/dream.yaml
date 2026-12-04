@@ -66,39 +66,39 @@ spec:
         detail: Safetensors container – not a pickle format
         evidence: https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/blob/462165984030d82259a11f4367a4eed129e94a7b/unet/diffusion_pytorch_model.fp16.safetensors
         evidenceNote: magic=safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: passed
         detail: Hugging Face security scan completed – no issues found
         evidence: https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/blob/462165984030d82259a11f4367a4eed129e94a7b/unet/diffusion_pytorch_model.fp16.safetensors
         evidenceNote: "securityRepoStatus: {\"scansDone\":true,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: Safetensors file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/blob/462165984030d82259a11f4367a4eed129e94a7b/unet/diffusion_pytorch_model.fp16.safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: unavailable
         detail: Not a GGUF file – no embedded chat template to inspect
         evidence: null
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of unet/diffusion_pytorch_model.fp16.safetensors from the LFS metadata
         evidence: 83e012a805b84c7ca28e5646747c90a243c65c8ba4f070e2d7ddc9d74661e139
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: openrail++ – licence of the uploaded model
         evidence: https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/blob/462165984030d82259a11f4367a4eed129e94a7b/LICENSE.md
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 462165984030 pinned
         evidence: https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/commit/462165984030d82259a11f4367a4eed129e94a7b
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

@@ -67,7 +67,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/codegemma-2b-GGUF/blob/4c371c2e831eebf3de95e32c841c8b38d4d9502e/codegemma-2b-Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 23 metadata entries, no embedded chat template (evidence: GGUF v3 · 23 metadata entries · template=none)
 - checksum: passed – SHA256 of codegemma-2b-Q4_K_M.gguf from the LFS metadata (evidence: 4747caaf4dc51a6e7ad6df5fe26f4c485d847998bd58933eaf011f76e5273c14)
 - license: passed – gemma – licence of the uploaded model (evidence: https://ai.google.dev/gemma/terms)

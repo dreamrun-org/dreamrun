@@ -2,7 +2,7 @@
  "stack": "agent-command-r7b",
  "repo": "bartowski/c4ai-command-r7b-12-2024-GGUF",
  "revision": "bfc7a934c45cb839d84c8ca01d87f1cfa51aaa3f",
- "fetchedAt": "2026-12-03T21:59:49.156Z",
+ "fetchedAt": "2026-12-04T11:51:37.735Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/c4ai-command-r7b-12-2024-GGUF/tree/bfc7a934c45cb839d84c8ca01d87f1cfa51aaa3f?recursive=true",
@@ -525,16 +525,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/c4ai-command-r7b-12-2024-GGUF/blob/bfc7a934c45cb839d84c8ca01d87f1cfa51aaa3f/c4ai-command-r7b-12-2024-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/c4ai-command-r7b-12-2024-GGUF/resolve/bfc7a934c45cb839d84c8ca01d87f1cfa51aaa3f/c4ai-command-r7b-12-2024-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/c4ai-command-r7b-12-2024-GGUF/resolve/bfc7a934c45cb839d84c8ca01d87f1cfa51aaa3f/c4ai-command-r7b-12-2024-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -542,7 +542,7 @@
    "detail": "GGUF v3: 44 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 44 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/bartowski/c4ai-command-r7b-12-2024-GGUF/blob/bfc7a934c45cb839d84c8ca01d87f1cfa51aaa3f/c4ai-command-r7b-12-2024-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/CohereForAI/c4ai-command-r7b-12-2024",

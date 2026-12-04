@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf" --ct
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/blob/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/blob/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf)
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 38 metadata entries, no embedded chat template (evidence: GGUF v3 · 38 metadata entries · template=none)
 - checksum: passed – SHA256 of Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf from the LFS metadata (evidence: 1664fccab734674a50763490a8c6931b70e3f2f8ec10031b54806d30e5f956b6)
 - license: passed – apache-2.0 – licence of the base model Qwen/Qwen2.5-Coder-7B-Instruct (evidence: https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct/blob/c03e6d358207e414f1eca0bb1891e29f1db0e242/LICENSE)

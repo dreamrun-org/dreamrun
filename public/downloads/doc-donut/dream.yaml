@@ -66,39 +66,39 @@ spec:
         detail: Pickle container (Torch ZIP) in a .bin file – loading it can execute code
         evidence: https://huggingface.co/naver-clova-ix/donut-base/blob/a959cf33c20e09215873e338299c900f57047c61/pytorch_model.bin
         evidenceNote: magic=zip
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: unavailable
         detail: Hugging Face has not finished a scan for this repository yet
         evidence: null
         evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own picklescan: no dangerous globals in data.pkl inside the archive"
-        evidence: picklescan 1.0.4 · infected=0 · dangerous=0 · 2026-12-03
+        evidence: picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-04
         evidenceNote: https://huggingface.co/naver-clova-ix/donut-base/blob/a959cf33c20e09215873e338299c900f57047c61/pytorch_model.bin · data.pkl extracted via HTTP ranges
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: unavailable
         detail: Not a GGUF file – no embedded chat template to inspect
         evidence: null
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of pytorch_model.bin from the LFS metadata
         evidence: 749f6e487d0cdbd7362d8b6a909174b93506d8631da0d15a6108bb6512ad5f48
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: mit – licence of the uploaded model
         evidence: https://opensource.org/license/mit
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision a959cf33c20e pinned
         evidence: https://huggingface.co/naver-clova-ix/donut-base/commit/a959cf33c20e09215873e338299c900f57047c61
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

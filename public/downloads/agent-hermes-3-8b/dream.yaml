@@ -66,41 +66,41 @@ spec:
         detail: GGUF container – not a pickle format
         evidence: https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF/blob/307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8/Hermes-3-Llama-3.1-8B.Q4_K_M.gguf
         evidenceNote: magic=gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: unavailable
         detail: Hugging Face has not finished a scan for this repository yet
         evidence: null
         evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: GGUF file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF/blob/307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8/Hermes-3-Llama-3.1-8B.Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: passed
         detail: "GGUF v3: 27 metadata entries, no embedded chat template"
         evidence: GGUF v3 · 27 metadata entries · template=none
         evidenceNote: https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF/blob/307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8/Hermes-3-Llama-3.1-8B.Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of Hermes-3-Llama-3.1-8B.Q4_K_M.gguf from the LFS metadata
         evidence: d4403ce5a6e930f4c2509456388c20d633a15ff08dd52ef3b142ff1810ec3553
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: llama3.1 – licence of the base model meta-llama/Meta-Llama-3.1-8B
         evidence: https://huggingface.co/meta-llama/Meta-Llama-3.1-8B/blob/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/LICENSE
         evidenceNote: "base model: meta-llama/Meta-Llama-3.1-8B"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 307a5dfb59aa pinned
         evidence: https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF/commit/307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

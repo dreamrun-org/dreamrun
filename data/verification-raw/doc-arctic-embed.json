@@ -2,7 +2,7 @@
  "stack": "doc-arctic-embed",
  "repo": "Snowflake/snowflake-arctic-embed-l",
  "revision": "d8fb21ca8d905d2832ee8b96c894d3298964346b",
- "fetchedAt": "2026-12-03T22:00:10.511Z",
+ "fetchedAt": "2026-12-04T11:51:48.796Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Snowflake/snowflake-arctic-embed-l/tree/d8fb21ca8d905d2832ee8b96c894d3298964346b?recursive=true",
@@ -215,7 +215,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 316202,
+    "downloads": 304131,
     "likes": 105,
     "modelId": "Snowflake/snowflake-arctic-embed-l",
     "author": "Snowflake",
@@ -13032,23 +13032,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/Snowflake/snowflake-arctic-embed-l/blob/d8fb21ca8d905d2832ee8b96c894d3298964346b/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/Snowflake/snowflake-arctic-embed-l/resolve/d8fb21ca8d905d2832ee8b96c894d3298964346b/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/Snowflake/snowflake-arctic-embed-l/resolve/d8fb21ca8d905d2832ee8b96c894d3298964346b/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

@@ -64,7 +64,7 @@ Install the runtime named in `dream.yaml` and follow its documentation.
 
 - format: passed – Safetensors container – not a pickle format (evidence: https://huggingface.co/distil-whisper/distil-large-v3/blob/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/distil-whisper/distil-large-v3/blob/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors)
-- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of model.safetensors from the LFS metadata (evidence: 065e3775409aa2fb0e6893a91f7210d3f4c930536ab79acaa56dafbf7be3a475)
 - license: passed – mit – licence of the uploaded model (evidence: https://opensource.org/license/mit)

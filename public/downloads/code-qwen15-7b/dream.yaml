@@ -66,40 +66,40 @@ spec:
         detail: GGUF container – not a pickle format
         evidence: https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/blob/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf
         evidenceNote: magic=gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: unavailable
         detail: Hugging Face has not finished a scan for this repository yet
         evidence: null
         evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: GGUF file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/blob/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: passed
         detail: "GGUF v3: 23 metadata entries, chat template checked (327 characters)"
         evidence: GGUF v3 · template=327 chars · suspicious=none
         evidenceNote: https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/blob/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of CodeQwen1.5-7B-Chat-Q4_K_M.gguf from the LFS metadata
         evidence: 377d950f7f0b42662f84b19308e1939fd39b0bac82f486c73c89327cff07403b
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: tongyi-qianwen – licence of the uploaded model
         evidence: https://huggingface.co/Qwen/CodeQwen1.5-7B-Chat/blob/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/LICENSE
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 1546e4cb85cb pinned
         evidence: https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/commit/1546e4cb85cb9c8b402193f01e3f8bac97398e1e
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

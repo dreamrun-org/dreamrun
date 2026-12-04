@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/aya-expanse-8b-Q4_K_M.gguf" --ctx-size 8192
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/aya-expanse-8b-GGUF/blob/f9d62ed0c58e6f2ae17975df990b1b8a4013b596/aya-expanse-8b-Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 37 metadata entries, no embedded chat template (evidence: GGUF v3 · 37 metadata entries · template=none)
 - checksum: passed – SHA256 of aya-expanse-8b-Q4_K_M.gguf from the LFS metadata (evidence: 9592bad943fe56cf93200286a0a4b00a158cd84a408f227b9978ec5879002fb8)
 - license: passed – cc-by-nc-4.0 – licence of the base model CohereForAI/aya-expanse-8b (evidence: https://creativecommons.org/licenses/by-nc/4.0/)

@@ -68,7 +68,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/Nemotron-Mini-4B-Instruct-GGUF/blob/fb49cde090c86092d89905bea2ffc41c23c2615e/Nemotron-Mini-4B-Instruct-Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 42 metadata entries, no embedded chat template (evidence: GGUF v3 · 42 metadata entries · template=none)
 - checksum: passed – SHA256 of Nemotron-Mini-4B-Instruct-Q4_K_M.gguf from the LFS metadata (evidence: 2bf02846dbd45e9580b9338b90505fb54e00d185713d4b7f06699e2d5d298e48)
 - license: passed – nvidia-open-model-license – licence of the base model nvidia/Nemotron-Mini-4B-Instruct (evidence: https://huggingface.co/nvidia/Nemotron-Mini-4B-Instruct/blob/791833e92ebddb0bc2c1007f6d2b6764f886a2ae/LICENSE)

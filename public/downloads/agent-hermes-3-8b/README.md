@@ -68,7 +68,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF/blob/307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8/Hermes-3-Llama-3.1-8B.Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 27 metadata entries, no embedded chat template (evidence: GGUF v3 · 27 metadata entries · template=none)
 - checksum: passed – SHA256 of Hermes-3-Llama-3.1-8B.Q4_K_M.gguf from the LFS metadata (evidence: d4403ce5a6e930f4c2509456388c20d633a15ff08dd52ef3b142ff1810ec3553)
 - license: passed – llama3.1 – licence of the base model meta-llama/Meta-Llama-3.1-8B (evidence: https://huggingface.co/meta-llama/Meta-Llama-3.1-8B/blob/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/LICENSE)

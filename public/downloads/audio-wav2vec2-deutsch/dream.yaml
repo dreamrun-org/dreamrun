@@ -64,39 +64,39 @@ spec:
         detail: Pickle container (Torch ZIP) in a .bin file – loading it can execute code
         evidence: https://huggingface.co/facebook/wav2vec2-large-xlsr-53-german/blob/97e1c5b2b100529bbbd80d32c5b6862116beffab/pytorch_model.bin
         evidenceNote: magic=zip
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: unavailable
         detail: Hugging Face has not finished a scan for this repository yet
         evidence: null
         evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own picklescan: no dangerous globals in data.pkl inside the archive"
-        evidence: picklescan 1.0.4 · infected=0 · dangerous=0 · 2026-12-03
+        evidence: picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-04
         evidenceNote: https://huggingface.co/facebook/wav2vec2-large-xlsr-53-german/blob/97e1c5b2b100529bbbd80d32c5b6862116beffab/pytorch_model.bin · data.pkl extracted via HTTP ranges
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: unavailable
         detail: Not a GGUF file – no embedded chat template to inspect
         evidence: null
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of pytorch_model.bin from the LFS metadata
         evidence: 5948c2eb7b6978e2a4988039ab2e0132a23c06b4dabef890dd576d4e16cf22e7
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: apache-2.0 – licence of the uploaded model
         evidence: https://www.apache.org/licenses/LICENSE-2.0
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 97e1c5b2b100 pinned
         evidence: https://huggingface.co/facebook/wav2vec2-large-xlsr-53-german/commit/97e1c5b2b100529bbbd80d32c5b6862116beffab
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

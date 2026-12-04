@@ -2,7 +2,7 @@
  "stack": "audio-hubert-englisch",
  "repo": "facebook/hubert-large-ls960-ft",
  "revision": "ece5fabbf034c1073acae96d5401b25be96709d8",
- "fetchedAt": "2026-12-03T21:59:42.657Z",
+ "fetchedAt": "2026-12-04T11:51:34.282Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/facebook/hubert-large-ls960-ft/tree/ece5fabbf034c1073acae96d5401b25be96709d8?recursive=true",
@@ -107,7 +107,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 80384,
+    "downloads": 75449,
     "likes": 81,
     "modelId": "facebook/hubert-large-ls960-ft",
     "author": "facebook",
@@ -309,23 +309,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own picklescan: no dangerous globals in data.pkl inside the archive",
-    "evidence": "picklescan 1.0.4 · infected=0 · dangerous=0 · 2026-12-03",
+    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-04",
     "evidenceNote": "https://huggingface.co/facebook/hubert-large-ls960-ft/blob/ece5fabbf034c1073acae96d5401b25be96709d8/pytorch_model.bin · data.pkl extracted via HTTP ranges",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "tool=picklescan 1.0.4\nmagic=zip\nfile=https://huggingface.co/facebook/hubert-large-ls960-ft/resolve/ece5fabbf034c1073acae96d5401b25be96709d8/pytorch_model.bin\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nDangerous globals: 0\n"
+   "raw": "tool=picklescan 1.0.5\nmagic=zip\nfile=https://huggingface.co/facebook/hubert-large-ls960-ft/resolve/ece5fabbf034c1073acae96d5401b25be96709d8/pytorch_model.bin\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

@@ -2,7 +2,7 @@
  "stack": "bildwerkstatt",
  "repo": "CompVis/stable-diffusion-v1-4",
  "revision": "133a221b8aa7292a167afc5127cb63fb5005638b",
- "fetchedAt": "2026-12-03T21:59:40.343Z",
+ "fetchedAt": "2026-12-04T11:51:32.621Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/CompVis/stable-diffusion-v1-4/tree/133a221b8aa7292a167afc5127cb63fb5005638b?recursive=true",
@@ -391,8 +391,8 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 428077,
-    "likes": 7063,
+    "downloads": 428464,
+    "likes": 7064,
     "modelId": "CompVis/stable-diffusion-v1-4",
     "author": "CompVis",
     "sha": "133a221b8aa7292a167afc5127cb63fb5005638b",
@@ -566,8 +566,8 @@
     },
     "spaces": [
      "microsoft/HuggingGPT",
-     "huggingface-projects/diffuse-the-rest",
      "6chan/Cobra",
+     "huggingface-projects/diffuse-the-rest",
      "lnyan/stablediffusion-infinity",
      "fffiloni/LatentSync",
      "sd-concepts-library/stable-diffusion-conceptualizer",
@@ -682,23 +682,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/CompVis/stable-diffusion-v1-4/blob/133a221b8aa7292a167afc5127cb63fb5005638b/unet/diffusion_pytorch_model.fp16.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

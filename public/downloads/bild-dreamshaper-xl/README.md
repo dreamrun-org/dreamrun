@@ -67,7 +67,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – Safetensors container – not a pickle format (evidence: https://huggingface.co/Lykon/dreamshaper-xl-1-0/blob/41e6644752a8c9aa63930e6043c4fd83c7708420/unet/diffusion_pytorch_model.fp16.safetensors)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of unet/diffusion_pytorch_model.fp16.safetensors from the LFS metadata (evidence: e1a0a04cfaf2e1955417587369355fb7b7590375480b25591ec84a9ec2aeb0d2)
 - license: passed – openrail++ – licence of the uploaded model (evidence: https://huggingface.co/spaces/CompVis/stable-diffusion-license)

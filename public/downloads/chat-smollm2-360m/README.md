@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/SmolLM2-360M-Instruct-Q4_K_M.gguf" --ctx-si
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/blob/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 37 metadata entries, chat template checked (368 characters) (evidence: GGUF v3 · template=368 chars · suspicious=none)
 - checksum: passed – SHA256 of SmolLM2-360M-Instruct-Q4_K_M.gguf from the LFS metadata (evidence: 2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2)
 - license: passed – apache-2.0 – licence of the base model HuggingFaceTB/SmolLM2-360M-Instruct (evidence: https://www.apache.org/licenses/LICENSE-2.0)

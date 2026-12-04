@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/minicpm3-4b-q4_k_m.gguf" --ctx-size 8192 --
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/openbmb/MiniCPM3-4B-GGUF/blob/816dc79b35f92827e0d2d87aacea3567e49661a8/minicpm3-4b-q4_k_m.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 31 metadata entries, chat template checked (196 characters) (evidence: GGUF v3 · template=196 chars · suspicious=none)
 - checksum: passed – SHA256 of minicpm3-4b-q4_k_m.gguf from the LFS metadata (evidence: 64913247e927414ecf47fd3e9ea8e3f0c9acae293f583dfa7e24b8872e20fa4c)
 - license: passed – apache-2.0 – licence of the base model openbmb/MiniCPM3-4B (evidence: https://www.apache.org/licenses/LICENSE-2.0)

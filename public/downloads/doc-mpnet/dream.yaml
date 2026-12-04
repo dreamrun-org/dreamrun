@@ -66,39 +66,39 @@ spec:
         detail: Safetensors container – not a pickle format
         evidence: https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/e8c3b32edf5434bc2275fc9bab85f82640a19130/model.safetensors
         evidenceNote: magic=safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: unavailable
         detail: Hugging Face has not finished a scan for this repository yet
         evidence: null
-        evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[{\"path\":\".gitattributes\",\"level\":\"error\"}]}"
-        checkedAt: 2026-12-03
+        evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[]}"
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: Safetensors file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/e8c3b32edf5434bc2275fc9bab85f82640a19130/model.safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: unavailable
         detail: Not a GGUF file – no embedded chat template to inspect
         evidence: null
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of model.safetensors from the LFS metadata
         evidence: 78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: apache-2.0 – licence of the uploaded model
         evidence: https://www.apache.org/licenses/LICENSE-2.0
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision e8c3b32edf54 pinned
         evidence: https://huggingface.co/sentence-transformers/all-mpnet-base-v2/commit/e8c3b32edf5434bc2275fc9bab85f82640a19130
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

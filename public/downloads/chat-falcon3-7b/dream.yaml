@@ -66,41 +66,41 @@ spec:
         detail: GGUF container – not a pickle format
         evidence: https://huggingface.co/bartowski/Falcon3-7B-Instruct-GGUF/blob/808173089c283af58de6ca926db1e591fc89f2ea/Falcon3-7B-Instruct-Q4_K_M.gguf
         evidenceNote: magic=gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: unavailable
         detail: Hugging Face has not finished a scan for this repository yet
         evidence: null
         evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: GGUF file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/bartowski/Falcon3-7B-Instruct-GGUF/blob/808173089c283af58de6ca926db1e591fc89f2ea/Falcon3-7B-Instruct-Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: passed
         detail: "GGUF v3: 43 metadata entries, no embedded chat template"
         evidence: GGUF v3 · 43 metadata entries · template=none
         evidenceNote: https://huggingface.co/bartowski/Falcon3-7B-Instruct-GGUF/blob/808173089c283af58de6ca926db1e591fc89f2ea/Falcon3-7B-Instruct-Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of Falcon3-7B-Instruct-Q4_K_M.gguf from the LFS metadata
         evidence: f25718c3305af9a8b7b3298b6761c4fcc9eebabb5ac4fc3ddb07c8223b8204ea
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: falcon-llm-license – licence of the base model tiiuae/Falcon3-7B-Instruct
         evidence: https://falconllm.tii.ae/falcon-terms-and-conditions.html
         evidenceNote: "base model: tiiuae/Falcon3-7B-Instruct"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 808173089c28 pinned
         evidence: https://huggingface.co/bartowski/Falcon3-7B-Instruct-GGUF/commit/808173089c283af58de6ca926db1e591fc89f2ea
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

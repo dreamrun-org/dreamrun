@@ -2,7 +2,7 @@
  "stack": "audio-faster-whisper-medium",
  "repo": "Systran/faster-whisper-medium",
  "revision": "08e178d48790749d25932bbc082711ddcfdfbc4f",
- "fetchedAt": "2026-12-03T21:59:41.013Z",
+ "fetchedAt": "2026-12-04T11:51:33.200Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Systran/faster-whisper-medium/tree/08e178d48790749d25932bbc082711ddcfdfbc4f?recursive=true",
@@ -169,7 +169,7 @@
      "license:mit",
      "region:us"
     ],
-    "downloads": 2490239,
+    "downloads": 2513199,
     "likes": 75,
     "modelId": "Systran/faster-whisper-medium",
     "author": "Systran",
@@ -336,8 +336,8 @@
      "lehuygiang28/vkara-whisper",
      "bvbnjghui/voice-to-text",
      "henry99a/ChickenRice",
-     "SrabonMono/ai-subtitle-generator1",
      "SrabonMono/ai-subtitle-generator",
+     "SrabonMono/ai-subtitle-generator1",
      "RobertasTa/speakdream",
      "ruslanmv/SonicAgent",
      "asadmazari9/vibecutz-engine",
@@ -353,23 +353,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: binary file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/Systran/faster-whisper-medium/blob/08e178d48790749d25932bbc082711ddcfdfbc4f/model.bin",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=andere\nfile=https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/model.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=andere\nfile=https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/model.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

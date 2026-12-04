@@ -64,39 +64,39 @@ spec:
         detail: Binary .bin file without a pickle or ZIP signature
         evidence: https://huggingface.co/ggerganov/whisper.cpp/blob/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin
         evidenceNote: magic=andere
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: passed
         detail: Hugging Face security scan completed – no issues found
         evidence: https://huggingface.co/ggerganov/whisper.cpp/blob/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin
         evidenceNote: "securityRepoStatus: {\"scansDone\":true,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: binary file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/ggerganov/whisper.cpp/blob/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: unavailable
         detail: Not a GGUF file – no embedded chat template to inspect
         evidence: null
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of ggml-base.bin from the LFS metadata
         evidence: 60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: mit – licence of the uploaded model
         evidence: https://opensource.org/license/mit
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 5359861c739e pinned
         evidence: https://huggingface.co/ggerganov/whisper.cpp/commit/5359861c739e955e79d9a303bcbc70fb988958b1
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

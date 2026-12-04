@@ -2,7 +2,7 @@
  "stack": "agent-granite-31-8b",
  "repo": "bartowski/granite-3.1-8b-instruct-GGUF",
  "revision": "7a0f633d54069de889707a76353bc28b70361d9f",
- "fetchedAt": "2026-12-03T21:59:53.076Z",
+ "fetchedAt": "2026-12-04T11:51:39.940Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/granite-3.1-8b-instruct-GGUF/tree/7a0f633d54069de889707a76353bc28b70361d9f?recursive=true",
@@ -455,16 +455,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/granite-3.1-8b-instruct-GGUF/blob/7a0f633d54069de889707a76353bc28b70361d9f/granite-3.1-8b-instruct-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/granite-3.1-8b-instruct-GGUF/resolve/7a0f633d54069de889707a76353bc28b70361d9f/granite-3.1-8b-instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/granite-3.1-8b-instruct-GGUF/resolve/7a0f633d54069de889707a76353bc28b70361d9f/granite-3.1-8b-instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -472,7 +472,7 @@
    "detail": "GGUF v3: 44 metadata entries, chat template checked (3224 characters)",
    "evidence": "GGUF v3 · template=3224 chars · suspicious=none",
    "evidenceNote": "https://huggingface.co/bartowski/granite-3.1-8b-instruct-GGUF/blob/7a0f633d54069de889707a76353bc28b70361d9f/granite-3.1-8b-instruct-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/ibm-granite/granite-3.1-8b-instruct",

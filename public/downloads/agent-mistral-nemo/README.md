@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf" --c
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/blob/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/blob/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf)
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 44 metadata entries, no embedded chat template (evidence: GGUF v3 · 44 metadata entries · template=none)
 - checksum: passed – SHA256 of Mistral-Nemo-Instruct-2407-Q4_K_M.gguf from the LFS metadata (evidence: 7c1a10d202d8788dbe5628dc962254d10654c853cae6aaeca0618f05490d4a46)
 - license: passed – apache-2.0 – licence of the base model mistralai/Mistral-Nemo-Instruct-2407 (evidence: https://www.apache.org/licenses/LICENSE-2.0)

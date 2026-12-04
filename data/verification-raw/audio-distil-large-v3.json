@@ -2,7 +2,7 @@
  "stack": "audio-distil-large-v3",
  "repo": "distil-whisper/distil-large-v3",
  "revision": "8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5",
- "fetchedAt": "2026-12-03T21:59:40.484Z",
+ "fetchedAt": "2026-12-04T11:51:32.895Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/distil-whisper/distil-large-v3/tree/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5?recursive=true",
@@ -315,7 +315,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 582993,
+    "downloads": 575924,
     "likes": 389,
     "modelId": "distil-whisper/distil-large-v3",
     "author": "distil-whisper",
@@ -580,23 +580,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/distil-whisper/distil-large-v3/blob/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/distil-whisper/distil-large-v3/resolve/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/distil-whisper/distil-large-v3/resolve/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

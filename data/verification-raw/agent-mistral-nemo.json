@@ -2,7 +2,7 @@
  "stack": "agent-mistral-nemo",
  "repo": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
  "revision": "a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908",
- "fetchedAt": "2026-12-03T21:59:54.673Z",
+ "fetchedAt": "2026-12-04T11:51:41.561Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Mistral-Nemo-Instruct-2407-GGUF/tree/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908?recursive=true",
@@ -363,7 +363,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 40869,
+    "downloads": 39848,
     "likes": 141,
     "modelId": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
     "author": "bartowski",
@@ -526,16 +526,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/blob/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/resolve/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/resolve/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -543,7 +543,7 @@
    "detail": "GGUF v3: 44 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 44 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/blob/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/mistralai/Mistral-Nemo-Instruct-2407",

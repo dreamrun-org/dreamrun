@@ -2,7 +2,7 @@
  "stack": "coder-7b",
  "repo": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF",
  "revision": "1f629da0c8bed16b9e50cee91c70693650e66c35",
- "fetchedAt": "2026-12-03T22:00:09.629Z",
+ "fetchedAt": "2026-12-04T11:51:48.736Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/tree/1f629da0c8bed16b9e50cee91c70693650e66c35?recursive=true",
@@ -350,7 +350,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 97178,
+    "downloads": 96541,
     "likes": 81,
     "modelId": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF",
     "author": "bartowski",
@@ -509,16 +509,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/blob/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -526,7 +526,7 @@
    "detail": "GGUF v3: 38 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 38 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/blob/1f629da0c8bed16b9e50cee91c70693650e66c35/Qwen2.5-Coder-7B-Instruct-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-7B-Instruct",

@@ -67,7 +67,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/dranger003/starcoder2-15b-GGUF/blob/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 20 metadata entries, no embedded chat template (evidence: GGUF v3 · 20 metadata entries · template=none)
 - checksum: passed – SHA256 of ggml-starcoder2-15b-q4_k.gguf from the LFS metadata (evidence: b8f1f53fd8888116f8710cf51ca246f993fafc584f80ec6a7f4d673ddd289c0c)
 - license: passed – bigcode-openrail-m – licence of the uploaded model (evidence: https://huggingface.co/spaces/bigcode/bigcode-model-license-agreement)

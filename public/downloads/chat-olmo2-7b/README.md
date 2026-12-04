@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/OLMo-2-1124-7B-Instruct-Q4_K_M.gguf" --ctx-
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/OLMo-2-1124-7B-Instruct-GGUF/blob/01a56cca7da47f11851889af56ec36a9e75ceac8/OLMo-2-1124-7B-Instruct-Q4_K_M.gguf)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/bartowski/OLMo-2-1124-7B-Instruct-GGUF/blob/01a56cca7da47f11851889af56ec36a9e75ceac8/OLMo-2-1124-7B-Instruct-Q4_K_M.gguf)
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 42 metadata entries, chat template checked (508 characters) (evidence: GGUF v3 · template=508 chars · suspicious=none)
 - checksum: passed – SHA256 of OLMo-2-1124-7B-Instruct-Q4_K_M.gguf from the LFS metadata (evidence: 88790198b8ab4f251b5b462756adc0265b3f6b9d9d87708d847645d9568bf168)
 - license: passed – apache-2.0 – licence of the base model allenai/OLMo-2-1124-7B-Instruct (evidence: https://www.apache.org/licenses/LICENSE-2.0)

@@ -2,7 +2,7 @@
  "stack": "audio-whisper-small",
  "repo": "openai/whisper-small",
  "revision": "973afd24965f72e36ca33b3055d56a652f456b4d",
- "fetchedAt": "2026-12-03T22:00:38.864Z",
+ "fetchedAt": "2026-12-04T11:51:35.889Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/openai/whisper-small/tree/973afd24965f72e36ca33b3055d56a652f456b4d?recursive=true",
@@ -258,7 +258,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 4248855,
+    "downloads": 4279424,
     "likes": 641,
     "modelId": "openai/whisper-small",
     "author": "openai",
@@ -673,6 +673,7 @@
      "treble-technologies/ffasr",
      "Uniaff/Seed-VC",
      "ferymade/Sistem-Klasifikasi-Bahasa-Bali",
+     "emoduh/idoma-translator",
      "OpenSound/CapSpeech-TTS",
      "Matthijs/whisper_word_timestamps",
      "radames/whisper-word-level-trim",
@@ -698,8 +699,8 @@
      "sauravghu/video-dubbing-agent",
      "innev/whisper-Base",
      "sepioo/facebook-translation",
-     "datasciencedojo/AudioTranscription",
      "hchcsuim/Automatic-Speech-Recognition-Speech-to-Text",
+     "datasciencedojo/AudioTranscription",
      "build-small-hackathon/vivamais",
      "Kalapak/sotaka_voice_ai",
      "pedropauletti/social-ear",
@@ -757,15 +758,14 @@
      "Ashklyrics/AkStudioFreeai-voice",
      "eskayML/AUTOMATIC_SPEECH_RECOGNITION",
      "amitkayal/whisper-small-hindi-demo",
-     "supermy/speech-to-image",
      "osanseviero/whisper_demo_builder",
+     "supermy/speech-to-image",
      "huedaya/hf-openai-whisper-dev",
      "thak123/Whisper-Konkani",
      "reach-vb/whisper_word_timestamps",
      "jamesyoung999/whisper_word_timestamps",
      "dmatekenya/Chichewa-Automatic-Transcription",
-     "naeemalbustami/voiserec",
-     "themanas021/Youtube-QA"
+     "naeemalbustami/voiserec"
     ],
     "createdAt": "2022-09-26T06:51:27.000Z",
     "safetensors": {
@@ -783,23 +783,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/openai/whisper-small/blob/973afd24965f72e36ca33b3055d56a652f456b4d/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/openai/whisper-small/resolve/973afd24965f72e36ca33b3055d56a652f456b4d/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/openai/whisper-small/resolve/973afd24965f72e36ca33b3055d56a652f456b4d/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

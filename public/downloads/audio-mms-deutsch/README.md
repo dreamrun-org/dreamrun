@@ -64,7 +64,7 @@ Install the runtime named in `dream.yaml` and follow its documentation.
 
 - format: passed – Safetensors container – not a pickle format (evidence: https://huggingface.co/facebook/mms-tts-deu/blob/5cbe521869fcf9da4b2b3e85d7810e3005a121dc/model.safetensors)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of model.safetensors from the LFS metadata (evidence: 6068054cb03caf5a00902e17f083e042d247aa4ce8919d6a93567f5262c80ec5)
 - license: passed – cc-by-nc-4.0 – licence of the uploaded model (evidence: https://creativecommons.org/licenses/by-nc/4.0/)

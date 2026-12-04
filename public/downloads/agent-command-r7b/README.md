@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/c4ai-command-r7b-12-2024-Q4_K_M.gguf" --ctx
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/c4ai-command-r7b-12-2024-GGUF/blob/bfc7a934c45cb839d84c8ca01d87f1cfa51aaa3f/c4ai-command-r7b-12-2024-Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 44 metadata entries, no embedded chat template (evidence: GGUF v3 · 44 metadata entries · template=none)
 - checksum: passed – SHA256 of c4ai-command-r7b-12-2024-Q4_K_M.gguf from the LFS metadata (evidence: 0653c1915f7e4819a980deea8e9ba86b0a78cbb283712785cbf091c3ffbe3b13)
 - license: passed – cc-by-nc-4.0 – licence of the base model CohereForAI/c4ai-command-r7b-12-2024 (evidence: https://creativecommons.org/licenses/by-nc/4.0/)

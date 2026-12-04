@@ -66,7 +66,7 @@ Install the runtime named in `dream.yaml` and follow its documentation.
 
 - format: passed – Safetensors container – not a pickle format (evidence: https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/blob/233902d25c440f23af6f7d6e94d2946bac0bee0a/model.safetensors)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/blob/233902d25c440f23af6f7d6e94d2946bac0bee0a/model.safetensors)
-- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of model.safetensors from the LFS metadata (evidence: 821d1aa69520101d6e0737f78a042ae25b19e5cb9160701909d10434f4aeb0ae)
 - license: passed – apache-2.0 – licence of the base model cross-encoder/ms-marco-MiniLM-L12-v2 (evidence: https://www.apache.org/licenses/LICENSE-2.0)

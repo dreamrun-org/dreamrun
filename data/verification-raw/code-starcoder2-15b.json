@@ -2,7 +2,7 @@
  "stack": "code-starcoder2-15b",
  "repo": "dranger003/starcoder2-15b-GGUF",
  "revision": "652898e2235cd61c5648fefb4e03e66a434f8b4d",
- "fetchedAt": "2026-12-03T22:00:08.996Z",
+ "fetchedAt": "2026-12-04T11:51:48.320Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/dranger003/starcoder2-15b-GGUF/tree/652898e2235cd61c5648fefb4e03e66a434f8b4d?recursive=true",
@@ -100,7 +100,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 1118,
+    "downloads": 1117,
     "likes": 11,
     "modelId": "dranger003/starcoder2-15b-GGUF",
     "author": "dranger003",
@@ -175,16 +175,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/dranger003/starcoder2-15b-GGUF/blob/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/dranger003/starcoder2-15b-GGUF/resolve/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/dranger003/starcoder2-15b-GGUF/resolve/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -192,7 +192,7 @@
    "detail": "GGUF v3: 20 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 20 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/dranger003/starcoder2-15b-GGUF/blob/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

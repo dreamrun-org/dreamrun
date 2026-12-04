@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/Codestral-22B-v0.1-Q4_K_M.gguf" --ctx-size 
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/Codestral-22B-v0.1-GGUF/blob/0e6abe14d6aeaf2c99d5dc9973205e8e38692d90/Codestral-22B-v0.1-Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 27 metadata entries, no embedded chat template (evidence: GGUF v3 · 27 metadata entries · template=none)
 - checksum: passed – SHA256 of Codestral-22B-v0.1-Q4_K_M.gguf from the LFS metadata (evidence: 003e48ed892850b80994fcddca2bd6b833b092a4ef2db2853c33a3144245e06c)
 - license: passed – mnpl – licence of the base model mistralai/Codestral-22B-v0.1 (evidence: https://mistral.ai/licences/MNPL-0.1.md)

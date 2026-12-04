@@ -2,7 +2,7 @@
  "stack": "chat-yi15-6b",
  "repo": "bartowski/Yi-1.5-6B-Chat-GGUF",
  "revision": "d91a0cede594cb9f627e4601b8660b55d09dd3c2",
- "fetchedAt": "2026-12-03T21:59:32.410Z",
+ "fetchedAt": "2026-12-04T11:51:28.574Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Yi-1.5-6B-Chat-GGUF/tree/d91a0cede594cb9f627e4601b8660b55d09dd3c2?recursive=true",
@@ -328,7 +328,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 8315,
+    "downloads": 8317,
     "likes": 2,
     "modelId": "bartowski/Yi-1.5-6B-Chat-GGUF",
     "author": "bartowski",
@@ -461,16 +461,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/Yi-1.5-6B-Chat-GGUF/blob/d91a0cede594cb9f627e4601b8660b55d09dd3c2/Yi-1.5-6B-Chat-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Yi-1.5-6B-Chat-GGUF/resolve/d91a0cede594cb9f627e4601b8660b55d09dd3c2/Yi-1.5-6B-Chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Yi-1.5-6B-Chat-GGUF/resolve/d91a0cede594cb9f627e4601b8660b55d09dd3c2/Yi-1.5-6B-Chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -478,7 +478,7 @@
    "detail": "GGUF v3: 29 metadata entries, chat template checked (441 characters)",
    "evidence": "GGUF v3 · template=441 chars · suspicious=none",
    "evidenceNote": "https://huggingface.co/bartowski/Yi-1.5-6B-Chat-GGUF/blob/d91a0cede594cb9f627e4601b8660b55d09dd3c2/Yi-1.5-6B-Chat-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

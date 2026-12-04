@@ -2,7 +2,7 @@
  "stack": "bild-meinamix",
  "repo": "Meina/MeinaMix",
  "revision": "ff1db1369784ead73c86d91c7d2b2d66fc5e7361",
- "fetchedAt": "2026-12-03T21:59:37.701Z",
+ "fetchedAt": "2026-12-04T11:51:31.285Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Meina/MeinaMix/tree/ff1db1369784ead73c86d91c7d2b2d66fc5e7361?recursive=true",
@@ -295,7 +295,7 @@
      "license:creativeml-openrail-m",
      "region:us"
     ],
-    "downloads": 171554,
+    "downloads": 168528,
     "likes": 159,
     "modelId": "Meina/MeinaMix",
     "author": "Meina",
@@ -413,23 +413,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/Meina/MeinaMix/blob/ff1db1369784ead73c86d91c7d2b2d66fc5e7361/Meina V9 - baked VAE.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/Meina/MeinaMix/resolve/ff1db1369784ead73c86d91c7d2b2d66fc5e7361/Meina%20V9%20-%20baked%20VAE.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/Meina/MeinaMix/resolve/ff1db1369784ead73c86d91c7d2b2d66fc5e7361/Meina%20V9%20-%20baked%20VAE.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

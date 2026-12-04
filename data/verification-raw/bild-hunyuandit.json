@@ -2,7 +2,7 @@
  "stack": "bild-hunyuandit",
  "repo": "Tencent-Hunyuan/HunyuanDiT",
  "revision": "b47a590cac7a3e1a973036700e45b3fe457e2239",
- "fetchedAt": "2026-12-03T21:59:36.429Z",
+ "fetchedAt": "2026-12-04T11:51:30.724Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Tencent-Hunyuan/HunyuanDiT/tree/b47a590cac7a3e1a973036700e45b3fe457e2239?recursive=true",
@@ -727,23 +727,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/Tencent-Hunyuan/HunyuanDiT/blob/b47a590cac7a3e1a973036700e45b3fe457e2239/dialoggen/model-00001-of-00004.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/Tencent-Hunyuan/HunyuanDiT/resolve/b47a590cac7a3e1a973036700e45b3fe457e2239/dialoggen/model-00001-of-00004.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/Tencent-Hunyuan/HunyuanDiT/resolve/b47a590cac7a3e1a973036700e45b3fe457e2239/dialoggen/model-00001-of-00004.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

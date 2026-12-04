@@ -2,7 +2,7 @@
  "stack": "agent-exaone-35",
  "repo": "bartowski/EXAONE-3.5-7.8B-Instruct-GGUF",
  "revision": "d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe",
- "fetchedAt": "2026-12-03T21:59:49.745Z",
+ "fetchedAt": "2026-12-04T11:51:38.444Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF/tree/d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe?recursive=true",
@@ -542,16 +542,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF/blob/d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe/EXAONE-3.5-7.8B-Instruct-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF/resolve/d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe/EXAONE-3.5-7.8B-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF/resolve/d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe/EXAONE-3.5-7.8B-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -559,7 +559,7 @@
    "detail": "GGUF v3: 36 metadata entries, chat template checked (339 characters)",
    "evidence": "GGUF v3 · template=339 chars · suspicious=none",
    "evidenceNote": "https://huggingface.co/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF/blob/d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe/EXAONE-3.5-7.8B-Instruct-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",

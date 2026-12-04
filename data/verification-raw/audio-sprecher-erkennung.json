@@ -2,7 +2,7 @@
  "stack": "audio-sprecher-erkennung",
  "repo": "speechbrain/spkrec-ecapa-voxceleb",
  "revision": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
- "fetchedAt": "2026-12-03T21:59:42.389Z",
+ "fetchedAt": "2026-12-04T11:51:34.322Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/speechbrain/spkrec-ecapa-voxceleb/tree/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286?recursive=true",
@@ -107,7 +107,7 @@
      "license:apache-2.0",
      "region:us"
     ],
-    "downloads": 2556504,
+    "downloads": 2603115,
     "likes": 366,
     "modelId": "speechbrain/spkrec-ecapa-voxceleb",
     "author": "speechbrain",
@@ -310,23 +310,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "unavailable",
     "detail": "Own scan could not read the pickle payload (ZIP-Ende nicht lesbar)",
     "evidence": null,
     "evidenceNote": "https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb/blob/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286/embedding_model.ckpt",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "tool=picklescan 1.0.4\nmagic=zip\nerror=ZIP-Ende nicht lesbar\nurl=https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb/resolve/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286/embedding_model.ckpt\n"
+   "raw": "tool=picklescan 1.0.5\nmagic=zip\nerror=ZIP-Ende nicht lesbar\nurl=https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb/resolve/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286/embedding_model.ckpt\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

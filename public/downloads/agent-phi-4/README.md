@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/phi-4-Q4_K_M.gguf" --ctx-size 8192 --host 1
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/phi-4-GGUF/blob/19cd65f97c2f1712a81c506611d3f9c94b16a1e1/phi-4-Q4_K_M.gguf)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/bartowski/phi-4-GGUF/blob/19cd65f97c2f1712a81c506611d3f9c94b16a1e1/phi-4-Q4_K_M.gguf)
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 37 metadata entries, chat template checked (462 characters) (evidence: GGUF v3 · template=462 chars · suspicious=none)
 - checksum: passed – SHA256 of phi-4-Q4_K_M.gguf from the LFS metadata (evidence: 009aba717c09d4a35890c7d35eb59d54e1dba884c7c526e7197d9c13ab5911d9)
 - license: passed – mit – licence of the base model microsoft/phi-4 (evidence: https://huggingface.co/microsoft/phi-4/blob/2db69c1c3e91a05d2c64a3185acfbaf36f744e25/LICENSE)

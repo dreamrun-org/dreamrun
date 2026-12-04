@@ -65,39 +65,39 @@ spec:
         detail: Safetensors container – not a pickle format
         evidence: https://huggingface.co/dataautogpt3/OpenDalleV1.1/blob/0156da6857f31bece76ff5a847fe51bce0f81e0a/unet/diffusion_pytorch_model.fp16.safetensors
         evidenceNote: magic=safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: passed
         detail: Hugging Face security scan completed – no issues found
         evidence: https://huggingface.co/dataautogpt3/OpenDalleV1.1/blob/0156da6857f31bece76ff5a847fe51bce0f81e0a/unet/diffusion_pytorch_model.fp16.safetensors
         evidenceNote: "securityRepoStatus: {\"scansDone\":true,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: Safetensors file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/dataautogpt3/OpenDalleV1.1/blob/0156da6857f31bece76ff5a847fe51bce0f81e0a/unet/diffusion_pytorch_model.fp16.safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: unavailable
         detail: Not a GGUF file – no embedded chat template to inspect
         evidence: null
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of unet/diffusion_pytorch_model.fp16.safetensors from the LFS metadata
         evidence: c0899fa944953c75de6dd05416cbf04135bb4b0754fea704ed56befdfdd19ce6
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: cc-by-nc-nd-4.0 – licence of the uploaded model
         evidence: https://creativecommons.org/licenses/by-nc-nd/4.0/
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 0156da6857f3 pinned
         evidence: https://huggingface.co/dataautogpt3/OpenDalleV1.1/commit/0156da6857f31bece76ff5a847fe51bce0f81e0a
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

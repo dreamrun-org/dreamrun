@@ -64,39 +64,39 @@ spec:
         detail: Pickle container (Torch ZIP) in a .bin file – loading it can execute code
         evidence: https://huggingface.co/charactr/vocos-mel-24khz/blob/0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21/pytorch_model.bin
         evidenceNote: magic=zip
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: passed
         detail: Hugging Face security scan completed – no issues found
         evidence: https://huggingface.co/charactr/vocos-mel-24khz/blob/0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21/pytorch_model.bin
         evidenceNote: "securityRepoStatus: {\"scansDone\":true,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own picklescan: no dangerous globals in data.pkl inside the archive"
-        evidence: picklescan 1.0.4 · infected=0 · dangerous=0 · 2026-12-03
+        evidence: picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-04
         evidenceNote: https://huggingface.co/charactr/vocos-mel-24khz/blob/0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21/pytorch_model.bin · data.pkl extracted via HTTP ranges
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: unavailable
         detail: Not a GGUF file – no embedded chat template to inspect
         evidence: null
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of pytorch_model.bin from the LFS metadata
         evidence: 97ec976ad1fd67a33ab2682d29c0ac7df85234fae875aefcc5fb215681a91b2a
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: mit – licence of the uploaded model
         evidence: https://opensource.org/license/mit
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 0feb3fdd929b pinned
         evidence: https://huggingface.co/charactr/vocos-mel-24khz/commit/0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:
