@@ -2,7 +2,7 @@
  "stack": "doc-bge-large",
  "repo": "BAAI/bge-large-en-v1.5",
  "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
- "fetchedAt": "2026-12-03T22:00:10.039Z",
+ "fetchedAt": "2026-12-04T11:51:49.078Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/BAAI/bge-large-en-v1.5/tree/d4aa6901d3a41ba39fb536a557fa166f842b0e09?recursive=true",
@@ -160,7 +160,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 15326433,
+    "downloads": 15305062,
     "likes": 698,
     "modelId": "BAAI/bge-large-en-v1.5",
     "author": "BAAI",
@@ -12072,6 +12072,7 @@
      "cfahlgren1/pixel-search",
      "embedl/hfviewer",
      "sai-Rohan/Legora",
+     "hammad986/video-qa-rag",
      "mteb/arena",
      "mteb/leaderboard_legacy",
      "AI-ANK/RAGArch",
@@ -12165,8 +12166,7 @@
      "KB0012/uRAG",
      "otakulula/anifinder",
      "ritammondal2004/ET_hackathon_backend",
-     "lateesha-bhatia/TechDocs_Knowledge_Engine",
-     "Marnu25/grok-420-swe-blackwell"
+     "lateesha-bhatia/TechDocs_Knowledge_Engine"
     ],
     "createdAt": "2023-09-12T05:20:08.000Z",
     "safetensors": {
@@ -12186,23 +12186,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/BAAI/bge-large-en-v1.5/blob/d4aa6901d3a41ba39fb536a557fa166f842b0e09/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-large-en-v1.5/resolve/d4aa6901d3a41ba39fb536a557fa166f842b0e09/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-large-en-v1.5/resolve/d4aa6901d3a41ba39fb536a557fa166f842b0e09/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

@@ -66,39 +66,39 @@ spec:
         detail: Safetensors container – not a pickle format
         evidence: https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/blob/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/model.safetensors
         evidenceNote: magic=safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: unavailable
         detail: Hugging Face has not finished a scan for this repository yet
         evidence: null
         evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: Safetensors file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/blob/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/model.safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: unavailable
         detail: Not a GGUF file – no embedded chat template to inspect
         evidence: null
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of model.safetensors from the LFS metadata
         evidence: eaa086f0ffee582aeb45b36e34cdd1fe2d6de2bef61f8a559a1bbc9bd955917b
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: apache-2.0 – licence of the uploaded model
         evidence: https://www.apache.org/licenses/LICENSE-2.0
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision e8f8c211226b pinned
         evidence: https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/commit/e8f8c211226b894fcb81acc59f3b34ba3efd5f42
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

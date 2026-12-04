@@ -2,7 +2,7 @@
  "stack": "doc-bge-reranker-base",
  "repo": "BAAI/bge-reranker-base",
  "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
- "fetchedAt": "2026-12-03T22:00:10.563Z",
+ "fetchedAt": "2026-12-04T11:51:49.214Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/BAAI/bge-reranker-base/tree/2cfc18c9415c912f9d8155881c133215df768a70?recursive=true",
@@ -139,7 +139,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 1524897,
+    "downloads": 1491737,
     "likes": 248,
     "modelId": "BAAI/bge-reranker-base",
     "author": "BAAI",
@@ -433,6 +433,8 @@
     "spaces": [
      "hysts/daily-papers",
      "embedl/hfviewer",
+     "Nagendravarma/Health-Insurance-RAG",
+     "hammad986/video-qa-rag",
      "mteb/leaderboard_legacy",
      "emanforhelp/model-pulse",
      "lightmate/llm-chatbot",
@@ -467,7 +469,6 @@
      "bluegum/eldercare-rag",
      "akshayyy1/vector-auditor",
      "bhumilshah/aegis-backend",
-     "Nagendravarma/Health-Insurance-RAG",
      "loklybykhan/openglob-search-backend",
      "Nagendravarma/Health-Insurance-Copilot",
      "Bakemono1707/f1-reg-rag",
@@ -529,8 +530,7 @@
      "rameshmoorthy/chatbot_cbse_22_lang",
      "rameshmoorthy/test_bot",
      "yanciyuyu/1",
-     "Chengyanci/11",
-     "ahmed-ouka/eniad-backend"
+     "Chengyanci/11"
     ],
     "createdAt": "2023-09-11T12:30:04.000Z",
     "safetensors": {
@@ -550,23 +550,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/BAAI/bge-reranker-base/blob/2cfc18c9415c912f9d8155881c133215df768a70/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-reranker-base/resolve/2cfc18c9415c912f9d8155881c133215df768a70/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-reranker-base/resolve/2cfc18c9415c912f9d8155881c133215df768a70/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

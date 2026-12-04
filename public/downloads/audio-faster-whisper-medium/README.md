@@ -64,7 +64,7 @@ Install the runtime named in `dream.yaml` and follow its documentation.
 
 - format: passed – Binary .bin file without a pickle or ZIP signature (evidence: https://huggingface.co/Systran/faster-whisper-medium/blob/08e178d48790749d25932bbc082711ddcfdfbc4f/model.bin)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: binary file, no pickle payload (evidence: dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: binary file, no pickle payload (evidence: dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of model.bin from the LFS metadata (evidence: 9b45e1009dcc4ab601eff815b61d80e60ce3fd8c74c1a14f4a282258286b51ae)
 - license: passed – mit – licence of the uploaded model (evidence: https://opensource.org/license/mit)

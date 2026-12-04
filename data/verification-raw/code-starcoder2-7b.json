@@ -2,7 +2,7 @@
  "stack": "code-starcoder2-7b",
  "repo": "bigcode/starcoder2-7b",
  "revision": "bb9afde76d7945da5745592525db122d4d729eb1",
- "fetchedAt": "2026-12-03T22:00:07.363Z",
+ "fetchedAt": "2026-12-04T11:51:48.264Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bigcode/starcoder2-7b/tree/bb9afde76d7945da5745592525db122d4d729eb1?recursive=true",
@@ -136,7 +136,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 14389,
+    "downloads": 14229,
     "likes": 227,
     "modelId": "bigcode/starcoder2-7b",
     "author": "bigcode",
@@ -480,9 +480,9 @@
      "Speedofmastery/yyuujhu",
      "PGSCOM/starvector-8b-im2svg",
      "Speedofmastery/yyuu-complete-ai",
-     "Speedofmastery/orynxml-ai",
-     "Speedofmastery/orynxml-complete",
      "Speedofmastery/orynxml",
+     "Speedofmastery/orynxml-complete",
+     "Speedofmastery/orynxml-ai",
      "luquiT4/starvector-8b-im2svg",
      "aagha/text2svg-demo-app",
      "mostafasmart/try-Starcoder2",
@@ -491,14 +491,14 @@
      "nhkr/ai-website-builder",
      "Guilherme34/convert_to_gguf",
      "junma/automsc-dataset005-mu-glioma-post",
-     "junma/automsc-dataset003-bmlmps-t1ce",
-     "junma/automsc-dataset006-jsc-ucsd-ptgb",
-     "junma/automsc-dataset004-brainmets",
      "junma/automsc-dataset002-bmlmps-flair",
+     "junma/automsc-dataset003-bmlmps-t1ce",
+     "junma/automsc-dataset004-brainmets",
      "junma/automsc-dataset001-petwb-lung",
+     "junma/automsc-dataset006-jsc-ucsd-ptgb",
      "junma/automsc-dataset007-picai",
-     "junma/automsc-dataset009-luna25",
      "junma/automsc-dataset008-petwb-liver",
+     "junma/automsc-dataset009-luna25",
      "mdabdulhadi/starvector-1b-im2svg",
      "gauravkumar80500/ai-ide-backend",
      "PGSCOM/starvector-1b-im2svg",
@@ -522,23 +522,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bigcode/starcoder2-7b/blob/bb9afde76d7945da5745592525db122d4d729eb1/model-00001-of-00003.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/bigcode/starcoder2-7b/resolve/bb9afde76d7945da5745592525db122d4d729eb1/model-00001-of-00003.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/bigcode/starcoder2-7b/resolve/bb9afde76d7945da5745592525db122d4d729eb1/model-00001-of-00003.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

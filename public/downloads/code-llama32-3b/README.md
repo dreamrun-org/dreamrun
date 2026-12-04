@@ -68,7 +68,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/blob/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q4_K_M.gguf)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/blob/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q4_K_M.gguf)
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 35 metadata entries, no embedded chat template (evidence: GGUF v3 · 35 metadata entries · template=none)
 - checksum: passed – SHA256 of Llama-3.2-3B-Instruct-Q4_K_M.gguf from the LFS metadata (evidence: 6c1a2b41161032677be168d354123594c0e6e67d2b9227c84f296ad037c728ff)
 - license: passed – llama3.2 – licence of the base model meta-llama/Llama-3.2-3B-Instruct (evidence: https://huggingface.co/meta-llama/Llama-3.2-3B-Instruct/blob/0cb88a4f764b7a12671c53f0838cd831a0843b95/LICENSE.txt)

@@ -2,7 +2,7 @@
  "stack": "bild-wuerstchen",
  "repo": "warp-ai/wuerstchen",
  "revision": "c3da41406ddd4d9c48c49aa93981a82354351b83",
- "fetchedAt": "2026-12-03T21:59:40.639Z",
+ "fetchedAt": "2026-12-04T11:51:32.985Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/warp-ai/wuerstchen/tree/c3da41406ddd4d9c48c49aa93981a82354351b83?recursive=true",
@@ -206,7 +206,7 @@
      "diffusers:WuerstchenDecoderPipeline",
      "region:us"
     ],
-    "downloads": 147,
+    "downloads": 148,
     "likes": 177,
     "modelId": "warp-ai/wuerstchen",
     "author": "warp-ai",
@@ -360,23 +360,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/warp-ai/wuerstchen/blob/c3da41406ddd4d9c48c49aa93981a82354351b83/decoder/diffusion_pytorch_model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/warp-ai/wuerstchen/resolve/c3da41406ddd4d9c48c49aa93981a82354351b83/decoder/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/warp-ai/wuerstchen/resolve/c3da41406ddd4d9c48c49aa93981a82354351b83/decoder/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

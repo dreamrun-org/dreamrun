@@ -66,41 +66,41 @@ spec:
         detail: GGUF container – not a pickle format
         evidence: https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/blob/9cc28b17e86fa2415fcb070f8ee5ec27c965aa61/DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf
         evidenceNote: magic=gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: passed
         detail: Hugging Face security scan completed – no issues found
         evidence: https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/blob/9cc28b17e86fa2415fcb070f8ee5ec27c965aa61/DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf
         evidenceNote: "securityRepoStatus: {\"scansDone\":true,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: GGUF file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/blob/9cc28b17e86fa2415fcb070f8ee5ec27c965aa61/DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: passed
         detail: "GGUF v3: 30 metadata entries, no embedded chat template"
         evidence: GGUF v3 · 30 metadata entries · template=none
         evidenceNote: https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/blob/9cc28b17e86fa2415fcb070f8ee5ec27c965aa61/DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of DeepSeek-R1-Distill-Qwen-1.5B-Q4_K_M.gguf from the LFS metadata
         evidence: 1741e5b2d062b07acf048bf0d2c514dadf2a48f94e2b4aa0cfe069af3838ee2f
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: mit – licence of the base model deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B
         evidence: https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B/blob/ad9f0ae0864d7fbcd1cd905e3c6c5b069cc8b562/LICENSE
         evidenceNote: "base model: deepseek-ai/DeepSeek-R1-Distill-Qwen-1.5B"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 9cc28b17e86f pinned
         evidence: https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/commit/9cc28b17e86fa2415fcb070f8ee5ec27c965aa61
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

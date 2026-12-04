@@ -65,7 +65,7 @@ Install the runtime named in `dream.yaml` and follow its documentation.
 
 - format: passed – Safetensors container – not a pickle format (evidence: https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1/blob/b33106f585b9ce46904ad7443a3b52b7a63e231c/model.safetensors)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1/blob/b33106f585b9ce46904ad7443a3b52b7a63e231c/model.safetensors)
-- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of model.safetensors from the LFS metadata (evidence: 36bfa45da00eb762ef9feebe4cff315ec779efadd08da11846bef5ba5b59b8f8)
 - license: passed – apache-2.0 – licence of the uploaded model (evidence: https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1/blob/b33106f585b9ce46904ad7443a3b52b7a63e231c/LICENSE)

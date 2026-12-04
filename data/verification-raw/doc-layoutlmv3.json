@@ -2,7 +2,7 @@
  "stack": "doc-layoutlmv3",
  "repo": "microsoft/layoutlmv3-base",
  "revision": "cfbbbff0762e6aab37086fdd4739ad14fe7d5db4",
- "fetchedAt": "2026-12-03T22:00:12.895Z",
+ "fetchedAt": "2026-12-04T11:51:50.564Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/microsoft/layoutlmv3-base/tree/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4?recursive=true",
@@ -123,7 +123,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 610464,
+    "downloads": 610582,
     "likes": 518,
     "modelId": "microsoft/layoutlmv3-base",
     "author": "microsoft",
@@ -359,23 +359,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/microsoft/layoutlmv3-base/blob/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/microsoft/layoutlmv3-base/resolve/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/microsoft/layoutlmv3-base/resolve/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/qwen2.5-coder-0.5b-instruct-q4_k_m.gguf" --
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF/blob/ebb2015119c907b064c512bf053e945850b5875f/qwen2.5-coder-0.5b-instruct-q4_k_m.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 26 metadata entries, no embedded chat template (evidence: GGUF v3 · 26 metadata entries · template=none)
 - checksum: passed – SHA256 of qwen2.5-coder-0.5b-instruct-q4_k_m.gguf from the LFS metadata (evidence: 1d9614638d18024d0fbb36575a15f1302a3adf044df10345688ec4f6e1c4ff32)
 - license: passed – apache-2.0 – licence of the base model Qwen/Qwen2.5-Coder-0.5B-Instruct (evidence: https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct/blob/ea3f2471cf1b1f0db85067f1ef93848e38e88c25/LICENSE)

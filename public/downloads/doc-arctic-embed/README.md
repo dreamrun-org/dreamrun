@@ -65,7 +65,7 @@ Install the runtime named in `dream.yaml` and follow its documentation.
 
 - format: passed – Safetensors container – not a pickle format (evidence: https://huggingface.co/Snowflake/snowflake-arctic-embed-l/blob/d8fb21ca8d905d2832ee8b96c894d3298964346b/model.safetensors)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of model.safetensors from the LFS metadata (evidence: 46e36bf399c152c51818e1d0423bfe628d79fc9536dbf9d4fcc93078827d6c99)
 - license: passed – apache-2.0 – licence of the uploaded model (evidence: https://www.apache.org/licenses/LICENSE-2.0)

@@ -68,7 +68,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/TheBloke/CodeLlama-7B-Instruct-GGUF/blob/2f064ee0c6ae3f025ec4e392c6ba5dd049c77969/codellama-7b-instruct.Q4_K_M.gguf)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/TheBloke/CodeLlama-7B-Instruct-GGUF/blob/2f064ee0c6ae3f025ec4e392c6ba5dd049c77969/codellama-7b-instruct.Q4_K_M.gguf)
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v2: 20 metadata entries, no embedded chat template (evidence: GGUF v2 · 20 metadata entries · template=none)
 - checksum: passed – SHA256 of codellama-7b-instruct.Q4_K_M.gguf from the LFS metadata (evidence: 0701500c591c2c1b910516658e58044cdfa07b2e8b5a2e3b6808d983441daf1a)
 - license: passed – llama2 – licence of the base model codellama/CodeLlama-7b-instruct-hf (evidence: https://huggingface.co/codellama/CodeLlama-7b-instruct-hf/blob/22cb240e0292b0b5ab4c17ccd97aa3a2f799cbed/LICENSE)

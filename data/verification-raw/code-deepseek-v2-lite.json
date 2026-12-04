@@ -2,7 +2,7 @@
  "stack": "code-deepseek-v2-lite",
  "repo": "bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF",
  "revision": "8f248fa2072348f77a8bc37754e470de1f61866e",
- "fetchedAt": "2026-12-03T22:00:02.693Z",
+ "fetchedAt": "2026-12-04T11:51:44.977Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF/tree/8f248fa2072348f77a8bc37754e470de1f61866e?recursive=true",
@@ -335,7 +335,7 @@
      "imatrix",
      "conversational"
     ],
-    "downloads": 63064,
+    "downloads": 63411,
     "likes": 203,
     "modelId": "bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF",
     "author": "bartowski",
@@ -475,16 +475,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF/blob/8f248fa2072348f77a8bc37754e470de1f61866e/DeepSeek-Coder-V2-Lite-Instruct-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF/resolve/8f248fa2072348f77a8bc37754e470de1f61866e/DeepSeek-Coder-V2-Lite-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF/resolve/8f248fa2072348f77a8bc37754e470de1f61866e/DeepSeek-Coder-V2-Lite-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -492,7 +492,7 @@
    "detail": "GGUF v3: 42 metadata entries, chat template checked (459 characters)",
    "evidence": "GGUF v3 · template=459 chars · suspicious=none",
    "evidenceNote": "https://huggingface.co/bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF/blob/8f248fa2072348f77a8bc37754e470de1f61866e/DeepSeek-Coder-V2-Lite-Instruct-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

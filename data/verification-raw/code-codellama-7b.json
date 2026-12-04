@@ -2,7 +2,7 @@
  "stack": "code-codellama-7b",
  "repo": "TheBloke/CodeLlama-7B-Instruct-GGUF",
  "revision": "2f064ee0c6ae3f025ec4e392c6ba5dd049c77969",
- "fetchedAt": "2026-12-03T22:00:00.021Z",
+ "fetchedAt": "2026-12-04T11:51:44.022Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/TheBloke/CodeLlama-7B-Instruct-GGUF/tree/2f064ee0c6ae3f025ec4e392c6ba5dd049c77969?recursive=true",
@@ -212,7 +212,7 @@
      "license:llama2",
      "region:us"
     ],
-    "downloads": 14277,
+    "downloads": 13697,
     "likes": 153,
     "modelId": "TheBloke/CodeLlama-7B-Instruct-GGUF",
     "author": "TheBloke",
@@ -335,16 +335,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/TheBloke/CodeLlama-7B-Instruct-GGUF/blob/2f064ee0c6ae3f025ec4e392c6ba5dd049c77969/codellama-7b-instruct.Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/TheBloke/CodeLlama-7B-Instruct-GGUF/resolve/2f064ee0c6ae3f025ec4e392c6ba5dd049c77969/codellama-7b-instruct.Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/TheBloke/CodeLlama-7B-Instruct-GGUF/resolve/2f064ee0c6ae3f025ec4e392c6ba5dd049c77969/codellama-7b-instruct.Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -352,7 +352,7 @@
    "detail": "GGUF v2: 20 metadata entries, no embedded chat template",
    "evidence": "GGUF v2 · 20 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/TheBloke/CodeLlama-7B-Instruct-GGUF/blob/2f064ee0c6ae3f025ec4e392c6ba5dd049c77969/codellama-7b-instruct.Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/codellama/CodeLlama-7b-instruct-hf",

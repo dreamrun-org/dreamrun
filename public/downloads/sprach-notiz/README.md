@@ -64,7 +64,7 @@ Install the runtime named in `dream.yaml` and follow its documentation.
 
 - format: passed – Binary .bin file without a pickle or ZIP signature (evidence: https://huggingface.co/ggerganov/whisper.cpp/blob/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/ggerganov/whisper.cpp/blob/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin)
-- dreamrun_scan: passed – Own scan: binary file, no pickle payload (evidence: dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: binary file, no pickle payload (evidence: dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of ggml-base.bin from the LFS metadata (evidence: 60ed5bc3dd14eea856493d334349b405782ddcaf0028d4b5df4088345fba2efe)
 - license: passed – mit – licence of the uploaded model (evidence: https://opensource.org/license/mit)

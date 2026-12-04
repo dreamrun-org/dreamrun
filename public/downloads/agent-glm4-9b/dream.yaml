@@ -66,41 +66,41 @@ spec:
         detail: GGUF container – not a pickle format
         evidence: https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/blob/74a33eafa149550a60bff0fdafcdd34caa6df9f0/glm-4-9b-chat-Q4_K_M.gguf
         evidenceNote: magic=gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: unavailable
         detail: Hugging Face has not finished a scan for this repository yet
         evidence: null
         evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: GGUF file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/blob/74a33eafa149550a60bff0fdafcdd34caa6df9f0/glm-4-9b-chat-Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: passed
         detail: "GGUF v3: 38 metadata entries, no embedded chat template"
         evidence: GGUF v3 · 38 metadata entries · template=none
         evidenceNote: https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/blob/74a33eafa149550a60bff0fdafcdd34caa6df9f0/glm-4-9b-chat-Q4_K_M.gguf
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of glm-4-9b-chat-Q4_K_M.gguf from the LFS metadata
         evidence: aa6cb8f5ef0a70399bdbf92eef566c26c6017ee0b131a424b65b5c757f1c81a2
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: glm-4 – licence of the base model THUDM/glm-4-9b-chat
         evidence: https://huggingface.co/THUDM/glm-4-9b-chat/blob/bd8234fe5e0c09c48637a92abb0c797cb5fa0e73/LICENSE
         evidenceNote: "base model: THUDM/glm-4-9b-chat"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 74a33eafa149 pinned
         evidence: https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/commit/74a33eafa149550a60bff0fdafcdd34caa6df9f0
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

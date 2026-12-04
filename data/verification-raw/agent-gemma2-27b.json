@@ -2,7 +2,7 @@
  "stack": "agent-gemma2-27b",
  "repo": "bartowski/gemma-2-27b-it-GGUF",
  "revision": "a8874ad70a9d2ce99d6d41c25920b11bb330aecd",
- "fetchedAt": "2026-12-03T21:59:51.654Z",
+ "fetchedAt": "2026-12-04T11:51:38.804Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/gemma-2-27b-it-GGUF/tree/a8874ad70a9d2ce99d6d41c25920b11bb330aecd?recursive=true",
@@ -417,7 +417,7 @@
      "imatrix",
      "conversational"
     ],
-    "downloads": 14855,
+    "downloads": 14783,
     "likes": 173,
     "modelId": "bartowski/gemma-2-27b-it-GGUF",
     "author": "bartowski",
@@ -596,16 +596,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/gemma-2-27b-it-GGUF/blob/a8874ad70a9d2ce99d6d41c25920b11bb330aecd/gemma-2-27b-it-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/gemma-2-27b-it-GGUF/resolve/a8874ad70a9d2ce99d6d41c25920b11bb330aecd/gemma-2-27b-it-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/gemma-2-27b-it-GGUF/resolve/a8874ad70a9d2ce99d6d41c25920b11bb330aecd/gemma-2-27b-it-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -613,7 +613,7 @@
    "detail": "GGUF v3: 33 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 33 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/bartowski/gemma-2-27b-it-GGUF/blob/a8874ad70a9d2ce99d6d41c25920b11bb330aecd/gemma-2-27b-it-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/google/gemma-2-27b-it",

@@ -2,7 +2,7 @@
  "stack": "bild-gross",
  "repo": "stabilityai/stable-diffusion-xl-base-1.0",
  "revision": "462165984030d82259a11f4367a4eed129e94a7b",
- "fetchedAt": "2026-12-03T21:59:35.672Z",
+ "fetchedAt": "2026-12-04T11:51:30.089Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/stabilityai/stable-diffusion-xl-base-1.0/tree/462165984030d82259a11f4367a4eed129e94a7b?recursive=true",
@@ -650,8 +650,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 4679801,
-    "likes": 8419,
+    "downloads": 4690031,
+    "likes": 8420,
     "modelId": "stabilityai/stable-diffusion-xl-base-1.0",
     "author": "stabilityai",
     "sha": "462165984030d82259a11f4367a4eed129e94a7b",
@@ -851,31 +851,32 @@
     "spaces": [
      "RioShiina/ImageGen",
      "Dekonstruktio/Fluxus",
-     "yanze/PuLID-FLUX",
      "Nymbo/Serverless-ImgGen-Hub",
      "Dhshshd/Ninqggoai",
-     "Nymbo/Virtual-Try-On",
-     "frogleo/Image-to-3D",
+     "yanze/PuLID-FLUX",
      "InstantX/InstantID",
      "yisol/IDM-VTON",
-     "diffusers/stable-diffusion-xl-inpainting",
+     "VAST-AI/TripoSG",
      "radames/Enhance-This-HiDiffusion-SDXL",
      "tencent/Hunyuan3D-2mv",
+     "frogleo/Image-to-3D",
      "fffiloni/text-guided-image-colorization",
      "embedl/hfviewer",
      "hugging-apps/qwen-video-edit",
      "kandinskylab/Kandinsky-6.0-Pro-distill-5s",
      "ItNero/ImageGen-32",
+     "primerz/face-to-pixel-art-4K",
      "6chan/Cobra",
      "Liyew/diffeval-leaderboard",
      "BoobyBoobs/Flux_Lustly_AI_Uncensored_NSFW_V1",
      "AbelNak/flux-img2img-uncensored",
-     "VAST-AI/TripoSG",
+     "packyyy/ltx-uncensored-studio",
      "lllyasviel/Omost",
      "radames/Real-Time-Latent-Consistency-Model",
      "YupengZhou/StoryDiffusion",
      "radames/Real-Time-Text-to-Image-SDXL-Lightning",
      "yanze/PuLID",
+     "diffusers/stable-diffusion-xl-inpainting",
      "AP123/SDXL-Lightning",
      "okaris/omni-zero",
      "Shopify/background-replacement",
@@ -885,6 +886,7 @@
      "hysts/SDXL",
      "fffiloni/InstantIR",
      "jallenjia/Change-Clothes-AI",
+     "Nymbo/Virtual-Try-On",
      "ByteDance/SDXL-Lightning",
      "radames/Enhance-This-DemoFusion-SDXL",
      "TIGER-Lab/GenAI-Arena",
@@ -946,9 +948,7 @@
      "linoyts/scribble-sdxl",
      "multimodalart/Boogu-Image",
      "TIGER-Lab/AnyV2V",
-     "tight-inversion/tight-inversion",
-     "clinteroni/outpainting-with-differential-diffusion-demo",
-     "briaai/BRIA-Eraser-API"
+     "tight-inversion/tight-inversion"
     ],
     "createdAt": "2023-07-25T13:25:51.000Z",
     "safetensors": {
@@ -967,23 +967,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/blob/462165984030d82259a11f4367a4eed129e94a7b/unet/diffusion_pytorch_model.fp16.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

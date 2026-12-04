@@ -2,7 +2,7 @@
  "stack": "bild-sdxl-refiner",
  "repo": "stabilityai/stable-diffusion-xl-refiner-1.0",
  "revision": "5d4cfe854c9a9a87939ff3653551c2b3c99a4356",
- "fetchedAt": "2026-12-03T21:59:39.422Z",
+ "fetchedAt": "2026-12-04T11:51:32.253Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/stabilityai/stable-diffusion-xl-refiner-1.0/tree/5d4cfe854c9a9a87939ff3653551c2b3c99a4356?recursive=true",
@@ -292,7 +292,7 @@
      "diffusers:StableDiffusionXLImg2ImgPipeline",
      "region:us"
     ],
-    "downloads": 113552,
+    "downloads": 112509,
     "likes": 2076,
     "modelId": "stabilityai/stable-diffusion-xl-refiner-1.0",
     "author": "stabilityai",
@@ -515,23 +515,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/blob/5d4cfe854c9a9a87939ff3653551c2b3c99a4356/sd_xl_refiner_1.0.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/resolve/5d4cfe854c9a9a87939ff3653551c2b3c99a4356/sd_xl_refiner_1.0.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/resolve/5d4cfe854c9a9a87939ff3653551c2b3c99a4356/sd_xl_refiner_1.0.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

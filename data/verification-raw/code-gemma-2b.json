@@ -2,7 +2,7 @@
  "stack": "code-gemma-2b",
  "repo": "bartowski/codegemma-2b-GGUF",
  "revision": "4c371c2e831eebf3de95e32c841c8b38d4d9502e",
- "fetchedAt": "2026-12-03T22:00:01.307Z",
+ "fetchedAt": "2026-12-04T11:51:45.400Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/codegemma-2b-GGUF/tree/4c371c2e831eebf3de95e32c841c8b38d4d9502e?recursive=true",
@@ -317,7 +317,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 6903,
+    "downloads": 6984,
     "likes": 8,
     "modelId": "bartowski/codegemma-2b-GGUF",
     "author": "bartowski",
@@ -454,16 +454,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/codegemma-2b-GGUF/blob/4c371c2e831eebf3de95e32c841c8b38d4d9502e/codegemma-2b-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/codegemma-2b-GGUF/resolve/4c371c2e831eebf3de95e32c841c8b38d4d9502e/codegemma-2b-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/codegemma-2b-GGUF/resolve/4c371c2e831eebf3de95e32c841c8b38d4d9502e/codegemma-2b-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -471,7 +471,7 @@
    "detail": "GGUF v3: 23 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 23 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/bartowski/codegemma-2b-GGUF/blob/4c371c2e831eebf3de95e32c841c8b38d4d9502e/codegemma-2b-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

@@ -2,7 +2,7 @@
  "stack": "agent-minicpm3-4b",
  "repo": "openbmb/MiniCPM3-4B-GGUF",
  "revision": "816dc79b35f92827e0d2d87aacea3567e49661a8",
- "fetchedAt": "2026-12-03T21:59:54.487Z",
+ "fetchedAt": "2026-12-04T11:51:41.059Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/openbmb/MiniCPM3-4B-GGUF/tree/816dc79b35f92827e0d2d87aacea3567e49661a8?recursive=true",
@@ -65,7 +65,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 1779,
+    "downloads": 1763,
     "likes": 10,
     "modelId": "openbmb/MiniCPM3-4B-GGUF",
     "author": "openbmb",
@@ -127,16 +127,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/openbmb/MiniCPM3-4B-GGUF/blob/816dc79b35f92827e0d2d87aacea3567e49661a8/minicpm3-4b-q4_k_m.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/openbmb/MiniCPM3-4B-GGUF/resolve/816dc79b35f92827e0d2d87aacea3567e49661a8/minicpm3-4b-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/openbmb/MiniCPM3-4B-GGUF/resolve/816dc79b35f92827e0d2d87aacea3567e49661a8/minicpm3-4b-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -144,7 +144,7 @@
    "detail": "GGUF v3: 31 metadata entries, chat template checked (196 characters)",
    "evidence": "GGUF v3 · template=196 chars · suspicious=none",
    "evidenceNote": "https://huggingface.co/openbmb/MiniCPM3-4B-GGUF/blob/816dc79b35f92827e0d2d87aacea3567e49661a8/minicpm3-4b-q4_k_m.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/openbmb/MiniCPM3-4B",

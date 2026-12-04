@@ -63,39 +63,39 @@ spec:
         detail: Safetensors container – not a pickle format
         evidence: https://huggingface.co/SG161222/Realistic_Vision_V5.1_noVAE/blob/1e9f017a7b1eaefb63a1900ea6c5953d2739fd21/Realistic_Vision_V5.1.safetensors
         evidenceNote: magic=safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: unavailable
         detail: Hugging Face has not finished a scan for this repository yet
         evidence: null
         evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: Safetensors file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/SG161222/Realistic_Vision_V5.1_noVAE/blob/1e9f017a7b1eaefb63a1900ea6c5953d2739fd21/Realistic_Vision_V5.1.safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: unavailable
         detail: Not a GGUF file – no embedded chat template to inspect
         evidence: null
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of Realistic_Vision_V5.1.safetensors from the LFS metadata
         evidence: 00445494c80979e173c267644ea2d7c67a37fe3c50c9f4d5a161d8ecdd96cb2f
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: creativeml-openrail-m – licence of the uploaded model
         evidence: https://huggingface.co/spaces/CompVis/stable-diffusion-license
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 1e9f017a7b1e pinned
         evidence: https://huggingface.co/SG161222/Realistic_Vision_V5.1_noVAE/commit/1e9f017a7b1eaefb63a1900ea6c5953d2739fd21
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

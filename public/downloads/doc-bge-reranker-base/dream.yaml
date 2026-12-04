@@ -66,39 +66,39 @@ spec:
         detail: Safetensors container – not a pickle format
         evidence: https://huggingface.co/BAAI/bge-reranker-base/blob/2cfc18c9415c912f9d8155881c133215df768a70/model.safetensors
         evidenceNote: magic=safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: unavailable
         detail: Hugging Face has not finished a scan for this repository yet
         evidence: null
         evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: Safetensors file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/BAAI/bge-reranker-base/blob/2cfc18c9415c912f9d8155881c133215df768a70/model.safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: unavailable
         detail: Not a GGUF file – no embedded chat template to inspect
         evidence: null
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of model.safetensors from the LFS metadata
         evidence: ced967c45fd1902eb92716c9ceeca7c95a936770ea9db611f5a841b926e33fbd
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: mit – licence of the uploaded model
         evidence: https://opensource.org/license/mit
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision 2cfc18c9415c pinned
         evidence: https://huggingface.co/BAAI/bge-reranker-base/commit/2cfc18c9415c912f9d8155881c133215df768a70
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

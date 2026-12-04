@@ -65,7 +65,7 @@ Install the runtime named in `dream.yaml` and follow its documentation.
 
 - format: passed – Safetensors container – not a pickle format (evidence: https://huggingface.co/dataautogpt3/OpenDalleV1.1/blob/0156da6857f31bece76ff5a847fe51bce0f81e0a/unet/diffusion_pytorch_model.fp16.safetensors)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/dataautogpt3/OpenDalleV1.1/blob/0156da6857f31bece76ff5a847fe51bce0f81e0a/unet/diffusion_pytorch_model.fp16.safetensors)
-- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of unet/diffusion_pytorch_model.fp16.safetensors from the LFS metadata (evidence: c0899fa944953c75de6dd05416cbf04135bb4b0754fea704ed56befdfdd19ce6)
 - license: passed – cc-by-nc-nd-4.0 – licence of the uploaded model (evidence: https://creativecommons.org/licenses/by-nc-nd/4.0/)

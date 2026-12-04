@@ -68,7 +68,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/blob/74a33eafa149550a60bff0fdafcdd34caa6df9f0/glm-4-9b-chat-Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 38 metadata entries, no embedded chat template (evidence: GGUF v3 · 38 metadata entries · template=none)
 - checksum: passed – SHA256 of glm-4-9b-chat-Q4_K_M.gguf from the LFS metadata (evidence: aa6cb8f5ef0a70399bdbf92eef566c26c6017ee0b131a424b65b5c757f1c81a2)
 - license: passed – glm-4 – licence of the base model THUDM/glm-4-9b-chat (evidence: https://huggingface.co/THUDM/glm-4-9b-chat/blob/bd8234fe5e0c09c48637a92abb0c797cb5fa0e73/LICENSE)

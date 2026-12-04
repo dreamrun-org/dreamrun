@@ -2,7 +2,7 @@
  "stack": "bild-kandinsky22",
  "repo": "kandinsky-community/kandinsky-2-2-decoder",
  "revision": "9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3",
- "fetchedAt": "2026-12-03T21:59:36.333Z",
+ "fetchedAt": "2026-12-04T11:51:30.845Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/kandinsky-community/kandinsky-2-2-decoder/tree/9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3?recursive=true",
@@ -132,7 +132,7 @@
      "diffusers:KandinskyV22Pipeline",
      "region:us"
     ],
-    "downloads": 1669,
+    "downloads": 1713,
     "likes": 75,
     "modelId": "kandinsky-community/kandinsky-2-2-decoder",
     "author": "kandinsky-community",
@@ -306,23 +306,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/kandinsky-community/kandinsky-2-2-decoder/blob/9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3/unet/diffusion_pytorch_model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/kandinsky-community/kandinsky-2-2-decoder/resolve/9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/kandinsky-community/kandinsky-2-2-decoder/resolve/9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

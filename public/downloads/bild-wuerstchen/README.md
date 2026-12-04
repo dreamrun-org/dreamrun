@@ -64,7 +64,7 @@ Install the runtime named in `dream.yaml` and follow its documentation.
 
 - format: passed – Safetensors container – not a pickle format (evidence: https://huggingface.co/warp-ai/wuerstchen/blob/c3da41406ddd4d9c48c49aa93981a82354351b83/decoder/diffusion_pytorch_model.safetensors)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of decoder/diffusion_pytorch_model.safetensors from the LFS metadata (evidence: 1510c2cc1a891df02d61d79866c40c506e9099519829e0282c2a79d7e9c7e66f)
 - license: passed – mit – licence of the uploaded model (evidence: https://opensource.org/license/mit)

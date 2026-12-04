@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf" --
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF/blob/361004151d4f4f6b446dc5e6d46fbf4422a80d5f/DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 30 metadata entries, no embedded chat template (evidence: GGUF v3 · 30 metadata entries · template=none)
 - checksum: passed – SHA256 of DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf from the LFS metadata (evidence: 731ece8d06dc7eda6f6572997feb9ee1258db0784827e642909d9b565641937b)
 - license: passed – mit – licence of the base model deepseek-ai/DeepSeek-R1-Distill-Qwen-7B (evidence: https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Qwen-7B/blob/916b56a44061fd5cd7d6a8fb632557ed4f724f60/LICENSE)

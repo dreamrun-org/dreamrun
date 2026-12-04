@@ -2,7 +2,7 @@
  "stack": "doc-mxbai-embed",
  "repo": "mixedbread-ai/mxbai-embed-large-v1",
  "revision": "b33106f585b9ce46904ad7443a3b52b7a63e231c",
- "fetchedAt": "2026-12-03T22:00:14.492Z",
+ "fetchedAt": "2026-12-04T11:51:51.384Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/mixedbread-ai/mxbai-embed-large-v1/tree/b33106f585b9ce46904ad7443a3b52b7a63e231c?recursive=true",
@@ -232,7 +232,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 1879667,
+    "downloads": 1858152,
     "likes": 834,
     "modelId": "mixedbread-ai/mxbai-embed-large-v1",
     "author": "mixedbread-ai",
@@ -12200,8 +12200,8 @@
      "rishisim/aiotsmartlabs-assistant",
      "dejanai/zip-embed",
      "momondi/Moroccan-Tourism-Expert",
-     "jonasniyitegeka/AgrisomaAI",
      "UKURIKIYEYEZU/Chat-with-AIMS",
+     "jonasniyitegeka/AgrisomaAI",
      "dntwaritag/Animepedia",
      "Detagnon/Bot_numeriq_2",
      "Bero66/ocean_helper",
@@ -12288,23 +12288,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1/blob/b33106f585b9ce46904ad7443a3b52b7a63e231c/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1/resolve/b33106f585b9ce46904ad7443a3b52b7a63e231c/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1/resolve/b33106f585b9ce46904ad7443a3b52b7a63e231c/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

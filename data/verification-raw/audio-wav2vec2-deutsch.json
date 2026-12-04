@@ -2,7 +2,7 @@
  "stack": "audio-wav2vec2-deutsch",
  "repo": "facebook/wav2vec2-large-xlsr-53-german",
  "revision": "97e1c5b2b100529bbbd80d32c5b6862116beffab",
- "fetchedAt": "2026-12-03T21:59:44.418Z",
+ "fetchedAt": "2026-12-04T11:51:35.442Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/facebook/wav2vec2-large-xlsr-53-german/tree/97e1c5b2b100529bbbd80d32c5b6862116beffab?recursive=true",
@@ -102,7 +102,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 2055,
+    "downloads": 2103,
     "likes": 4,
     "modelId": "facebook/wav2vec2-large-xlsr-53-german",
     "author": "facebook",
@@ -184,23 +184,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own picklescan: no dangerous globals in data.pkl inside the archive",
-    "evidence": "picklescan 1.0.4 · infected=0 · dangerous=0 · 2026-12-03",
+    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-04",
     "evidenceNote": "https://huggingface.co/facebook/wav2vec2-large-xlsr-53-german/blob/97e1c5b2b100529bbbd80d32c5b6862116beffab/pytorch_model.bin · data.pkl extracted via HTTP ranges",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "tool=picklescan 1.0.4\nmagic=zip\nfile=https://huggingface.co/facebook/wav2vec2-large-xlsr-53-german/resolve/97e1c5b2b100529bbbd80d32c5b6862116beffab/pytorch_model.bin\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nDangerous globals: 0\n"
+   "raw": "tool=picklescan 1.0.5\nmagic=zip\nfile=https://huggingface.co/facebook/wav2vec2-large-xlsr-53-german/resolve/97e1c5b2b100529bbbd80d32c5b6862116beffab/pytorch_model.bin\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

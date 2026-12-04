@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/granite-8b-code-instruct.Q4_K_M.gguf" --ctx
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF/blob/8af5f40b2bbb47531405ba675011389179a09727/granite-8b-code-instruct.Q4_K_M.gguf)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF/blob/8af5f40b2bbb47531405ba675011389179a09727/granite-8b-code-instruct.Q4_K_M.gguf)
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 24 metadata entries, chat template checked (376 characters) (evidence: GGUF v3 · template=376 chars · suspicious=none)
 - checksum: passed – SHA256 of granite-8b-code-instruct.Q4_K_M.gguf from the LFS metadata (evidence: 27ec5fcf243132bdc4dba0d4d88c448a41c0f68c88ba7b66ebe733bbdcca80d6)
 - license: passed – apache-2.0 – licence of the base model ibm-granite/granite-8b-code-base (evidence: https://www.apache.org/licenses/LICENSE-2.0)

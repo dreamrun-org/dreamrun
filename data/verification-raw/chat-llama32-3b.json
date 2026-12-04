@@ -2,7 +2,7 @@
  "stack": "chat-llama32-3b",
  "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
  "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
- "fetchedAt": "2026-12-03T21:59:27.250Z",
+ "fetchedAt": "2026-12-04T11:51:25.479Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Llama-3.2-3B-Instruct-GGUF/tree/5ab33fa94d1d04e903623ae72c95d1696f09f9e8?recursive=true",
@@ -282,7 +282,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 196016,
+    "downloads": 192758,
     "likes": 269,
     "modelId": "bartowski/Llama-3.2-3B-Instruct-GGUF",
     "author": "bartowski",
@@ -480,8 +480,8 @@
      "KaustubhAS/Autonomous-VRA",
      "Rei-xx1/Rei_iD",
      "Shraddhasm/slm-doctor-assistant",
-     "jd-vijay/manusclaw",
      "jd-vijay/jd-ai-agent",
+     "jd-vijay/manusclaw",
      "ttt795420/Aigodot",
      "Mohamed-20/sahel-api",
      "Budlee/townlet",
@@ -496,9 +496,9 @@
      "Sirmos/arm-pulse",
      "gyawalisanish0/Domain_AI",
      "HulkToigo/THCLLM",
-     "MaduRox/Kalpana-Plain-Models-API",
      "archeese/safeseedops-lite",
      "Cristobal299/tanakh-translator",
+     "MaduRox/Kalpana-Plain-Models-API",
      "TheknownStranger/ste-checker",
      "Rahmat15/anirag-chatbot",
      "Echizen5135/theology-rag-api",
@@ -519,16 +519,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/blob/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/resolve/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -536,7 +536,7 @@
    "detail": "GGUF v3: 35 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 35 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF/blob/5ab33fa94d1d04e903623ae72c95d1696f09f9e8/Llama-3.2-3B-Instruct-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/meta-llama/Llama-3.2-3B-Instruct",

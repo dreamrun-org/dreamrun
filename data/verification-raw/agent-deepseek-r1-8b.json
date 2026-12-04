@@ -2,7 +2,7 @@
  "stack": "agent-deepseek-r1-8b",
  "repo": "bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF",
  "revision": "935d400c2ed1a29cc2a1045df25ec7998fb4dfe4",
- "fetchedAt": "2026-12-03T21:59:49.536Z",
+ "fetchedAt": "2026-12-04T11:51:37.786Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF/tree/935d400c2ed1a29cc2a1045df25ec7998fb4dfe4?recursive=true",
@@ -481,16 +481,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF/blob/935d400c2ed1a29cc2a1045df25ec7998fb4dfe4/DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF/resolve/935d400c2ed1a29cc2a1045df25ec7998fb4dfe4/DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF/resolve/935d400c2ed1a29cc2a1045df25ec7998fb4dfe4/DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -498,7 +498,7 @@
    "detail": "GGUF v3: 32 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 32 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF/blob/935d400c2ed1a29cc2a1045df25ec7998fb4dfe4/DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-R1-Distill-Llama-8B",

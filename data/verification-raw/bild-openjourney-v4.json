@@ -2,7 +2,7 @@
  "stack": "bild-openjourney-v4",
  "repo": "prompthero/openjourney-v4",
  "revision": "b195ed2d503f3eb29637050a886d77bd81d35f0e",
- "fetchedAt": "2026-12-03T21:59:38.868Z",
+ "fetchedAt": "2026-12-04T11:51:31.966Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/prompthero/openjourney-v4/tree/b195ed2d503f3eb29637050a886d77bd81d35f0e?recursive=true",
@@ -259,7 +259,7 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 1187,
+    "downloads": 1221,
     "likes": 1253,
     "modelId": "prompthero/openjourney-v4",
     "author": "prompthero",
@@ -383,10 +383,10 @@
      "JoPmt/Img2Img_SD_Control_Canny_Pose_Multi",
      "majedk01/Text2Image-IMAGINE",
      "NeuroModern/MidJourney-SD-finetune",
-     "ennov8ion/Scifi-Models",
      "ennov8ion/semirealistic-models",
-     "ennov8ion/dreamlike-models",
+     "ennov8ion/Scifi-Models",
      "ennov8ion/FantasyArt-Models",
+     "ennov8ion/dreamlike-models",
      "OsituKengere/Sauti-Midjourney",
      "noes14155/img_All_models",
      "ennov8ion/500models",
@@ -453,8 +453,8 @@
      "digy/prompthero-openjourney-v2",
      "roseyai/prompthero-openjourney-v2",
      "idirectork/prompthero-openjourney-v2",
-     "pashaigood/prompthero-openjourney-v2",
      "princelros/prompthero-openjourney-v2",
+     "pashaigood/prompthero-openjourney-v2",
      "ismot/11t1",
      "CyberCat404/prompthero-openjourney-v2",
      "beratcmn/prompthero-openjourney-v2",
@@ -480,23 +480,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/prompthero/openjourney-v4/blob/b195ed2d503f3eb29637050a886d77bd81d35f0e/unet/diffusion_pytorch_model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/prompthero/openjourney-v4/resolve/b195ed2d503f3eb29637050a886d77bd81d35f0e/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/prompthero/openjourney-v4/resolve/b195ed2d503f3eb29637050a886d77bd81d35f0e/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

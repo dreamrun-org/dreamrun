@@ -64,7 +64,7 @@ Install the runtime named in `dream.yaml` and follow its documentation.
 
 - format: passed – Binary .bin file without a pickle or ZIP signature (evidence: https://huggingface.co/distil-whisper/distil-small.en/blob/9e4a67ca4569c30be43a3fe7fba1621e504f0093/ggml-distil-small.en.fp32.bin)
 - hf_security_scan: passed – Hugging Face security scan completed – no issues found (evidence: https://huggingface.co/distil-whisper/distil-small.en/blob/9e4a67ca4569c30be43a3fe7fba1621e504f0093/ggml-distil-small.en.fp32.bin)
-- dreamrun_scan: passed – Own scan: binary file, no pickle payload (evidence: dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: binary file, no pickle payload (evidence: dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of ggml-distil-small.en.fp32.bin from the LFS metadata (evidence: 5fe36f7a61b2d350672401b178a56d47f5c4983968d3926ddca059dfc8dc9e67)
 - license: passed – mit – licence of the uploaded model (evidence: https://opensource.org/license/mit)

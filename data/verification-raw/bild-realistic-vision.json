@@ -2,7 +2,7 @@
  "stack": "bild-realistic-vision",
  "repo": "SG161222/Realistic_Vision_V5.1_noVAE",
  "revision": "1e9f017a7b1eaefb63a1900ea6c5953d2739fd21",
- "fetchedAt": "2026-12-03T21:59:39.711Z",
+ "fetchedAt": "2026-12-04T11:51:31.845Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/SG161222/Realistic_Vision_V5.1_noVAE/tree/1e9f017a7b1eaefb63a1900ea6c5953d2739fd21?recursive=true",
@@ -263,7 +263,7 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 207799,
+    "downloads": 209327,
     "likes": 284,
     "modelId": "SG161222/Realistic_Vision_V5.1_noVAE",
     "author": "SG161222",
@@ -434,14 +434,14 @@
      "Fretusdb/IllusionDiffusion",
      "dkarwa/IllusionDiffusion",
      "Waqasanwar94/IllusionDiffusion",
-     "kabax/IllusionDiffusionBroken",
      "TheKitten/IllusionDiffusion",
+     "kabax/IllusionDiffusionBroken",
      "Prince2004z/IllusionDiffusion",
      "AIBlitzHub/IllusionDiffusion",
-     "imjunaidafzal/IllusionDiffusion",
      "Joeythemonster/IllusionDiffusionhdjejdn",
-     "mesmitpatel/IllusionDiffusion",
+     "imjunaidafzal/IllusionDiffusion",
      "Nadhem0101/ChatGPT4",
+     "mesmitpatel/IllusionDiffusion",
      "ADLONX234/IllusionDiffusionXXX",
      "LxFasT/WierdcoppyofIllusionDiffusion",
      "YanzBotz/Illustration_diffusion",
@@ -473,23 +473,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/SG161222/Realistic_Vision_V5.1_noVAE/blob/1e9f017a7b1eaefb63a1900ea6c5953d2739fd21/Realistic_Vision_V5.1.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/SG161222/Realistic_Vision_V5.1_noVAE/resolve/1e9f017a7b1eaefb63a1900ea6c5953d2739fd21/Realistic_Vision_V5.1.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/SG161222/Realistic_Vision_V5.1_noVAE/resolve/1e9f017a7b1eaefb63a1900ea6c5953d2739fd21/Realistic_Vision_V5.1.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

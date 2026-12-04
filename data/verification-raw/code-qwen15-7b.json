@@ -2,7 +2,7 @@
  "stack": "code-qwen15-7b",
  "repo": "bartowski/CodeQwen1.5-7B-Chat-GGUF",
  "revision": "1546e4cb85cb9c8b402193f01e3f8bac97398e1e",
- "fetchedAt": "2026-12-03T22:00:04.891Z",
+ "fetchedAt": "2026-12-04T11:51:47.198Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/CodeQwen1.5-7B-Chat-GGUF/tree/1546e4cb85cb9c8b402193f01e3f8bac97398e1e?recursive=true",
@@ -318,7 +318,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 831,
+    "downloads": 808,
     "likes": 10,
     "modelId": "bartowski/CodeQwen1.5-7B-Chat-GGUF",
     "author": "bartowski",
@@ -456,16 +456,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/blob/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/resolve/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/resolve/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -473,7 +473,7 @@
    "detail": "GGUF v3: 23 metadata entries, chat template checked (327 characters)",
    "evidence": "GGUF v3 · template=327 chars · suspicious=none",
    "evidenceNote": "https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/blob/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

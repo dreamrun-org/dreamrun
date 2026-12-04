@@ -2,7 +2,7 @@
  "stack": "bild-ghibli",
  "repo": "nitrosocke/Ghibli-Diffusion",
  "revision": "7600fd7538c9030fb60fa7bca17bf048c86466b3",
- "fetchedAt": "2026-12-03T21:59:35.623Z",
+ "fetchedAt": "2026-12-04T11:51:30.043Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/nitrosocke/Ghibli-Diffusion/tree/7600fd7538c9030fb60fa7bca17bf048c86466b3?recursive=true",
@@ -303,7 +303,7 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 2662,
+    "downloads": 2934,
     "likes": 784,
     "modelId": "nitrosocke/Ghibli-Diffusion",
     "author": "nitrosocke",
@@ -547,23 +547,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/nitrosocke/Ghibli-Diffusion/blob/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/nitrosocke/Ghibli-Diffusion/resolve/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/nitrosocke/Ghibli-Diffusion/resolve/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

@@ -2,7 +2,7 @@
  "stack": "phi-mini",
  "repo": "bartowski/Phi-3.5-mini-instruct-GGUF",
  "revision": "6d70da17e749a471ccb62ade694486011a75cda3",
- "fetchedAt": "2026-12-03T21:59:34.225Z",
+ "fetchedAt": "2026-12-04T11:51:29.145Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Phi-3.5-mini-instruct-GGUF/tree/6d70da17e749a471ccb62ade694486011a75cda3?recursive=true",
@@ -347,7 +347,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 50074,
+    "downloads": 50589,
     "likes": 98,
     "modelId": "bartowski/Phi-3.5-mini-instruct-GGUF",
     "author": "bartowski",
@@ -521,16 +521,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/blob/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/resolve/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/resolve/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -538,7 +538,7 @@
    "detail": "GGUF v3: 40 metadata entries, chat template checked (430 characters)",
    "evidence": "GGUF v3 · template=430 chars · suspicious=none",
    "evidenceNote": "https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/blob/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/microsoft/Phi-3.5-mini-instruct",

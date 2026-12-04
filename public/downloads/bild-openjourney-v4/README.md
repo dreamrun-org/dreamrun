@@ -66,7 +66,7 @@ Please read the licence before commercial use. / Bitte die Lizenz vor gewerblich
 
 - format: passed – Safetensors container – not a pickle format (evidence: https://huggingface.co/prompthero/openjourney-v4/blob/b195ed2d503f3eb29637050a886d77bd81d35f0e/unet/diffusion_pytorch_model.safetensors)
 - hf_security_scan: failed – Hugging Face scan reports issues in openjourney-v4.ckpt, text_encoder/model.safetensors (evidence: https://huggingface.co/prompthero/openjourney-v4/blob/b195ed2d503f3eb29637050a886d77bd81d35f0e/openjourney-v4.ckpt)
-- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: Safetensors file, no pickle payload (evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04)
 - gguf_metadata: unavailable – Not a GGUF file – no embedded chat template to inspect
 - checksum: passed – SHA256 of unet/diffusion_pytorch_model.safetensors from the LFS metadata (evidence: 5e9d371c67da8911865895914f993775a06e3b5f3a2e721e8977abdf33d8cee7)
 - license: passed – creativeml-openrail-m – licence of the uploaded model (evidence: https://huggingface.co/spaces/CompVis/stable-diffusion-license)

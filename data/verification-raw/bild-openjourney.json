@@ -2,7 +2,7 @@
  "stack": "bild-openjourney",
  "repo": "prompthero/openjourney",
  "revision": "f4572661b028c732b2b97c8fbdc32fa5db3afe03",
- "fetchedAt": "2026-12-03T21:59:38.232Z",
+ "fetchedAt": "2026-12-04T11:51:31.374Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/prompthero/openjourney/tree/f4572661b028c732b2b97c8fbdc32fa5db3afe03?recursive=true",
@@ -285,7 +285,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 6584,
+    "downloads": 6459,
     "likes": 3191,
     "modelId": "prompthero/openjourney",
     "author": "prompthero",
@@ -507,23 +507,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/prompthero/openjourney/blob/f4572661b028c732b2b97c8fbdc32fa5db3afe03/mdjrny-v4.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/prompthero/openjourney/resolve/f4572661b028c732b2b97c8fbdc32fa5db3afe03/mdjrny-v4.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/prompthero/openjourney/resolve/f4572661b028c732b2b97c8fbdc32fa5db3afe03/mdjrny-v4.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

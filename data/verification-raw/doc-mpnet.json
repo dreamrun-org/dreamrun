@@ -2,7 +2,7 @@
  "stack": "doc-mpnet",
  "repo": "sentence-transformers/all-mpnet-base-v2",
  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
- "fetchedAt": "2026-12-03T22:00:13.015Z",
+ "fetchedAt": "2026-12-04T11:51:51.688Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/sentence-transformers/all-mpnet-base-v2/tree/e8c3b32edf5434bc2275fc9bab85f82640a19130?recursive=true",
@@ -330,7 +330,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 17654256,
+    "downloads": 17624235,
     "likes": 1322,
     "modelId": "sentence-transformers/all-mpnet-base-v2",
     "author": "sentence-transformers",
@@ -494,12 +494,7 @@
     ],
     "securityRepoStatus": {
      "scansDone": false,
-     "filesWithIssues": [
-      {
-       "path": ".gitattributes",
-       "level": "error"
-      }
-     ]
+     "filesWithIssues": []
     },
     "spaces": [
      "MTEB-BR/leaderboard",
@@ -600,8 +595,8 @@
      "aiswaryamlds/YoutubeQA",
      "anilkumar-kanasani/cloths_order_bot",
      "zzzzred/extras",
-     "Anew5128/Anew51",
-     "Anew1007/extras"
+     "Anew1007/extras",
+     "Anew5128/Anew51"
     ],
     "createdAt": "2022-03-02T23:29:05.000Z",
     "safetensors": {
@@ -621,23 +616,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/e8c3b32edf5434bc2275fc9bab85f82640a19130/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

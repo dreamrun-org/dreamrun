@@ -2,7 +2,7 @@
  "stack": "audio-faster-whisper-small",
  "repo": "Systran/faster-whisper-small",
  "revision": "536b0662742c02347bc0e980a01041f333bce120",
- "fetchedAt": "2026-12-03T21:59:41.178Z",
+ "fetchedAt": "2026-12-04T11:51:33.238Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Systran/faster-whisper-small/tree/536b0662742c02347bc0e980a01041f333bce120?recursive=true",
@@ -169,8 +169,8 @@
      "license:mit",
      "region:us"
     ],
-    "downloads": 7806570,
-    "likes": 84,
+    "downloads": 7959151,
+    "likes": 85,
     "modelId": "Systran/faster-whisper-small",
     "author": "Systran",
     "sha": "536b0662742c02347bc0e980a01041f333bce120",
@@ -337,8 +337,8 @@
      "Aaryan17/mac-mbm-ai-cloud",
      "cronos3k/LongCat-AudioDiT-Enhanced",
      "dark-kill/Transcription",
-     "DGXAI/driftcall-env",
      "DGXAI/driftcall",
+     "DGXAI/driftcall-env",
      "Aaryan17/MAC",
      "Aaryan17/RamMAC",
      "abedelbahnasy55/tafrigh",
@@ -349,8 +349,8 @@
      "brainproject/BrainGPT",
      "henry99a/ChickenRice",
      "soow0n/mission2-ai-ears",
-     "SrabonMono/ai-subtitle-generator1",
      "SrabonMono/ai-subtitle-generator",
+     "SrabonMono/ai-subtitle-generator1",
      "BravoRobots/lexia-english",
      "fangshiwen/taigi-asr-api",
      "r8086/ovamha",
@@ -371,23 +371,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: binary file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/Systran/faster-whisper-small/blob/536b0662742c02347bc0e980a01041f333bce120/model.bin",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=andere\nfile=https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=andere\nfile=https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

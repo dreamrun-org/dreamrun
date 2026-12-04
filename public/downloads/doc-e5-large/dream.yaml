@@ -66,39 +66,39 @@ spec:
         detail: Safetensors container – not a pickle format
         evidence: https://huggingface.co/intfloat/e5-large-v2/blob/f169b11e22de13617baa190a028a32f3493550b6/model.safetensors
         evidenceNote: magic=safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: hf_security_scan
         status: unavailable
         detail: Hugging Face has not finished a scan for this repository yet
         evidence: null
         evidenceNote: "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[{\"path\":\"modules.json\",\"level\":\"error\"},{\"path\":\"sentence_bert_config.json\",\"level\":\"error\"}]}"
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: dreamrun_scan
         status: passed
         detail: "Own scan: Safetensors file, no pickle payload"
-        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03
+        evidence: dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04
         evidenceNote: https://huggingface.co/intfloat/e5-large-v2/blob/f169b11e22de13617baa190a028a32f3493550b6/model.safetensors
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: gguf_metadata
         status: unavailable
         detail: Not a GGUF file – no embedded chat template to inspect
         evidence: null
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: checksum
         status: passed
         detail: SHA256 of model.safetensors from the LFS metadata
         evidence: d741c1a688a6169af0ecb5a047c44645cd992c31e1bf431269f98bba9ae2911a
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: license
         status: passed
         detail: mit – licence of the uploaded model
         evidence: https://opensource.org/license/mit
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
       - id: revision_pinned
         status: passed
         detail: Revision f169b11e22de pinned
         evidence: https://huggingface.co/intfloat/e5-large-v2/commit/f169b11e22de13617baa190a028a32f3493550b6
-        checkedAt: 2026-12-03
+        checkedAt: 2026-12-04
   telemetry:
     optInDefault: false
     fields:

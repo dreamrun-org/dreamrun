@@ -2,7 +2,7 @@
  "stack": "suchindex",
  "repo": "nomic-ai/nomic-embed-text-v1.5",
  "revision": "e9b6763023c676ca8431644204f50c2b100d9aab",
- "fetchedAt": "2026-12-03T22:00:15.002Z",
+ "fetchedAt": "2026-12-04T11:51:51.907Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/nomic-ai/nomic-embed-text-v1.5/tree/e9b6763023c676ca8431644204f50c2b100d9aab?recursive=true",
@@ -228,8 +228,8 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 10468203,
-    "likes": 912,
+    "downloads": 10319575,
+    "likes": 913,
     "modelId": "nomic-ai/nomic-embed-text-v1.5",
     "author": "nomic-ai",
     "sha": "e9b6763023c676ca8431644204f50c2b100d9aab",
@@ -12237,8 +12237,8 @@
      "tuwaiq-allam/Group1-Hotel_Search",
      "tuwaiq-allam/TripleSmart",
      "johannoriel/OlympIA",
-     "NealCaren/quote-writer",
      "NealCaren/writer-app",
+     "NealCaren/quote-writer",
      "rrg92/text-embeddings",
      "SHAKAZAMBA/TWIZA-FR",
      "Nasma/embeding_api",
@@ -12291,23 +12291,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5/blob/e9b6763023c676ca8431644204f50c2b100d9aab/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/nomic-ai/nomic-embed-text-v1.5/resolve/e9b6763023c676ca8431644204f50c2b100d9aab/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/nomic-ai/nomic-embed-text-v1.5/resolve/e9b6763023c676ca8431644204f50c2b100d9aab/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

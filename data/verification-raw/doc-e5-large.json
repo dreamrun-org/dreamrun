@@ -2,7 +2,7 @@
  "stack": "doc-e5-large",
  "repo": "intfloat/e5-large-v2",
  "revision": "f169b11e22de13617baa190a028a32f3493550b6",
- "fetchedAt": "2026-12-03T22:00:11.350Z",
+ "fetchedAt": "2026-12-04T11:51:49.722Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/intfloat/e5-large-v2/tree/f169b11e22de13617baa190a028a32f3493550b6?recursive=true",
@@ -223,7 +223,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 782250,
+    "downloads": 780894,
     "likes": 284,
     "modelId": "intfloat/e5-large-v2",
     "author": "intfloat",
@@ -12280,23 +12280,23 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/intfloat/e5-large-v2/blob/f169b11e22de13617baa190a028a32f3493550b6/model.safetensors",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/intfloat/e5-large-v2/resolve/f169b11e22de13617baa190a028a32f3493550b6/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/intfloat/e5-large-v2/resolve/f169b11e22de13617baa190a028a32f3493550b6/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": null
  }

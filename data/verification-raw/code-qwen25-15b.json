@@ -2,7 +2,7 @@
  "stack": "code-qwen25-15b",
  "repo": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
  "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
- "fetchedAt": "2026-12-03T22:00:06.100Z",
+ "fetchedAt": "2026-12-04T11:51:47.520Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF/tree/f86cb2c1fa58255f8052cc32aeede1b7482d4361?recursive=true",
@@ -154,8 +154,8 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 142631,
-    "likes": 170,
+    "downloads": 144100,
+    "likes": 172,
     "modelId": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
     "author": "Qwen",
     "sha": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
@@ -281,16 +281,16 @@
    "headerStatus": 206
   },
   "ownScan": {
-   "tool": "picklescan 1.0.4",
+   "tool": "picklescan 1.0.5",
    "result": {
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
     "evidenceNote": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF/blob/f86cb2c1fa58255f8052cc32aeede1b7482d4361/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
-    "checkedAt": "2026-12-03"
+    "checkedAt": "2026-12-04"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF/resolve/f86cb2c1fa58255f8052cc32aeede1b7482d4361/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF/resolve/f86cb2c1fa58255f8052cc32aeede1b7482d4361/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -298,7 +298,7 @@
    "detail": "GGUF v3: 26 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 26 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF/blob/f86cb2c1fa58255f8052cc32aeede1b7482d4361/qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
-   "checkedAt": "2026-12-03"
+   "checkedAt": "2026-12-04"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-1.5B-Instruct",

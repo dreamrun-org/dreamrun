@@ -66,7 +66,7 @@ llama-server -m "$HOME/.dream/models/Mistral-Small-24B-Instruct-2501-Q4_K_M.gguf
 
 - format: passed – GGUF container – not a pickle format (evidence: https://huggingface.co/bartowski/Mistral-Small-24B-Instruct-2501-GGUF/blob/62a613c92d5a5f73bba6d348b51433b232c4640c/Mistral-Small-24B-Instruct-2501-Q4_K_M.gguf)
 - hf_security_scan: unavailable – Hugging Face has not finished a scan for this repository yet
-- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03)
+- dreamrun_scan: passed – Own scan: GGUF file, no pickle payload (evidence: dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04)
 - gguf_metadata: passed – GGUF v3: 44 metadata entries, no embedded chat template (evidence: GGUF v3 · 44 metadata entries · template=none)
 - checksum: passed – SHA256 of Mistral-Small-24B-Instruct-2501-Q4_K_M.gguf from the LFS metadata (evidence: d1a6d049f09730c3f8ba26cf6b0b60c89790b5fdafa9a59c819acdfe93fffd1b)
 - license: passed – apache-2.0 – licence of the base model mistralai/Mistral-Small-24B-Instruct-2501 (evidence: https://www.apache.org/licenses/LICENSE-2.0)
