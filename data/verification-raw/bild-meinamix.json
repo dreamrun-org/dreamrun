@@ -2,7 +2,7 @@
  "stack": "bild-meinamix",
  "repo": "Meina/MeinaMix",
  "revision": "ff1db1369784ead73c86d91c7d2b2d66fc5e7361",
- "fetchedAt": "2026-12-04T11:51:31.285Z",
+ "fetchedAt": "2026-12-04T23:06:39.194Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Meina/MeinaMix/tree/ff1db1369784ead73c86d91c7d2b2d66fc5e7361?recursive=true",
@@ -295,7 +295,7 @@
      "license:creativeml-openrail-m",
      "region:us"
     ],
-    "downloads": 168528,
+    "downloads": 169475,
     "likes": 159,
     "modelId": "Meina/MeinaMix",
     "author": "Meina",

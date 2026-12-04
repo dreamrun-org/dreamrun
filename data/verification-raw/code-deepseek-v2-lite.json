@@ -2,7 +2,7 @@
  "stack": "code-deepseek-v2-lite",
  "repo": "bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF",
  "revision": "8f248fa2072348f77a8bc37754e470de1f61866e",
- "fetchedAt": "2026-12-04T11:51:44.977Z",
+ "fetchedAt": "2026-12-04T23:06:54.065Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF/tree/8f248fa2072348f77a8bc37754e470de1f61866e?recursive=true",
@@ -335,7 +335,7 @@
      "imatrix",
      "conversational"
     ],
-    "downloads": 63411,
+    "downloads": 64092,
     "likes": 203,
     "modelId": "bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF",
     "author": "bartowski",

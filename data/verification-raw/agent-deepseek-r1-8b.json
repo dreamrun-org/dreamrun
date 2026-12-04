@@ -2,7 +2,7 @@
  "stack": "agent-deepseek-r1-8b",
  "repo": "bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF",
  "revision": "935d400c2ed1a29cc2a1045df25ec7998fb4dfe4",
- "fetchedAt": "2026-12-04T11:51:37.786Z",
+ "fetchedAt": "2026-12-04T23:06:47.135Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF/tree/935d400c2ed1a29cc2a1045df25ec7998fb4dfe4?recursive=true",
@@ -342,7 +342,7 @@
      "imatrix",
      "conversational"
     ],
-    "downloads": 27925,
+    "downloads": 28150,
     "likes": 53,
     "modelId": "bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF",
     "author": "bartowski",

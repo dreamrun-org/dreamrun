@@ -2,7 +2,7 @@
  "stack": "code-qwen25-05b",
  "repo": "Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF",
  "revision": "ebb2015119c907b064c512bf053e945850b5875f",
- "fetchedAt": "2026-12-04T11:51:47.152Z",
+ "fetchedAt": "2026-12-04T23:06:56.959Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF/tree/ebb2015119c907b064c512bf053e945850b5875f?recursive=true",
@@ -166,7 +166,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 52956,
+    "downloads": 53485,
     "likes": 36,
     "modelId": "Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF",
     "author": "Qwen",
@@ -259,10 +259,6 @@
       "rfilename": "qwen2.5-coder-0.5b-instruct-q8_0.gguf"
      }
     ],
-    "securityRepoStatus": {
-     "scansDone": false,
-     "filesWithIssues": []
-    },
     "spaces": [
      "sitammeur/Qwen-Coder-llamacpp",
      "AIencoder/Axon",

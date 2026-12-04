@@ -2,7 +2,7 @@
  "stack": "agent-mistral-nemo",
  "repo": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
  "revision": "a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908",
- "fetchedAt": "2026-12-04T11:51:41.561Z",
+ "fetchedAt": "2026-12-04T23:06:50.306Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Mistral-Nemo-Instruct-2407-GGUF/tree/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908?recursive=true",
@@ -363,7 +363,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 39848,
+    "downloads": 40959,
     "likes": 141,
     "modelId": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
     "author": "bartowski",

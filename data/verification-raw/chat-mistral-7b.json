@@ -2,7 +2,7 @@
  "stack": "chat-mistral-7b",
  "repo": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
  "revision": "61fd4167fff3ab01ee1cfe0da183fa27a944db48",
- "fetchedAt": "2026-12-04T11:51:25.974Z",
+ "fetchedAt": "2026-12-04T23:06:33.327Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Mistral-7B-Instruct-v0.3-GGUF/tree/61fd4167fff3ab01ee1cfe0da183fa27a944db48?recursive=true",
@@ -328,7 +328,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 84741,
+    "downloads": 88414,
     "likes": 53,
     "modelId": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
     "author": "bartowski",
@@ -460,8 +460,7 @@
      "KingWasHereUC/Ender-GPT",
      "gyawalisanish0/Domain_AI",
      "MHamdan/auralynq-rag",
-     "ahmadafnan/local-ai-chatbot",
-     "nezuhub/ai-agent.txt"
+     "ahmadafnan/local-ai-chatbot"
     ],
     "createdAt": "2024-05-22T18:52:35.000Z",
     "usedStorage": 107303133193

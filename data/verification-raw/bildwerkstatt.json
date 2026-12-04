@@ -2,7 +2,7 @@
  "stack": "bildwerkstatt",
  "repo": "CompVis/stable-diffusion-v1-4",
  "revision": "133a221b8aa7292a167afc5127cb63fb5005638b",
- "fetchedAt": "2026-12-04T11:51:32.621Z",
+ "fetchedAt": "2026-12-04T23:06:41.015Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/CompVis/stable-diffusion-v1-4/tree/133a221b8aa7292a167afc5127cb63fb5005638b?recursive=true",
@@ -391,7 +391,7 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 428464,
+    "downloads": 434765,
     "likes": 7064,
     "modelId": "CompVis/stable-diffusion-v1-4",
     "author": "CompVis",

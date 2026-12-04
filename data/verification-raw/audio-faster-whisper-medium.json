@@ -2,7 +2,7 @@
  "stack": "audio-faster-whisper-medium",
  "repo": "Systran/faster-whisper-medium",
  "revision": "08e178d48790749d25932bbc082711ddcfdfbc4f",
- "fetchedAt": "2026-12-04T11:51:33.200Z",
+ "fetchedAt": "2026-12-04T23:06:41.860Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Systran/faster-whisper-medium/tree/08e178d48790749d25932bbc082711ddcfdfbc4f?recursive=true",
@@ -169,7 +169,7 @@
      "license:mit",
      "region:us"
     ],
-    "downloads": 2513199,
+    "downloads": 2558569,
     "likes": 75,
     "modelId": "Systran/faster-whisper-medium",
     "author": "Systran",
@@ -336,8 +336,8 @@
      "lehuygiang28/vkara-whisper",
      "bvbnjghui/voice-to-text",
      "henry99a/ChickenRice",
-     "SrabonMono/ai-subtitle-generator",
      "SrabonMono/ai-subtitle-generator1",
+     "SrabonMono/ai-subtitle-generator",
      "RobertasTa/speakdream",
      "ruslanmv/SonicAgent",
      "asadmazari9/vibecutz-engine",

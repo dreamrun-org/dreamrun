@@ -2,7 +2,7 @@
  "stack": "denkhelfer",
  "repo": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
  "revision": "9cc28b17e86fa2415fcb070f8ee5ec27c965aa61",
- "fetchedAt": "2026-12-04T11:51:28.690Z",
+ "fetchedAt": "2026-12-04T23:06:36.559Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF/tree/9cc28b17e86fa2415fcb070f8ee5ec27c965aa61?recursive=true",
@@ -342,7 +342,7 @@
      "imatrix",
      "conversational"
     ],
-    "downloads": 51382,
+    "downloads": 52266,
     "likes": 95,
     "modelId": "bartowski/DeepSeek-R1-Distill-Qwen-1.5B-GGUF",
     "author": "bartowski",

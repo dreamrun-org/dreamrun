@@ -2,7 +2,7 @@
  "stack": "agent-nemotron-mini-4b",
  "repo": "bartowski/Nemotron-Mini-4B-Instruct-GGUF",
  "revision": "fb49cde090c86092d89905bea2ffc41c23c2615e",
- "fetchedAt": "2026-12-04T11:51:41.604Z",
+ "fetchedAt": "2026-12-04T23:06:50.686Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Nemotron-Mini-4B-Instruct-GGUF/tree/fb49cde090c86092d89905bea2ffc41c23c2615e?recursive=true",
@@ -273,7 +273,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 2852,
+    "downloads": 2874,
     "likes": 21,
     "modelId": "bartowski/Nemotron-Mini-4B-Instruct-GGUF",
     "author": "bartowski",

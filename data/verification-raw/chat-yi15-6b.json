@@ -2,7 +2,7 @@
  "stack": "chat-yi15-6b",
  "repo": "bartowski/Yi-1.5-6B-Chat-GGUF",
  "revision": "d91a0cede594cb9f627e4601b8660b55d09dd3c2",
- "fetchedAt": "2026-12-04T11:51:28.574Z",
+ "fetchedAt": "2026-12-04T23:06:36.257Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Yi-1.5-6B-Chat-GGUF/tree/d91a0cede594cb9f627e4601b8660b55d09dd3c2?recursive=true",
@@ -328,7 +328,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 8317,
+    "downloads": 8517,
     "likes": 2,
     "modelId": "bartowski/Yi-1.5-6B-Chat-GGUF",
     "author": "bartowski",

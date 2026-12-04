@@ -2,7 +2,7 @@
  "stack": "doc-msmarco-6",
  "repo": "cross-encoder/ms-marco-MiniLM-L-6-v2",
  "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
- "fetchedAt": "2026-12-04T11:51:51.462Z",
+ "fetchedAt": "2026-12-04T23:07:00.284Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/233902d25c440f23af6f7d6e94d2946bac0bee0a?recursive=true",
@@ -276,7 +276,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 51553117,
+    "downloads": 52366851,
     "likes": 328,
     "modelId": "cross-encoder/ms-marco-MiniLM-L6-v2",
     "author": "cross-encoder",

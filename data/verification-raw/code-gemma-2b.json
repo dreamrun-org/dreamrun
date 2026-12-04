@@ -2,7 +2,7 @@
  "stack": "code-gemma-2b",
  "repo": "bartowski/codegemma-2b-GGUF",
  "revision": "4c371c2e831eebf3de95e32c841c8b38d4d9502e",
- "fetchedAt": "2026-12-04T11:51:45.400Z",
+ "fetchedAt": "2026-12-04T23:06:54.511Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/codegemma-2b-GGUF/tree/4c371c2e831eebf3de95e32c841c8b38d4d9502e?recursive=true",
@@ -317,7 +317,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 6984,
+    "downloads": 7012,
     "likes": 8,
     "modelId": "bartowski/codegemma-2b-GGUF",
     "author": "bartowski",

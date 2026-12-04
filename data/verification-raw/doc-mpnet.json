@@ -2,7 +2,7 @@
  "stack": "doc-mpnet",
  "repo": "sentence-transformers/all-mpnet-base-v2",
  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
- "fetchedAt": "2026-12-04T11:51:51.688Z",
+ "fetchedAt": "2026-12-04T23:07:00.785Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/sentence-transformers/all-mpnet-base-v2/tree/e8c3b32edf5434bc2275fc9bab85f82640a19130?recursive=true",
@@ -330,7 +330,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 17624235,
+    "downloads": 17958533,
     "likes": 1322,
     "modelId": "sentence-transformers/all-mpnet-base-v2",
     "author": "sentence-transformers",

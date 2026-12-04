@@ -2,7 +2,7 @@
  "stack": "bild-ghibli",
  "repo": "nitrosocke/Ghibli-Diffusion",
  "revision": "7600fd7538c9030fb60fa7bca17bf048c86466b3",
- "fetchedAt": "2026-12-04T11:51:30.043Z",
+ "fetchedAt": "2026-12-04T23:06:38.338Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/nitrosocke/Ghibli-Diffusion/tree/7600fd7538c9030fb60fa7bca17bf048c86466b3?recursive=true",
@@ -303,7 +303,7 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 2934,
+    "downloads": 2942,
     "likes": 784,
     "modelId": "nitrosocke/Ghibli-Diffusion",
     "author": "nitrosocke",

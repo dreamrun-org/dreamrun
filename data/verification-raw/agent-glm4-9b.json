@@ -2,7 +2,7 @@
  "stack": "agent-glm4-9b",
  "repo": "bartowski/glm-4-9b-chat-GGUF",
  "revision": "74a33eafa149550a60bff0fdafcdd34caa6df9f0",
- "fetchedAt": "2026-12-04T11:51:39.416Z",
+ "fetchedAt": "2026-12-04T23:06:48.260Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/glm-4-9b-chat-GGUF/tree/74a33eafa149550a60bff0fdafcdd34caa6df9f0?recursive=true",
@@ -287,7 +287,7 @@
      "imatrix",
      "conversational"
     ],
-    "downloads": 6048,
+    "downloads": 6340,
     "likes": 6,
     "modelId": "bartowski/glm-4-9b-chat-GGUF",
     "author": "bartowski",

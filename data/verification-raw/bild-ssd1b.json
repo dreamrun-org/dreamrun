@@ -2,7 +2,7 @@
  "stack": "bild-ssd1b",
  "repo": "segmind/SSD-1B",
  "revision": "60987f37e94cd59c36b1cba832b9f97b57395a10",
- "fetchedAt": "2026-12-04T11:51:32.559Z",
+ "fetchedAt": "2026-12-04T23:06:42.030Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/segmind/SSD-1B/tree/60987f37e94cd59c36b1cba832b9f97b57395a10?recursive=true",
@@ -307,7 +307,7 @@
      "diffusers:StableDiffusionXLPipeline",
      "region:us"
     ],
-    "downloads": 30085,
+    "downloads": 31541,
     "likes": 843,
     "modelId": "segmind/SSD-1B",
     "author": "segmind",
@@ -504,9 +504,9 @@
      "MacMahesh/photogenic",
      "MacMahesh/segmind-SSD-1B",
      "DivineRock/segmind-SSD-1B",
-     "beardglitch/segmind-SSD-1B",
-     "laishi/segmind-SSD-1B",
      "beardglitch/segmind-SSD-1Bd",
+     "laishi/segmind-SSD-1B",
+     "beardglitch/segmind-SSD-1B",
      "mehranandi/segmind-SSD-1B",
      "lx332388455/segmind-SSD-1B",
      "sssssssssssssssssssssssssssssssssssssssass/segmind-SSD-1B",
@@ -522,8 +522,8 @@
      "johann22/chat-diffusion-describe",
      "OxMarco/segmind-SSD-1B",
      "Ifeanyi/Segmind-Image-Generator",
-     "teum254/segmind-SSD-1B254",
      "teum254/segmind-SSD-1B226374848",
+     "teum254/segmind-SSD-1B254",
      "ysharma/Segmind-Image-Generator",
      "Studiobotxyz/StudioImage"
     ],

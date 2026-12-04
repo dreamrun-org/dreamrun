@@ -2,7 +2,7 @@
  "stack": "suchindex",
  "repo": "nomic-ai/nomic-embed-text-v1.5",
  "revision": "e9b6763023c676ca8431644204f50c2b100d9aab",
- "fetchedAt": "2026-12-04T11:51:51.907Z",
+ "fetchedAt": "2026-12-04T23:07:01.797Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/nomic-ai/nomic-embed-text-v1.5/tree/e9b6763023c676ca8431644204f50c2b100d9aab?recursive=true",
@@ -228,7 +228,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 10319575,
+    "downloads": 10433600,
     "likes": 913,
     "modelId": "nomic-ai/nomic-embed-text-v1.5",
     "author": "nomic-ai",

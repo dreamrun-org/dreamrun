@@ -2,7 +2,7 @@
  "stack": "chat-gemma2-2b",
  "repo": "bartowski/gemma-2-2b-it-GGUF",
  "revision": "855f67caed130e1befc571b52bd181be2e858883",
- "fetchedAt": "2026-12-04T11:51:25.309Z",
+ "fetchedAt": "2026-12-04T23:06:33.173Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/gemma-2-2b-it-GGUF/tree/855f67caed130e1befc571b52bd181be2e858883?recursive=true",
@@ -188,7 +188,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 79182,
+    "downloads": 79903,
     "likes": 107,
     "modelId": "bartowski/gemma-2-2b-it-GGUF",
     "author": "bartowski",

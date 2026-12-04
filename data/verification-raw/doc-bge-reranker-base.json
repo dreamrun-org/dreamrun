@@ -2,7 +2,7 @@
  "stack": "doc-bge-reranker-base",
  "repo": "BAAI/bge-reranker-base",
  "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
- "fetchedAt": "2026-12-04T11:51:49.214Z",
+ "fetchedAt": "2026-12-04T23:06:58.982Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/BAAI/bge-reranker-base/tree/2cfc18c9415c912f9d8155881c133215df768a70?recursive=true",
@@ -139,7 +139,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 1491737,
+    "downloads": 1512482,
     "likes": 248,
     "modelId": "BAAI/bge-reranker-base",
     "author": "BAAI",

@@ -2,7 +2,7 @@
  "stack": "code-granite-8b",
  "repo": "YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF",
  "revision": "8af5f40b2bbb47531405ba675011389179a09727",
- "fetchedAt": "2026-12-04T11:51:46.131Z",
+ "fetchedAt": "2026-12-04T23:06:55.195Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF/tree/8af5f40b2bbb47531405ba675011389179a09727?recursive=true",
@@ -68,7 +68,7 @@
      "conversational"
     ],
     "downloads": 53,
-    "likes": 6,
+    "likes": 7,
     "modelId": "YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF",
     "author": "YorkieOH10",
     "sha": "8af5f40b2bbb47531405ba675011389179a09727",

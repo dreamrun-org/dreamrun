@@ -2,7 +2,7 @@
  "stack": "agent-falcon3-10b",
  "repo": "bartowski/Falcon3-10B-Instruct-GGUF",
  "revision": "a826d55e0af24842680260d23f7221b6138c342a",
- "fetchedAt": "2026-12-04T11:51:38.901Z",
+ "fetchedAt": "2026-12-04T23:06:47.901Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Falcon3-10B-Instruct-GGUF/tree/a826d55e0af24842680260d23f7221b6138c342a?recursive=true",
@@ -320,7 +320,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 2771,
+    "downloads": 4242,
     "likes": 3,
     "modelId": "bartowski/Falcon3-10B-Instruct-GGUF",
     "author": "bartowski",

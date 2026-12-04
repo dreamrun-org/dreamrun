@@ -2,7 +2,7 @@
  "stack": "bild-openjourney-v4",
  "repo": "prompthero/openjourney-v4",
  "revision": "b195ed2d503f3eb29637050a886d77bd81d35f0e",
- "fetchedAt": "2026-12-04T11:51:31.966Z",
+ "fetchedAt": "2026-12-04T23:06:39.958Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/prompthero/openjourney-v4/tree/b195ed2d503f3eb29637050a886d77bd81d35f0e?recursive=true",
@@ -259,7 +259,7 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 1221,
+    "downloads": 1241,
     "likes": 1253,
     "modelId": "prompthero/openjourney-v4",
     "author": "prompthero",
@@ -374,8 +374,8 @@
      "Nymbo/PornGen",
      "shi-labs/Smooth-Diffusion",
      "mindtube/Diffusion50XX",
-     "JoPmt/Multi-SD_Cntrl_Cny_Pse_Img2Img",
      "Omnibus/Video-Diffusion-WebUI",
+     "JoPmt/Multi-SD_Cntrl_Cny_Pse_Img2Img",
      "totalbogus/prompthero-openjourney-v4",
      "duchaba/sd_prompt_helper",
      "ennov8ion/stablediffusion-models",

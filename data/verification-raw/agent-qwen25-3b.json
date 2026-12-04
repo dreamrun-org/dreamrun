@@ -2,7 +2,7 @@
  "stack": "agent-qwen25-3b",
  "repo": "Qwen/Qwen2.5-3B-Instruct-GGUF",
  "revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
- "fetchedAt": "2026-12-04T11:51:42.195Z",
+ "fetchedAt": "2026-12-04T23:06:51.466Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct-GGUF/tree/7dabda4d13d513e3e842b20f0d435c732f172cbe?recursive=true",
@@ -171,7 +171,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 429684,
+    "downloads": 438288,
     "likes": 237,
     "modelId": "Qwen/Qwen2.5-3B-Instruct-GGUF",
     "author": "Qwen",
@@ -298,9 +298,9 @@
      "AlsGans/video2txt-gradio",
      "Manaswini0304/llm2",
      "yassineopneclaw/terminal2",
+     "yassineopneclaw/terminal3",
      "yassineopneclaw/terminal4",
      "yassineopneclaw/terminal5",
-     "yassineopneclaw/terminal3",
      "yassineopneclaw/terminal4-s",
      "Moimma/detectifai-backend",
      "ltyytn/himeko-chat",

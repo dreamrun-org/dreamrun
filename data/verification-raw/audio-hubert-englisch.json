@@ -2,7 +2,7 @@
  "stack": "audio-hubert-englisch",
  "repo": "facebook/hubert-large-ls960-ft",
  "revision": "ece5fabbf034c1073acae96d5401b25be96709d8",
- "fetchedAt": "2026-12-04T11:51:34.282Z",
+ "fetchedAt": "2026-12-04T23:06:42.785Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/facebook/hubert-large-ls960-ft/tree/ece5fabbf034c1073acae96d5401b25be96709d8?recursive=true",
@@ -107,7 +107,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 75449,
+    "downloads": 76348,
     "likes": 81,
     "modelId": "facebook/hubert-large-ls960-ft",
     "author": "facebook",

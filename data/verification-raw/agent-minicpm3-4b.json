@@ -2,7 +2,7 @@
  "stack": "agent-minicpm3-4b",
  "repo": "openbmb/MiniCPM3-4B-GGUF",
  "revision": "816dc79b35f92827e0d2d87aacea3567e49661a8",
- "fetchedAt": "2026-12-04T11:51:41.059Z",
+ "fetchedAt": "2026-12-04T23:06:50.507Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/openbmb/MiniCPM3-4B-GGUF/tree/816dc79b35f92827e0d2d87aacea3567e49661a8?recursive=true",
@@ -65,7 +65,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 1763,
+    "downloads": 1778,
     "likes": 10,
     "modelId": "openbmb/MiniCPM3-4B-GGUF",
     "author": "openbmb",

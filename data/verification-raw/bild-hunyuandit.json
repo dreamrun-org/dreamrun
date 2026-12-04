@@ -2,7 +2,7 @@
  "stack": "bild-hunyuandit",
  "repo": "Tencent-Hunyuan/HunyuanDiT",
  "revision": "b47a590cac7a3e1a973036700e45b3fe457e2239",
- "fetchedAt": "2026-12-04T11:51:30.724Z",
+ "fetchedAt": "2026-12-04T23:06:39.476Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Tencent-Hunyuan/HunyuanDiT/tree/b47a590cac7a3e1a973036700e45b3fe457e2239?recursive=true",

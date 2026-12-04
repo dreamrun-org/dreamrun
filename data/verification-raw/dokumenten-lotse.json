@@ -2,7 +2,7 @@
  "stack": "dokumenten-lotse",
  "repo": "sentence-transformers/all-MiniLM-L6-v2",
  "revision": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
- "fetchedAt": "2026-12-04T11:51:51.891Z",
+ "fetchedAt": "2026-12-04T23:07:00.845Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/1110a243fdf4706b3f48f1d95db1a4f5529b4d41?recursive=true",
@@ -358,8 +358,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 155447930,
-    "likes": 5857,
+    "downloads": 157894942,
+    "likes": 5859,
     "modelId": "sentence-transformers/all-MiniLM-L6-v2",
     "author": "sentence-transformers",
     "sha": "1110a243fdf4706b3f48f1d95db1a4f5529b4d41",
@@ -532,14 +532,13 @@
     },
     "spaces": [
      "MTEB-BR/leaderboard",
-     "Dhshshd/Ninqggoai",
      "cfahlgren1/pixel-search",
+     "Dhshshd/Ninqggoai",
      "embedl/hfviewer",
      "uv-scripts/run-on-jobs",
      "hf-skills/hf-jobs",
      "Nagendravarma/Health-Insurance-RAG",
      "datbkpro/voicebot",
-     "onshammemii/iso-26262-assistant-v2",
      "TytonTerrapin/Fine-Tuned_Semantic_Movie_Recommendation_System",
      "chenhan23/rag-academic-assistant",
      "hammad986/video-qa-rag",
@@ -630,7 +629,8 @@
      "vjain/Trading-Chatbot",
      "OuroborosM/STLA-BABY",
      "captain-awesome/Docuverse-zephyr-beta",
-     "JDWebProgrammer/chatbot"
+     "JDWebProgrammer/chatbot",
+     "Gololias/MetroCuadrado"
     ],
     "createdAt": "2022-03-02T23:29:05.000Z",
     "safetensors": {

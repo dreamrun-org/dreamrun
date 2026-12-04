@@ -2,7 +2,7 @@
  "stack": "doc-e5-multilingual-base",
  "repo": "intfloat/multilingual-e5-base",
  "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
- "fetchedAt": "2026-12-04T11:51:50.022Z",
+ "fetchedAt": "2026-12-04T23:06:59.433Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/intfloat/multilingual-e5-base/tree/d128750597153bb5987e10b1c3493a34e5a4502a?recursive=true",
@@ -359,7 +359,7 @@
      "deploy:sagemaker",
      "region:us"
     ],
-    "downloads": 4933855,
+    "downloads": 5006910,
     "likes": 401,
     "modelId": "intfloat/multilingual-e5-base",
     "author": "intfloat",
@@ -28378,7 +28378,7 @@
      "Hygroskopisch/ifc-kbob-ai-matcher",
      "AREEB-08/youtube_video_analyzer",
      "Hygros-LCA/ifc-kbob-ai-matcher",
-     "mokhlisyacine/neuralx",
+     "OpenWeightsLab/neuralx",
      "mastershlfu/embeddingvector",
      "MobilisAI/mobilis-assistant",
      "Lencho32/regulatordigest",
@@ -28412,9 +28412,9 @@
      "Ransaka/youtube-recommender",
      "StreamLight/cstb",
      "powerpuf-bot/web-qa",
-     "pngwn/df_scroll_bug_repo",
      "powerpuf-bot/wangchanberta-th-qa",
      "pngwn/df_scroll_bug_fix",
+     "pngwn/df_scroll_bug_repo",
      "Pclanglais/SDN",
      "segoedu/trebep",
      "pngwn/df_scroll_bug_fix-two",

@@ -18528,9 +18528,9 @@
           {
             "id": "hf_security_scan",
             "status": "unavailable",
-            "detail": "Hugging Face has not finished a scan for this repository yet",
+            "detail": "No securityRepoStatus in the Hub API response",
             "evidence": null,
-            "evidenceNote": "securityRepoStatus: {\"scansDone\":false,\"filesWithIssues\":[]}",
+            "evidenceNote": null,
             "checkedAt": "2026-12-04"
           },
           {

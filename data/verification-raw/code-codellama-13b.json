@@ -2,7 +2,7 @@
  "stack": "code-codellama-13b",
  "repo": "TheBloke/CodeLlama-13B-Instruct-GGUF",
  "revision": "82f1dd9567b9b20b7e8f8aa9ecf3d2f121e5d415",
- "fetchedAt": "2026-12-04T11:51:43.747Z",
+ "fetchedAt": "2026-12-04T23:06:53.555Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/TheBloke/CodeLlama-13B-Instruct-GGUF/tree/82f1dd9567b9b20b7e8f8aa9ecf3d2f121e5d415?recursive=true",
@@ -214,7 +214,7 @@
      "license:llama2",
      "region:us"
     ],
-    "downloads": 6157,
+    "downloads": 6260,
     "likes": 133,
     "modelId": "TheBloke/CodeLlama-13B-Instruct-GGUF",
     "author": "TheBloke",

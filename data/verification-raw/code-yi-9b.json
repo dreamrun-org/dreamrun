@@ -2,7 +2,7 @@
  "stack": "code-yi-9b",
  "repo": "bartowski/Yi-Coder-9B-Chat-GGUF",
  "revision": "2f28bfc370a5457310f3880202b2ed577e2bcbd8",
- "fetchedAt": "2026-12-04T11:51:49.217Z",
+ "fetchedAt": "2026-12-04T23:06:58.397Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Yi-Coder-9B-Chat-GGUF/tree/2f28bfc370a5457310f3880202b2ed577e2bcbd8?recursive=true",
@@ -344,7 +344,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 4049,
+    "downloads": 4135,
     "likes": 20,
     "modelId": "bartowski/Yi-Coder-9B-Chat-GGUF",
     "author": "bartowski",

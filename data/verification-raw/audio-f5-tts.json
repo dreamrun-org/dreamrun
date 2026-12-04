@@ -2,7 +2,7 @@
  "stack": "audio-f5-tts",
  "repo": "SWivid/F5-TTS",
  "revision": "84e5a410d9cead4de2f847e7c9369a6440bdfaca",
- "fetchedAt": "2026-12-04T11:51:33.877Z",
+ "fetchedAt": "2026-12-04T23:06:41.757Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/SWivid/F5-TTS/tree/84e5a410d9cead4de2f847e7c9369a6440bdfaca?recursive=true",
@@ -137,7 +137,7 @@
      "license:cc-by-nc-4.0",
      "region:us"
     ],
-    "downloads": 1027659,
+    "downloads": 1049835,
     "likes": 1232,
     "modelId": "SWivid/F5-TTS",
     "author": "SWivid",

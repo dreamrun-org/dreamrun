@@ -2,7 +2,7 @@
  "stack": "bild-realvis-xl",
  "repo": "SG161222/RealVisXL_V4.0",
  "revision": "26dfe44930964cd70d0a817b6d1cc945c130e38d",
- "fetchedAt": "2026-12-04T11:51:32.216Z",
+ "fetchedAt": "2026-12-04T23:06:40.275Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/SG161222/RealVisXL_V4.0/tree/26dfe44930964cd70d0a817b6d1cc945c130e38d?recursive=true",
@@ -276,7 +276,7 @@
      "diffusers:StableDiffusionXLPipeline",
      "region:us"
     ],
-    "downloads": 139621,
+    "downloads": 143031,
     "likes": 302,
     "modelId": "SG161222/RealVisXL_V4.0",
     "author": "SG161222",
@@ -463,8 +463,8 @@
      "w1ms/novelo",
      "bala0o8o0/Omost",
      "cocktailpeanut/PhotoMaker-V2",
-     "vampayr/fluxSG161222-RealVisXL_V4.0",
      "eCoreAI/PhotoReal",
+     "vampayr/fluxSG161222-RealVisXL_V4.0",
      "yliyli/EncoreStory",
      "FlexTheAi/Flexstorydiff",
      "TheWeirdo69/SG161222-RealVisXL_V4.0",

@@ -2,7 +2,7 @@
  "stack": "sprach-notiz",
  "repo": "ggerganov/whisper.cpp",
  "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
- "fetchedAt": "2026-12-04T11:51:36.347Z",
+ "fetchedAt": "2026-12-04T23:06:45.362Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/ggerganov/whisper.cpp/tree/5359861c739e955e79d9a303bcbc70fb988958b1?recursive=true",
@@ -578,7 +578,7 @@
      "region:us"
     ],
     "downloads": 0,
-    "likes": 1716,
+    "likes": 1717,
     "modelId": "ggerganov/whisper.cpp",
     "author": "ggerganov",
     "sha": "5359861c739e955e79d9a303bcbc70fb988958b1",

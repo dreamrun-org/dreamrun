@@ -2,7 +2,7 @@
  "stack": "audio-mms-englisch",
  "repo": "facebook/mms-tts-eng",
  "revision": "c71de0fe7204c83f1c10820a7d696d0b450048ba",
- "fetchedAt": "2026-12-04T11:51:33.819Z",
+ "fetchedAt": "2026-12-04T23:06:42.445Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/facebook/mms-tts-eng/tree/c71de0fe7204c83f1c10820a7d696d0b450048ba?recursive=true",
@@ -94,7 +94,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 56475,
+    "downloads": 57354,
     "likes": 180,
     "modelId": "facebook/mms-tts-eng",
     "author": "facebook",
@@ -234,7 +234,6 @@
      "hoangquocviet/SoniTranslate_2",
      "Finiflowlabs/sauti-demo",
      "ferdous31/tp_project2",
-     "flipova-app/flippa-ai",
      "KURMANPAVANKUMAR/AYUSHMAN_BHARATH_REGISTRATION_V-2",
      "tkawen/tkawen-voice",
      "ahtisham89/voice-to-voice",
@@ -247,8 +246,8 @@
      "rakumar25/discharge-simplifier-voice",
      "irulmun/SoniTranslate_translate_audio_of_a_video_content",
      "bh-ab/Deepmind",
-     "surya696030/facebook-mms-tts-eng",
      "surya696030/facebook-mms-tts-eng1",
+     "surya696030/facebook-mms-tts-eng",
      "Sleepyp00/SwedishSpeechRecognition",
      "legolasyiu/facebook-mms-tts-eng",
      "kennethisme/facebook-mms-tts-eng",
@@ -256,7 +255,8 @@
      "adinarayana/gradiodemo",
      "flow84/facebook-mms-tts-eng",
      "aeViktor/aeSSISTANT",
-     "micoirvin-up/my_alexa"
+     "micoirvin-up/my_alexa",
+     "resix237/text_to_speech"
     ],
     "createdAt": "2023-08-24T09:09:22.000Z",
     "safetensors": {

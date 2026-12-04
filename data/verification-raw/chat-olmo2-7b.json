@@ -2,7 +2,7 @@
  "stack": "chat-olmo2-7b",
  "repo": "bartowski/OLMo-2-1124-7B-Instruct-GGUF",
  "revision": "01a56cca7da47f11851889af56ec36a9e75ceac8",
- "fetchedAt": "2026-12-04T11:51:26.475Z",
+ "fetchedAt": "2026-12-04T23:06:34.298Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/OLMo-2-1124-7B-Instruct-GGUF/tree/01a56cca7da47f11851889af56ec36a9e75ceac8?recursive=true",
@@ -344,7 +344,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 3346,
+    "downloads": 3517,
     "likes": 12,
     "modelId": "bartowski/OLMo-2-1124-7B-Instruct-GGUF",
     "author": "bartowski",

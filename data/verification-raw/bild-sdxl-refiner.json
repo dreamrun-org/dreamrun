@@ -2,7 +2,7 @@
  "stack": "bild-sdxl-refiner",
  "repo": "stabilityai/stable-diffusion-xl-refiner-1.0",
  "revision": "5d4cfe854c9a9a87939ff3653551c2b3c99a4356",
- "fetchedAt": "2026-12-04T11:51:32.253Z",
+ "fetchedAt": "2026-12-04T23:06:40.649Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/stabilityai/stable-diffusion-xl-refiner-1.0/tree/5d4cfe854c9a9a87939ff3653551c2b3c99a4356?recursive=true",
@@ -292,7 +292,7 @@
      "diffusers:StableDiffusionXLImg2ImgPipeline",
      "region:us"
     ],
-    "downloads": 112509,
+    "downloads": 114759,
     "likes": 2076,
     "modelId": "stabilityai/stable-diffusion-xl-refiner-1.0",
     "author": "stabilityai",

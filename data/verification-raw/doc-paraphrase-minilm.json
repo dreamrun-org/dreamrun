@@ -2,7 +2,7 @@
  "stack": "doc-paraphrase-minilm",
  "repo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
- "fetchedAt": "2026-12-04T11:51:51.607Z",
+ "fetchedAt": "2026-12-04T23:07:00.487Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/e8f8c211226b894fcb81acc59f3b34ba3efd5f42?recursive=true",
@@ -378,7 +378,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 24048949,
+    "downloads": 24402388,
     "likes": 1399,
     "modelId": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
     "author": "sentence-transformers",
@@ -580,6 +580,7 @@
      "embedl/hfviewer",
      "uv-scripts/run-on-jobs",
      "VAGOsolutions/german-legal-embedding-leaderboard",
+     "AngeloUNIMI/document_exam_trainer",
      "ArielJoe/Prompt-Builder",
      "VAGOsolutions/german-english-finance-embedding-benchmark",
      "pollen-robotics/reachy_mini_conversation_app",
@@ -673,8 +674,7 @@
      "bshk57/ASKSASTRA",
      "Vidhiyasb0812/Ponniyin-Selvan-Chatbot",
      "kathagcam/cr-electoral-2026",
-     "iamDipanshuK04/Multilingual_Document_Intelligence",
-     "FauzanAriyatmoko/LLM-ChatBot-Document"
+     "iamDipanshuK04/Multilingual_Document_Intelligence"
     ],
     "createdAt": "2022-03-02T23:29:05.000Z",
     "safetensors": {

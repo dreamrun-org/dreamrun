@@ -2,7 +2,7 @@
  "stack": "audio-faster-whisper-small",
  "repo": "Systran/faster-whisper-small",
  "revision": "536b0662742c02347bc0e980a01041f333bce120",
- "fetchedAt": "2026-12-04T11:51:33.238Z",
+ "fetchedAt": "2026-12-04T23:06:41.963Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Systran/faster-whisper-small/tree/536b0662742c02347bc0e980a01041f333bce120?recursive=true",
@@ -169,7 +169,7 @@
      "license:mit",
      "region:us"
     ],
-    "downloads": 7959151,
+    "downloads": 8127739,
     "likes": 85,
     "modelId": "Systran/faster-whisper-small",
     "author": "Systran",
@@ -337,8 +337,8 @@
      "Aaryan17/mac-mbm-ai-cloud",
      "cronos3k/LongCat-AudioDiT-Enhanced",
      "dark-kill/Transcription",
-     "DGXAI/driftcall",
      "DGXAI/driftcall-env",
+     "DGXAI/driftcall",
      "Aaryan17/MAC",
      "Aaryan17/RamMAC",
      "abedelbahnasy55/tafrigh",
@@ -349,8 +349,8 @@
      "brainproject/BrainGPT",
      "henry99a/ChickenRice",
      "soow0n/mission2-ai-ears",
-     "SrabonMono/ai-subtitle-generator",
      "SrabonMono/ai-subtitle-generator1",
+     "SrabonMono/ai-subtitle-generator",
      "BravoRobots/lexia-english",
      "fangshiwen/taigi-asr-api",
      "r8086/ovamha",

@@ -2,7 +2,7 @@
  "stack": "agent-granite-31-8b",
  "repo": "bartowski/granite-3.1-8b-instruct-GGUF",
  "revision": "7a0f633d54069de889707a76353bc28b70361d9f",
- "fetchedAt": "2026-12-04T11:51:39.940Z",
+ "fetchedAt": "2026-12-04T23:06:48.783Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/granite-3.1-8b-instruct-GGUF/tree/7a0f633d54069de889707a76353bc28b70361d9f?recursive=true",
@@ -319,7 +319,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 2968,
+    "downloads": 4081,
     "likes": 12,
     "modelId": "bartowski/granite-3.1-8b-instruct-GGUF",
     "author": "bartowski",
