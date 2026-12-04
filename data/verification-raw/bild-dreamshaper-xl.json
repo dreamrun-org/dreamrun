@@ -1,0 +1,459 @@
+{
+ "stack": "bild-dreamshaper-xl",
+ "repo": "Lykon/dreamshaper-xl-1-0",
+ "revision": "41e6644752a8c9aa63930e6043c4fd83c7708420",
+ "fetchedAt": "2026-12-03T21:59:35.002Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/Lykon/dreamshaper-xl-1-0/tree/41e6644752a8c9aa63930e6043c4fd83c7708420?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "225a94ecaf6972956329ba8e3cdcdf6d928d91cc",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "c3290bba41750066ec60e28f8b4a387c5646446d",
+     "size": 0,
+     "path": "text_encoder"
+    },
+    {
+     "type": "directory",
+     "oid": "738270df9eee2811919f303c89daf178a0259aef",
+     "size": 0,
+     "path": "text_encoder_2"
+    },
+    {
+     "type": "directory",
+     "oid": "ac353610e671b97fdae68cfa09a2b0bf2067b812",
+     "size": 0,
+     "path": "tokenizer"
+    },
+    {
+     "type": "directory",
+     "oid": "d470d78114d4e4b3ea54482c9d6138dc262390fc",
+     "size": 0,
+     "path": "tokenizer_2"
+    },
+    {
+     "type": "directory",
+     "oid": "ff47866d9e50ff491f5d46a6e86082a6ae4e4f32",
+     "size": 0,
+     "path": "unet"
+    },
+    {
+     "type": "directory",
+     "oid": "a65a7a04da164886a310db83dcbfafda98f4df52",
+     "size": 0,
+     "path": "vae"
+    },
+    {
+     "type": "file",
+     "oid": "5c59dd0b5a2b67c8ebfe43f0c0d5108a067a6860",
+     "size": 1565,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "e38ca18909bf574bde453ef28d7d6233b04b952d",
+     "size": 1488,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "90e6cf3db6794acc01740bf3d02b7a0da7993cb4",
+     "size": 1506799,
+     "lfs": {
+      "oid": "234a288383c129ec4b71396f8bb38212eb8ef0911a233794bea35e079ca200c7",
+      "size": 1506799,
+      "pointerSize": 132
+     },
+     "xetHash": "9a61aa161021c1e7ee25952bc981abe1d33b4de325f725e6ccc20603e84d5a9b",
+     "path": "image.png"
+    },
+    {
+     "type": "file",
+     "oid": "66feb1fea962aa8073cff7270db53979ac63a0b5",
+     "size": 636,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "54f6515955d2bcb3cf5d4cdf4a050e33af49d284",
+     "size": 648,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "7ad382e2a843bd1c779a0816a7ae8cae25af451f",
+     "size": 729,
+     "path": "text_encoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "e224fcda070dc105fd83c64ed2074f47a1b0ff7b",
+     "size": 246144152,
+     "lfs": {
+      "oid": "660c6f5b1abae9dc498ac2d21e1347d2abdb0cf6c0c0c8576cd796491d9a6cdd",
+      "size": 246144152,
+      "pointerSize": 134
+     },
+     "xetHash": "645ba23540a1ce97d9c44332759ded7c2b5b8449914b8890eefd73d88e6e0229",
+     "path": "text_encoder/model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "3c727e05ebc4141a78f660895b830eae3d504798",
+     "size": 492265168,
+     "lfs": {
+      "oid": "5c3d6454dd2d23414b56aa1b5858a72487a656937847b6fea8d0606d7a42cdbc",
+      "size": 492265168,
+      "pointerSize": 134
+     },
+     "xetHash": "25eb35f4332fc61a262f4ec215c489f245f42f5540fb98839361adc42175f866",
+     "path": "text_encoder/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "ef1bf14789682d600a5fc782a26d65e16847e811",
+     "size": 741,
+     "path": "text_encoder_2/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "1a41ba6f6d67ebaaea453978332a941d0bc5dae5",
+     "size": 1389382176,
+     "lfs": {
+      "oid": "ec310df2af79c318e24d20511b601a591ca8cd4f1fce1d8dff822a356bcdb1f4",
+      "size": 1389382176,
+      "pointerSize": 135
+     },
+     "xetHash": "4492fc5e4a399bef9de0a2bc105359b4f0ca0fac7800a9258a5c53aac9c8b114",
+     "path": "text_encoder_2/model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "ebfad577cacc107c4d5ca0646348d8fed0b03728",
+     "size": 2778702264,
+     "lfs": {
+      "oid": "3a6032f63d37ae02bbc74ccd6a27440578cd71701f96532229d0154f55a8d3ff",
+      "size": 2778702264,
+      "pointerSize": 135
+     },
+     "xetHash": "c52031ee023972f9953c3ef17455728f5163355c93d4d8257d0925198b21b6e7",
+     "path": "text_encoder_2/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "2c2130b544c0c5a72d5d00da071ba130a9800fb2",
+     "size": 472,
+     "path": "tokenizer/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "2e8612a429492973fe60635b3f44a28b065cfac0",
+     "size": 737,
+     "path": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+     "size": 1059962,
+     "path": "tokenizer/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer_2/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "ae0c5be6f35217e51c4c000fd325d8de0294e99c",
+     "size": 460,
+     "path": "tokenizer_2/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "a8438e020c4497a429240d6b89e0bf9a6e2ffa92",
+     "size": 725,
+     "path": "tokenizer_2/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+     "size": 1059962,
+     "path": "tokenizer_2/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "5985d0cce5e886fe247ff7850841936ced19dba7",
+     "size": 1867,
+     "path": "unet/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "bcac13ea7dcfafb583838bd8ebf8c927c8e0bc79",
+     "size": 5135149760,
+     "lfs": {
+      "oid": "e1a0a04cfaf2e1955417587369355fb7b7590375480b25591ec84a9ec2aeb0d2",
+      "size": 5135149760,
+      "pointerSize": 135
+     },
+     "xetHash": "9d103c2bc1c28e85bb91ef2f4c953537ce1d5a6638a186aadfb505265b486041",
+     "path": "unet/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "515733c2042cb49108907a39b7b411e98cbad9b4",
+     "size": 10270077736,
+     "lfs": {
+      "oid": "05e315106230f46c343d7d31c06b1b264844cd3d91342a97d8eae61dab697443",
+      "size": 10270077736,
+      "pointerSize": 136
+     },
+     "xetHash": "e8fa663c47d7c0a1238481506d94e0e26579adc1aeeec11239b0b0ac54973fd3",
+     "path": "unet/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "b4f37f93ab6c5e9d6a40b749fb3d48cc8a9298f4",
+     "size": 762,
+     "path": "vae/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "4b49004eff4821427d4498bff25a0c72de30ac7d",
+     "size": 313615452,
+     "lfs": {
+      "oid": "13d8982a399565dd8fb3fbb4c3f534c720ee84a0eea03b25d797d2981ee54876",
+      "size": 313615452,
+      "pointerSize": 134
+     },
+     "xetHash": "827183ddeaa07266c62b61612f9d94b01bbdbe92c81fc500e7c3a82d99c14608",
+     "path": "vae/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "600f30364f13f83c1ef821952194d00fe1a87732",
+     "size": 334643268,
+     "lfs": {
+      "oid": "e8aef7b00195ec3fa8caaa3434e7516eff7d658e1d30eafc9ad6b0e66e9e827e",
+      "size": 334643268,
+      "pointerSize": 134
+     },
+     "xetHash": "9e29cf506365b9bdc165066fda55fe7fd17468fb0add6a0799c5b7a2ca274fa5",
+     "path": "vae/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/Lykon/dreamshaper-xl-1-0?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "64ea2c0164619253013717d0",
+    "id": "Lykon/dreamshaper-xl-1-0",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "stable-diffusion",
+     "stable-diffusion-diffusers",
+     "stable-diffusion-xl",
+     "text-to-image",
+     "art",
+     "artistic",
+     "anime",
+     "dreamshaper",
+     "en",
+     "license:openrail++",
+     "endpoints_compatible",
+     "diffusers:StableDiffusionXLPipeline",
+     "region:us"
+    ],
+    "downloads": 6030,
+    "likes": 46,
+    "modelId": "Lykon/dreamshaper-xl-1-0",
+    "author": "Lykon",
+    "sha": "41e6644752a8c9aa63930e6043c4fd83c7708420",
+    "lastModified": "2023-08-26T16:44:49.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "StableDiffusionXLPipeline"
+     }
+    },
+    "cardData": {
+     "language": [
+      "en"
+     ],
+     "license": "openrail++",
+     "tags": [
+      "stable-diffusion",
+      "stable-diffusion-diffusers",
+      "stable-diffusion-xl",
+      "text-to-image",
+      "art",
+      "artistic",
+      "diffusers",
+      "anime",
+      "dreamshaper"
+     ],
+     "duplicated_from": "lykon-models/dreamshaper-xl-1-0"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "image.png"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "text_encoder/config.json"
+     },
+     {
+      "rfilename": "text_encoder/model.fp16.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/model.safetensors"
+     },
+     {
+      "rfilename": "text_encoder_2/config.json"
+     },
+     {
+      "rfilename": "text_encoder_2/model.fp16.safetensors"
+     },
+     {
+      "rfilename": "text_encoder_2/model.safetensors"
+     },
+     {
+      "rfilename": "tokenizer/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer/vocab.json"
+     },
+     {
+      "rfilename": "tokenizer_2/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer_2/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer_2/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer_2/vocab.json"
+     },
+     {
+      "rfilename": "unet/config.json"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "vae/config.json"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "jiaxiangc/res-adapter",
+     "Alfasign/ToyWorldXL",
+     "Moibe/InstantID2_Experimental",
+     "herbertBernhardt/Lykon-dreamshaper-xl-1-0",
+     "sanaweb/text_To-pic-html",
+     "maheshpd/mj-personal-tool2",
+     "deivissonfloriano/fyla-image-1",
+     "coralLight/F-scheduler-Animation",
+     "coralLight/F-scheduler-4k",
+     "coralLight/F-scheduler-DreamshaperXL",
+     "Viks1210/thumbai",
+     "shehzadmunir/ai-avatar",
+     "upopo1899/macondo",
+     "ruslanmv/blog-image-generator",
+     "yukeemc/Ai-image-generator",
+     "coralLight/DMD2vsF-Scheduler",
+     "lilcats/pixelpaw",
+     "slymun/forchi-img",
+     "TMLRanonymous/F-Scheduler-DreamshaperXL",
+     "TMLRanonymous/F-Scheduler-4K",
+     "TMLRanonymous/F-Scheduler-ACGN"
+    ],
+    "createdAt": "2023-08-26T16:44:49.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 2567463684
+     },
+     "total": 2567463684
+    },
+    "usedStorage": 20961486775
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/Lykon/dreamshaper-xl-1-0/resolve/41e6644752a8c9aa63930e6043c4fd83c7708420/unet/diffusion_pytorch_model.fp16.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/Lykon/dreamshaper-xl-1-0/blob/41e6644752a8c9aa63930e6043c4fd83c7708420/unet/diffusion_pytorch_model.fp16.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/Lykon/dreamshaper-xl-1-0/resolve/41e6644752a8c9aa63930e6043c4fd83c7708420/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

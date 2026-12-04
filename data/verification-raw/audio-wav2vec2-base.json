@@ -1,0 +1,467 @@
+{
+ "stack": "audio-wav2vec2-base",
+ "repo": "facebook/wav2vec2-base-960h",
+ "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+ "fetchedAt": "2026-12-03T21:59:43.134Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/facebook/wav2vec2-base-960h/tree/22aad52d435eb6dbaf354bdad9b0da84ce7d6156?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "cf6d51fc9b1a671c35e92d6bd009880937aaa12d",
+     "size": 790,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "c7fe2047d7ac9b9816848c657b2a492ee95b264b",
+     "size": 4431,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "8ca9cc7496e145e37d09cec17d0c3bf9b8523c8e",
+     "size": 1596,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "52fdd74dc06f40033506e402269fbde5e7adc21d",
+     "size": 158,
+     "path": "feature_extractor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "942562678fb28df86c055027c18216fa2a7cb5dd",
+     "size": 377607901,
+     "lfs": {
+      "oid": "8aa76ab2243c81747a1f832954586bc566090c83a0ac167df6f31f0fa917d74a",
+      "size": 377607901,
+      "pointerSize": 134
+     },
+     "xetHash": "adeb514fa922dccc0d5fcaad5d58bfa42e49e6a821620032fb13c2b59552eb5e",
+     "path": "model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "3f24dc078fcba55ee1d417a413847ead40c093a3",
+     "size": 159,
+     "path": "preprocessor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d630db45384aa007f54a9a1b37da83c5a208f4cf",
+     "size": 377667514,
+     "lfs": {
+      "oid": "c34f9827b034a1b9141dbf6f652f8a60eda61cdf5771c9e05bfa99033c92cd96",
+      "size": 377667514,
+      "pointerSize": 134
+     },
+     "xetHash": "f96b8d3a9a16cb730bc2a797e5d595c4c92b6d1438d67b50fc598027d79e1eed",
+     "path": "pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "25bc39604f72700b3b8e10bd69bb2f227157edd1",
+     "size": 85,
+     "path": "special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "e6d1d69dc1ac70461fd5754f00e9d1d9626bd400",
+     "size": 377840624,
+     "lfs": {
+      "oid": "412742825972a6e2e877255ccd8b3416e618df15a7f1e5e4f736aa3632ce33b5",
+      "size": 377840624,
+      "pointerSize": 134
+     },
+     "xetHash": "c6bac2e31f0e29f0ff362ce3ca85e6e13878fc442f68e53e12ceb6181b827457",
+     "path": "tf_model.h5"
+    },
+    {
+     "type": "file",
+     "oid": "978a15a96dbb2d23e2afbc70137cae6c5ce38c8d",
+     "size": 163,
+     "path": "tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "88181b954aa14df68be9b444b3c36585f3078c0a",
+     "size": 291,
+     "path": "vocab.json"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/facebook/wav2vec2-base-960h?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "621ffdc136468d709f17ae45",
+    "id": "facebook/wav2vec2-base-960h",
+    "private": false,
+    "pipeline_tag": "automatic-speech-recognition",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "pytorch",
+     "tf",
+     "safetensors",
+     "wav2vec2",
+     "automatic-speech-recognition",
+     "audio",
+     "hf-asr-leaderboard",
+     "en",
+     "dataset:librispeech_asr",
+     "arxiv:2006.11477",
+     "license:apache-2.0",
+     "model-index",
+     "eval-results",
+     "endpoints_compatible",
+     "deploy:azure",
+     "region:us"
+    ],
+    "downloads": 1461307,
+    "likes": 410,
+    "modelId": "facebook/wav2vec2-base-960h",
+    "author": "facebook",
+    "sha": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+    "lastModified": "2022-11-14T21:37:23.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "example_title": "Librispeech sample 1",
+      "src": "https://cdn-media.huggingface.co/speech_samples/sample1.flac"
+     },
+     {
+      "example_title": "Librispeech sample 2",
+      "src": "https://cdn-media.huggingface.co/speech_samples/sample2.flac"
+     }
+    ],
+    "model-index": [
+     {
+      "name": "wav2vec2-base-960h",
+      "results": [
+       {
+        "task": {
+         "name": "Automatic Speech Recognition",
+         "type": "automatic-speech-recognition"
+        },
+        "dataset": {
+         "name": "LibriSpeech (clean)",
+         "type": "librispeech_asr",
+         "config": "clean",
+         "split": "test",
+         "args": {
+          "language": "en"
+         }
+        },
+        "metrics": [
+         {
+          "name": "Test WER",
+          "type": "wer",
+          "value": 3.4,
+          "verified": false
+         }
+        ]
+       },
+       {
+        "task": {
+         "name": "Automatic Speech Recognition",
+         "type": "automatic-speech-recognition"
+        },
+        "dataset": {
+         "name": "LibriSpeech (other)",
+         "type": "librispeech_asr",
+         "config": "other",
+         "split": "test",
+         "args": {
+          "language": "en"
+         }
+        },
+        "metrics": [
+         {
+          "name": "Test WER",
+          "type": "wer",
+          "value": 8.6,
+          "verified": false
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "config": {
+     "architectures": [
+      "Wav2Vec2ForCTC"
+     ],
+     "model_type": "wav2vec2",
+     "tokenizer_config": {
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "unk_token": "<unk>",
+      "pad_token": "<pad>"
+     }
+    },
+    "cardData": {
+     "language": "en",
+     "datasets": [
+      "librispeech_asr"
+     ],
+     "tags": [
+      "audio",
+      "automatic-speech-recognition",
+      "hf-asr-leaderboard"
+     ],
+     "license": "apache-2.0",
+     "widget": [
+      {
+       "example_title": "Librispeech sample 1",
+       "src": "https://cdn-media.huggingface.co/speech_samples/sample1.flac"
+      },
+      {
+       "example_title": "Librispeech sample 2",
+       "src": "https://cdn-media.huggingface.co/speech_samples/sample2.flac"
+      }
+     ],
+     "model-index": [
+      {
+       "name": "wav2vec2-base-960h",
+       "results": [
+        {
+         "task": {
+          "name": "Automatic Speech Recognition",
+          "type": "automatic-speech-recognition"
+         },
+         "dataset": {
+          "name": "LibriSpeech (clean)",
+          "type": "librispeech_asr",
+          "config": "clean",
+          "split": "test",
+          "args": {
+           "language": "en"
+          }
+         },
+         "metrics": [
+          {
+           "name": "Test WER",
+           "type": "wer",
+           "value": 3.4,
+           "verified": false
+          }
+         ]
+        },
+        {
+         "task": {
+          "name": "Automatic Speech Recognition",
+          "type": "automatic-speech-recognition"
+         },
+         "dataset": {
+          "name": "LibriSpeech (other)",
+          "type": "librispeech_asr",
+          "config": "other",
+          "split": "test",
+          "args": {
+           "language": "en"
+          }
+         },
+         "metrics": [
+          {
+           "name": "Test WER",
+           "type": "wer",
+           "value": 8.6,
+           "verified": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModelForCTC",
+     "pipeline_tag": "automatic-speech-recognition",
+     "processor": "AutoProcessor"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "feature_extractor_config.json"
+     },
+     {
+      "rfilename": "model.safetensors"
+     },
+     {
+      "rfilename": "preprocessor_config.json"
+     },
+     {
+      "rfilename": "pytorch_model.bin"
+     },
+     {
+      "rfilename": "special_tokens_map.json"
+     },
+     {
+      "rfilename": "tf_model.h5"
+     },
+     {
+      "rfilename": "tokenizer_config.json"
+     },
+     {
+      "rfilename": "vocab.json"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "hf-audio/open_asr_leaderboard",
+     "alexnasa/Wan2.2-Animate-ZEROGPU",
+     "anycoderapps/Z-Image-Turbo",
+     "kulkas2pintu/Video_to_video_WAN",
+     "dhanrajpandya/autoarchitect-ai",
+     "gunship999/SexyImages",
+     "haiyangliu0/TANGO",
+     "alexnasa/OmniAvatar",
+     "AIGC-Audio/AudioGPT",
+     "radames/edit-video-by-editing-text",
+     "Skywork/skyreels-a1-talking-head",
+     "llamameta/flux-pro-uncensored",
+     "acvlab/FantasyTalking",
+     "Uthar/SexyReality",
+     "rajistics/Financial_Analyst_AI",
+     "C4G-HKUST/AnyTalker",
+     "llamameta/fluxproV2",
+     "fffiloni/MEMO",
+     "Yntec/ToyWorldXL",
+     "microsoft/paza-bench",
+     "jbilcke-hf/OmniAvatar",
+     "Gradio-Blocks/Create_GIFs_from_Video",
+     "llamameta/fast-sd3.5-large",
+     "Soul-AILab/SoulX-FlashHead",
+     "Yntec/Image-Models-Test-2024",
+     "Yntec/Image-Models-Test-April-2024",
+     "DemiPoto/TestDifs",
+     "KoelLabs/IPA-Transcription-EN",
+     "NativeAngels/Compare-6",
+     "Abinivesh/Multi-models-prompt-to-image-generation",
+     "herokominato/Wan2.2-Animate-ZEROGPU",
+     "reach-vb/asr-pyctcdecode",
+     "hugging-apps/leaptalk-talking-head",
+     "kulkas2pintu/Video_to_video_WAN2",
+     "Kameswara/TextToVideo",
+     "abdualimov/Universal_Video_Translator",
+     "artificialguybr/EchoMimicV3-Demo",
+     "Gradio-Blocks/SlowMo_n_Timelapse_Your_Video",
+     "awacke1/ASRGenerateStoryandVideo",
+     "awacke1/ASRGenerateStory",
+     "Chakshu123/image-colorization-with-hint",
+     "GroveStreet/GTA_SOVITS",
+     "Yntec/MiniToyWorld",
+     "DemiPoto/testSortModels",
+     "siddh4rth/audio_to_text",
+     "yl12053/so-vits-4.1-Tokai-Teio",
+     "Steveeeeeeen/ASR-comparaison",
+     "svjack/FantasyTalking",
+     "build-small-hackathon/Rizz-Therapy",
+     "andrasnest/wan-loop-generator",
+     "JavierGon12/retrAIced",
+     "SAITAN666/StableDiffusion35Large-Image-Models-Test-November-2024",
+     "Yntec/Image-Models-Test-December-2024",
+     "prathameshv07/Multilingual-Audio-Intelligence-System",
+     "r2d2/speech2text",
+     "priyanshu02/Linguistics-Accents",
+     "yl12053/so-vits-4.1-Special-Week",
+     "neuroama/so-vits-svc",
+     "peechapp/PeechTTSv22050",
+     "Uthar/BodyPaint",
+     "K00B404/SimpleBrothel",
+     "rsatish1110/AudioToTextToStoryToImageToVideo",
+     "Gradio-Blocks/CloudSaveText2Speech",
+     "rajistics/Ask-Wiki",
+     "HighCWu/anime-colorization-with-hint",
+     "feifeifeiliu/TalkSHOW",
+     "ericsali/language_translator",
+     "yl12053/so-vits-4.1-Rice-Shower",
+     "yl12053/so-vits-4.1-Matikanetannhauser",
+     "yl12053/so-vits-4.1-Matikanefukukitaru",
+     "GroveStreet/GTAVC_SOVITS",
+     "Nymbo/edit-video-by-editing-text",
+     "KasugaiSakura/so-vits-svc-Sora",
+     "bpiyush/SoundOfWater",
+     "Uthar/LewdExperiments",
+     "Uthar/HighFashion",
+     "Uthar/HRGiger",
+     "KuyaToto/wav2vec2-api",
+     "Oluko/yoruba-practice",
+     "SarahCole2008/Video_to_video_WAN3",
+     "Sakil/english_audio_transcriptor",
+     "abidlabs/crowd-speech",
+     "freddyaboulton/all_demos_3",
+     "datnth1709/FantasticFour-S2T-MT-demo",
+     "epdavid2/morsecode",
+     "knkarthick/Meeting-Demo",
+     "AIZerotoHero-Health4All/01-Gradio-Speech2Text2Speech-AIPipeline",
+     "alecmueller/01-Speech2Text2Speech-GR",
+     "awacke1/ASRtoTexttoStorytoImagestoVideo",
+     "knkarthick/Meeting-Use-Cases",
+     "Deepsheka/newdemo-app",
+     "Yusen/So-VITS-4.1",
+     "aoxiang1221/so-vits-svc",
+     "yl12053/so-vits-4.1-Kitasan-Black",
+     "yl12053/so-vits-4.1-Daiwa-Scarlet",
+     "XS5217/text-classification",
+     "None1145/So-VITS-SVC",
+     "KasKniesmeijer/FAAM-demo",
+     "Uthar/Harvester",
+     "Yeeezus/SexyImages"
+    ],
+    "createdAt": "2022-03-02T23:29:05.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 94395552
+     },
+     "total": 94395552
+    },
+    "usedStorage": 2503111080
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/facebook/wav2vec2-base-960h/resolve/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/facebook/wav2vec2-base-960h/blob/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/facebook/wav2vec2-base-960h/resolve/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

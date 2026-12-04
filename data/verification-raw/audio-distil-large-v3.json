@@ -1,0 +1,603 @@
+{
+ "stack": "audio-distil-large-v3",
+ "repo": "distil-whisper/distil-large-v3",
+ "revision": "8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5",
+ "fetchedAt": "2026-12-03T21:59:40.484Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/distil-whisper/distil-large-v3/tree/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "e0cf88cb2cb55584e3d534e25ec7cb3353c440ec",
+     "size": 0,
+     "path": ".eval_results"
+    },
+    {
+     "type": "directory",
+     "oid": "46026b5002594a7efaf03e52fe4743cb086f5dbf",
+     "size": 0,
+     "path": "onnx"
+    },
+    {
+     "type": "directory",
+     "oid": "e16a95623788faf20ca04039abea1c39adbd37f1",
+     "size": 0,
+     "path": "runs"
+    },
+    {
+     "type": "directory",
+     "oid": "36b6bdf4deb8988d4ca6355fadb176063bc33285",
+     "size": 0,
+     "path": "runs/first_50k_steps"
+    },
+    {
+     "type": "directory",
+     "oid": "de96fcd1d7a3468790af7b1b24c6bd63c776d10e",
+     "size": 0,
+     "path": "runs/last_30k_steps"
+    },
+    {
+     "type": "file",
+     "oid": "348ff8d7fafa68cd509815bbbcafae59612a3b0b",
+     "size": 2138,
+     "path": ".eval_results/open_asr_leaderboard.yaml"
+    },
+    {
+     "type": "file",
+     "oid": "b7aec94083ece22f19fbe7df7ad96aa6c7eb1862",
+     "size": 1584,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "644e1a9119b04912d0cc9e8010d34b6f3d16d8c6",
+     "size": 38002,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "1b33526d33aaa60d79f78ae8651dae50b730185a",
+     "size": 34648,
+     "path": "added_tokens.json"
+    },
+    {
+     "type": "file",
+     "oid": "97351715f879c367e9652c547ba442dda9b14297",
+     "size": 1372,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "535ba1a9bbe9aff9c62aa7564ac72854d4eb45d9",
+     "size": 3025642180,
+     "lfs": {
+      "oid": "439f6f1118e19519c2cbcdb6eb9026faddc3a86f8b8f1fd6455bf20ad5aaae15",
+      "size": 3025642180,
+      "pointerSize": 135
+     },
+     "xetHash": "273bbdd34502082d5831395287cd7f424b41ada61d98e28de3cfb1266feada04",
+     "path": "flax_model.msgpack"
+    },
+    {
+     "type": "file",
+     "oid": "5e0fbee4bb0aa340897130c0f93f896203d17b76",
+     "size": 4247,
+     "path": "generation_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "6038932a2a1f09a66991b1c2adae0d14066fa29e",
+     "size": 493869,
+     "path": "merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "ea3fe4ff07900a5840bb82d2681226e243ca033e",
+     "size": 3025686376,
+     "lfs": {
+      "oid": "b8f0256b9e64fd8a8481cb751918d8ea0ff737cfe34e8cd9d04936dcc7742601",
+      "size": 3025686376,
+      "pointerSize": 135
+     },
+     "xetHash": "7b58e97f822bd48a0c0dc37ea34471c9fec67b08f6702700518556a118c43675",
+     "path": "model.fp32.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "29c8d1d12c06d0620aaf11bd644acdc4d36a8c17",
+     "size": 1512874472,
+     "lfs": {
+      "oid": "065e3775409aa2fb0e6893a91f7210d3f4c930536ab79acaa56dafbf7be3a475",
+      "size": 1512874472,
+      "pointerSize": 135
+     },
+     "xetHash": "89d95fa6d66111963d0559ef77411064da7fa76b70f91ed6682b49c6239bd92a",
+     "path": "model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0",
+     "size": 52666,
+     "path": "normalizer.json"
+    },
+    {
+     "type": "file",
+     "oid": "c32a982e88e38e64dbd6b939d5cc7eec0850962d",
+     "size": 477847873,
+     "lfs": {
+      "oid": "4652d2a85baa519c4391affe3eebfb248b99ca46fc5ebee86bc845e029d24906",
+      "size": 477847873,
+      "pointerSize": 134
+     },
+     "xetHash": "2c8c12db744706f2ef50bc70bb30053541417541c17a6d085e3b09592b2e0375",
+     "path": "onnx/decoder_model.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "b3c035575220b24bc75222796c759d90956438d3",
+     "size": 477928888,
+     "lfs": {
+      "oid": "7280ceaf44bf24d3d21be357139d6bdb69ddd6a54fdca7ff71fa7bf53f4c220a",
+      "size": 477928888,
+      "pointerSize": 134
+     },
+     "xetHash": "0b0e78f0fe58603fd53fb8cfb51701d92e1fa47fb2f4f2d08038889bf580fecf",
+     "path": "onnx/decoder_model_merged.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "ef79e0ba472750dc5a04e2a7242013ddf8bdd5df",
+     "size": 121582015,
+     "lfs": {
+      "oid": "331a5e594c500cb8305865105e20ad5291eaecc52595b2b0ffe75949454151e8",
+      "size": 121582015,
+      "pointerSize": 134
+     },
+     "xetHash": "059100d6b4c86aae1d8ffedd8d552ee622e9982e8e872a8b791a016f7413c9ac",
+     "path": "onnx/decoder_model_merged_quantized.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "2f8f6b339d6b6732c4abcefb85893ffe6d376b20",
+     "size": 121454521,
+     "lfs": {
+      "oid": "ed5459e1147f9307de41adbc86bdfafe1672760b9c907cf9bc5c61398d9ba2a0",
+      "size": 121454521,
+      "pointerSize": 134
+     },
+     "xetHash": "4f088936c19a7f8594defa99cd1da8c60456f4b4f4b59effb2f8acbba9f7898c",
+     "path": "onnx/decoder_model_quantized.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "09f1b8aa2703edee12c811f2522a435c1ebd132b",
+     "size": 451602748,
+     "lfs": {
+      "oid": "02ece73f6f82a1da431f6289c226acb61aad142e5af9ea7291d4ac08a2cfb05d",
+      "size": 451602748,
+      "pointerSize": 134
+     },
+     "xetHash": "4fa011264fbca103a1c36724fb4751277edd3c4dd1734f8004f1ba47423d9458",
+     "path": "onnx/decoder_with_past_model.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "75125797025cc8d6e8f4733855c59b26cc98ff2d",
+     "size": 114858663,
+     "lfs": {
+      "oid": "2858837c042c74dfb844cd0fb043093d83c1089ea661d014c9efd88a50a7adb0",
+      "size": 114858663,
+      "pointerSize": 134
+     },
+     "xetHash": "03c3061fcb391ee4c785dba1facdcfd1cdc9c69bf509e72ce94668e1dab78b9e",
+     "path": "onnx/decoder_with_past_model_quantized.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "b5e565f68aa94a62e73ac0fa0e0a4ccf2c8cd6f8",
+     "size": 646473,
+     "lfs": {
+      "oid": "f99aafb8c4df7c68693a304efd3b68e7950ce3c7b342f1d5b1633b393e0d1e08",
+      "size": 646473,
+      "pointerSize": 131
+     },
+     "xetHash": "4ceae09fd223158b8f9f38a9c12bf4b3140995b16fb04c8333eadf27751731fe",
+     "path": "onnx/encoder_model.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "ea2311296dbed1424be399305fa28c907160c689",
+     "size": 2547875840,
+     "lfs": {
+      "oid": "c3fb2a9e3ba9a06335d76ef8e0bf0109e35d91fe04aaaae35ed38a7db219ca0d",
+      "size": 2547875840,
+      "pointerSize": 135
+     },
+     "xetHash": "672328fca0fe4a494af727f24cb89820efff05f6b215c63d231b11eb3977115f",
+     "path": "onnx/encoder_model.onnx_data"
+    },
+    {
+     "type": "file",
+     "oid": "5672bd16e4fd0dece5c51231781e0f586577bcae",
+     "size": 645219804,
+     "lfs": {
+      "oid": "a31efd268a09c46df913d4ca4e3799b02b44aecabe945341d821a619bc652437",
+      "size": 645219804,
+      "pointerSize": 134
+     },
+     "xetHash": "8d8ae86c92956ccb42d6b2e84355896158444cc6e36d18bf36a1400d56bc16b5",
+     "path": "onnx/encoder_model_quantized.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "931c77a740890c46365c7ae0c9d350ba3cca908f",
+     "size": 340,
+     "path": "preprocessor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "fd5f93bfa8fd214dd41435f0ad781bb0ef5841b7",
+     "size": 726493,
+     "lfs": {
+      "oid": "d0e7c59493cc210cf27fe868f6b560519d722eabda1e6e40e082d32551cb05a8",
+      "size": 726493,
+      "pointerSize": 131
+     },
+     "xetHash": "bc3d37aca0315e07a6db01185755badb7836595c0829529a54d5d6263fa73c02",
+     "path": "runs/first_50k_steps/events.out.tfevents.1707818488.t1v-n-d928564b-w-0.763446.0.v2"
+    },
+    {
+     "type": "file",
+     "oid": "d86aea4d3e237ffa68b189140a6af7f9fb8a713c",
+     "size": 402061,
+     "lfs": {
+      "oid": "25c7d08eb80f38045cd4277bc2d72019917748893597ddeb4346a7808a6e68ec",
+      "size": 402061,
+      "pointerSize": 131
+     },
+     "xetHash": "aa12d92a999365fc90538650edffdaba24fff0e5ba06de2bb1d3bb7a60d4f91b",
+     "path": "runs/last_30k_steps/events.out.tfevents.1708076214.t1v-n-d928564b-w-0.5978.0.v2"
+    },
+    {
+     "type": "file",
+     "oid": "3c18e97162d572f2b1d62e7e1c7b805f1be11dbe",
+     "size": 2072,
+     "path": "special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "3a5e2ba63acdcac9a19ba56cf9bd27f185bfff61",
+     "size": 2480617,
+     "path": "tokenizer.json"
+    },
+    {
+     "type": "file",
+     "oid": "06ffdc8308eae6bb7bd1fdd81e94b0a881a539ab",
+     "size": 282843,
+     "path": "tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "0f3456460629e21d559c6daa23ab6ce3644e8271",
+     "size": 1036558,
+     "path": "vocab.json"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/distil-whisper/distil-large-v3?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "65fc23c2bd57c920d7b1e521",
+    "id": "distil-whisper/distil-large-v3",
+    "private": false,
+    "pipeline_tag": "automatic-speech-recognition",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "jax",
+     "tensorboard",
+     "onnx",
+     "safetensors",
+     "whisper",
+     "automatic-speech-recognition",
+     "audio",
+     "transformers.js",
+     "en",
+     "arxiv:2311.00430",
+     "arxiv:2210.13352",
+     "license:mit",
+     "eval-results",
+     "endpoints_compatible",
+     "region:us"
+    ],
+    "downloads": 582993,
+    "likes": 389,
+    "modelId": "distil-whisper/distil-large-v3",
+    "author": "distil-whisper",
+    "sha": "8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5",
+    "lastModified": "2026-11-26T12:19:10.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "example_title": "LibriSpeech sample 1",
+      "src": "https://cdn-media.huggingface.co/speech_samples/sample1.flac"
+     },
+     {
+      "example_title": "LibriSpeech sample 2",
+      "src": "https://cdn-media.huggingface.co/speech_samples/sample2.flac"
+     }
+    ],
+    "model-index": null,
+    "config": {
+     "architectures": [
+      "WhisperForConditionalGeneration"
+     ],
+     "model_type": "whisper",
+     "tokenizer_config": {
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|endoftext|>",
+      "unk_token": "<|endoftext|>",
+      "pad_token": "<|endoftext|>"
+     }
+    },
+    "cardData": {
+     "language": [
+      "en"
+     ],
+     "license": "mit",
+     "library_name": "transformers",
+     "tags": [
+      "audio",
+      "automatic-speech-recognition",
+      "transformers.js"
+     ],
+     "widget": [
+      {
+       "example_title": "LibriSpeech sample 1",
+       "src": "https://cdn-media.huggingface.co/speech_samples/sample1.flac"
+      },
+      {
+       "example_title": "LibriSpeech sample 2",
+       "src": "https://cdn-media.huggingface.co/speech_samples/sample2.flac"
+      }
+     ],
+     "pipeline_tag": "automatic-speech-recognition",
+     "new_version": "distil-whisper/distil-large-v3.5"
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModelForSpeechSeq2Seq",
+     "pipeline_tag": "automatic-speech-recognition",
+     "processor": "AutoProcessor"
+    },
+    "siblings": [
+     {
+      "rfilename": ".eval_results/open_asr_leaderboard.yaml"
+     },
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "added_tokens.json"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "flax_model.msgpack"
+     },
+     {
+      "rfilename": "generation_config.json"
+     },
+     {
+      "rfilename": "merges.txt"
+     },
+     {
+      "rfilename": "model.fp32.safetensors"
+     },
+     {
+      "rfilename": "model.safetensors"
+     },
+     {
+      "rfilename": "normalizer.json"
+     },
+     {
+      "rfilename": "onnx/decoder_model.onnx"
+     },
+     {
+      "rfilename": "onnx/decoder_model_merged.onnx"
+     },
+     {
+      "rfilename": "onnx/decoder_model_merged_quantized.onnx"
+     },
+     {
+      "rfilename": "onnx/decoder_model_quantized.onnx"
+     },
+     {
+      "rfilename": "onnx/decoder_with_past_model.onnx"
+     },
+     {
+      "rfilename": "onnx/decoder_with_past_model_quantized.onnx"
+     },
+     {
+      "rfilename": "onnx/encoder_model.onnx"
+     },
+     {
+      "rfilename": "onnx/encoder_model.onnx_data"
+     },
+     {
+      "rfilename": "onnx/encoder_model_quantized.onnx"
+     },
+     {
+      "rfilename": "preprocessor_config.json"
+     },
+     {
+      "rfilename": "runs/first_50k_steps/events.out.tfevents.1707818488.t1v-n-d928564b-w-0.763446.0.v2"
+     },
+     {
+      "rfilename": "runs/last_30k_steps/events.out.tfevents.1708076214.t1v-n-d928564b-w-0.5978.0.v2"
+     },
+     {
+      "rfilename": "special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer.json"
+     },
+     {
+      "rfilename": "tokenizer_config.json"
+     },
+     {
+      "rfilename": "vocab.json"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "distil-whisper/whisper-vs-distil-whisper",
+     "gobeldan/insanely-fast-whisper-webui",
+     "devilent2/whisper-v3-zero",
+     "ethanchern/Anole",
+     "mfielding92/insanely-fast-whisper-webui-zero",
+     "aquanode/gpu-vram-calculator",
+     "tensorlake/audio-extractors",
+     "eustlb/whisper-vs-distil-whisper-fr",
+     "TaiYouWeb/whisper-multi-model",
+     "Steveeeeeeen/smallest-s2s",
+     "devilent2/whisper-v3-zero-dev",
+     "benjamin-paine/anachrovox-v0.1-azure",
+     "ArtFix0/speech-to-speech-dashboard",
+     "chandras002/distil-whisper-distil-large-v3",
+     "devilent2/whisper-vs-distil-whisper-zero",
+     "benjamin-paine/anachrovox-v0.1-emerald",
+     "benjamin-paine/anachrovox-v0.1-amber",
+     "michon/mrrrme-emotion-ai",
+     "Speedofmastery/orynxml-backend",
+     "Eldermind/Ai-Transcript",
+     "Eldermind/distil-whisper-distil-large-v3",
+     "CristianMongar/Audio_a_texto",
+     "devilent2/whisper-v3-zero-canary",
+     "ManjotSingh24/first",
+     "Dama03/medilang-tech",
+     "NinjainPJs/VoiceVault",
+     "Hacker123454664/globaltok-ai-service",
+     "farzad77/distil-whisper-distil-large-v3",
+     "h2m/whisper-v3-zero",
+     "researchAndProduct/2",
+     "AhmadMahmood447/speech-text",
+     "umarasif/Transcription",
+     "trayanovboris/whisper",
+     "devilent2/whisper-v3-cpu",
+     "devilent2/whisper-vs-distil-whisper",
+     "devilent2/distil-whisper-distil-large-v3",
+     "JordiFFJ/CC-FEKOU-FRANCK-JORDAN",
+     "rodrigodocarmo/whisper",
+     "juliomarte/distil-whisper-distil-large-v3",
+     "gosha2602/insanely-fast-whisper-webui",
+     "khursani8/test_msam",
+     "MaryamTavakoli/distil-whisper-distil-large-v3",
+     "Shmuel/ivrit-ai-whisper-13-v2-e2",
+     "dmaniloff/meeting-transcript-tool",
+     "ThreadAbort/insanely-fast-whisper-webui",
+     "NeuraFusionAI/WhisperFast",
+     "JoPmt/Quantized_Web_RWKV_agents_RAG_tools_1",
+     "jjbits/fuse",
+     "tensorkelechi/vidtext_distil",
+     "ishaank123/distil-whisper-distil-large-v3",
+     "dynstat/test2",
+     "dynstat/tgbotAIchat",
+     "anonymousatom/Anole",
+     "msahab/whisper",
+     "tbahaji/whisper-audio",
+     "avimittal30/Audio-to-text",
+     "emilalvaro/daisymedic-voice-to-text",
+     "Nareshedagotti/VideoAudiosummary",
+     "Gokulavelan/audio-speaker-diarization",
+     "on1onmangoes/heyzzk241211v1",
+     "alaahilal/speechtotextt",
+     "bujowi/audio2text",
+     "datasciencesage/AudioModels",
+     "mohan007/sales_audio_analysis",
+     "gotjoshua/distil-whisper-distil-large-v3",
+     "gotjoshua/distil-whisper-distil-large-v3-faster",
+     "dashful2/subtify",
+     "ImranKhanOneAssist/voice_bot",
+     "SumTuusDeus/distil-whisper-distil-large-v3",
+     "Dkapsis/Final_Assignment_Template",
+     "Vvvalen/FinancePulse",
+     "fireedman/EKNA_V1",
+     "MahdeenSky/insanely-fast-whisper-webui-zero",
+     "clementBE/Audio_transcrib_base",
+     "sbenfenatti/stt_playground",
+     "Speedofmastery/or",
+     "avinash445/Final_Assignment_Avinash",
+     "Deenu/Huggingfacedemo1",
+     "Grinding/SpeechtoTextMicroservice5",
+     "Deenu/Hugging_Face_demo",
+     "Deenu/huggingface2",
+     "Shami96/YT_Video",
+     "aryan083/Speech-To-Text",
+     "Tishagg/Hugging_Face_demo",
+     "Aptheos/wallE",
+     "JBY2025/Machine_Learning3",
+     "dmehta6/huggingface-ml",
+     "jjs1111/class10hw",
+     "amenhailu/audio-transcriber",
+     "dmehta6/new-space-ml",
+     "NishaShrini1872/mltranscribe",
+     "NishaShrini1872/ml",
+     "orreries/Audio-Transcription",
+     "jzumaran/MeetingTranscribing",
+     "Speedofmastery/yyhh",
+     "Speedofmastery/uhhjj",
+     "Speedofmastery/hhhhh",
+     "Speedofmastery/yyuujhu",
+     "Speedofmastery/yyuu-complete-ai",
+     "Speedofmastery/orynxml"
+    ],
+    "createdAt": "2024-03-21T12:10:42.000Z",
+    "safetensors": {
+     "parameters": {
+      "F16": 756405760
+     },
+     "total": 756405760
+    },
+    "usedStorage": 15472518311
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/distil-whisper/distil-large-v3/resolve/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/distil-whisper/distil-large-v3/blob/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/distil-whisper/distil-large-v3/resolve/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

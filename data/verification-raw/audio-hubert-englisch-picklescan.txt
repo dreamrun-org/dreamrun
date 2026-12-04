@@ -1,0 +1,7 @@
+picklescan 1.0.4
+file=https://huggingface.co/facebook/hubert-large-ls960-ft/resolve/ece5fabbf034c1073acae96d5401b25be96709d8/pytorch_model.bin
+
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Dangerous globals: 0

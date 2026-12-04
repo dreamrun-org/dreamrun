@@ -1,0 +1,218 @@
+name: Submit a stack
+description: Propose a local AI stack for the Dreamrun catalogue.
+title: "[Stack] "
+labels: ["stack-submission"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for proposing a stack. A maintainer checks the licence, pins the model revision and runs
+        the verification before the stack appears in the catalogue. Please fill in every required field
+        with the value you actually verified, not an estimate.
+
+  - type: input
+    id: name
+    attributes:
+      label: Stack slug
+      description: Lowercase, hyphenated, unique in the catalogue.
+      placeholder: chat-smollm2-360m
+    validations:
+      required: true
+
+  - type: input
+    id: display_name_de
+    attributes:
+      label: Display name (German)
+      placeholder: SmolLM2 360M – kleiner Chat
+    validations:
+      required: true
+
+  - type: input
+    id: display_name_en
+    attributes:
+      label: Display name (English)
+      placeholder: SmolLM2 360M – small chat model
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary_de
+    attributes:
+      label: Short description (German)
+      description: One or two sentences, what the stack does and who it is for.
+      placeholder: Ein winziger Chat-Assistent, der auch auf älteren Rechnern lokal läuft.
+    validations:
+      required: true
+
+  - type: textarea
+    id: summary_en
+    attributes:
+      label: Short description (English)
+      placeholder: A tiny chat assistant that runs locally even on older machines.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - Chat
+        - Bild
+        - Audio
+        - Agenten
+        - Code
+        - Dokumente
+    validations:
+      required: true
+
+  - type: input
+    id: code_repo
+    attributes:
+      label: Code repository
+      description: GitHub URL of the project that provides the runtime or the application.
+      placeholder: https://github.com/example/project
+    validations:
+      required: true
+
+  - type: input
+    id: code_license
+    attributes:
+      label: Code licence
+      placeholder: MIT / Apache-2.0 / GPL-3.0
+    validations:
+      required: true
+
+  - type: input
+    id: model_repo
+    attributes:
+      label: Model repository
+      description: Hugging Face repository ID or URL.
+      placeholder: HuggingFaceTB/SmolLM2-360M-Instruct-GGUF
+    validations:
+      required: true
+
+  - type: input
+    id: revision
+    attributes:
+      label: Pinned revision
+      description: 40-character commit hash the stack is built from. Never a branch name.
+      placeholder: 7be6f65f1db715fe5dc5a4634c0d459b4eed42ec
+    validations:
+      required: true
+
+  - type: input
+    id: model_file
+    attributes:
+      label: Model file
+      description: File name inside the model repository.
+      placeholder: SmolLM2-360M-Instruct-Q4_K_M.gguf
+    validations:
+      required: true
+
+  - type: dropdown
+    id: format
+    attributes:
+      label: Model format
+      options:
+        - gguf
+        - safetensors
+        - ggml
+        - onnx
+        - pytorch
+        - other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: engine
+    attributes:
+      label: Runtime
+      options:
+        - llama.cpp
+        - MLX
+        - whisper.cpp
+        - Python
+        - Other
+    validations:
+      required: true
+
+  - type: input
+    id: model_license
+    attributes:
+      label: Model licence
+      description: SPDX-style identifier or the licence name from the model card.
+      placeholder: apache-2.0
+    validations:
+      required: true
+
+  - type: input
+    id: license_url
+    attributes:
+      label: Licence link
+      description: Link to the licence text, preferably at the pinned commit.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: commercial_use
+    attributes:
+      label: Commercial use
+      description: Choose "check" if the licence is unclear. Non-commercial and research-only licences must be "no".
+      options:
+        - "yes"
+        - "yes_with_conditions"
+        - "no"
+        - "check"
+    validations:
+      required: true
+
+  - type: checkboxes
+    id: accelerators
+    attributes:
+      label: Supported accelerators
+      options:
+        - label: Apple Silicon (Metal / MLX)
+        - label: NVIDIA (CUDA)
+        - label: CPU only
+    validations:
+      required: true
+
+  - type: input
+    id: min_ram
+    attributes:
+      label: Minimum free RAM (GB)
+      description: Leave empty if you want the maintainers to compute it from the weights (weights × 1.35 + 1 GB).
+      placeholder: "2"
+    validations:
+      required: false
+
+  - type: textarea
+    id: tested_hardware
+    attributes:
+      label: Tested hardware and result
+      description: Device, chip, RAM, operating system, tokens per second and the command you ran.
+      placeholder: |
+        MacBook Pro M1, 16 GB, macOS 15.2 — runs, ~38 tokens/s with llama.cpp
+    validations:
+      required: true
+
+  - type: textarea
+    id: notes
+    attributes:
+      label: Notes for the maintainers
+      description: Known limitations, required extra steps, direct links to setup instructions.
+    validations:
+      required: false
+
+  - type: checkboxes
+    id: confirmation
+    attributes:
+      label: Confirmation
+      options:
+        - label: I tested this stack myself and the hardware details above are accurate.
+          required: true
+        - label: I have checked the model licence and did not mark a non-commercial licence as commercial.
+          required: true
+        - label: I agree to the Code of Conduct.
+          required: true

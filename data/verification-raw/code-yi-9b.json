@@ -1,0 +1,519 @@
+{
+ "stack": "code-yi-9b",
+ "repo": "bartowski/Yi-Coder-9B-Chat-GGUF",
+ "revision": "2f28bfc370a5457310f3880202b2ed577e2bcbd8",
+ "fetchedAt": "2026-12-03T22:00:09.048Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/Yi-Coder-9B-Chat-GGUF/tree/2f28bfc370a5457310f3880202b2ed577e2bcbd8?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "d5efcf14f96d9c649b97454fdf64c5707f9d50b5",
+     "size": 3134,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "52b89df6a5d757ee6b92c16f79c6f933d73db90c",
+     "size": 9757,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "be97b668a44ee24b55bf9f73b77b151c0d2937e4",
+     "size": 3098112832,
+     "lfs": {
+      "oid": "43e494a21f6c52a0517e1fcb19ed05af8b372d965249a8fa37f8c056366a2255",
+      "size": 3098112832,
+      "pointerSize": 135
+     },
+     "xetHash": "712b82578845ab935629c671ed52f2dfc3a2634f20522ab21f7e50e0b6134316",
+     "path": "Yi-Coder-9B-Chat-IQ2_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2e0c15ab0cbedd51d9ee430bbe0aff4dd27decaa",
+     "size": 4055462720,
+     "lfs": {
+      "oid": "3d72729909c65461721c8f0d5f5f0106e314e5dbb46b0e1afa7e95081e9907cb",
+      "size": 4055462720,
+      "pointerSize": 135
+     },
+     "xetHash": "7bf21b33af6f4bbffa469be0d4c2a31582beee408aa859764c18b7c9f92b99d0",
+     "path": "Yi-Coder-9B-Chat-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8f72348526e91a5729aafb825f8fb17ef522c3b6",
+     "size": 3717935936,
+     "lfs": {
+      "oid": "6f7b05b0dcbec5fe66a0f2bb7bd30d0d545a803f9415a848ae5bd2d321c3d605",
+      "size": 3717935936,
+      "pointerSize": 135
+     },
+     "xetHash": "d7510c9d25e5c60a2afe67416f13b0e8c0e32118bf3e090879a9668e81eccc09",
+     "path": "Yi-Coder-9B-Chat-IQ3_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "52f36fa60cd01d7a4cd22d180519390c090874fc",
+     "size": 4785009472,
+     "lfs": {
+      "oid": "4687352a043be614edf8a6ff4d0019e080420e2578434c15a7dce8f8252d83eb",
+      "size": 4785009472,
+      "pointerSize": 135
+     },
+     "xetHash": "145c34146578ff9ff8185bdb76c45b31bf3cc2e1be4659a74a6b563b845f7b2d",
+     "path": "Yi-Coder-9B-Chat-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f20ee3a5a2caa3d832f03c12687229909cc77bda",
+     "size": 3354325824,
+     "lfs": {
+      "oid": "06f0a92a4462ecc8ffb97d6f810402e283cd8336a07965843d7ba7cda5c4dce1",
+      "size": 3354325824,
+      "pointerSize": 135
+     },
+     "xetHash": "b8baad378e42aca8ba3398517738c11f261ff00c85f0710e5e06db32e47cc1f1",
+     "path": "Yi-Coder-9B-Chat-Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "3d67a90c1fe61cd5ef9cd12140eb0ff07c9c7524",
+     "size": 3610325824,
+     "lfs": {
+      "oid": "57f578647e3e17ec01c75ba60b5f099e84c49d3c3d55a1fac8444cd24d91bbed",
+      "size": 3610325824,
+      "pointerSize": 135
+     },
+     "xetHash": "02371467409b71d8b5ef9b4c6585118ce3531c5da3f6d71c830d89455fd4e2ed",
+     "path": "Yi-Coder-9B-Chat-Q2_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "1081a667e20ac779b943d6610a63834152c44352",
+     "size": 4690752320,
+     "lfs": {
+      "oid": "bbcd708e7c6e7ebea430ff6d869aa50b96f47e83b2699a125f849df24d8dd3aa",
+      "size": 4690752320,
+      "pointerSize": 135
+     },
+     "xetHash": "29a22e5761e363bf7d15f5309bed78d045e0915064590b4c53f7e6e1984f85eb",
+     "path": "Yi-Coder-9B-Chat-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "ce44b2bdb4bbd81c24d45b45c4aeae4359e7e8b8",
+     "size": 4324406080,
+     "lfs": {
+      "oid": "5f1e9b4772c4ff684b1b6ddb9d48d9d02313ecde7834acd38f95b15dfb291c8f",
+      "size": 4324406080,
+      "pointerSize": 135
+     },
+     "xetHash": "8cc56c1439f9efe5c5d35b61807a66b61b95cda3deb73d4a07b761bc5e94b8f8",
+     "path": "Yi-Coder-9B-Chat-Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "b7c669a08b673b5421ea9f81feb5b765de26d300",
+     "size": 3899208512,
+     "lfs": {
+      "oid": "9d41c79c77e5fdbc52e58303ff9c56190d8603d7253391abee6704cd6f9a016f",
+      "size": 3899208512,
+      "pointerSize": 135
+     },
+     "xetHash": "1133ec11f92fdd14cd0ec734f8d1624d5ce0837eb425aafc22fc987f2207ab17",
+     "path": "Yi-Coder-9B-Chat-Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4750a1f64036922e8a71d4f501d7465b59c46172",
+     "size": 4920128320,
+     "lfs": {
+      "oid": "5f7ae3996ccbc2e1e12a150cc4ccf98a0a65153868f6c2fdb809235b6ba559b8",
+      "size": 4920128320,
+      "pointerSize": 135
+     },
+     "xetHash": "4a2f4a159b5c076e1cffe5565c918edc0914050dc2908083c1c56e539d741c47",
+     "path": "Yi-Coder-9B-Chat-Q3_K_XL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "9ddab2796f94f6c3b5aef6bbd0c3f63a6d51101f",
+     "size": 5053903680,
+     "lfs": {
+      "oid": "bc5c6de8b53d5dee1369d11a92f98efc4a207c8a1177e8039258bbd0a2b7444f",
+      "size": 5053903680,
+      "pointerSize": 135
+     },
+     "xetHash": "a2c6a5116ad6211d11b71041af084f8acd1a6f02fffeb5ad0769192bb7a93b11",
+     "path": "Yi-Coder-9B-Chat-Q4_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "12488ec7d424a3b9943949a23b36e5db988f9ec2",
+     "size": 5036995392,
+     "lfs": {
+      "oid": "4b4ad53e9c81be5570ffde77ecb07c87a738ad62ba7e2c6b8268f247637f9fd7",
+      "size": 5036995392,
+      "pointerSize": 135
+     },
+     "xetHash": "9f35e76fc65855d95ab2cfd5c86c35029f5a1c7cf18b7410a00796dec8c15464",
+     "path": "Yi-Coder-9B-Chat-Q4_0_4_4.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c5f1ec53b1528fe81b851971d4a37ba350f5963f",
+     "size": 5036995392,
+     "lfs": {
+      "oid": "0437a05accaa6b86674f3ec81160a48a334986e61df9b0b3cb0d431ab7d17fff",
+      "size": 5036995392,
+      "pointerSize": 135
+     },
+     "xetHash": "d920424ee2c63b8f57ecf0a271b54ef120e14f52b4263397efc3e249e154055d",
+     "path": "Yi-Coder-9B-Chat-Q4_0_4_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "87a6c78dcd9ece3a85c27d8026735d15f39107f1",
+     "size": 5036995392,
+     "lfs": {
+      "oid": "a86b698f590cd432fb4ac3ede25e95d4128efd78a1e7c2a54d0ada5e705e0462",
+      "size": 5036995392,
+      "pointerSize": 135
+     },
+     "xetHash": "380f4ad6fe43f718fdc5a93a1c2f621f18b8f0d52eadd6044a4bb6b31a052e34",
+     "path": "Yi-Coder-9B-Chat-Q4_0_8_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "e343ae090640404c9206616eea5eaecb14d6cb7b",
+     "size": 5523518272,
+     "lfs": {
+      "oid": "850d68e4987182c6a20043d0641d2901055042389a8c7a13a27b5e60707f9238",
+      "size": 5523518272,
+      "pointerSize": 135
+     },
+     "xetHash": "35532c933ab3f0815320d0290bdab324902b02bdbda450cae331486f8934323d",
+     "path": "Yi-Coder-9B-Chat-Q4_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "150500743ab8e321dd011dfc2601bf766f83a9aa",
+     "size": 5328958272,
+     "lfs": {
+      "oid": "251cc196e3813d149694f362bb0f8f154f3320abe44724eebe58c23dc54f201d",
+      "size": 5328958272,
+      "pointerSize": 135
+     },
+     "xetHash": "36b77110b95260233b5bfd00a4581cbf98b0d3f294aadf61408fbfb3e5f15dd3",
+     "path": "Yi-Coder-9B-Chat-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7ca6eada913524fbaa9db462ce1215a9591712b3",
+     "size": 5071860544,
+     "lfs": {
+      "oid": "92ccc987909c05b146e3ec0fde06f667a65ee9f1f79e82513b54cb6290d7b739",
+      "size": 5071860544,
+      "pointerSize": 135
+     },
+     "xetHash": "f8e45363e69a8690c445a9ce20793b4dd0f6f8a63dbe253acda1314a045dd92e",
+     "path": "Yi-Coder-9B-Chat-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "558ce9e8bfe8fc16b997b4c8c622cb509419c1cb",
+     "size": 6420050752,
+     "lfs": {
+      "oid": "3ba3f1ab1825a09e97a418ac6c7580edce91b5700aa8b94f6e2779b28b12d114",
+      "size": 6420050752,
+      "pointerSize": 135
+     },
+     "xetHash": "59d0cfcc2ad7be08633662002cc43b989f329e14be83b537e3d339823ed5ff8b",
+     "path": "Yi-Coder-9B-Chat-Q5_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "b0a3c3750bbcd456290043812910a6d07c468f40",
+     "size": 6258258752,
+     "lfs": {
+      "oid": "100a29e44dbca9ba98f31e6b2fd3cb53f8d8ac182cfcbe4fe9f0dec856bc7d95",
+      "size": 6258258752,
+      "pointerSize": 135
+     },
+     "xetHash": "cd8861ba8808684ae524e0e3fcd31a39fd50011f195a72d97f39afb77c2156a9",
+     "path": "Yi-Coder-9B-Chat-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "b809f4484a928f46cc50e5598e26f231ba0676c1",
+     "size": 6107853632,
+     "lfs": {
+      "oid": "9cfe0d603dee6b6dda7b0a8279ddd5ca84821309a669f13408ca3d636203aac3",
+      "size": 6107853632,
+      "pointerSize": 135
+     },
+     "xetHash": "ffd7bf898941fc4c0dbc522feabef6ef26d63b4a063113dd3fd740cbfbdacad8",
+     "path": "Yi-Coder-9B-Chat-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "5a60051c432a031241f8dc159bc214e91e7fa170",
+     "size": 7245640512,
+     "lfs": {
+      "oid": "a39adff76a7b786b14e6e44c2927d50202c9c13281a913b47ddfad630b246e02",
+      "size": 7245640512,
+      "pointerSize": 135
+     },
+     "xetHash": "1f20ab391a7d0891993f188c67417224a38e8dcffb481a78c57bb797c7b07ee1",
+     "path": "Yi-Coder-9B-Chat-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7ad3e16b74a3abdd7acf79aa26e4291fa06678aa",
+     "size": 7372616512,
+     "lfs": {
+      "oid": "04157cc9bda56c33bdc0f78e18d3fcd7387136198ce0ea14ca8dece215f089cc",
+      "size": 7372616512,
+      "pointerSize": 135
+     },
+     "xetHash": "d9f42180671897da89a930d0ea43423c775b85e32096315d2717c38a56d75c4f",
+     "path": "Yi-Coder-9B-Chat-Q6_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7d8ea0af6a8141b526a402511209f033e3dec228",
+     "size": 9383916352,
+     "lfs": {
+      "oid": "92b56ba08111e0b7f99337a6966308426c871754d2d2fa57aafbe07221145842",
+      "size": 9383916352,
+      "pointerSize": 135
+     },
+     "xetHash": "efb8e57c7807192c659e2e42db6a41bf162dbf81b6ea0552bd0b9d30db65df87",
+     "path": "Yi-Coder-9B-Chat-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d69e3440c884e7d619fcd7870a50bbba811301f8",
+     "size": 17661112864,
+     "lfs": {
+      "oid": "3a92318e8ab5d272d36feb05e09c06e088c5ce44ab11e334acb60f074921bcee",
+      "size": 17661112864,
+      "pointerSize": 136
+     },
+     "xetHash": "4874dcf26726ffb0b5dcc0f1f08551bad635389280def641812722666f1d5a83",
+     "path": "Yi-Coder-9B-Chat-f16.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "1a39ef6bb5623b0baaf00c621796611cf1643600",
+     "size": 6843290,
+     "lfs": {
+      "oid": "7c382171dfa2f53802392b3486f1ff3139692f7429266a94b563f9abbb22ebb9",
+      "size": 6843290,
+      "pointerSize": 132
+     },
+     "xetHash": "99cdbd18de5ff05348d1e2f0f28892de66ccd2c35c9dd1c12d097ed8cfb97433",
+     "path": "Yi-Coder-9B-Chat.imatrix"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/Yi-Coder-9B-Chat-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "66d87ff3016f89b125bd3409",
+    "id": "bartowski/Yi-Coder-9B-Chat-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "gguf",
+     "text-generation",
+     "base_model:01-ai/Yi-Coder-9B-Chat",
+     "base_model:quantized:01-ai/Yi-Coder-9B-Chat",
+     "license:apache-2.0",
+     "endpoints_compatible",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 3974,
+    "likes": 20,
+    "modelId": "bartowski/Yi-Coder-9B-Chat-GGUF",
+    "author": "bartowski",
+    "sha": "2f28bfc370a5457310f3880202b2ed577e2bcbd8",
+    "lastModified": "2024-09-05T01:25:43.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "base_model": "01-ai/Yi-Coder-9B-Chat",
+     "library_name": "transformers",
+     "license": "apache-2.0",
+     "pipeline_tag": "text-generation",
+     "quantized_by": "bartowski"
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModel"
+    },
+    "gguf": {
+     "total": 8829407232,
+     "architecture": "llama",
+     "context_length": 131072,
+     "chat_template": "{% if messages[0]['role'] == 'system' %}{% set system_message = messages[0]['content'] %}{% endif %}{% if system_message is defined %}{{ '<|im_start|>system\n' + system_message + '<|im_end|>\n' }}{% endif %}{% for message in messages %}{% set content = message['content'] %}{% if message['role'] == 'user' %}{{ '<|im_start|>user\n' + content + '<|im_end|>\n<|im_start|>assistant\n' }}{% elif message['role'] == 'assistant' %}{{ content + '<|im_end|>' + '\n' }}{% endif %}{% endfor %}",
+     "bos_token": "<|startoftext|>",
+     "eos_token": "<|endoftext|>",
+     "totalFileSize": 17661112864
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-IQ2_M.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-IQ3_XS.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q2_K.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q2_K_L.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q3_K_XL.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q4_0.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q4_0_4_4.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q4_0_4_8.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q4_0_8_8.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q4_K_L.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q5_K_L.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q6_K.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q6_K_L.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-Q8_0.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat-f16.gguf"
+     },
+     {
+      "rfilename": "Yi-Coder-9B-Chat.imatrix"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [],
+    "createdAt": "2024-09-04T15:42:43.000Z",
+    "usedStorage": 273995531610
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/Yi-Coder-9B-Chat-GGUF/resolve/2f28bfc370a5457310f3880202b2ed577e2bcbd8/Yi-Coder-9B-Chat-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/Yi-Coder-9B-Chat-GGUF/blob/2f28bfc370a5457310f3880202b2ed577e2bcbd8/Yi-Coder-9B-Chat-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Yi-Coder-9B-Chat-GGUF/resolve/2f28bfc370a5457310f3880202b2ed577e2bcbd8/Yi-Coder-9B-Chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 35 metadata entries, chat template checked (477 characters)",
+   "evidence": "GGUF v3 · template=477 chars · suspicious=none",
+   "evidenceNote": "https://huggingface.co/bartowski/Yi-Coder-9B-Chat-GGUF/blob/2f28bfc370a5457310f3880202b2ed577e2bcbd8/Yi-Coder-9B-Chat-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/01-ai/Yi-Coder-9B-Chat",
+   "cached": true,
+   "resolved": {
+    "repo": "01-ai/Yi-Coder-9B-Chat",
+    "lizenz": "apache-2.0",
+    "link": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha": "356a1f8d4e4a606d0b879e54191ca809918576b8",
+    "gelesen": true
+   }
+  }
+ }
+}

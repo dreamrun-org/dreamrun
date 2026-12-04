@@ -1,0 +1,24 @@
+{
+ "url": "https://huggingface.co/bartowski/codegemma-7b-it-GGUF/resolve/3e388f0aa56214f81baa9a7ee9e1da7889118d82/codegemma-7b-it-Q4_K_M.gguf",
+ "version": 3,
+ "tensors": 254,
+ "metadataPairs": 24,
+ "complete": false,
+ "metadata": {
+  "general.architecture": "gemma",
+  "general.name": "codegemma-7b-it",
+  "gemma.context_length": 8192,
+  "gemma.embedding_length": 3072,
+  "gemma.block_count": 28,
+  "gemma.feed_forward_length": 24576,
+  "gemma.attention.head_count": 16,
+  "gemma.attention.head_count_kv": 16,
+  "gemma.attention.layer_norm_rms_epsilon": 9.999999974752427e-7,
+  "gemma.attention.key_length": 256,
+  "gemma.attention.value_length": 256,
+  "general.file_type": 15,
+  "tokenizer.ggml.model": "llama",
+  "tokenizer.ggml.tokens": "[256000 Einträge]"
+ },
+ "chatTemplate": null
+}

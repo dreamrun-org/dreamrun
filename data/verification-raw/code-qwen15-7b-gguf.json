@@ -1,0 +1,33 @@
+{
+ "url": "https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/resolve/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf",
+ "version": 3,
+ "tensors": 387,
+ "metadataPairs": 23,
+ "complete": true,
+ "metadata": {
+  "general.architecture": "qwen2",
+  "general.name": "CodeQwen1.5-7B-Chat",
+  "qwen2.block_count": 32,
+  "qwen2.context_length": 65536,
+  "qwen2.embedding_length": 4096,
+  "qwen2.feed_forward_length": 13440,
+  "qwen2.attention.head_count": 32,
+  "qwen2.attention.head_count_kv": 4,
+  "qwen2.rope.freq_base": 1000000,
+  "qwen2.attention.layer_norm_rms_epsilon": 0.000009999999747378752,
+  "general.file_type": 15,
+  "tokenizer.ggml.model": "llama",
+  "tokenizer.ggml.tokens": "[92416 Einträge]",
+  "tokenizer.ggml.scores": "[92416 Einträge]",
+  "tokenizer.ggml.token_type": "[92416 Einträge]",
+  "tokenizer.ggml.bos_token_id": 2,
+  "tokenizer.ggml.eos_token_id": 4,
+  "tokenizer.ggml.unknown_token_id": 0,
+  "tokenizer.ggml.padding_token_id": 92298,
+  "tokenizer.ggml.add_bos_token": false,
+  "tokenizer.ggml.add_eos_token": false,
+  "tokenizer.chat_template": "{% for message in messages %}{% if loop.first and messages[0]['role'] != 'system' %}{{ '<|im_start|>system\nYou are a helpful assistant<|im_end|>\n' }}{% endif %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+  "general.quantization_version": 2
+ },
+ "chatTemplate": "{% for message in messages %}{% if loop.first and messages[0]['role'] != 'system' %}{{ '<|im_start|>system\nYou are a helpful assistant<|im_end|>\n' }}{% endif %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}"
+}

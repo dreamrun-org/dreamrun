@@ -1,0 +1,199 @@
+{
+ "stack": "code-starcoder2-15b",
+ "repo": "dranger003/starcoder2-15b-GGUF",
+ "revision": "652898e2235cd61c5648fefb4e03e66a434f8b4d",
+ "fetchedAt": "2026-12-03T22:00:08.996Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/dranger003/starcoder2-15b-GGUF/tree/652898e2235cd61c5648fefb4e03e66a434f8b4d?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "d4732258e838b62c7d1fa3ab3c4969aa33e25c14",
+     "size": 1848,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "346d41314b79ef896df7c31e707d0b096a6bc2c9",
+     "size": 856,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "b361774a804b925caa2a01bab9bb12f6255d945f",
+     "size": 31923046208,
+     "lfs": {
+      "oid": "dde7c68d1581de990431e52de59526ad12bf957ed53003cea11a9645b9edaf7b",
+      "size": 31923046208,
+      "pointerSize": 136
+     },
+     "xetHash": "f786602f81ad2697f6a153efe1df0a96402059b5a1d2790685ad2c3e6fb07da3",
+     "path": "ggml-starcoder2-15b-f16.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "5f09490fd5440d92c9ffa28e2ea3373784c6378c",
+     "size": 9860188000,
+     "lfs": {
+      "oid": "b8f1f53fd8888116f8710cf51ca246f993fafc584f80ec6a7f4d673ddd289c0c",
+      "size": 9860188000,
+      "pointerSize": 135
+     },
+     "xetHash": "9faa37ec309ced503cd85be6d1465af2ee886999c7d8dd2364d8cddaeee512c7",
+     "path": "ggml-starcoder2-15b-q4_k.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "15bf117190c036ef882e905f6212f32cb2ae3c25",
+     "size": 11431479136,
+     "lfs": {
+      "oid": "a4f4658ff6a474d0a3a17ac7c17b6e2862f3028e729d7cfea6f8f4d72eff3ca1",
+      "size": 11431479136,
+      "pointerSize": 136
+     },
+     "xetHash": "3472061245492471efa589999979c5e42a16a002bcdfb24a8c13e13a1cb4dc4d",
+     "path": "ggml-starcoder2-15b-q5_k.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2c71af385745e733b251fcfba047f811fd286e3f",
+     "size": 13100975968,
+     "lfs": {
+      "oid": "94c671960701cea99e141056f772388a7f454feaf0c953977cc5684bf68b8b0a",
+      "size": 13100975968,
+      "pointerSize": 136
+     },
+     "xetHash": "7a636dce70ed108c288741a112434371231f7ff33cb8ee332770247e06351631",
+     "path": "ggml-starcoder2-15b-q6_k.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f09910133616ebf2cb245e60190eca467e28540b",
+     "size": 16965109600,
+     "lfs": {
+      "oid": "6cfe972755f7924cf8c176cb8607027f105196b8abb7614a2f680e84171cb418",
+      "size": 16965109600,
+      "pointerSize": 136
+     },
+     "xetHash": "ebfd14566f63cab9f390e6a56172b7fade44879c4356ea1149114d14b7fd3320",
+     "path": "ggml-starcoder2-15b-q8_0.gguf"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/dranger003/starcoder2-15b-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "65e084c7fbd05e715256a0ce",
+    "id": "dranger003/starcoder2-15b-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "library_name": "gguf",
+    "tags": [
+     "gguf",
+     "text-generation",
+     "license:bigcode-openrail-m",
+     "endpoints_compatible",
+     "region:us"
+    ],
+    "downloads": 1118,
+    "likes": 11,
+    "modelId": "dranger003/starcoder2-15b-GGUF",
+    "author": "dranger003",
+    "sha": "652898e2235cd61c5648fefb4e03e66a434f8b4d",
+    "lastModified": "2024-03-02T11:06:34.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "license": "bigcode-openrail-m",
+     "pipeline_tag": "text-generation",
+     "library_name": "gguf"
+    },
+    "gguf": {
+     "total": 15957889024,
+     "architecture": "starcoder2",
+     "context_length": 16384,
+     "bos_token": "<|endoftext|>",
+     "eos_token": "<|endoftext|>",
+     "totalFileSize": 31923046208
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "ggml-starcoder2-15b-f16.gguf"
+     },
+     {
+      "rfilename": "ggml-starcoder2-15b-q4_k.gguf"
+     },
+     {
+      "rfilename": "ggml-starcoder2-15b-q5_k.gguf"
+     },
+     {
+      "rfilename": "ggml-starcoder2-15b-q6_k.gguf"
+     },
+     {
+      "rfilename": "ggml-starcoder2-15b-q8_0.gguf"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [],
+    "createdAt": "2024-02-29T13:21:11.000Z",
+    "usedStorage": 115203845024
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/dranger003/starcoder2-15b-GGUF/resolve/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/dranger003/starcoder2-15b-GGUF/blob/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/dranger003/starcoder2-15b-GGUF/resolve/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 20 metadata entries, no embedded chat template",
+   "evidence": "GGUF v3 · 20 metadata entries · template=none",
+   "evidenceNote": "https://huggingface.co/dranger003/starcoder2-15b-GGUF/blob/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

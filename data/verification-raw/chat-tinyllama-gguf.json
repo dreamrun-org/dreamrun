@@ -1,0 +1,33 @@
+{
+ "url": "https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF/resolve/52e7645ba7c309695bec7ac98f4f005b139cf465/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+ "version": 3,
+ "tensors": 201,
+ "metadataPairs": 23,
+ "complete": true,
+ "metadata": {
+  "general.architecture": "llama",
+  "general.name": "tinyllama_tinyllama-1.1b-chat-v1.0",
+  "llama.context_length": 2048,
+  "llama.embedding_length": 2048,
+  "llama.block_count": 22,
+  "llama.feed_forward_length": 5632,
+  "llama.rope.dimension_count": 64,
+  "llama.attention.head_count": 32,
+  "llama.attention.head_count_kv": 4,
+  "llama.attention.layer_norm_rms_epsilon": 0.000009999999747378752,
+  "llama.rope.freq_base": 10000,
+  "general.file_type": 15,
+  "tokenizer.ggml.model": "llama",
+  "tokenizer.ggml.tokens": "[32000 Einträge]",
+  "tokenizer.ggml.scores": "[32000 Einträge]",
+  "tokenizer.ggml.token_type": "[32000 Einträge]",
+  "tokenizer.ggml.merges": "[61249 Einträge]",
+  "tokenizer.ggml.bos_token_id": 1,
+  "tokenizer.ggml.eos_token_id": 2,
+  "tokenizer.ggml.unknown_token_id": 0,
+  "tokenizer.ggml.padding_token_id": 2,
+  "tokenizer.chat_template": "{% for message in messages %}\n{% if message['role'] == 'user' %}\n{{ '<|user|>\n' + message['content'] + eos_token }}\n{% elif message['role'] == 'system' %}\n{{ '<|system|>\n' + message['content'] + eos_token }}\n{% elif message['role'] == 'assistant' %}\n{{ '<|assistant|>\n'  + message['content'] + eos_token }}\n{% endif %}\n{% if loop.last and add_generation_prompt %}\n{{ '<|assistant|>' }}\n{% endif %}\n{% endfor %}",
+  "general.quantization_version": 2
+ },
+ "chatTemplate": "{% for message in messages %}\n{% if message['role'] == 'user' %}\n{{ '<|user|>\n' + message['content'] + eos_token }}\n{% elif message['role'] == 'system' %}\n{{ '<|system|>\n' + message['content'] + eos_token }}\n{% elif message['role'] == 'assistant' %}\n{{ '<|assistant|>\n'  + message['content'] + eos_token }}\n{% endif %}\n{% if loop.last and add_generation_prompt %}\n{{ '<|assistant|>' }}\n{% endif %}\n{% endfor %}"
+}

@@ -1,0 +1,8 @@
+picklescan 1.0.4
+file=https://huggingface.co/Kwai-Kolors/Kolors/resolve/59e638b67119d3b8e74c3f4905c6572deb4dbfbc/unet/diffusion_pytorch_model.fp16.safetensors
+
+WARNING: could not parse /var/folders/j9/xswc4mvs7cz1vw5tn5j1d_x40000gn/T/dreamrun-bild-kolors-1796335178012.pkl as pickle: at position 2, opcode b'\x03' unknown
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Dangerous globals: 0

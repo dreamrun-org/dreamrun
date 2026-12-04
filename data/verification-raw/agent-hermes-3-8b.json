@@ -1,0 +1,257 @@
+{
+ "stack": "agent-hermes-3-8b",
+ "repo": "NousResearch/Hermes-3-Llama-3.1-8B-GGUF",
+ "revision": "307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8",
+ "fetchedAt": "2026-12-03T21:59:53.368Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/NousResearch/Hermes-3-Llama-3.1-8B-GGUF/tree/307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "90f08357f8838146b8fa8376e24cf5224d0724ff",
+     "size": 1795,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "b6618bcd5da9def362fe0cc172140ef4a7797e89",
+     "size": 4920733824,
+     "lfs": {
+      "oid": "d4403ce5a6e930f4c2509456388c20d633a15ff08dd52ef3b142ff1810ec3553",
+      "size": 4920733824,
+      "pointerSize": 135
+     },
+     "xetHash": "fa9aa898c69ffd6887b3dbd7f3aa52b6d6726dc48668e1b151b576d00f78b68e",
+     "path": "Hermes-3-Llama-3.1-8B.Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "258e5fcb21cedb834c2adeb6a3f3dbadbbf22b9e",
+     "size": 5732987008,
+     "lfs": {
+      "oid": "b2fb813afad50963f29a9e69cd844a02add63d6a29f965fef4e084fdd10075d3",
+      "size": 5732987008,
+      "pointerSize": 135
+     },
+     "xetHash": "0dfd31ae88b15b8ceab1b6d0309c7a3f37668f8c2068125018b12d435e802097",
+     "path": "Hermes-3-Llama-3.1-8B.Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4d9d41f88c8dd26ec8759af82ea0dac66d2b706d",
+     "size": 6596006016,
+     "lfs": {
+      "oid": "098d66b070c3eda8008c6f5560c85bfcc3d1ad279d593ad6a6d85a6d21c75694",
+      "size": 6596006016,
+      "pointerSize": 135
+     },
+     "xetHash": "f30cc539d5ff07f073f2b2f4ec322dff90e6b251f840f41cf2c5eae976c64466",
+     "path": "Hermes-3-Llama-3.1-8B.Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "85eb5d81babef0bf4ed29f62cd6bbab7af925299",
+     "size": 8540770432,
+     "lfs": {
+      "oid": "c77c263f78b2f56fbaddd3ef2af750fda6ebb4344a546aaa0bfdd546b1ca8d84",
+      "size": 8540770432,
+      "pointerSize": 135
+     },
+     "xetHash": "a8b08419a0e38e738cabe45ec425ba9eef78027d43f31ee930288ef2a806031f",
+     "path": "Hermes-3-Llama-3.1-8B.Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f46d747f8f3ca0be8023a9b10f95d5d0e189f30d",
+     "size": 12058,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/NousResearch/Hermes-3-Llama-3.1-8B-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "66b05b89a059e1ba1ea78ec1",
+    "id": "NousResearch/Hermes-3-Llama-3.1-8B-GGUF",
+    "private": false,
+    "tags": [
+     "gguf",
+     "Llama-3",
+     "instruct",
+     "finetune",
+     "chatml",
+     "gpt4",
+     "synthetic data",
+     "distillation",
+     "function calling",
+     "json mode",
+     "axolotl",
+     "roleplaying",
+     "chat",
+     "en",
+     "arxiv:2408.11857",
+     "base_model:meta-llama/Llama-3.1-8B",
+     "base_model:quantized:meta-llama/Llama-3.1-8B",
+     "license:llama3",
+     "endpoints_compatible",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 46764,
+    "likes": 230,
+    "modelId": "NousResearch/Hermes-3-Llama-3.1-8B-GGUF",
+    "author": "NousResearch",
+    "sha": "307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8",
+    "lastModified": "2024-08-23T01:22:33.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "example_title": "Hermes 3",
+      "messages": [
+       {
+        "role": "system",
+        "content": "You are a sentient, superintelligent artificial general intelligence, here to teach and assist me."
+       },
+       {
+        "role": "user",
+        "content": "What is the meaning of life?"
+       }
+      ]
+     }
+    ],
+    "model-index": [
+     {
+      "name": "Hermes-3-Llama-3.1-70B",
+      "results": []
+     }
+    ],
+    "config": {},
+    "cardData": {
+     "language": [
+      "en"
+     ],
+     "license": "llama3",
+     "tags": [
+      "Llama-3",
+      "instruct",
+      "finetune",
+      "chatml",
+      "gpt4",
+      "synthetic data",
+      "distillation",
+      "function calling",
+      "json mode",
+      "axolotl",
+      "roleplaying",
+      "chat"
+     ],
+     "base_model": "meta-llama/Meta-Llama-3.1-8B",
+     "widget": [
+      {
+       "example_title": "Hermes 3",
+       "messages": [
+        {
+         "role": "system",
+         "content": "You are a sentient, superintelligent artificial general intelligence, here to teach and assist me."
+        },
+        {
+         "role": "user",
+         "content": "What is the meaning of life?"
+        }
+       ]
+      }
+     ],
+     "model-index": [
+      {
+       "name": "Hermes-3-Llama-3.1-70B",
+       "results": []
+      }
+     ]
+    },
+    "gguf": {
+     "total": 8030261312,
+     "architecture": "llama",
+     "context_length": 131072,
+     "chat_template": "{% if not add_generation_prompt is defined %}{% set add_generation_prompt = false %}{% endif %}{% for message in messages %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+     "bos_token": "<|begin_of_text|>",
+     "eos_token": "<|im_end|>",
+     "totalFileSize": 4920733824
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "Hermes-3-Llama-3.1-8B.Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "Hermes-3-Llama-3.1-8B.Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "Hermes-3-Llama-3.1-8B.Q6_K.gguf"
+     },
+     {
+      "rfilename": "Hermes-3-Llama-3.1-8B.Q8_0.gguf"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "LeoNguyen101120/ai-assistance",
+     "Thyallys/agente-llm",
+     "HulkToigo/THCLLM",
+     "anassssssgr/project-red-uncensored"
+    ],
+    "createdAt": "2024-08-05T04:56:41.000Z",
+    "usedStorage": 25792056392
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF/resolve/307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8/Hermes-3-Llama-3.1-8B.Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF/blob/307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8/Hermes-3-Llama-3.1-8B.Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF/resolve/307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8/Hermes-3-Llama-3.1-8B.Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 27 metadata entries, no embedded chat template",
+   "evidence": "GGUF v3 · 27 metadata entries · template=none",
+   "evidenceNote": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF/blob/307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8/Hermes-3-Llama-3.1-8B.Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/meta-llama/Meta-Llama-3.1-8B",
+   "cached": true,
+   "resolved": {
+    "repo": "meta-llama/Meta-Llama-3.1-8B",
+    "lizenz": "llama3.1",
+    "link": "https://huggingface.co/meta-llama/Meta-Llama-3.1-8B/blob/d04e592bb4f6aa9cfee91e2e20afa771667e1d4b/LICENSE",
+    "sha": "d04e592bb4f6aa9cfee91e2e20afa771667e1d4b",
+    "gelesen": true
+   }
+  }
+ }
+}

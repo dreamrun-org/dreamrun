@@ -1,0 +1,514 @@
+[
+  {
+    "name": "comfyui",
+    "titel": "ComfyUI",
+    "kurzbeschreibung": "Node-Editor, in dem Bild- und Videoworkflows als Graph aufgebaut werden.",
+    "en": {
+      "titel": "ComfyUI",
+      "kurzbeschreibung": "Node editor that builds image and video workflows as a graph."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "GPL-3.0",
+    "repo": "https://github.com/comfyanonymous/ComfyUI",
+    "docs": "https://docs.comfy.org",
+    "download": "https://github.com/comfyanonymous/ComfyUI/releases",
+    "install": "git clone https://github.com/comfyanonymous/ComfyUI && cd ComfyUI && pip install -r requirements.txt"
+  },
+  {
+    "name": "stable-diffusion-webui",
+    "titel": "Stable Diffusion WebUI",
+    "kurzbeschreibung": "Browser-Oberfläche für Stable-Diffusion-Modelle mit Erweiterungen und Batch-Generierung.",
+    "en": {
+      "titel": "Stable Diffusion WebUI",
+      "kurzbeschreibung": "Browser interface for Stable Diffusion models with extensions and batch generation."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "AGPL-3.0",
+    "repo": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "docs": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki",
+    "download": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases",
+    "install": "git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui && cd stable-diffusion-webui && ./webui.sh"
+  },
+  {
+    "name": "stable-diffusion-webui-forge",
+    "titel": "Stable Diffusion WebUI Forge",
+    "kurzbeschreibung": "Weiterentwicklung der Stable-Diffusion-WebUI mit optimiertem Speicherverbrauch.",
+    "en": {
+      "titel": "Stable Diffusion WebUI Forge",
+      "kurzbeschreibung": "A continuation of the Stable Diffusion WebUI with optimised memory use."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "AGPL-3.0",
+    "repo": "https://github.com/lllyasviel/stable-diffusion-webui-forge",
+    "docs": "https://github.com/lllyasviel/stable-diffusion-webui-forge/wiki",
+    "download": "https://github.com/lllyasviel/stable-diffusion-webui-forge/releases",
+    "install": "git clone https://github.com/lllyasviel/stable-diffusion-webui-forge && cd stable-diffusion-webui-forge && ./webui.sh"
+  },
+  {
+    "name": "invokeai",
+    "titel": "InvokeAI",
+    "kurzbeschreibung": "Lokale Arbeitsumgebung für Bildgenerierung mit Canvas, Layern und Modellverwaltung.",
+    "en": {
+      "titel": "InvokeAI",
+      "kurzbeschreibung": "Local image generation workspace with a canvas, layers and model management."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/invoke-ai/InvokeAI",
+    "docs": "https://invoke-ai.github.io/InvokeAI/",
+    "download": "https://github.com/invoke-ai/InvokeAI/releases",
+    "install": "pip install invokeai"
+  },
+  {
+    "name": "fooocus",
+    "titel": "Fooocus",
+    "kurzbeschreibung": "Vereinfachte SDXL-Oberfläche, die viele Einstellungen automatisch setzt.",
+    "en": {
+      "titel": "Fooocus",
+      "kurzbeschreibung": "Simplified SDXL interface that sets most options automatically."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "GPL-3.0",
+    "repo": "https://github.com/lllyasviel/Fooocus",
+    "docs": "https://github.com/lllyasviel/Fooocus/blob/main/readme.md",
+    "download": "https://github.com/lllyasviel/Fooocus/releases",
+    "install": "git clone https://github.com/lllyasviel/Fooocus && cd Fooocus && python entry_with_update.py"
+  },
+  {
+    "name": "swarmui",
+    "titel": "SwarmUI",
+    "kurzbeschreibung": "Web-Oberfläche, die mehrere Backends wie ComfyUI und StableSwarm verwaltet.",
+    "en": {
+      "titel": "SwarmUI",
+      "kurzbeschreibung": "Web interface that manages several backends such as ComfyUI and StableSwarm."
+    },
+    "kategorie": "Medien",
+    "sprache": "C#, Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/mcmonkeyprojects/SwarmUI",
+    "docs": "https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/README.md",
+    "download": "https://github.com/mcmonkeyprojects/SwarmUI/releases",
+    "install": "git clone https://github.com/mcmonkeyprojects/SwarmUI && cd SwarmUI && ./launch-linux.sh"
+  },
+  {
+    "name": "diffusers",
+    "titel": "Diffusers",
+    "kurzbeschreibung": "Bibliothek für Diffusionsmodelle in PyTorch, Basis für eigene Bild- und Videopipelines.",
+    "en": {
+      "titel": "Diffusers",
+      "kurzbeschreibung": "PyTorch library for diffusion models and custom image and video pipelines."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/diffusers",
+    "docs": "https://huggingface.co/docs/diffusers",
+    "download": "https://pypi.org/project/diffusers/",
+    "install": "pip install diffusers"
+  },
+  {
+    "name": "whisper-cpp",
+    "titel": "whisper.cpp",
+    "kurzbeschreibung": "C++-Port von Whisper für Transkription auf CPU und Apple Silicon.",
+    "en": {
+      "titel": "whisper.cpp",
+      "kurzbeschreibung": "C++ port of Whisper for transcription on CPU and Apple Silicon."
+    },
+    "kategorie": "Medien",
+    "sprache": "C++",
+    "lizenz": "MIT",
+    "repo": "https://github.com/ggml-org/whisper.cpp",
+    "docs": "https://github.com/ggml-org/whisper.cpp/tree/master/examples",
+    "download": "https://github.com/ggml-org/whisper.cpp/releases",
+    "install": "brew install whisper-cpp"
+  },
+  {
+    "name": "faster-whisper",
+    "titel": "faster-whisper",
+    "kurzbeschreibung": "Whisper-Transkription über CTranslate2 mit geringerem Speicherbedarf.",
+    "en": {
+      "titel": "faster-whisper",
+      "kurzbeschreibung": "Whisper transcription through CTranslate2 with a lower memory footprint."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/SYSTRAN/faster-whisper",
+    "docs": "https://github.com/SYSTRAN/faster-whisper",
+    "download": "https://pypi.org/project/faster-whisper/",
+    "install": "pip install faster-whisper"
+  },
+  {
+    "name": "whisperx",
+    "titel": "WhisperX",
+    "kurzbeschreibung": "Transkription mit Wort-Zeitstempeln, Alignment und Sprechertrennung.",
+    "en": {
+      "titel": "WhisperX",
+      "kurzbeschreibung": "Transcription with word-level timestamps, alignment and speaker diarisation."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "BSD-2-Clause",
+    "repo": "https://github.com/m-bain/whisperX",
+    "docs": "https://github.com/m-bain/whisperX",
+    "download": "https://pypi.org/project/whisperx/",
+    "install": "pip install whisperx"
+  },
+  {
+    "name": "whisper",
+    "titel": "Whisper",
+    "kurzbeschreibung": "Referenzimplementierung von OpenAIs mehrsprachiger Spracherkennung.",
+    "en": {
+      "titel": "Whisper",
+      "kurzbeschreibung": "Reference implementation of OpenAI's multilingual speech recognition."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/openai/whisper",
+    "docs": "https://github.com/openai/whisper",
+    "download": "https://pypi.org/project/openai-whisper/",
+    "install": "pip install -U openai-whisper"
+  },
+  {
+    "name": "coqui-tts",
+    "titel": "Coqui TTS",
+    "kurzbeschreibung": "Gepflegter Fork von Coqui TTS für Sprachsynthese mit vortrainierten Stimmen.",
+    "en": {
+      "titel": "Coqui TTS",
+      "kurzbeschreibung": "Maintained fork of Coqui TTS for speech synthesis with pretrained voices."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MPL-2.0",
+    "repo": "https://github.com/idiap/coqui-ai-TTS",
+    "docs": "https://github.com/idiap/coqui-ai-TTS",
+    "download": "https://pypi.org/project/coqui-tts/",
+    "install": "pip install coqui-tts"
+  },
+  {
+    "name": "piper",
+    "titel": "Piper",
+    "kurzbeschreibung": "Schnelle neuronale Sprachsynthese für lokale Assistenten und Offline-Betrieb.",
+    "en": {
+      "titel": "Piper",
+      "kurzbeschreibung": "Fast neural speech synthesis for local assistants and offline use."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python, C++",
+    "lizenz": "GPL-3.0",
+    "repo": "https://github.com/OHF-Voice/piper1-gpl",
+    "docs": "https://github.com/OHF-Voice/piper1-gpl",
+    "download": "https://pypi.org/project/piper-tts/",
+    "install": "pip install piper-tts"
+  },
+  {
+    "name": "kokoro",
+    "titel": "Kokoro",
+    "kurzbeschreibung": "Kompaktes TTS-Modell mit 82M Parametern für schnelle Sprachausgabe.",
+    "en": {
+      "titel": "Kokoro",
+      "kurzbeschreibung": "Compact 82M parameter TTS model for fast speech output."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/hexgrad/kokoro",
+    "docs": "https://github.com/hexgrad/kokoro",
+    "download": "https://pypi.org/project/kokoro/",
+    "install": "pip install -U kokoro"
+  },
+  {
+    "name": "bark",
+    "titel": "Bark",
+    "kurzbeschreibung": "Text-to-Audio-Modell von Suno für Sprache, Musik und Geräusche.",
+    "en": {
+      "titel": "Bark",
+      "kurzbeschreibung": "Text-to-audio model from Suno for speech, music and sound effects."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/suno-ai/bark",
+    "docs": "https://github.com/suno-ai/bark",
+    "download": "https://github.com/suno-ai/bark/releases",
+    "install": "pip install git+https://github.com/suno-ai/bark.git"
+  },
+  {
+    "name": "f5-tts",
+    "titel": "F5-TTS",
+    "kurzbeschreibung": "Flow-Matching-TTS mit Stimmenklonung aus kurzen Referenzaufnahmen.",
+    "en": {
+      "titel": "F5-TTS",
+      "kurzbeschreibung": "Flow-matching TTS with voice cloning from short reference clips."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/SWivid/F5-TTS",
+    "docs": "https://github.com/SWivid/F5-TTS",
+    "download": "https://pypi.org/project/f5-tts/",
+    "install": "pip install f5-tts"
+  },
+  {
+    "name": "rvc",
+    "titel": "RVC",
+    "kurzbeschreibung": "Voice-Conversion-Tool, das Stimmen mit eigenen Datensätzen trainiert.",
+    "en": {
+      "titel": "RVC",
+      "kurzbeschreibung": "Voice conversion tool that trains voices on your own recordings."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+    "docs": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/blob/main/docs/en/README.en.md",
+    "download": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/releases",
+    "install": "git clone https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI && cd Retrieval-based-Voice-Conversion-WebUI && pip install -r requirements.txt"
+  },
+  {
+    "name": "demucs",
+    "titel": "Demucs",
+    "kurzbeschreibung": "Trennt Musik in Gesang, Schlagzeug, Bass und restliche Instrumente.",
+    "en": {
+      "titel": "Demucs",
+      "kurzbeschreibung": "Separates music into vocals, drums, bass and other instruments."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/adefossez/demucs",
+    "docs": "https://github.com/adefossez/demucs",
+    "download": "https://pypi.org/project/demucs/",
+    "install": "pip install -U demucs"
+  },
+  {
+    "name": "audiocraft",
+    "titel": "AudioCraft",
+    "kurzbeschreibung": "Musik- und Audiogenerierung von Meta mit MusicGen und AudioGen.",
+    "en": {
+      "titel": "AudioCraft",
+      "kurzbeschreibung": "Music and audio generation from Meta with MusicGen and AudioGen."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/facebookresearch/audiocraft",
+    "docs": "https://github.com/facebookresearch/audiocraft",
+    "download": "https://pypi.org/project/audiocraft/",
+    "install": "pip install audiocraft"
+  },
+  {
+    "name": "real-esrgan",
+    "titel": "Real-ESRGAN",
+    "kurzbeschreibung": "Upscaling und Restaurierung von Bildern mit ESRGAN-Modellen.",
+    "en": {
+      "titel": "Real-ESRGAN",
+      "kurzbeschreibung": "Image upscaling and restoration with ESRGAN models."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/xinntao/Real-ESRGAN",
+    "docs": "https://github.com/xinntao/Real-ESRGAN",
+    "download": "https://github.com/xinntao/Real-ESRGAN/releases",
+    "install": "pip install realesrgan"
+  },
+  {
+    "name": "rembg",
+    "titel": "rembg",
+    "kurzbeschreibung": "Entfernt Hintergründe aus Bildern über ONNX-Modelle.",
+    "en": {
+      "titel": "rembg",
+      "kurzbeschreibung": "Removes image backgrounds with ONNX models."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/danielgatis/rembg",
+    "docs": "https://github.com/danielgatis/rembg",
+    "download": "https://pypi.org/project/rembg/",
+    "install": "pip install rembg"
+  },
+  {
+    "name": "ffmpeg",
+    "titel": "FFmpeg",
+    "kurzbeschreibung": "Kommandozeilen-Werkzeug zum Konvertieren, Schneiden und Kodieren von Audio und Video.",
+    "en": {
+      "titel": "FFmpeg",
+      "kurzbeschreibung": "Command-line tool for converting, cutting and encoding audio and video."
+    },
+    "kategorie": "Medien",
+    "sprache": "C",
+    "lizenz": "LGPL-2.1-or-later",
+    "repo": "https://github.com/FFmpeg/FFmpeg",
+    "docs": "https://ffmpeg.org/documentation.html",
+    "download": "https://ffmpeg.org/download.html",
+    "install": "brew install ffmpeg"
+  },
+  {
+    "name": "opencv",
+    "titel": "OpenCV",
+    "kurzbeschreibung": "Bildverarbeitungsbibliothek für Filter, Analyse und Kamerastreams.",
+    "en": {
+      "titel": "OpenCV",
+      "kurzbeschreibung": "Computer vision library for filters, analysis and camera streams."
+    },
+    "kategorie": "Medien",
+    "sprache": "C++, Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/opencv/opencv",
+    "docs": "https://github.com/opencv/opencv/wiki",
+    "download": "https://pypi.org/project/opencv-python/",
+    "install": "pip install opencv-python"
+  },
+  {
+    "name": "moviepy",
+    "titel": "MoviePy",
+    "kurzbeschreibung": "Python-Bibliothek zum Schneiden und Zusammensetzen von Videos.",
+    "en": {
+      "titel": "MoviePy",
+      "kurzbeschreibung": "Python library for cutting and assembling video."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/Zulko/moviepy",
+    "docs": "https://zulko.github.io/moviepy/",
+    "download": "https://pypi.org/project/moviepy/",
+    "install": "pip install moviepy"
+  },
+  {
+    "name": "animatediff",
+    "titel": "AnimateDiff",
+    "kurzbeschreibung": "Animiert Stable-Diffusion-Modelle für kurze Videoclips.",
+    "en": {
+      "titel": "AnimateDiff",
+      "kurzbeschreibung": "Animates Stable Diffusion models into short video clips."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/guoyww/AnimateDiff",
+    "docs": "https://github.com/guoyww/AnimateDiff",
+    "download": "https://github.com/guoyww/AnimateDiff",
+    "install": "git clone https://github.com/guoyww/AnimateDiff && cd AnimateDiff && pip install -r requirements.txt"
+  },
+  {
+    "name": "wan2-1",
+    "titel": "Wan2.1",
+    "kurzbeschreibung": "Offene Videomodelle von Alibaba für Text-zu-Video und Bild-zu-Video.",
+    "en": {
+      "titel": "Wan2.1",
+      "kurzbeschreibung": "Open video models from Alibaba for text-to-video and image-to-video."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/Wan-Video/Wan2.1",
+    "docs": "https://github.com/Wan-Video/Wan2.1",
+    "download": "https://github.com/Wan-Video/Wan2.1",
+    "install": "git clone https://github.com/Wan-Video/Wan2.1 && cd Wan2.1 && pip install -r requirements.txt"
+  },
+  {
+    "name": "ltx-video",
+    "titel": "LTX-Video",
+    "kurzbeschreibung": "Schnelles Videomodell von Lightricks für Text- und Bild-zu-Video.",
+    "en": {
+      "titel": "LTX-Video",
+      "kurzbeschreibung": "Fast video model from Lightricks for text-to-video and image-to-video."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/Lightricks/LTX-Video",
+    "docs": "https://github.com/Lightricks/LTX-Video",
+    "download": "https://github.com/Lightricks/LTX-Video",
+    "install": "git clone https://github.com/Lightricks/LTX-Video && cd LTX-Video && pip install -r requirements.txt"
+  },
+  {
+    "name": "framepack",
+    "titel": "FramePack",
+    "kurzbeschreibung": "Video-Generierung mit fester Speichernutzung, auch auf kleineren GPUs.",
+    "en": {
+      "titel": "FramePack",
+      "kurzbeschreibung": "Video generation with constant memory use, including smaller GPUs."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/lllyasviel/FramePack",
+    "docs": "https://github.com/lllyasviel/FramePack",
+    "download": "https://github.com/lllyasviel/FramePack",
+    "install": "git clone https://github.com/lllyasviel/FramePack && cd FramePack && pip install -r requirements.txt"
+  },
+  {
+    "name": "ultimate-vocal-remover",
+    "titel": "Ultimate Vocal Remover",
+    "kurzbeschreibung": "Grafische Oberfläche zum Trennen von Gesang und Instrumentals.",
+    "en": {
+      "titel": "Ultimate Vocal Remover",
+      "kurzbeschreibung": "Desktop interface for separating vocals and instrumentals."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/Anjok07/ultimatevocalremovergui",
+    "docs": "https://github.com/Anjok07/ultimatevocalremovergui",
+    "download": "https://github.com/Anjok07/ultimatevocalremovergui/releases",
+    "install": "git clone https://github.com/Anjok07/ultimatevocalremovergui && cd ultimatevocalremovergui && pip install -r requirements.txt"
+  },
+  {
+    "name": "spleeter",
+    "titel": "Spleeter",
+    "kurzbeschreibung": "Stem-Separation von Deezer mit vortrainierten Modellen.",
+    "en": {
+      "titel": "Spleeter",
+      "kurzbeschreibung": "Stem separation from Deezer with pretrained models."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/deezer/spleeter",
+    "docs": "https://github.com/deezer/spleeter",
+    "download": "https://pypi.org/project/spleeter/",
+    "install": "pip install spleeter"
+  },
+  {
+    "name": "stable-diffusion-cpp",
+    "titel": "stable-diffusion.cpp",
+    "kurzbeschreibung": "C++-Implementierung von Stable Diffusion für GGUF-Modelle ohne Python.",
+    "en": {
+      "titel": "stable-diffusion.cpp",
+      "kurzbeschreibung": "C++ implementation of Stable Diffusion for GGUF models without Python."
+    },
+    "kategorie": "Medien",
+    "sprache": "C++",
+    "lizenz": "MIT",
+    "repo": "https://github.com/leejet/stable-diffusion.cpp",
+    "docs": "https://github.com/leejet/stable-diffusion.cpp",
+    "download": "https://github.com/leejet/stable-diffusion.cpp/releases",
+    "install": "git clone https://github.com/leejet/stable-diffusion.cpp && cd stable-diffusion.cpp && cmake -B build && cmake --build build --config Release"
+  },
+  {
+    "name": "hunyuanvideo",
+    "titel": "HunyuanVideo",
+    "kurzbeschreibung": "Offenes Videomodell von Tencent für Text-zu-Video.",
+    "en": {
+      "titel": "HunyuanVideo",
+      "kurzbeschreibung": "Open video model from Tencent for text-to-video."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Tencent Hunyuan Community License",
+    "repo": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+    "docs": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+    "download": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+    "install": "git clone https://github.com/Tencent-Hunyuan/HunyuanVideo && cd HunyuanVideo && pip install -r requirements.txt"
+  }
+]

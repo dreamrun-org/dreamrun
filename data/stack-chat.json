@@ -1,0 +1,1220 @@
+[
+  {
+    "name": "chat-qwen15",
+    "titel": "Qwen 1,5B Chat",
+    "kurzbeschreibung": "Ein 1,5-Milliarden-Parameter-Chatmodell als Q4_K_M.",
+    "beschreibung": "Ein 1,5-Milliarden-Parameter-Chatmodell als Q4_K_M. Läuft auch ohne Grafikkarte auf aktuellen Laptops und reicht für kurze Gespräche, Zusammenfassungen und Textarbeit.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Modell qwen2.5-1.5b-instruct-q4_k_m.gguf (ca. 1,04 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m qwen2.5-1.5b-instruct-q4_k_m.gguf -c 4096 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Qwen 1,5B Chat",
+      "kurzbeschreibung": "A 1.5-billion-parameter chat model in Q4_K_M.",
+      "beschreibung": "A 1.5-billion-parameter chat model in Q4_K_M. Runs on current laptops without a graphics card and is enough for short conversations, summaries and text work.",
+      "anleitung": [
+        "Download qwen2.5-1.5b-instruct-q4_k_m.gguf (about 1.04 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m qwen2.5-1.5b-instruct-q4_k_m.gguf -c 4096 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
+      "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
+      "datei": "qwen2.5-1.5b-instruct-q4_k_m.gguf",
+      "groesseGb": 1.04,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-qwen3b",
+    "titel": "Qwen 3B Chat",
+    "kurzbeschreibung": "Die mittlere Größe der Qwen2.5-Reihe: sprachlich deutlich sicherer als die kleinen Varianten und auf Rechnern ohne dedizierte GPU noch gut benutzbar..",
+    "beschreibung": "Die mittlere Größe der Qwen2.5-Reihe: sprachlich deutlich sicherer als die kleinen Varianten und auf Rechnern ohne dedizierte GPU noch gut benutzbar.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF",
+    "lizenz": "other",
+    "anleitung": [
+      "Modell qwen2.5-3b-instruct-q4_k_m.gguf (ca. 1,96 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m qwen2.5-3b-instruct-q4_k_m.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Qwen 3B Chat",
+      "kurzbeschreibung": "The middle size of the Qwen2.5 family: noticeably more fluent than the small variants and still usable on machines without a dedicated GPU..",
+      "beschreibung": "The middle size of the Qwen2.5 family: noticeably more fluent than the small variants and still usable on machines without a dedicated GPU.",
+      "anleitung": [
+        "Download qwen2.5-3b-instruct-q4_k_m.gguf (about 1.96 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m qwen2.5-3b-instruct-q4_k_m.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+      "datei": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "groesseGb": 1.96,
+      "lizenz": "other",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-qwen14b",
+    "titel": "Qwen 14B Chat",
+    "kurzbeschreibung": "Das 14B-Instruct-Modell als einzelne Q4_K_M-Datei.",
+    "beschreibung": "Das 14B-Instruct-Modell als einzelne Q4_K_M-Datei. Deutlich stärker bei längeren Texten und schwierigeren Fragen, braucht dafür aber deutlich mehr Arbeitsspeicher und eine GPU.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 16,
+    "vram": 11,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Qwen2.5-14B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Modell Qwen2.5-14B-Instruct-Q4_K_M.gguf (ca. 8,37 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m Qwen2.5-14B-Instruct-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Qwen 14B Chat",
+      "kurzbeschreibung": "The 14B instruct model as a single Q4_K_M file.",
+      "beschreibung": "The 14B instruct model as a single Q4_K_M file. Noticeably stronger on long texts and harder questions, but it needs much more memory and a GPU.",
+      "anleitung": [
+        "Download Qwen2.5-14B-Instruct-Q4_K_M.gguf (about 8.37 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m Qwen2.5-14B-Instruct-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Qwen2.5-14B-Instruct-GGUF",
+      "revision": "05244aa5d871c661c80082a15d3bce44714d068d",
+      "datei": "Qwen2.5-14B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 8.37,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 13,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-llama32-1b",
+    "titel": "Llama 3.2 1B",
+    "kurzbeschreibung": "Das kleinste Llama-3.2-Instruct-Modell.",
+    "beschreibung": "Das kleinste Llama-3.2-Instruct-Modell. Antwortet schnell, läuft überall und eignet sich für einfache Assistenten und Tests von Abläufen.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 2,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Llama-3.2-1B-Instruct-GGUF",
+    "lizenz": "llama3.2",
+    "anleitung": [
+      "Modell Llama-3.2-1B-Instruct-Q4_K_M.gguf (ca. 0,75 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m Llama-3.2-1B-Instruct-Q4_K_M.gguf -c 4096 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Llama 3.2 1B",
+      "kurzbeschreibung": "The smallest Llama 3.2 instruct model.",
+      "beschreibung": "The smallest Llama 3.2 instruct model. Answers quickly, runs anywhere and suits simple assistants and workflow tests.",
+      "anleitung": [
+        "Download Llama-3.2-1B-Instruct-Q4_K_M.gguf (about 0.75 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m Llama-3.2-1B-Instruct-Q4_K_M.gguf -c 4096 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
+      "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
+      "datei": "Llama-3.2-1B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 0.75,
+      "lizenz": "llama3.2",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-llama32-3b",
+    "titel": "Llama 3.2 3B",
+    "kurzbeschreibung": "Drei Milliarden Parameter mit gutem Verhältnis aus Qualität und Tempo.",
+    "beschreibung": "Drei Milliarden Parameter mit gutem Verhältnis aus Qualität und Tempo. Ein solider Standard für lokale Chats auf CPU oder kleiner GPU.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "lizenz": "llama3.2",
+    "anleitung": [
+      "Modell Llama-3.2-3B-Instruct-Q4_K_M.gguf (ca. 1,88 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m Llama-3.2-3B-Instruct-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Llama 3.2 3B",
+      "kurzbeschreibung": "Three billion parameters with a good balance of quality and speed.",
+      "beschreibung": "Three billion parameters with a good balance of quality and speed. A solid default for local chats on CPU or a small GPU.",
+      "anleitung": [
+        "Download Llama-3.2-3B-Instruct-Q4_K_M.gguf (about 1.88 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m Llama-3.2-3B-Instruct-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+      "datei": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 1.88,
+      "lizenz": "llama3.2",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-llama31-8b",
+    "titel": "Llama 3.1 8B",
+    "kurzbeschreibung": "Das 8B-Instruct-Modell von Meta als Q4_K_M.",
+    "beschreibung": "Das 8B-Instruct-Modell von Meta als Q4_K_M. Ein vielfach erprobter Allrounder für Chat, Zusammenfassungen und kleinere Programmieraufgaben.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 6,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+    "lizenz": "llama3.1",
+    "anleitung": [
+      "Modell Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf (ca. 4,58 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Llama 3.1 8B",
+      "kurzbeschreibung": "Meta’s 8B instruct model in Q4_K_M.",
+      "beschreibung": "Meta’s 8B instruct model in Q4_K_M. A widely tested all-rounder for chat, summaries and smaller programming tasks.",
+      "anleitung": [
+        "Download Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf (about 4.58 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+      "revision": "bf5b95e96dac0462e2a09145ec66cae9a3f12067",
+      "datei": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 4.58,
+      "lizenz": "llama3.1",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-mistral-7b",
+    "titel": "Mistral 7B",
+    "kurzbeschreibung": "Mistral 7B Instruct v0.3, ein kompaktes Modell mit erweitertem Vokabular.",
+    "beschreibung": "Mistral 7B Instruct v0.3, ein kompaktes Modell mit erweitertem Vokabular. Läuft auf einer GPU mit 6 GB VRAM und ist eine gute Basis für eigene Assistenten.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 6,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Modell Mistral-7B-Instruct-v0.3-Q4_K_M.gguf (ca. 4,07 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m Mistral-7B-Instruct-v0.3-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Mistral 7B",
+      "kurzbeschreibung": "Mistral 7B Instruct v0.3, a compact model with an extended vocabulary.",
+      "beschreibung": "Mistral 7B Instruct v0.3, a compact model with an extended vocabulary. Runs on a GPU with 6 GB of VRAM and is a good base for custom assistants.",
+      "anleitung": [
+        "Download Mistral-7B-Instruct-v0.3-Q4_K_M.gguf (about 4.07 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m Mistral-7B-Instruct-v0.3-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+      "revision": "61fd4167fff3ab01ee1cfe0da183fa27a944db48",
+      "datei": "Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+      "groesseGb": 4.07,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-gemma2-2b",
+    "titel": "Gemma 2 2B",
+    "kurzbeschreibung": "Googles Gemma-2-Modell mit zwei Milliarden Parametern.",
+    "beschreibung": "Googles Gemma-2-Modell mit zwei Milliarden Parametern. Klein, schnell und für deutsche Alltagstexte brauchbar.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/gemma-2-2b-it-GGUF",
+    "lizenz": "gemma",
+    "anleitung": [
+      "Modell gemma-2-2b-it-Q4_K_M.gguf (ca. 1,59 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m gemma-2-2b-it-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Gemma 2 2B",
+      "kurzbeschreibung": "Google’s Gemma 2 model with two billion parameters.",
+      "beschreibung": "Google’s Gemma 2 model with two billion parameters. Small, fast and workable for everyday German text.",
+      "anleitung": [
+        "Download gemma-2-2b-it-Q4_K_M.gguf (about 1.59 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m gemma-2-2b-it-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/gemma-2-2b-it-GGUF",
+      "revision": "855f67caed130e1befc571b52bd181be2e858883",
+      "datei": "gemma-2-2b-it-Q4_K_M.gguf",
+      "groesseGb": 1.59,
+      "lizenz": "gemma",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-gemma2-9b",
+    "titel": "Gemma 2 9B",
+    "kurzbeschreibung": "Die 9B-Variante von Gemma 2 in Q4_K_M.",
+    "beschreibung": "Die 9B-Variante von Gemma 2 in Q4_K_M. Liefert ausführlichere Antworten als die kleinen Modelle und passt auf GPUs ab 8 GB.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 16,
+    "vram": 7,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/gemma-2-9b-it-GGUF",
+    "lizenz": "gemma",
+    "anleitung": [
+      "Modell gemma-2-9b-it-Q4_K_M.gguf (ca. 5,37 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m gemma-2-9b-it-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Gemma 2 9B",
+      "kurzbeschreibung": "The 9B Gemma 2 variant in Q4_K_M.",
+      "beschreibung": "The 9B Gemma 2 variant in Q4_K_M. Gives more detailed answers than the small models and fits on GPUs from 8 GB.",
+      "anleitung": [
+        "Download gemma-2-9b-it-Q4_K_M.gguf (about 5.37 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m gemma-2-9b-it-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/gemma-2-9b-it-GGUF",
+      "revision": "d731033f3dc4018261fd39896e50984d398b4ac5",
+      "datei": "gemma-2-9b-it-Q4_K_M.gguf",
+      "groesseGb": 5.37,
+      "lizenz": "gemma",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 9,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-phi35-mini",
+    "titel": "Phi-3.5 mini",
+    "kurzbeschreibung": "Microsofts 3,8B-Modell mit Fokus auf Reasoning und Code.",
+    "beschreibung": "Microsofts 3,8B-Modell mit Fokus auf Reasoning und Code. Kompakt genug für Laptops, überraschend gut bei knappen Erklärungen.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 4,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF",
+    "lizenz": "mit",
+    "anleitung": [
+      "Modell Phi-3.5-mini-instruct-Q4_K_M.gguf (ca. 2,23 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m Phi-3.5-mini-instruct-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Phi-3.5 mini",
+      "kurzbeschreibung": "Microsoft’s 3.8B model focused on reasoning and code.",
+      "beschreibung": "Microsoft’s 3.8B model focused on reasoning and code. Compact enough for laptops and surprisingly good at concise explanations.",
+      "anleitung": [
+        "Download Phi-3.5-mini-instruct-Q4_K_M.gguf (about 2.23 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m Phi-3.5-mini-instruct-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Phi-3.5-mini-instruct-GGUF",
+      "revision": "6d70da17e749a471ccb62ade694486011a75cda3",
+      "datei": "Phi-3.5-mini-instruct-Q4_K_M.gguf",
+      "groesseGb": 2.23,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 5,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-smollm2-17b",
+    "titel": "SmolLM2 1,7B",
+    "kurzbeschreibung": "Ein auf Alltagstexte trainiertes 1,7B-Modell von Hugging Face.",
+    "beschreibung": "Ein auf Alltagstexte trainiertes 1,7B-Modell von Hugging Face. Sehr klein, schnell und für einfache Chat-Aufgaben gedacht.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 2,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/SmolLM2-1.7B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Modell SmolLM2-1.7B-Instruct-Q4_K_M.gguf (ca. 0,98 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m SmolLM2-1.7B-Instruct-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "SmolLM2 1,7B",
+      "kurzbeschreibung": "A 1.7B model from Hugging Face trained on everyday text.",
+      "beschreibung": "A 1.7B model from Hugging Face trained on everyday text. Very small, fast and intended for simple chat tasks.",
+      "anleitung": [
+        "Download SmolLM2-1.7B-Instruct-Q4_K_M.gguf (about 0.98 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m SmolLM2-1.7B-Instruct-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
+      "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
+      "datei": "SmolLM2-1.7B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 0.98,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-smollm2-360m",
+    "titel": "SmolLM2 360M",
+    "kurzbeschreibung": "Das kleinste Modell im Katalog: 360 Millionen Parameter, unter 300 MB.",
+    "beschreibung": "Das kleinste Modell im Katalog: 360 Millionen Parameter, unter 300 MB. Gut zum Ausprobieren der Technik, nicht für anspruchsvolle Antworten.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 2,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Modell SmolLM2-360M-Instruct-Q4_K_M.gguf (ca. 0,25 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m SmolLM2-360M-Instruct-Q4_K_M.gguf -c 4096 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "SmolLM2 360M",
+      "kurzbeschreibung": "The smallest model in the catalogue: 360 million parameters, under 300 MB.",
+      "beschreibung": "The smallest model in the catalogue: 360 million parameters, under 300 MB. Good for trying out the setup, not for demanding answers.",
+      "anleitung": [
+        "Download SmolLM2-360M-Instruct-Q4_K_M.gguf (about 0.25 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m SmolLM2-360M-Instruct-Q4_K_M.gguf -c 4096 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+      "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+      "datei": "SmolLM2-360M-Instruct-Q4_K_M.gguf",
+      "groesseGb": 0.25,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-tinyllama",
+    "titel": "TinyLlama 1,1B",
+    "kurzbeschreibung": "TinyLlama, ein 1,1B-Chatmodell mit sehr geringem Speicherbedarf.",
+    "beschreibung": "TinyLlama, ein 1,1B-Chatmodell mit sehr geringem Speicherbedarf. Läuft auf älteren Rechnern und in Containern mit engen Limits.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 2,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Modell tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (ca. 0,62 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf -c 4096 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "TinyLlama 1,1B",
+      "kurzbeschreibung": "TinyLlama, a 1.1B chat model with very low memory needs.",
+      "beschreibung": "TinyLlama, a 1.1B chat model with very low memory needs. Runs on older machines and in tightly limited containers.",
+      "anleitung": [
+        "Download tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf (about 0.62 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf -c 4096 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+      "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+      "datei": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+      "groesseGb": 0.62,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-r1-qwen7b",
+    "titel": "R1 Distill Qwen 7B",
+    "kurzbeschreibung": "Ein Destillat von DeepSeek-R1 auf Qwen-Basis.",
+    "beschreibung": "Ein Destillat von DeepSeek-R1 auf Qwen-Basis. Schreibt Zwischenschritte aus, was bei Logik- und Rechenaufgaben hilft, aber längere Antworten erzeugt.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 6,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF",
+    "lizenz": "mit",
+    "anleitung": [
+      "Modell DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf (ca. 4,36 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "R1 Distill Qwen 7B",
+      "kurzbeschreibung": "A DeepSeek-R1 distillation on a Qwen base.",
+      "beschreibung": "A DeepSeek-R1 distillation on a Qwen base. Writes out intermediate steps, which helps with logic and maths but produces longer answers.",
+      "anleitung": [
+        "Download DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf (about 4.36 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF",
+      "revision": "361004151d4f4f6b446dc5e6d46fbf4422a80d5f",
+      "datei": "DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf",
+      "groesseGb": 4.36,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-r1-llama8b",
+    "titel": "R1 Distill Llama 8B",
+    "kurzbeschreibung": "Die Llama-8B-Variante des R1-Destillats.",
+    "beschreibung": "Die Llama-8B-Variante des R1-Destillats. Ähnlich gesprächig wie das Qwen-Destillat, mit etwas anderem Ton und eigener Schwächenverteilung.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 6,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF",
+    "lizenz": "mit",
+    "anleitung": [
+      "Modell DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf (ca. 4,58 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "R1 Distill Llama 8B",
+      "kurzbeschreibung": "The Llama 8B variant of the R1 distillation.",
+      "beschreibung": "The Llama 8B variant of the R1 distillation. About as chatty as the Qwen version, with a somewhat different tone and its own weak spots.",
+      "anleitung": [
+        "Download DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf (about 4.58 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF",
+      "revision": "935d400c2ed1a29cc2a1045df25ec7998fb4dfe4",
+      "datei": "DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf",
+      "groesseGb": 4.58,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-falcon3-7b",
+    "titel": "Falcon3 7B",
+    "kurzbeschreibung": "Falcon3 von TII in der 7B-Instruct-Variante.",
+    "beschreibung": "Falcon3 von TII in der 7B-Instruct-Variante. Mehrsprachig trainiert und eine Alternative zu den üblichen Llama- und Qwen-Modellen.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 6,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Falcon3-7B-Instruct-GGUF",
+    "lizenz": "other",
+    "anleitung": [
+      "Modell Falcon3-7B-Instruct-Q4_K_M.gguf (ca. 4,26 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m Falcon3-7B-Instruct-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Falcon3 7B",
+      "kurzbeschreibung": "TII’s Falcon3 in the 7B instruct variant.",
+      "beschreibung": "TII’s Falcon3 in the 7B instruct variant. Trained multilingually and an alternative to the usual Llama and Qwen models.",
+      "anleitung": [
+        "Download Falcon3-7B-Instruct-Q4_K_M.gguf (about 4.26 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m Falcon3-7B-Instruct-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Falcon3-7B-Instruct-GGUF",
+      "revision": "808173089c283af58de6ca926db1e591fc89f2ea",
+      "datei": "Falcon3-7B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 4.26,
+      "lizenz": "other",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-olmo2-7b",
+    "titel": "OLMo 2 7B",
+    "kurzbeschreibung": "OLMo 2 von Allen AI, vollständig offen trainiert.",
+    "beschreibung": "OLMo 2 von Allen AI, vollständig offen trainiert. Für alle interessant, die den Trainingsweg des Modells nachvollziehen wollen.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 6,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/OLMo-2-1124-7B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Modell OLMo-2-1124-7B-Instruct-Q4_K_M.gguf (ca. 4,16 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m OLMo-2-1124-7B-Instruct-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "OLMo 2 7B",
+      "kurzbeschreibung": "OLMo 2 from Allen AI, trained fully in the open.",
+      "beschreibung": "OLMo 2 from Allen AI, trained fully in the open. Interesting for anyone who wants to trace how the model was built.",
+      "anleitung": [
+        "Download OLMo-2-1124-7B-Instruct-Q4_K_M.gguf (about 4.16 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m OLMo-2-1124-7B-Instruct-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/OLMo-2-1124-7B-Instruct-GGUF",
+      "revision": "01a56cca7da47f11851889af56ec36a9e75ceac8",
+      "datei": "OLMo-2-1124-7B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 4.16,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-yi15-6b",
+    "titel": "Yi 1.5 6B",
+    "kurzbeschreibung": "Yi-1.5-Chat mit sechs Milliarden Parametern.",
+    "beschreibung": "Yi-1.5-Chat mit sechs Milliarden Parametern. Stärker auf Chinesisch und Englisch als auf Deutsch, dafür sehr kontexttreu.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 5,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Yi-1.5-6B-Chat-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Modell Yi-1.5-6B-Chat-Q4_K_M.gguf (ca. 3,42 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m Yi-1.5-6B-Chat-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Yi 1.5 6B",
+      "kurzbeschreibung": "Yi 1.5 Chat with six billion parameters.",
+      "beschreibung": "Yi 1.5 Chat with six billion parameters. Stronger in Chinese and English than in German, but very faithful to context.",
+      "anleitung": [
+        "Download Yi-1.5-6B-Chat-Q4_K_M.gguf (about 3.42 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m Yi-1.5-6B-Chat-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Yi-1.5-6B-Chat-GGUF",
+      "revision": "d91a0cede594cb9f627e4601b8660b55d09dd3c2",
+      "datei": "Yi-1.5-6B-Chat-Q4_K_M.gguf",
+      "groesseGb": 3.42,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 6,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-hermes3-8b",
+    "titel": "Hermes 3 8B",
+    "kurzbeschreibung": "Ein auf Anweisungen und Rollenspiel feinabgestimmtes Llama-3.1-Derivat von Nous Research.",
+    "beschreibung": "Ein auf Anweisungen und Rollenspiel feinabgestimmtes Llama-3.1-Derivat von Nous Research. Folgt langen Systemvorgaben recht zuverlässig.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 6,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Hermes-3-Llama-3.1-8B-GGUF",
+    "lizenz": "llama3",
+    "anleitung": [
+      "Modell Hermes-3-Llama-3.1-8B-Q4_K_M.gguf (ca. 4,58 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m Hermes-3-Llama-3.1-8B-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Hermes 3 8B",
+      "kurzbeschreibung": "A Llama 3.1 derivative from Nous Research fine-tuned for instructions and role play.",
+      "beschreibung": "A Llama 3.1 derivative from Nous Research fine-tuned for instructions and role play. Follows long system prompts fairly reliably.",
+      "anleitung": [
+        "Download Hermes-3-Llama-3.1-8B-Q4_K_M.gguf (about 4.58 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m Hermes-3-Llama-3.1-8B-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Hermes-3-Llama-3.1-8B-GGUF",
+      "revision": "223c8e24dec0f863b6abe4c89bf20f6941b805e2",
+      "datei": "Hermes-3-Llama-3.1-8B-Q4_K_M.gguf",
+      "groesseGb": 4.58,
+      "lizenz": "llama3",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-nemotron-mini-4b",
+    "titel": "Nemotron Mini 4B",
+    "kurzbeschreibung": "NVIDIAs kompaktes 4B-Instruct-Modell.",
+    "beschreibung": "NVIDIAs kompaktes 4B-Instruct-Modell. Für Chat und einfache Auswertung gedacht und klein genug für Einsteiger-Hardware.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 4,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Nemotron-Mini-4B-Instruct-GGUF",
+    "lizenz": "other",
+    "anleitung": [
+      "Modell Nemotron-Mini-4B-Instruct-Q4_K_M.gguf (ca. 2,51 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m Nemotron-Mini-4B-Instruct-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Nemotron Mini 4B",
+      "kurzbeschreibung": "NVIDIA’s compact 4B instruct model.",
+      "beschreibung": "NVIDIA’s compact 4B instruct model. Intended for chat and simple extraction, and small enough for entry-level hardware.",
+      "anleitung": [
+        "Download Nemotron-Mini-4B-Instruct-Q4_K_M.gguf (about 2.51 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m Nemotron-Mini-4B-Instruct-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Nemotron-Mini-4B-Instruct-GGUF",
+      "revision": "fb49cde090c86092d89905bea2ffc41c23c2615e",
+      "datei": "Nemotron-Mini-4B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 2.51,
+      "lizenz": "other",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 5,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-glm4-9b",
+    "titel": "GLM-4 9B",
+    "kurzbeschreibung": "GLM-4-9B-Chat aus der Zhipu-Reihe.",
+    "beschreibung": "GLM-4-9B-Chat aus der Zhipu-Reihe. Mehrsprachig, mit langem Kontext und einem etwas anderen Antwortstil als die Llama-Modelle.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 16,
+    "vram": 7,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/glm-4-9b-chat-GGUF",
+    "lizenz": "other",
+    "anleitung": [
+      "Modell glm-4-9b-chat-Q4_K_M.gguf (ca. 5,82 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m glm-4-9b-chat-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "GLM-4 9B",
+      "kurzbeschreibung": "GLM-4-9B-Chat from the Zhipu family.",
+      "beschreibung": "GLM-4-9B-Chat from the Zhipu family. Multilingual, with a long context and a somewhat different answering style than the Llama models.",
+      "anleitung": [
+        "Download glm-4-9b-chat-Q4_K_M.gguf (about 5.82 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m glm-4-9b-chat-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/glm-4-9b-chat-GGUF",
+      "revision": "74a33eafa149550a60bff0fdafcdd34caa6df9f0",
+      "datei": "glm-4-9b-chat-Q4_K_M.gguf",
+      "groesseGb": 5.82,
+      "lizenz": "other",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 9,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-internlm25-7b",
+    "titel": "InternLM 2.5 7B",
+    "kurzbeschreibung": "InternLM 2.5 als 7B-Chatmodell.",
+    "beschreibung": "InternLM 2.5 als 7B-Chatmodell. Solide bei Tabellen und strukturierten Antworten, vor allem in englischen und chinesischen Texten.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 6,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/internlm2_5-7b-chat-GGUF",
+    "lizenz": "other",
+    "anleitung": [
+      "Modell internlm2_5-7b-chat-Q4_K_M.gguf (ca. 4,39 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m internlm2_5-7b-chat-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "InternLM 2.5 7B",
+      "kurzbeschreibung": "InternLM 2.5 as a 7B chat model.",
+      "beschreibung": "InternLM 2.5 as a 7B chat model. Solid on tables and structured answers, especially in English and Chinese text.",
+      "anleitung": [
+        "Download internlm2_5-7b-chat-Q4_K_M.gguf (about 4.39 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m internlm2_5-7b-chat-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/internlm2_5-7b-chat-GGUF",
+      "revision": "34fdc9783472bb1fd7d1d04a412d1f2ae029459a",
+      "datei": "internlm2_5-7b-chat-Q4_K_M.gguf",
+      "groesseGb": 4.39,
+      "lizenz": "other",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "chat-mistral-nemo-12b",
+    "titel": "Mistral Nemo 12B",
+    "kurzbeschreibung": "Mistral Nemo mit zwölf Milliarden Parametern und langem Kontext.",
+    "beschreibung": "Mistral Nemo mit zwölf Milliarden Parametern und langem Kontext. Eine Zwischengröße zwischen 8B und 14B, die auf eine GPU mit 9 GB VRAM passt.",
+    "kategorie": "Chat",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 16,
+    "vram": 9,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Modell Mistral-Nemo-Instruct-2407-Q4_K_M.gguf (ca. 6,96 GB) von Hugging Face laden.",
+      "llama.cpp installieren – nativ mit brew install llama.cpp oder als Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "llama-server mit -m Mistral-Nemo-Instruct-2407-Q4_K_M.gguf -c 8192 starten und http://127.0.0.1:8080 öffnen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Mistral Nemo 12B",
+      "kurzbeschreibung": "Mistral Nemo with twelve billion parameters and a long context.",
+      "beschreibung": "Mistral Nemo with twelve billion parameters and a long context. A middle size between 8B and 14B that fits on a GPU with 9 GB of VRAM.",
+      "anleitung": [
+        "Download Mistral-Nemo-Instruct-2407-Q4_K_M.gguf (about 6.96 GB) from Hugging Face.",
+        "Install llama.cpp natively with brew install llama.cpp or use the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Start llama-server with -m Mistral-Nemo-Instruct-2407-Q4_K_M.gguf -c 8192 and open http://127.0.0.1:8080."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+      "revision": "a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908",
+      "datei": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+      "groesseGb": 6.96,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 11,
+      "geprueftAm": "2026-12-03"
+    }
+  }
+]

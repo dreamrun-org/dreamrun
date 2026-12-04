@@ -1,0 +1,207 @@
+{
+ "stack": "audio-wav2vec2-deutsch",
+ "repo": "facebook/wav2vec2-large-xlsr-53-german",
+ "revision": "97e1c5b2b100529bbbd80d32c5b6862116beffab",
+ "fetchedAt": "2026-12-03T21:59:44.418Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/facebook/wav2vec2-large-xlsr-53-german/tree/97e1c5b2b100529bbbd80d32c5b6862116beffab?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "d699711d884c16db686245dffb53739ddf85119c",
+     "size": 736,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "740137cb449f4a6889589c07ad1d12905238f43c",
+     "size": 1851,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "3538b9188b8d6d4438af7dcd0b9be3c17a1c4c37",
+     "size": 1294,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "f1f57a142f0184be7c363d574550d268a5e18dc7",
+     "size": 1261917872,
+     "lfs": {
+      "oid": "467fda8e040dc37804dbaf0959d07ad5894b3a44b3792a00f8879be6a87de197",
+      "size": 1261917872,
+      "pointerSize": 135
+     },
+     "xetHash": "0213df30465cb8cf32d80fdae402ab2218f0c3a457981c0bc8308d2eac64ef19",
+     "path": "flax_model.msgpack"
+    },
+    {
+     "type": "file",
+     "oid": "0886a48276922a77013d8aa4681192138ae90d90",
+     "size": 158,
+     "path": "preprocessor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "50612580fb58f98a4060aec23247ae57777ff55d",
+     "size": 1262075543,
+     "lfs": {
+      "oid": "5948c2eb7b6978e2a4988039ab2e0132a23c06b4dabef890dd576d4e16cf22e7",
+      "size": 1262075543,
+      "pointerSize": 135
+     },
+     "xetHash": "7936c2dec978271c4c15ef23835002e9600e89dedb5e2d701c36ec6142bd1daf",
+     "path": "pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "25bc39604f72700b3b8e10bd69bb2f227157edd1",
+     "size": 85,
+     "path": "special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "b697a2e587509ea01d4df3b3c7ddbbc26063e652",
+     "size": 378,
+     "path": "tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "f8594c74f2bc1e326b0b76a52d743a0fe0730d1e",
+     "size": 330,
+     "path": "vocab.json"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/facebook/wav2vec2-large-xlsr-53-german?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "621ffdc136468d709f17ae7e",
+    "id": "facebook/wav2vec2-large-xlsr-53-german",
+    "private": false,
+    "pipeline_tag": "automatic-speech-recognition",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "pytorch",
+     "jax",
+     "wav2vec2",
+     "automatic-speech-recognition",
+     "speech",
+     "audio",
+     "de",
+     "dataset:common_voice",
+     "license:apache-2.0",
+     "endpoints_compatible",
+     "deploy:azure",
+     "region:us"
+    ],
+    "downloads": 2055,
+    "likes": 4,
+    "modelId": "facebook/wav2vec2-large-xlsr-53-german",
+    "author": "facebook",
+    "sha": "97e1c5b2b100529bbbd80d32c5b6862116beffab",
+    "lastModified": "2021-07-06T02:46:28.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "architectures": [
+      "Wav2Vec2ForCTC"
+     ],
+     "model_type": "wav2vec2",
+     "tokenizer_config": {
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "unk_token": "<unk>",
+      "pad_token": "<pad>"
+     }
+    },
+    "cardData": {
+     "language": "de",
+     "datasets": [
+      "common_voice"
+     ],
+     "tags": [
+      "speech",
+      "audio",
+      "automatic-speech-recognition"
+     ],
+     "license": "apache-2.0"
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModelForCTC",
+     "pipeline_tag": "automatic-speech-recognition",
+     "processor": "AutoProcessor"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "flax_model.msgpack"
+     },
+     {
+      "rfilename": "preprocessor_config.json"
+     },
+     {
+      "rfilename": "pytorch_model.bin"
+     },
+     {
+      "rfilename": "special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer_config.json"
+     },
+     {
+      "rfilename": "vocab.json"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [],
+    "createdAt": "2022-03-02T23:29:05.000Z",
+    "usedStorage": 3785948447
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/facebook/wav2vec2-large-xlsr-53-german/resolve/97e1c5b2b100529bbbd80d32c5b6862116beffab/pytorch_model.bin",
+   "magic": "zip",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own picklescan: no dangerous globals in data.pkl inside the archive",
+    "evidence": "picklescan 1.0.4 · infected=0 · dangerous=0 · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/facebook/wav2vec2-large-xlsr-53-german/blob/97e1c5b2b100529bbbd80d32c5b6862116beffab/pytorch_model.bin · data.pkl extracted via HTTP ranges",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "tool=picklescan 1.0.4\nmagic=zip\nfile=https://huggingface.co/facebook/wav2vec2-large-xlsr-53-german/resolve/97e1c5b2b100529bbbd80d32c5b6862116beffab/pytorch_model.bin\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nDangerous globals: 0\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

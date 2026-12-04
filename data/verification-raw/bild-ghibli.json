@@ -1,0 +1,570 @@
+{
+ "stack": "bild-ghibli",
+ "repo": "nitrosocke/Ghibli-Diffusion",
+ "revision": "7600fd7538c9030fb60fa7bca17bf048c86466b3",
+ "fetchedAt": "2026-12-03T21:59:35.623Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/nitrosocke/Ghibli-Diffusion/tree/7600fd7538c9030fb60fa7bca17bf048c86466b3?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "304e0bbd68101087a9d99a8546006dba5e95422d",
+     "size": 0,
+     "path": "feature_extractor"
+    },
+    {
+     "type": "directory",
+     "oid": "d017ce96a1ce7c906dbbaf3717258fde03c50c87",
+     "size": 0,
+     "path": "images"
+    },
+    {
+     "type": "directory",
+     "oid": "9e4652baea50cd8302642ba8a0b2ebf3e2abed31",
+     "size": 0,
+     "path": "safety_checker"
+    },
+    {
+     "type": "directory",
+     "oid": "b76a774fd17fd483957861389b2b00152605c850",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "84078c28b01f8654d8395dee30b629e18f24ba4f",
+     "size": 0,
+     "path": "text_encoder"
+    },
+    {
+     "type": "directory",
+     "oid": "feed496178ebf2fdf432c41d5d8ea91bf582930b",
+     "size": 0,
+     "path": "tokenizer"
+    },
+    {
+     "type": "directory",
+     "oid": "83c9fa8e4d1ab4acb4c0cff6c5fdd2cc1243dcf2",
+     "size": 0,
+     "path": "unet"
+    },
+    {
+     "type": "directory",
+     "oid": "5be8e280bbd11ff429e5f7b5d714ac4156470412",
+     "size": 0,
+     "path": "vae"
+    },
+    {
+     "type": "file",
+     "oid": "c7d9f3332a950355d5a77d85000f05e6f45435ea",
+     "size": 1477,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "68fed28d38ed8a8fdf26eaaa458281b13ff2a11c",
+     "size": 4077,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "5294955ff7801083f720b34b55d0f1f51313c5c5",
+     "size": 342,
+     "path": "feature_extractor/preprocessor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "a7a08f9fd4799ffebd44c4ab656035adb10557fc",
+     "size": 2132856622,
+     "lfs": {
+      "oid": "f886220c83f69e67456d45bc36875f065cf93f54aad60b9e60c6700409f64f3a",
+      "size": 2132856622,
+      "pointerSize": 135
+     },
+     "xetHash": "30db922132bf1b5e16a350b6323aaceeb78add679a267190a27c4df9845f8bb8",
+     "path": "ghibli-diffusion-v1.ckpt"
+    },
+    {
+     "type": "file",
+     "oid": "8a42a54751d4f6d82d4c15fe7c0ebdf86605e369",
+     "size": 996533,
+     "path": "images/ghibli-diffusion-samples-01s.jpg"
+    },
+    {
+     "type": "file",
+     "oid": "251c5a876c0ee1d3ad8b5eab5804272e29cba02b",
+     "size": 959407,
+     "path": "images/ghibli-diffusion-samples-02s.jpg"
+    },
+    {
+     "type": "file",
+     "oid": "6f4d0ad0da9ef39b7077e38a7782e29a4d2730c1",
+     "size": 193357,
+     "path": "images/ghibli-diffusion-samples-03s.jpg"
+    },
+    {
+     "type": "file",
+     "oid": "1f0d646b963c943bee2ddf284275ae44a6bfcfd7",
+     "size": 89583,
+     "path": "images/ghibli-diffusion-samples-04s.jpg"
+    },
+    {
+     "type": "file",
+     "oid": "dffdc420660c7d2105dc3affe18436344c0f6612",
+     "size": 63762,
+     "path": "images/ghibli-diffusion-thumbnail.jpg"
+    },
+    {
+     "type": "file",
+     "oid": "30d74d258442c7c65512eafab474568dd706c430",
+     "size": 4,
+     "path": "images/test.txt"
+    },
+    {
+     "type": "file",
+     "oid": "3163918c61a196a737921b9f57f5c4ae304d96cb",
+     "size": 546,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "99a70345e9c5e901432e8db9ae0d9a1c6f012492",
+     "size": 4841,
+     "path": "safety_checker/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "6739d234fd88a93c93e8aaf81cbce7a9920e5de4",
+     "size": 1215981832,
+     "lfs": {
+      "oid": "11cfe53105625af8c00faac32a430626641cce686454f3c39d837f14397d858b",
+      "size": 1215981832,
+      "pointerSize": 135
+     },
+     "xetHash": "1f4df6bdd072732d99e4d0867f883a2a0d2724c5edce3e64e3dd4a526412c7c3",
+     "path": "safety_checker/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "c8835557a0d3af583cb06c7c154b7e54a069c41d",
+     "size": 1216064769,
+     "lfs": {
+      "oid": "16d28f2b37109f222cdc33620fdd262102ac32112be0352a7f77e9614b35a394",
+      "size": 1216064769,
+      "pointerSize": 135
+     },
+     "xetHash": "dae2b9c11da7fdd8e5538e85a207eb6867e15e7bb9145110161c85345cf7f83a",
+     "path": "safety_checker/pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "08a1ad5981a5a76cc2930847ecb2b52d53faf7b7",
+     "size": 313,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "0158a1fd52727adf22359238285afafb150f66f2",
+     "size": 612,
+     "path": "text_encoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "7878d9dc06b60e59cc9b9871fb5c4adeeac9c6f5",
+     "size": 492265880,
+     "lfs": {
+      "oid": "86eca822e24780701961c5b472ecaae650c36c43c859d396064bf4e98c8e43b5",
+      "size": 492265880,
+      "pointerSize": 134
+     },
+     "xetHash": "d5c81b4c1323ff4e7a370e7ec316254963f3fab7a5a04c34cdac431ff4fa7262",
+     "path": "text_encoder/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "2b97ead84ee49ce1ca75ab552fbbc262d6bc0274",
+     "size": 492307041,
+     "lfs": {
+      "oid": "acf3d2b69d35f48b64bcb62901322ba83940a56a3929ae3a60da8bdea4fbb449",
+      "size": 492307041,
+      "pointerSize": 134
+     },
+     "xetHash": "f391ef82bf5b4ebbe87b610f44ef25c3c84866bc1a39995470f871654200c4fb",
+     "path": "text_encoder/pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "2c2130b544c0c5a72d5d00da071ba130a9800fb2",
+     "size": 472,
+     "path": "tokenizer/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "5ba7bf706515bc60487ad0e1816b4929b82542d6",
+     "size": 806,
+     "path": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+     "size": 1059962,
+     "path": "tokenizer/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "1be4dee245acbfb52e1319c5d5181a1dc5b10d6c",
+     "size": 748,
+     "path": "unet/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "0edbe5aade57cbfb0d6aeebf1c357d83fdeb10ec",
+     "size": 3438366373,
+     "lfs": {
+      "oid": "69b4752b650d74ab757b63eecac2cfe753c4cd261bcbfd4d1bf1f0374f8d2b5a",
+      "size": 3438366373,
+      "pointerSize": 135
+     },
+     "xetHash": "847750c70963f74a37895476fb5831395c7d4b604afcc9ec863407a4c70ef6c5",
+     "path": "unet/diffusion_pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "6d516344668e05a2a547bda55a3879c8ef1cc60f",
+     "size": 3438167536,
+     "lfs": {
+      "oid": "0e6d20caba1b8bc114634617c5bb2b730ea67138cc980478d3c0068782357b6e",
+      "size": 3438167536,
+      "pointerSize": 135
+     },
+     "xetHash": "0533c938af80325bc73f4e720608a27ba66395d301dca8526efaf05c5e4eb67a",
+     "path": "unet/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "ee2b2b3b79cbc94063265362c402740435db6ffe",
+     "size": 581,
+     "path": "vae/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d2343d78b33ac03dade1d525538b02b130d0a3a0",
+     "size": 334711857,
+     "lfs": {
+      "oid": "dcf4507d99b88db73f3916e2a20169fe74ada6b5582e9af56cfa80f5f3141765",
+      "size": 334711857,
+      "pointerSize": 134
+     },
+     "xetHash": "475785fdc9f216675c26221c62892c0e0d03a53c3e205678a5f38ce12fed8eaf",
+     "path": "vae/diffusion_pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "cfcefbc452a7ba33b8c82b2a05c8615d90db0d75",
+     "size": 334643276,
+     "lfs": {
+      "oid": "55ad9628530430eed28c01dcf3c971a29ffe5d657856cb054728b6c956da3037",
+      "size": 334643276,
+      "pointerSize": 134
+     },
+     "xetHash": "ab434d9f36b1d2cb91777c8c4b5828dddef9ca5a69c83434c61c002adf6413b7",
+     "path": "vae/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/nitrosocke/Ghibli-Diffusion?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "6377a9dbf5fe4a39f7839d40",
+    "id": "nitrosocke/Ghibli-Diffusion",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "stable-diffusion",
+     "text-to-image",
+     "image-to-image",
+     "en",
+     "license:creativeml-openrail-m",
+     "endpoints_compatible",
+     "diffusers:StableDiffusionPipeline",
+     "region:us"
+    ],
+    "downloads": 2662,
+    "likes": 784,
+    "modelId": "nitrosocke/Ghibli-Diffusion",
+    "author": "nitrosocke",
+    "sha": "7600fd7538c9030fb60fa7bca17bf048c86466b3",
+    "lastModified": "2023-08-03T19:46:59.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "StableDiffusionPipeline"
+     }
+    },
+    "cardData": {
+     "language": [
+      "en"
+     ],
+     "license": "creativeml-openrail-m",
+     "thumbnail": "https://huggingface.co/nitrosocke/Ghibli-Diffusion/resolve/main/images/ghibli-diffusion-thumbnail.jpg",
+     "tags": [
+      "stable-diffusion",
+      "text-to-image",
+      "image-to-image",
+      "diffusers"
+     ]
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "feature_extractor/preprocessor_config.json"
+     },
+     {
+      "rfilename": "ghibli-diffusion-v1.ckpt"
+     },
+     {
+      "rfilename": "images/ghibli-diffusion-samples-01s.jpg"
+     },
+     {
+      "rfilename": "images/ghibli-diffusion-samples-02s.jpg"
+     },
+     {
+      "rfilename": "images/ghibli-diffusion-samples-03s.jpg"
+     },
+     {
+      "rfilename": "images/ghibli-diffusion-samples-04s.jpg"
+     },
+     {
+      "rfilename": "images/ghibli-diffusion-thumbnail.jpg"
+     },
+     {
+      "rfilename": "images/test.txt"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "safety_checker/config.json"
+     },
+     {
+      "rfilename": "safety_checker/model.safetensors"
+     },
+     {
+      "rfilename": "safety_checker/pytorch_model.bin"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "text_encoder/config.json"
+     },
+     {
+      "rfilename": "text_encoder/model.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/pytorch_model.bin"
+     },
+     {
+      "rfilename": "tokenizer/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer/vocab.json"
+     },
+     {
+      "rfilename": "unet/config.json"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.bin"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "vae/config.json"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.bin"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": [
+      {
+       "path": "images/ghibli-diffusion-samples-03s.jpg",
+       "level": "error"
+      },
+      {
+       "path": "images/ghibli-diffusion-thumbnail.jpg",
+       "level": "error"
+      }
+     ]
+    },
+    "spaces": [
+     "radames/Real-Time-Latent-Consistency-Model",
+     "radames/Real-Time-Latent-Consistency-Model-Text-To-Image",
+     "radames/Real-Time-SD-Turbo",
+     "radames/real-time-pix2pix-turbo",
+     "latent-consistency/Real-Time-LCM-ControlNet-Lora-SD1.5",
+     "ennov8ion/3dart-Models",
+     "fffiloni/ControlVideo",
+     "ennov8ion/comicbook-models",
+     "SUPERSHANKY/Finetuned_Diffusion_Max",
+     "latent-consistency/Real-Time-LCM-Text-to-Image-Lora-SD1.5",
+     "daniissac/ghibli",
+     "mindtube/Diffusion50XX",
+     "ennov8ion/stablediffusion-models",
+     "IgorSense/Diffusion_Space2",
+     "ennov8ion/semirealistic-models",
+     "ennov8ion/Scifi-Models",
+     "ennov8ion/FantasyArt-Models",
+     "ennov8ion/dreamlike-models",
+     "noes14155/img_All_models",
+     "ennov8ion/500models",
+     "AnimeStudio/anime-models",
+     "chrisjayden/gh-diffusion",
+     "c4dr/ghitbli-art",
+     "akhaliq/Ghibli-Diffusion",
+     "Lwight/Ghibli-Diffusion",
+     "Harshveer/Finetuned_Diffusion_Max",
+     "mindtube/maximum_multiplier_places",
+     "animeartstudio/AnimeArtmodels2",
+     "animeartstudio/AnimeModels",
+     "Yabo/ControlVideo",
+     "pikto/Elite-Scifi-Models",
+     "ennov8ion/anime-models",
+     "PixelistStudio/3dart-Models",
+     "PeepDaSlan9/B2BMGMT_nitrosocke-Ghibli-Diffusion",
+     "multimodalart/Real-Time-Latent-SDXL-Lightning",
+     "VirtuRoa/ghibli",
+     "Nandu369/Ghibliconverter",
+     "douglasgoodwin/Real-Time-SD-Turbo",
+     "vynxev/DiffuseCraftMod",
+     "catontheturntable/Ghibli-Diffusion",
+     "bradarrML/Diffusion_Space",
+     "herberthe/nitrosocke-Ghibli-Diffusion",
+     "koustubhavachat/Ghibli-Diffusion",
+     "ivanmeyer/Finetuned_Diffusion_Max",
+     "Mileena/Diffusion_Space2-Styles",
+     "ygtrfed/pp-web-ui",
+     "GorroRojo/nitrosocke-Ghibli-Diffusion",
+     "RedYan/nitrosocke-Ghibli-Diffusion",
+     "Shad0ws/ImageModelTestEnvironment",
+     "Xinxiang0820/nitrosocke-Ghibli-Diffusion",
+     "ennov8ion/Landscapes-models",
+     "sohoso/anime348756",
+     "ennov8ion/art-models",
+     "ennov8ion/photo-models",
+     "ennov8ion/art-multi",
+     "vih-v/x_mod",
+     "afasdfas/cringe_model",
+     "johann22/chat-diffusion",
+     "K00B404/generate_many_models",
+     "Festrcze/Real-Time-SD-Turbooooooo",
+     "Manasa1/AI_Comedy_Show",
+     "Ankit6396/Ghibli-Studio",
+     "kalpana27/menew",
+     "jeevjacobgeorge/ghibli_generator_public",
+     "jeevjacobgeorge/ghibli_generatore",
+     "chiefthor/nitrosocke-Ghibli-Diffusion",
+     "Sask07/Ghibli-Art",
+     "Mannubairos26/ghibli-ai-generator",
+     "ziheWang/ghibli-avatar",
+     "arcaxa/nkarik-backend",
+     "PrismWizard/Ghibli-Diffusion",
+     "JonathanLebowsky719/Ghibli-Diffusion",
+     "scyheidekamp/Ghibli-Diffusion",
+     "richds/Diffusion_Space",
+     "IgorSense/Diffusion_Space",
+     "gavs/nitrosocke-Ghibli-Diffusion",
+     "dtsts/nitrosocke-Ghibli-Diffusion",
+     "Neovega/nitrosocke-Ghibli-Diffusion",
+     "benjaminperkins/nitrosocke-Ghibli-Diffusion",
+     "Danky/nitrosocke-Ghibli-Diffusion",
+     "smoovie/Ghibli-Diffusion-smoovie",
+     "wikieden/nitrosocke-Ghibli-Diffusion",
+     "araffin/Ghibli-Diffusion",
+     "a48a48/nitrosocke-Ghibli-Diffusion",
+     "Notmodern/nitrosocke-Ghibli-Diffusion",
+     "Gedomi/nitrosocke-Ghibli-Diffusion",
+     "PlanetHades361/nitrosocke-Ghibli-Diffusion",
+     "PlanetHades361/ghibli-img2img",
+     "ennov8ion/abstractart-models",
+     "ennov8ion/Scifiart-Models",
+     "ennov8ion/room-interior-models",
+     "ennov8ion/interior-models",
+     "YourFreshKing/nitrosocke-Ghibli-Diffusion",
+     "animeartstudio/AnimeArtModels1",
+     "globophobe/mlnagoya-huggingface-rl",
+     "Spacemonkey127/nitrosocke-Ghibli-Diffusion",
+     "AIlexDev/Diffusion60XX",
+     "arseny-chebyshev/ghibli-diffusion",
+     "wafflesallday/nitrosocke-Ghibli-Diffusion",
+     "MTI-TECH/nitrosocke-Ghibli-Diffusion"
+    ],
+    "createdAt": "2022-11-18T15:50:51.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 859520964
+     },
+     "total": 859520964
+    },
+    "usedStorage": 20376154998
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/nitrosocke/Ghibli-Diffusion/resolve/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/nitrosocke/Ghibli-Diffusion/blob/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/nitrosocke/Ghibli-Diffusion/resolve/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

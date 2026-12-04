@@ -1,0 +1,436 @@
+{
+ "stack": "bild-meinamix",
+ "repo": "Meina/MeinaMix",
+ "revision": "ff1db1369784ead73c86d91c7d2b2d66fc5e7361",
+ "fetchedAt": "2026-12-03T21:59:37.701Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/Meina/MeinaMix/tree/ff1db1369784ead73c86d91c7d2b2d66fc5e7361?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "c7d9f3332a950355d5a77d85000f05e6f45435ea",
+     "size": 1477,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "5fa7e0e43a6a0575b2257da1272026adce0afa7c",
+     "size": 3526112242,
+     "lfs": {
+      "oid": "77b7dc4ef0fca64ed8c3c38e80efa3e559488ee377f4138ec4bce488ef6c8412",
+      "size": 3526112242,
+      "pointerSize": 135
+     },
+     "xetHash": "fe13d5ae94519dbe9cdfe59b01bcabb54446b3d26cfd6f866aeed9fa60dd67d6",
+     "path": "Meina V10 - baked VAE.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "a4c495a20cd7a0c75d18522f282300a2d83bc403",
+     "size": 3851810793,
+     "lfs": {
+      "oid": "5814c183934e6587bfee34c337f7be2289ad7e47ba02c601d0606bfddc05685e",
+      "size": 3851810793,
+      "pointerSize": 135
+     },
+     "xetHash": "0be031e77edbe44f6bc3dfd4ef4a23d924746087da527a917e7f455288973885",
+     "path": "Meina V4- Baked Vae.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "d054648c6ca18a88b5589a514b1f416ab6c7c17b",
+     "size": 3851786791,
+     "lfs": {
+      "oid": "b4201c7c37218806eb19c46b55ba8ebc919eb450c956c2b7a3faa1a20eaf5ded",
+      "size": 3851786791,
+      "pointerSize": 135
+     },
+     "xetHash": "682d09bc8df8545bc788cd835bff7356a27e11fb149b27c8940f7b2fc0f86fbb",
+     "path": "Meina V4.1 - Baked VAE.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "e9509e58da14fc4d321e397b38aae5425a30e045",
+     "size": 3851810793,
+     "lfs": {
+      "oid": "a416f5ff7b228916d66e4503df0d3f899ff2c9dcc9b4f618f85fd7c2ec2fb883",
+      "size": 3851810793,
+      "pointerSize": 135
+     },
+     "xetHash": "763f540a9f7dc3ef93edf2d6eefac4c05c7560890886bf9c99cddfb817432641",
+     "path": "Meina V4.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "67a33c0399b4c42adc374757f54198ea56a311a8",
+     "size": 3851786791,
+     "lfs": {
+      "oid": "4be9f574c4b4a4fc788d7853e82357e7f01d8c50f2f05eaee578bdae12a99f4b",
+      "size": 3851786791,
+      "pointerSize": 135
+     },
+     "xetHash": "9ab4f64c1e6a29683e071b37243c43db5d13e0b7142cd4bfba3223377657e549",
+     "path": "Meina V5 - Baked VAE.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "8f77b5334f905b6e4d16f0e9f084409d30a82c5c",
+     "size": 2132651194,
+     "lfs": {
+      "oid": "b4cca998e3be0c9c757527d77691d335cd194998aa845a798a68923f9a2d92ba",
+      "size": 2132651194,
+      "pointerSize": 135
+     },
+     "xetHash": "96abdfb986da75402b84338666491ed3785891b3f1c96064b97568a4e3d2ccd2",
+     "path": "Meina V5.1 - Baked VAE.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "c0320db307c9327f5cef52fa45ebf3c745fcab2f",
+     "size": 2132651163,
+     "lfs": {
+      "oid": "785d7a264f383890784672b85873ebe285121bc3af46f71629b2b7cadddeff43",
+      "size": 2132651163,
+      "pointerSize": 135
+     },
+     "xetHash": "7f2c2185d854b6da99f6ab6847cc90188ba38aac033e61c07e11e060935f085b",
+     "path": "Meina V5.1.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "8943bc74ca7ffeea0cb8b54edd4e290b4a83b915",
+     "size": 3851810793,
+     "lfs": {
+      "oid": "214d011854ed368920282c9313fd27c5f63440faafc4f54264be2edbbf766690",
+      "size": 3851810793,
+      "pointerSize": 135
+     },
+     "xetHash": "cb11be7eae743570a08a27402dff200eacffdbdd4cd8753fcfa2ef7383a26367",
+     "path": "Meina V5.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "8478cff0487bdc58b0814d747225b7ebf6dd14c7",
+     "size": 3106843852,
+     "lfs": {
+      "oid": "fc0a97435d48ace33cba9796fbb0bc600cbe5fc0e49a032b1c2a72cbf3b25776",
+      "size": 3106843852,
+      "pointerSize": 135
+     },
+     "xetHash": "2075cb8a681fb6b762e7b50c3db7bdcce4d1c517bd82584ae5bb027db86ff132",
+     "path": "Meina V6 - Baked VAE.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "e52493d16aa4a1e9cfdbc63518c0d349b2f2d4ef",
+     "size": 3106843821,
+     "lfs": {
+      "oid": "9441cfe8b2a174186b3e8bb8a2f7f6538dbd972ec835ba4d208c561c96cef728",
+      "size": 3106843821,
+      "pointerSize": 135
+     },
+     "xetHash": "46e337aaacc2d5fe0ca1b20ff2d63259ef62dde7edac92101ebb6d64b3023da5",
+     "path": "Meina V6.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "13a8ef9f0775fab297d646261ac5db871f787a27",
+     "size": 3456078662,
+     "lfs": {
+      "oid": "ad1d03a6dd85f9cdc02350b2bcf962b26d16c92699c6e7333f206502775e1760",
+      "size": 3456078662,
+      "pointerSize": 135
+     },
+     "xetHash": "f7dfb18d48abe2cee121d2961427a8d1ae67da46a498213317e3cc6be7816dc0",
+     "path": "Meina V7 - Baked VAE ckpt.ckpt"
+    },
+    {
+     "type": "file",
+     "oid": "051227fa93533e87e29826fefa1f60890de4fc7d",
+     "size": 3455823145,
+     "lfs": {
+      "oid": "9d77664fea68004dde4e7776d8ae2e6ece95f41ec6e5bf3cc4029f30c7153488",
+      "size": 3455823145,
+      "pointerSize": 135
+     },
+     "xetHash": "b7afe0b18a756f41d268d3bbb19255a7d3616c960f8ed79b9bdd7de318856c0a",
+     "path": "Meina V7 - pruned.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "6c3b210b61af7147ef6d66b85a474096c3b8de4f",
+     "size": 3455823176,
+     "lfs": {
+      "oid": "30953ab0def62b5d0e90b8f84bd40f0af6048426c5f851535563e28fdee0684a",
+      "size": 3455823176,
+      "pointerSize": 135
+     },
+     "xetHash": "a1f987482f12975d29d94c0bbdd334c15a928a94ee0f0de45f1b8daffcf1ab61",
+     "path": "Meina V8 baked VAE.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "afcfe9fc8d413da3c6db84697e0d63558659bb4a",
+     "size": 3456071716,
+     "lfs": {
+      "oid": "3c1ecabbc4e8e717e8451b465541c26e67b66108984eeb714231ec68f162fa7d",
+      "size": 3456071716,
+      "pointerSize": 135
+     },
+     "xetHash": "f5e598e4364a8f45e2260f88eecbdec1b45a31a3f4172c459e503918d766631a",
+     "path": "Meina V8 baked ckpt.ckpt"
+    },
+    {
+     "type": "file",
+     "oid": "58803762759e3440cfcf64356805880268161d42",
+     "size": 3455823145,
+     "lfs": {
+      "oid": "6b312d67f0aaa6578b0ff2a478e1158760bcd360570ec34ce8e536b1baacbe3d",
+      "size": 3455823145,
+      "pointerSize": 135
+     },
+     "xetHash": "2374414255471c9da9494719722a38db3d139908ab845eaa49abffc8f2424946",
+     "path": "Meina V8 pruned.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "51fd568ca88dc8fc0e2a92d01dd95f9138c29a0e",
+     "size": 4020482458,
+     "lfs": {
+      "oid": "eac6c08a199c4953f80ae5b4ea5f9b2d88c7f3c6f2546e14a57851e3e4a1c5cb",
+      "size": 4020482458,
+      "pointerSize": 135
+     },
+     "xetHash": "cc58734b1658145e909925d8feb20092097e8c67879ef717d5d870c6602e49c3",
+     "path": "Meina V9 - baked VAE.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "f97433020285aae76e057b48dbc653b77b406048",
+     "size": 3851810793,
+     "lfs": {
+      "oid": "f594866fc88d367e97e84fc23c2a42197ac766e1e1b1dfbaf56a2b7e7808fa6a",
+      "size": 3851810793,
+      "pointerSize": 135
+     },
+     "xetHash": "173e23e8eec347c119250aa075fec5cc8c14571c7744262692926279538ecab1",
+     "path": "Meina Version 2.1 .safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "b546d108a8c7e0addfe558509d9b70f6cba920b5",
+     "size": 3851810793,
+     "lfs": {
+      "oid": "2dc286eff16618784761888abfe55e9947de2aa7606bfbc290a3168d01bd3f25",
+      "size": 3851810793,
+      "pointerSize": 135
+     },
+     "xetHash": "bfbdfe7cf178e05c90d302aee93cb170abf0f3fe211409c913e6c3439c94b9b7",
+     "path": "Meina Version 3.0 - baked VAE.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "c1b1c8aec281b9d78dc537fed48aeaa74d50f7fa",
+     "size": 2132651163,
+     "lfs": {
+      "oid": "bb81be7c6f006b2511fb548d18912f759c659cd82d88040fc78bbe4cc65b965c",
+      "size": 2132651163,
+      "pointerSize": 135
+     },
+     "xetHash": "98b7e76790a3e62731d3c8784a8b961efa78884e6a582087d804307219fbae5c",
+     "path": "MeinaHentai - baked VAE.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "6784e9d91f9f94922226edec293173479cc70e55",
+     "size": 2132651194,
+     "lfs": {
+      "oid": "68233200e9c8ac8add2a221f52d9b6ae514eaead5fb49e5cabd636ccb7836c55",
+      "size": 2132651194,
+      "pointerSize": 135
+     },
+     "xetHash": "f842b39ca97689ce309c24332afde9463dcc72b7b80038af3a461d172bbfcdc1",
+     "path": "MeinaPastel - baked VAE.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "3eb15bf8a4615bfa6ed18e326b43995d2a608cb5",
+     "size": 2132651163,
+     "lfs": {
+      "oid": "78e31334ea9953dc5b49001f24f2eaa7627e45041730b50c2d9325fbba30aa02",
+      "size": 2132651163,
+      "pointerSize": 135
+     },
+     "xetHash": "2568d65d9b413b6a01da335b6ade9f5b11ac9e60b968780f0c2c9418686863a1",
+     "path": "MeinaPastelV2 - baked VAE- pruned.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "c463d97dd2f3be077a752e34667e5b0a9820ef44",
+     "size": 1470,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/Meina/MeinaMix?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "63e362b044760dbffae481eb",
+    "id": "Meina/MeinaMix",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "anime",
+     "art",
+     "stable diffusion",
+     "text-to-image",
+     "en",
+     "license:creativeml-openrail-m",
+     "region:us"
+    ],
+    "downloads": 171554,
+    "likes": 159,
+    "modelId": "Meina/MeinaMix",
+    "author": "Meina",
+    "sha": "ff1db1369784ead73c86d91c7d2b2d66fc5e7361",
+    "lastModified": "2023-05-25T11:18:03.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "license": "creativeml-openrail-m",
+     "language": [
+      "en"
+     ],
+     "tags": [
+      "anime",
+      "art",
+      "stable diffusion"
+     ],
+     "pipeline_tag": "text-to-image",
+     "library_name": "diffusers"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "Meina V10 - baked VAE.safetensors"
+     },
+     {
+      "rfilename": "Meina V4- Baked Vae.safetensors"
+     },
+     {
+      "rfilename": "Meina V4.1 - Baked VAE.safetensors"
+     },
+     {
+      "rfilename": "Meina V4.safetensors"
+     },
+     {
+      "rfilename": "Meina V5 - Baked VAE.safetensors"
+     },
+     {
+      "rfilename": "Meina V5.1 - Baked VAE.safetensors"
+     },
+     {
+      "rfilename": "Meina V5.1.safetensors"
+     },
+     {
+      "rfilename": "Meina V5.safetensors"
+     },
+     {
+      "rfilename": "Meina V6 - Baked VAE.safetensors"
+     },
+     {
+      "rfilename": "Meina V6.safetensors"
+     },
+     {
+      "rfilename": "Meina V7 - Baked VAE ckpt.ckpt"
+     },
+     {
+      "rfilename": "Meina V7 - pruned.safetensors"
+     },
+     {
+      "rfilename": "Meina V8 baked VAE.safetensors"
+     },
+     {
+      "rfilename": "Meina V8 baked ckpt.ckpt"
+     },
+     {
+      "rfilename": "Meina V8 pruned.safetensors"
+     },
+     {
+      "rfilename": "Meina V9 - baked VAE.safetensors"
+     },
+     {
+      "rfilename": "Meina Version 2.1 .safetensors"
+     },
+     {
+      "rfilename": "Meina Version 3.0 - baked VAE.safetensors"
+     },
+     {
+      "rfilename": "MeinaHentai - baked VAE.safetensors"
+     },
+     {
+      "rfilename": "MeinaPastel - baked VAE.safetensors"
+     },
+     {
+      "rfilename": "MeinaPastelV2 - baked VAE- pruned.safetensors"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "chenman/Meina-MeinaMix",
+     "Drangl/Meina-MeinaMix",
+     "Skeletron72/Meina-MeinaMix",
+     "holaaamijo/Meina-MeinaMix",
+     "Alp7171/Meina-MeinaMix",
+     "Ahkris/Meina-MeinaMix",
+     "yukee1992/sd-xl-book-illustrator",
+     "yukee1992/Image_generator"
+    ],
+    "createdAt": "2023-02-08T08:52:00.000Z",
+    "usedStorage": 68665785641
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/Meina/MeinaMix/resolve/ff1db1369784ead73c86d91c7d2b2d66fc5e7361/Meina%20V9%20-%20baked%20VAE.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/Meina/MeinaMix/blob/ff1db1369784ead73c86d91c7d2b2d66fc5e7361/Meina V9 - baked VAE.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/Meina/MeinaMix/resolve/ff1db1369784ead73c86d91c7d2b2d66fc5e7361/Meina%20V9%20-%20baked%20VAE.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

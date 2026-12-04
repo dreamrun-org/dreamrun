@@ -1,0 +1,538 @@
+{
+ "stack": "bild-sdxl-refiner",
+ "repo": "stabilityai/stable-diffusion-xl-refiner-1.0",
+ "revision": "5d4cfe854c9a9a87939ff3653551c2b3c99a4356",
+ "fetchedAt": "2026-12-03T21:59:39.422Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/stabilityai/stable-diffusion-xl-refiner-1.0/tree/5d4cfe854c9a9a87939ff3653551c2b3c99a4356?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "9a635822cf47a3cf04833cac06ce98d74dd2fd77",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "4bd180c93f81351159ee34da381dde2cb587b834",
+     "size": 0,
+     "path": "text_encoder_2"
+    },
+    {
+     "type": "directory",
+     "oid": "d470d78114d4e4b3ea54482c9d6138dc262390fc",
+     "size": 0,
+     "path": "tokenizer_2"
+    },
+    {
+     "type": "directory",
+     "oid": "06447978accb954cd7e62e7454d87de4ce282cd1",
+     "size": 0,
+     "path": "unet"
+    },
+    {
+     "type": "directory",
+     "oid": "c53d97fb494c8144b632966cde6c78e4bd19b75e",
+     "size": 0,
+     "path": "vae"
+    },
+    {
+     "type": "directory",
+     "oid": "9dec3b2329445fdc10f27cde152aec49fddca357",
+     "size": 0,
+     "path": "vae_1_0"
+    },
+    {
+     "type": "file",
+     "oid": "7691f136a2661ab8fa1e9396a024016ae8aa4799",
+     "size": 1562,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "3839b9ea2db96413a1f40b2c27311eab785ba7e4",
+     "size": 5351008,
+     "lfs": {
+      "oid": "8fe56c6b7fffb7244dced398592b11443043d04431ab1907dc89cba5eb7fe72a",
+      "size": 5351008,
+      "pointerSize": 132
+     },
+     "xetHash": "59b1c9afd1fc926de2078fe022c1811bae9acfb08f29e9d6f0c6e8b4390f0bb2",
+     "path": "01.png"
+    },
+    {
+     "type": "file",
+     "oid": "af7e355e31c0d976933aa0d06759611151ad8c39",
+     "size": 14109,
+     "path": "LICENSE.md"
+    },
+    {
+     "type": "file",
+     "oid": "371cb8da6442d93bce6c0c901fc87864dba16cef",
+     "size": 5542,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "b66e414aae477b4cab71afecdb09c72ce4d40641",
+     "size": 130252,
+     "path": "comparison.png"
+    },
+    {
+     "type": "file",
+     "oid": "d1024c8407ea1d8a7ed659509888ed667c0f38d6",
+     "size": 612,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "6b1b855d1990dae016602a5855581b4c23cee376",
+     "size": 80188,
+     "path": "pipeline.png"
+    },
+    {
+     "type": "file",
+     "oid": "e5bc8421e047838523be7acfb6720f167f7382f6",
+     "size": 479,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "73f461bed1c6ccf74548ebd9da0e62122f7a25bd",
+     "size": 6075981930,
+     "lfs": {
+      "oid": "7440042bbdc8a24813002c09b6b69b64dc90fded4472613437b7f55f9b7d9c5f",
+      "size": 6075981930,
+      "pointerSize": 135
+     },
+     "xetHash": "0a6e1eba13f09737bd50b59691e2ea56086c75da191086184d43152b323f624d",
+     "path": "sd_xl_refiner_1.0.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "a02ae10c24ca56a33899753f78233a5d185ae72e",
+     "size": 6075981930,
+     "lfs": {
+      "oid": "8d0ce6c016004cbdacd50f937dad381d8c396628d621a7f97191470532780164",
+      "size": 6075981930,
+      "pointerSize": 135
+     },
+     "xetHash": "43cb50ca8a8140db25a47dc12bae78f7cefd524fe52bae50e58232f76d0ecc86",
+     "path": "sd_xl_refiner_1.0_0.9vae.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "da1848b5ed17b676f021578838f12c4023b86379",
+     "size": 575,
+     "path": "text_encoder_2/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "1a41ba6f6d67ebaaea453978332a941d0bc5dae5",
+     "size": 1389382176,
+     "lfs": {
+      "oid": "ec310df2af79c318e24d20511b601a591ca8cd4f1fce1d8dff822a356bcdb1f4",
+      "size": 1389382176,
+      "pointerSize": 135
+     },
+     "xetHash": "4492fc5e4a399bef9de0a2bc105359b4f0ca0fac7800a9258a5c53aac9c8b114",
+     "path": "text_encoder_2/model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "ebfad577cacc107c4d5ca0646348d8fed0b03728",
+     "size": 2778702264,
+     "lfs": {
+      "oid": "3a6032f63d37ae02bbc74ccd6a27440578cd71701f96532229d0154f55a8d3ff",
+      "size": 2778702264,
+      "pointerSize": 135
+     },
+     "xetHash": "c52031ee023972f9953c3ef17455728f5163355c93d4d8257d0925198b21b6e7",
+     "path": "text_encoder_2/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer_2/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "ae0c5be6f35217e51c4c000fd325d8de0294e99c",
+     "size": 460,
+     "path": "tokenizer_2/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "a8438e020c4497a429240d6b89e0bf9a6e2ffa92",
+     "size": 725,
+     "path": "tokenizer_2/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+     "size": 1059962,
+     "path": "tokenizer_2/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "a800deb05f8387cac67a6f98e5a77c5fdd87773d",
+     "size": 1709,
+     "path": "unet/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "98529116a1ab42be8a16bdfb48455a0fa93155f2",
+     "size": 4519210760,
+     "lfs": {
+      "oid": "3ea0376dcf065eaefd27806394a90e310001b1a71d4f1cf1f655e86c0e566ffe",
+      "size": 4519210760,
+      "pointerSize": 135
+     },
+     "xetHash": "de89953a41c8dc63c4afe36e3ef1f45320e3b86384a0edf0add1ddebee6b9635",
+     "path": "unet/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "d1af0306f673b8e563938af4f34d010f91251b98",
+     "size": 9038264392,
+     "lfs": {
+      "oid": "54f9cd2f2daf3aeec0b2708fa3dbc0e84e4f8ddd1ddead42e5bc60c6572c989f",
+      "size": 9038264392,
+      "pointerSize": 135
+     },
+     "xetHash": "c888464ba9d7c21112485e459036e1201051dbc475f3f962cbff5279a2605bb6",
+     "path": "unet/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "a66a171ba7c8efb1a8fc3bdc64e65318eade8e13",
+     "size": 642,
+     "path": "vae/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d490d01ec5a179303986f73b7ef0675f014cf016",
+     "size": 167335342,
+     "lfs": {
+      "oid": "bcb60880a46b63dea58e9bc591abe15f8350bde47b405f9c38f4be70c6161e68",
+      "size": 167335342,
+      "pointerSize": 134
+     },
+     "xetHash": "faa5af0e5720155f44f012cf740fe4c8d25411c297f6ae202448ce0a1e541876",
+     "path": "vae/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "1818a529a16a31e664a0107d944fc3c0b91a4855",
+     "size": 334643268,
+     "lfs": {
+      "oid": "1598f3d24932bcfe6634e8b618ea1e30ab1d57f5aad13a6d2de446d2199f2341",
+      "size": 334643268,
+      "pointerSize": 134
+     },
+     "xetHash": "2ca0423e580fabcdab0ef6c9d8b5579ff461c4ff520a262f5ef1164d714a72a7",
+     "path": "vae/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "29a4d9ff621cd8e3b50d80eb10e08450187d29b8",
+     "size": 607,
+     "path": "vae_1_0/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "e22d20aa55db3a4afa1372e2ac6a31778bd533bd",
+     "size": 167335342,
+     "lfs": {
+      "oid": "eb6516ab7e1104d5d1a174a4d65c57835ae38061531d0a2192103aecfb790cc1",
+      "size": 167335342,
+      "pointerSize": 134
+     },
+     "xetHash": "fd860cbd10cc3a1ba963c2cde7035df7fe5340980c3e7e48c08dedc381a4d8f2",
+     "path": "vae_1_0/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "50f41b2eed063b6829cfee47bcee7cab2f8af7cf",
+     "size": 334643268,
+     "lfs": {
+      "oid": "27ed3b02e09638568e99d4398c67bc654dde04e6c0db61fb2d21dba630e7058a",
+      "size": 334643268,
+      "pointerSize": 134
+     },
+     "xetHash": "872daf4673e32505c15dd889aa390f332ef8dacc103b574dc4d509e83db6eee7",
+     "path": "vae_1_0/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/stabilityai/stable-diffusion-xl-refiner-1.0?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "64c0cd59200a5155968dea57",
+    "id": "stabilityai/stable-diffusion-xl-refiner-1.0",
+    "private": false,
+    "pipeline_tag": "image-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "stable-diffusion",
+     "image-to-image",
+     "arxiv:2307.01952",
+     "arxiv:2211.01324",
+     "arxiv:2108.01073",
+     "arxiv:2112.10752",
+     "license:openrail++",
+     "diffusers:StableDiffusionXLImg2ImgPipeline",
+     "region:us"
+    ],
+    "downloads": 113552,
+    "likes": 2076,
+    "modelId": "stabilityai/stable-diffusion-xl-refiner-1.0",
+    "author": "stabilityai",
+    "sha": "5d4cfe854c9a9a87939ff3653551c2b3c99a4356",
+    "lastModified": "2023-09-25T13:42:56.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "StableDiffusionXLImg2ImgPipeline"
+     }
+    },
+    "cardData": {
+     "license": "openrail++",
+     "tags": [
+      "stable-diffusion",
+      "image-to-image"
+     ]
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "01.png"
+     },
+     {
+      "rfilename": "LICENSE.md"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "comparison.png"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "pipeline.png"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "sd_xl_refiner_1.0.safetensors"
+     },
+     {
+      "rfilename": "sd_xl_refiner_1.0_0.9vae.safetensors"
+     },
+     {
+      "rfilename": "text_encoder_2/config.json"
+     },
+     {
+      "rfilename": "text_encoder_2/model.fp16.safetensors"
+     },
+     {
+      "rfilename": "text_encoder_2/model.safetensors"
+     },
+     {
+      "rfilename": "tokenizer_2/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer_2/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer_2/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer_2/vocab.json"
+     },
+     {
+      "rfilename": "unet/config.json"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "vae/config.json"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "vae_1_0/config.json"
+     },
+     {
+      "rfilename": "vae_1_0/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "vae_1_0/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "6chan/Cobra",
+     "Funker1515/cpuqwen",
+     "gunship999/SexyImages",
+     "mrfakename/OpenDalleV1.1-GPU-Demo",
+     "hysts/SDXL",
+     "segmind/Segmind-Stable-Diffusion",
+     "KingNish/Image-Gen-Pro",
+     "llamameta/flux-pro-uncensored",
+     "Uthar/SexyReality",
+     "exx8/differential-diffusion",
+     "XCLiu/InstaFlow",
+     "TencentARC/ColorFlow",
+     "llamameta/fluxproV2",
+     "jeasinema/UltraEdit-SD3",
+     "prs-eth/rollingdepth",
+     "openskyml/super-fast-sdxl-stable-diffusion-xl",
+     "openskyml/fast-sdxl-stable-diffusion-xl",
+     "mrfakename/OpenDalle-GPU-Demo",
+     "toninio19/keysync-demo",
+     "cosmicman/CosmicMan-SDXL",
+     "ameerazam08/TempestV0.1-GPU-Demo",
+     "llamameta/fast-sd3.5-large",
+     "Vchitect/Vlogger-ShowMaker",
+     "dgoot/image-to-image",
+     "LTT/DiMeR",
+     "Yntec/Image-Models-Test-2024",
+     "Yntec/Image-Models-Test-April-2024",
+     "NativeAngels/Compare-6",
+     "Abinivesh/Multi-models-prompt-to-image-generation",
+     "theSure/Omnieraser",
+     "multimodalart/Cosmos-Predict2-2B",
+     "rahul7star/ai-toolkit",
+     "FFusion/FFusionXL-SDXL-DEMO",
+     "awacke1/OpenDalleV1.1-GPU-Demo",
+     "LTT/Kiss3DGen",
+     "AisingioroHao0/Artistic-Portrait-Generation",
+     "sub314xxl/SDXL-1.0-Img2Img-CPU",
+     "jbilcke-hf/image-server_USED-BY-COMIC-FACTORY_NOW-DECOMISSIONED",
+     "AlphaQuark/img2img-01",
+     "multimodalart/ctrl-x",
+     "CreitinGameplays/cutycat2000x-InterDiffusion-3.5",
+     "Yntec/MiniToyWorld",
+     "fffiloni/Cobra",
+     "mantrakp/aai",
+     "segmind/Segmind-Vega",
+     "smartfeed/image2image",
+     "SAITAN666/StableDiffusion35Large-Image-Models-Test-November-2024",
+     "mckeeboards/Image-Gen-Pro",
+     "Yntec/Image-Models-Test-December-2024",
+     "Omnibus/SDXL-1.0-Img2Img-CPU",
+     "Fabrice-TIERCELIN/Make-my-image-tile",
+     "torahCodes/Torah_Codes",
+     "batuhangoktepe/stabilityai-stable-diffusion-xl-refiner-1.0",
+     "Uthar/BodyPaint",
+     "K00B404/SimpleBrothel",
+     "JunhaoZhuang/Cobra",
+     "pikto/Diffuser",
+     "Ffftdtd5dtft/gfgf",
+     "Uthar/LewdExperiments",
+     "Uthar/HighFashion",
+     "Uthar/HRGiger",
+     "Lasya18/Interior-Images-From-Inspiration",
+     "sub314xxl/SDXL-1.0-CPU",
+     "pikto/Elite-Scifi-Models",
+     "QualityMinds/Weihnachtskarten",
+     "crystalai/stabilityai-stable-diffusion-xl-refiner-1.0",
+     "0x7o/RussianVibe",
+     "xripunov/stabilityai-stable-diffusion-xl-refiner-1.0",
+     "2MaxM/ShoeGenv2",
+     "educrpg/text2image2image",
+     "GenAILearniverse/IImageGenUsingSDXLWithStyle",
+     "ccy-2000/stabilityai-stable-diffusion-xl-refiner-1.0",
+     "Uthar/Harvester",
+     "Taizun/Coloring-book",
+     "Yeeezus/SexyImages",
+     "John6666/MiniToyWorld",
+     "Uthar/TestgroundPub",
+     "APGASU/RefEdit-SD3",
+     "buxiangzhiren/GeoRemover",
+     "vincentkyo/ImgCraft",
+     "Speedofmastery/orynxml-backend",
+     "sub314xxl/SDXL-1.0",
+     "sub314xxl/SD-XL",
+     "sub314xxl/image-server-1",
+     "iccv23-diffusers-demo/sdxl",
+     "jbilcke-hf/panorama-server",
+     "unik-style/unik-ml",
+     "Ggxcc4566/stabilityai-stable-diffusion-xl-refiner-1.0",
+     "Jack1804/stabilityai-stable-diffusion-xl-refiner-1.0",
+     "james21/SD-XL",
+     "liliyRehtina/Stable-Diffusion-XL-two",
+     "leelalife/super-fast-sdxl-stable-diffusion-xl",
+     "abhi3940/test",
+     "fittar/summagary",
+     "sejamenath2023/SLASHAI.V1.ART",
+     "Araeynn/lyre",
+     "Araeynn/Luminary-Yarn-of-Robotic-Excellence",
+     "Araeynn/saanity",
+     "QualityMinds/Siemens-AI-Card-Generator",
+     "QualityMinds/Osterkarten"
+    ],
+    "createdAt": "2023-07-26T07:38:01.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 2259526660
+     },
+     "total": 2259526660
+    },
+    "usedStorage": 31115284764
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/resolve/5d4cfe854c9a9a87939ff3653551c2b3c99a4356/sd_xl_refiner_1.0.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/blob/5d4cfe854c9a9a87939ff3653551c2b3c99a4356/sd_xl_refiner_1.0.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/resolve/5d4cfe854c9a9a87939ff3653551c2b3c99a4356/sd_xl_refiner_1.0.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

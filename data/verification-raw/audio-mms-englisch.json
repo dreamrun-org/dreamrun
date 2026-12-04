@@ -1,0 +1,297 @@
+{
+ "stack": "audio-mms-englisch",
+ "repo": "facebook/mms-tts-eng",
+ "revision": "c71de0fe7204c83f1c10820a7d696d0b450048ba",
+ "fetchedAt": "2026-12-03T21:59:42.717Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/facebook/mms-tts-eng/tree/c71de0fe7204c83f1c10820a7d696d0b450048ba?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+     "size": 1519,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "e6c902e9218c4209f64b118d4fd2daa24f8dcb41",
+     "size": 4002,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "5f06bace91bc2be88912491d4575ddef044cb273",
+     "size": 1641,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "8361267864d7b5527739873256f3c8a6c21bc5b8",
+     "size": 145227512,
+     "lfs": {
+      "oid": "69cf8b651c1493f1801dfd2311c298d694a38357bc9a1e41f410491ea6f0e1be",
+      "size": 145227512,
+      "pointerSize": 134
+     },
+     "xetHash": "b37dcb74594da028322793f7bd638569e82b73831b26efe8a41cef4597660d69",
+     "path": "model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "daebb36635d0555f6a4ae862b15b1c950087a07b",
+     "size": 145388722,
+     "lfs": {
+      "oid": "f184227f5c3298e02714322ab0b35932c534d1c36095198b69c6b34033f1a39d",
+      "size": 145388722,
+      "pointerSize": 134
+     },
+     "xetHash": "0b5bdf903b3347a6f4b7511c16dd6baa8e2e5feafc8d6710bd9a2a1a9bb383dd",
+     "path": "pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "106a9a4c07ec6f37211ce6032423f67e6ed7af16",
+     "size": 47,
+     "path": "special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "b6ca2175b8c7e731f3840b9e23018aa393cdb9c6",
+     "size": 287,
+     "path": "tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "30097ea3f9c56d26292cab7ef5fc56feaa370131",
+     "size": 413,
+     "path": "vocab.json"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/facebook/mms-tts-eng?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "64e71e428a431a73c82ba3ad",
+    "id": "facebook/mms-tts-eng",
+    "private": false,
+    "pipeline_tag": "text-to-speech",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "pytorch",
+     "safetensors",
+     "vits",
+     "text-to-audio",
+     "mms",
+     "text-to-speech",
+     "arxiv:2305.13516",
+     "license:cc-by-nc-4.0",
+     "endpoints_compatible",
+     "region:us"
+    ],
+    "downloads": 56647,
+    "likes": 180,
+    "modelId": "facebook/mms-tts-eng",
+    "author": "facebook",
+    "sha": "c71de0fe7204c83f1c10820a7d696d0b450048ba",
+    "lastModified": "2023-09-06T13:32:25.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "architectures": [
+      "VitsModel"
+     ],
+     "model_type": "vits",
+     "tokenizer_config": {
+      "unk_token": "<unk>",
+      "pad_token": "k"
+     }
+    },
+    "cardData": {
+     "license": "cc-by-nc-4.0",
+     "tags": [
+      "mms",
+      "vits"
+     ],
+     "pipeline_tag": "text-to-speech"
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModelForTextToWaveform",
+     "pipeline_tag": "text-to-audio",
+     "processor": "AutoTokenizer"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "model.safetensors"
+     },
+     {
+      "rfilename": "pytorch_model.bin"
+     },
+     {
+      "rfilename": "special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer_config.json"
+     },
+     {
+      "rfilename": "vocab.json"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "PrinceAlhassanNasamu/tekyerema-lang",
+     "r3gm/SoniTranslate_translate_audio_of_a_video_content",
+     "Daniel9046/SoniTranslate",
+     "GeorgiosIoannouCoder/cuny-tech-prep-tutorial-1",
+     "r3gm/video_dubbing_sonitr_demo",
+     "RO-Rtechs/Translate_Video_language",
+     "aikitty/SoniTranslate_translate_audio_of_a_video_content-sandbox",
+     "sub314xxl/SoniTranslate_translate_audio_of_a_video_content",
+     "leenag/Multilingual_TTS",
+     "Dragunflie-420/SoniTranslate_translate_audio_of_a_video_content",
+     "suayptalha/MMS-TTS",
+     "JonnyTran/SoniTranslate",
+     "eustlb/state-of-open-audio",
+     "OOI-FrontierTech/demo_language_moore",
+     "gianb/PDF_Summarizer_and_TTS",
+     "Vash/facebook-mms-tts-eng",
+     "build-small-hackathon/family-care-network",
+     "jonathanjordan21/Content-Generator",
+     "ROGSOL/SoniTranslate_translate_audio_of_a_video_content",
+     "OOI-FrontierTech/tts_mockingbird",
+     "MartsoBodziu1994/SoniTranslate_translate_audio_of_a_video_content",
+     "G-Rost/SoniTranslate_2",
+     "RO-Rtechs/Aleph-Weo-Webeta",
+     "isom5240/SA",
+     "gnosticdev/SoniTranslate_translate_audio_of_a_video_content",
+     "onitsche/talk_with_claude",
+     "build-small-hackathon/WitGym",
+     "ArtFix0/speech-to-speech-dashboard",
+     "Emil25/g19_project",
+     "test-rtechs/soni_cloned",
+     "waloneai/VideoTranslate_translate_audio_of_a_video_content",
+     "fLausch/SoniTranslate_translate_audio_of_a_video_content",
+     "Iralion/Traduction_de_texte_en_vocal",
+     "iMeshal/AI_applications",
+     "Speedofmastery/orynxml-backend",
+     "MCP-1st-Birthday/manim-mcp",
+     "Fola-AI/FarmEyes",
+     "SantiPa/marginalia",
+     "Jamfreak333/nyra-talking-character",
+     "cotxetj/swedish-to-speech-or-text",
+     "Charles95/gradio-tasks",
+     "GeorgiosIoannouCoder/cuny-tech-prep-tutorial-2",
+     "prince-bluebash/Image-to-Text-to-Speech",
+     "Emerging-Tech/speech",
+     "LEWOPO/Text_to_speech",
+     "Amine-0047/license_plate_detection",
+     "524c/facebook-mms-tts-eng",
+     "pr3427/interviewer",
+     "camanalo1/MyAlexa",
+     "jiuuee/my-alexa",
+     "Mopix/donotmindthis",
+     "test-rtechs/ALEPH_WEO-WEBETA",
+     "raylcl/translate_text_and_speech",
+     "Devarsh24/Image_Captioning_Advanced",
+     "wasmdashai/ONNXServies",
+     "ZoniaChatbot/zonia_chatbot_tts",
+     "tudeplom/vits-tts",
+     "joey1101/practice",
+     "joey1101/Assignment",
+     "tiffanytsoi/storytellinghw",
+     "EmmaL1/Story",
+     "Saiteja/SoniTranslate",
+     "leoxia711/assignment3",
+     "diallo62-gs/to_speech",
+     "SmilyAI-Nova/Low-latency-cpu-voice-chat",
+     "DavinGeorge/you_translate",
+     "TheGhostReaper/TTS",
+     "ShreeshaSN/TTS",
+     "willyd4776/lou-fusZ-ultimate-demo",
+     "prajwaluppoor/unity-3d-assets",
+     "mediverseai/mediverse.ai",
+     "Group-1-5010/NotebookLM",
+     "Utsav0987/Apex-ai",
+     "malaikajunaid/seevia-product-recognizer-demo",
+     "hoangquocviet/SoniTranslate_2",
+     "Finiflowlabs/sauti-demo",
+     "ferdous31/tp_project2",
+     "flipova-app/flippa-ai",
+     "KURMANPAVANKUMAR/AYUSHMAN_BHARATH_REGISTRATION_V-2",
+     "tkawen/tkawen-voice",
+     "ahtisham89/voice-to-voice",
+     "build-small-hackathon/analog-town",
+     "build-small-hackathon/turntable-time-machine",
+     "dennis-9/voiceaid-health-backend",
+     "froster02/BIAF-offASR",
+     "rsinhacabi/llms-huggingface",
+     "JARVIShks/JARVIS-Space",
+     "rakumar25/discharge-simplifier-voice",
+     "irulmun/SoniTranslate_translate_audio_of_a_video_content",
+     "bh-ab/Deepmind",
+     "surya696030/facebook-mms-tts-eng",
+     "surya696030/facebook-mms-tts-eng1",
+     "Sleepyp00/SwedishSpeechRecognition",
+     "legolasyiu/facebook-mms-tts-eng",
+     "kennethisme/facebook-mms-tts-eng",
+     "masrafi/facebook-mms-tts-eng",
+     "adinarayana/gradiodemo",
+     "flow84/facebook-mms-tts-eng",
+     "aeViktor/aeSSISTANT",
+     "micoirvin-up/my_alexa"
+    ],
+    "createdAt": "2023-08-24T09:09:22.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 36284592
+     },
+     "total": 36284592
+    },
+    "usedStorage": 436004511
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/facebook/mms-tts-eng/resolve/c71de0fe7204c83f1c10820a7d696d0b450048ba/model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/facebook/mms-tts-eng/blob/c71de0fe7204c83f1c10820a7d696d0b450048ba/model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/facebook/mms-tts-eng/resolve/c71de0fe7204c83f1c10820a7d696d0b450048ba/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

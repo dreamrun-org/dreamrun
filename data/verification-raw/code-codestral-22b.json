@@ -1,0 +1,456 @@
+{
+ "stack": "code-codestral-22b",
+ "repo": "bartowski/Codestral-22B-v0.1-GGUF",
+ "revision": "0e6abe14d6aeaf2c99d5dc9973205e8e38692d90",
+ "fetchedAt": "2026-12-03T22:00:00.667Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/Codestral-22B-v0.1-GGUF/tree/0e6abe14d6aeaf2c99d5dc9973205e8e38692d90?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "167dbdf7d8d587e340c799550abbbb7932c55cfc",
+     "size": 0,
+     "path": "Codestral-22B-v0.1-f32.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "de354ae9bcb457f97baa6ea4c87e1b8a136c2b0e",
+     "size": 3034,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "9bdd76fd47e5f411f107c717672a38e483658fc0",
+     "size": 7618961760,
+     "lfs": {
+      "oid": "47b9acb7b0c596aeef19e6a34f879f45650494ac5ca878e6505981d59ddd4424",
+      "size": 7618961760,
+      "pointerSize": 135
+     },
+     "xetHash": "55deefbac25e4d19049bafb2786563dd15c475a7f3c0c6c9eba568fd4c254117",
+     "path": "Codestral-22B-v0.1-IQ2_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "b2bb406149283de23e4a8b9007aac52c14b91dd1",
+     "size": 7035429216,
+     "lfs": {
+      "oid": "374501d24866f69227d5b85ad47af07690cee5e2233907934536081b89ba38d0",
+      "size": 7035429216,
+      "pointerSize": 135
+     },
+     "xetHash": "88473d9b28b1577df0726974f9dcb678a5d99f073e24e8042e2ff7cea38996cb",
+     "path": "Codestral-22B-v0.1-IQ2_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4e0651adec8e69f2e6d0b497b64a57caad311d06",
+     "size": 6646145376,
+     "lfs": {
+      "oid": "e395592626cfbc0cabeaa9a1ef169ef0cfdad03d07a1d43477eb0dc83c356ce6",
+      "size": 6646145376,
+      "pointerSize": 135
+     },
+     "xetHash": "e709b89411905b3462abe571a3aac475e19bd40bac686cf7ff1e1d089852d931",
+     "path": "Codestral-22B-v0.1-IQ2_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "6b9fb1d90eb53f20ee3f8674a722ee4c7afcfd4b",
+     "size": 10062405984,
+     "lfs": {
+      "oid": "772509a319284bfb99773bc6e21950892e02f8b6702286bf984613ca21f60d7e",
+      "size": 10062405984,
+      "pointerSize": 136
+     },
+     "xetHash": "baaef22b685db42cc6116ca8bfe23485b5390e687ce2aa9cff29300b89585e2e",
+     "path": "Codestral-22B-v0.1-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "092f4d75abafa8f10c713509b9da9a9e593b0061",
+     "size": 9176097120,
+     "lfs": {
+      "oid": "55079de2981158982db967e3e96b2667dc56fffa76d7f3e7d84601bfd58acecd",
+      "size": 9176097120,
+      "pointerSize": 135
+     },
+     "xetHash": "07a2ef74eb608e949311f9545384c092c71782b8af121fe711da9cc1d4b275e0",
+     "path": "Codestral-22B-v0.1-IQ3_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "07503cd7a23b7e79991fde55987cfaf051f043f9",
+     "size": 8598856032,
+     "lfs": {
+      "oid": "e0323dafede52b55395ac88c11c388a420c50c8cdae69c840930342b4a58c7bc",
+      "size": 8598856032,
+      "pointerSize": 135
+     },
+     "xetHash": "4ee0bce4ecee6c4881674aeb2134327b22fa00f9d030f3cfc63de27815d4be70",
+     "path": "Codestral-22B-v0.1-IQ3_XXS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8514b32eeab99529c9e013efd2248c005e51fe80",
+     "size": 11935293792,
+     "lfs": {
+      "oid": "6367ca4d53ec125dcef56a2d19f506e504d3a30ff51a0c5af7c1b70e6baefe5a",
+      "size": 11935293792,
+      "pointerSize": 136
+     },
+     "xetHash": "0512358507c3ac97237e833373a6e6ae327b9e8d1caaf086e9054c7b58161072",
+     "path": "Codestral-22B-v0.1-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "dd1353268db08dbcbb30cb28b39a33fceac6c5be",
+     "size": 8272093536,
+     "lfs": {
+      "oid": "9349cc102da5379e9e541aa275d3e6bfc19a295111d751693f2446f954b8d608",
+      "size": 8272093536,
+      "pointerSize": 135
+     },
+     "xetHash": "0d4138b18d1400b293bd74510cc97a48990cb7f150d7f5bb0148a868727e100c",
+     "path": "Codestral-22B-v0.1-Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "113fd0ed3d5aeec64622382dd73480bad57771b1",
+     "size": 11730428256,
+     "lfs": {
+      "oid": "6304bd7790c60442a51287d85b9748fd63354b40181c74e698012ce8b58f4ab8",
+      "size": 11730428256,
+      "pointerSize": 136
+     },
+     "xetHash": "04cb263b51d3c82a68311518d96c68065d9b17ab679c69f239800ee964ff427b",
+     "path": "Codestral-22B-v0.1-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8f5dbd0c5a6ee33aa8195b13bf27ebc804740c07",
+     "size": 10756825440,
+     "lfs": {
+      "oid": "758c965d21d07c5b03b4fcabd42a2197ba507ab2b5e8374c19c288eb99293f4d",
+      "size": 10756825440,
+      "pointerSize": 136
+     },
+     "xetHash": "e2532a58bbda8624b15e90a1a23f5dcd5f5d0b94ff597fe07cd090752995d991",
+     "path": "Codestral-22B-v0.1-Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7532425b19f158d8e47c0083c2eda526cbfeedc5",
+     "size": 9641271648,
+     "lfs": {
+      "oid": "07d6f4b94468669893dcd7a561beffd59a9624dad3a502e78c46f2363a84ae34",
+      "size": 9641271648,
+      "pointerSize": 135
+     },
+     "xetHash": "397dbb26397ae992f226bbe9d8fe191ff157ee8476ae860caca78337bbab8cd7",
+     "path": "Codestral-22B-v0.1-Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c047f95f997dd4ff45c7d3d17a49cd3e6342badb",
+     "size": 13341237600,
+     "lfs": {
+      "oid": "003e48ed892850b80994fcddca2bd6b833b092a4ef2db2853c33a3144245e06c",
+      "size": 13341237600,
+      "pointerSize": 136
+     },
+     "xetHash": "3706497896779b6afc10560e32343a6828747df8926181351b3db4dfe97d7c10",
+     "path": "Codestral-22B-v0.1-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "5e9a25e81ad082882bb81893f50c765bb276f08b",
+     "size": 12660384096,
+     "lfs": {
+      "oid": "d093579303c696e74dfcbfadcbac9ad9303829f0e6e0dbc02b95f32447782440",
+      "size": 12660384096,
+      "pointerSize": 136
+     },
+     "xetHash": "54b7d4773a589bee7ce38d6f2156909ba9bdda13fcbaad28e99e3824ceeb2529",
+     "path": "Codestral-22B-v0.1-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "e90ee6016ae0ee026fc354a4dd55dc9251c97e48",
+     "size": 15722553696,
+     "lfs": {
+      "oid": "30014a66f273a4ed0e23da3e237679919c43b419b3e63509852ebe369dc1be76",
+      "size": 15722553696,
+      "pointerSize": 136
+     },
+     "xetHash": "0ba41f5d36f593d732a3391607401da334cbc028b66bee692337f760aee956b8",
+     "path": "Codestral-22B-v0.1-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2d646ecc3962993ec5ef4a725f613a65c3a446c0",
+     "size": 15324815712,
+     "lfs": {
+      "oid": "56b59de56aed9c378a69cc4907e5c8b7af63d039944a03008d9e27e8308d9d7b",
+      "size": 15324815712,
+      "pointerSize": 136
+     },
+     "xetHash": "41a7a80a693477b25995991de590a233aed4a4eb4ca65531b707f7fe72834ac5",
+     "path": "Codestral-22B-v0.1-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d2d7b195585fee8d2936d2f7097d161af479e8b3",
+     "size": 18252702048,
+     "lfs": {
+      "oid": "107e1f2914bf7bac5bd43c4363f738728ba455b6bc62c590df342365ec3f8b3e",
+      "size": 18252702048,
+      "pointerSize": 136
+     },
+     "xetHash": "bee844b42281ba15cae57e1b25664e59e76be425f9effd11d2c8effc56851c28",
+     "path": "Codestral-22B-v0.1-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "b2326f653d4971fcd10cf3fda8bac3715f8572bf",
+     "size": 23640547680,
+     "lfs": {
+      "oid": "4f9ad7e24043cf3ec19002737019f0798ebe1cecbfecba2e047ea07b92721ac0",
+      "size": 23640547680,
+      "pointerSize": 136
+     },
+     "xetHash": "64059a78e90aaa137d454dd172646bc400d13f55f7055aaa5491fb96921dac1f",
+     "path": "Codestral-22B-v0.1-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "966b3934c6c42884147f2dd24c0e6323cffe5bdd",
+     "size": 42935001984,
+     "lfs": {
+      "oid": "64f2010a54f10ef674aa932bbc2153196155e9a2a2a745a9691b8b991b06c92b",
+      "size": 42935001984,
+      "pointerSize": 136
+     },
+     "xetHash": "38d8d5bdda16d454e20cffdafa5cdb3fce90cfba6873066ef670a262fd5c091a",
+     "path": "Codestral-22B-v0.1-f32.gguf/Codestral-22B-v0.1-f32-00001-of-00003.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "11d2978f15e345447a00c8da5109cf24d491b55f",
+     "size": 42934237536,
+     "lfs": {
+      "oid": "fcede697aebed01e01fcea471ef94b4158d47a1c6fa7b583dd1f9e40d3844d0b",
+      "size": 42934237536,
+      "pointerSize": 136
+     },
+     "xetHash": "cd14dde683e1b5096b174d94a138ba30fea7ff28ca15bf2dbd07164979c5c208",
+     "path": "Codestral-22B-v0.1-f32.gguf/Codestral-22B-v0.1-f32-00002-of-00003.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d73af5eda0dcd2db413ea9543db07d5736b7a710",
+     "size": 3120661664,
+     "lfs": {
+      "oid": "2fefb8503cd7583cc9ece405e241e148805dd6aceae82888d72636a2b95d1616",
+      "size": 3120661664,
+      "pointerSize": 135
+     },
+     "xetHash": "e6d8bd4c6607a4d1e84578294231565382ae32188ca7e3bf684046385f34c7ba",
+     "path": "Codestral-22B-v0.1-f32.gguf/Codestral-22B-v0.1-f32-00003-of-00003.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2d0cf74641d00720e0f9985dd93742ec98cb3b68",
+     "size": 11940579,
+     "lfs": {
+      "oid": "47f1f7ce44e64bcd583e2a561d29911acf3bde774ce86283ef56e5f9296e3a13",
+      "size": 11940579,
+      "pointerSize": 133
+     },
+     "xetHash": "f8a4dfac23c161949c8ec533291335ce046a5f045ad8b5ac56fdeb49b961d3c2",
+     "path": "Codestral-22B-v0.1.imatrix"
+    },
+    {
+     "type": "file",
+     "oid": "c3ccc9b231472b58f09bc3517871b5d9bd1d382b",
+     "size": 7029,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/Codestral-22B-v0.1-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "66576b42fb28d37fe521c6da",
+    "id": "bartowski/Codestral-22B-v0.1-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "gguf",
+     "code",
+     "text-generation",
+     "base_model:mistralai/Codestral-22B-v0.1",
+     "base_model:quantized:mistralai/Codestral-22B-v0.1",
+     "license:other",
+     "region:us",
+     "imatrix"
+    ],
+    "downloads": 42947,
+    "likes": 205,
+    "modelId": "bartowski/Codestral-22B-v0.1-GGUF",
+    "author": "bartowski",
+    "sha": "0e6abe14d6aeaf2c99d5dc9973205e8e38692d90",
+    "lastModified": "2024-06-05T17:00:40.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "inference": false,
+     "license": "other",
+     "license_name": "mnpl",
+     "license_link": "https://mistral.ai/licences/MNPL-0.1.md",
+     "tags": [
+      "code"
+     ],
+     "language": [
+      "code"
+     ],
+     "quantized_by": "bartowski",
+     "pipeline_tag": "text-generation",
+     "base_model": "mistralai/Codestral-22B-v0.1"
+    },
+    "gguf": {
+     "total": 22247282688,
+     "architecture": "llama",
+     "context_length": 32768,
+     "quantize_imatrix_file": "/models/Codestral-22B-v0.1-GGUF/Codestral-22B-v0.1.imatrix",
+     "bos_token": "<s>",
+     "eos_token": "</s>",
+     "totalFileSize": 7618961760
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-IQ2_M.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-IQ2_S.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-IQ2_XS.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-IQ3_XS.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-IQ3_XXS.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-Q2_K.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-Q6_K.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-Q8_0.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-f32.gguf/Codestral-22B-v0.1-f32-00001-of-00003.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-f32.gguf/Codestral-22B-v0.1-f32-00002-of-00003.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1-f32.gguf/Codestral-22B-v0.1-f32-00003-of-00003.gguf"
+     },
+     {
+      "rfilename": "Codestral-22B-v0.1.imatrix"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "acecalisto3/RandoML"
+    ],
+    "createdAt": "2024-05-29T17:52:02.000Z",
+    "usedStorage": 822198769641
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/Codestral-22B-v0.1-GGUF/resolve/0e6abe14d6aeaf2c99d5dc9973205e8e38692d90/Codestral-22B-v0.1-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/Codestral-22B-v0.1-GGUF/blob/0e6abe14d6aeaf2c99d5dc9973205e8e38692d90/Codestral-22B-v0.1-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Codestral-22B-v0.1-GGUF/resolve/0e6abe14d6aeaf2c99d5dc9973205e8e38692d90/Codestral-22B-v0.1-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 27 metadata entries, no embedded chat template",
+   "evidence": "GGUF v3 · 27 metadata entries · template=none",
+   "evidenceNote": "https://huggingface.co/bartowski/Codestral-22B-v0.1-GGUF/blob/0e6abe14d6aeaf2c99d5dc9973205e8e38692d90/Codestral-22B-v0.1-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/mistralai/Codestral-22B-v0.1",
+   "cached": true,
+   "resolved": {
+    "repo": "mistralai/Codestral-22B-v0.1",
+    "lizenz": "mnpl",
+    "link": "https://mistral.ai/licences/MNPL-0.1.md",
+    "sha": "28b1c1a51dabe9d86ca8c41420ada1984632498f",
+    "gelesen": true
+   }
+  }
+ }
+}

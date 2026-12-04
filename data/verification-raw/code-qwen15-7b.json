@@ -1,0 +1,480 @@
+{
+ "stack": "code-qwen15-7b",
+ "repo": "bartowski/CodeQwen1.5-7B-Chat-GGUF",
+ "revision": "1546e4cb85cb9c8b402193f01e3f8bac97398e1e",
+ "fetchedAt": "2026-12-03T22:00:04.891Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/CodeQwen1.5-7B-Chat-GGUF/tree/1546e4cb85cb9c8b402193f01e3f8bac97398e1e?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "0d16538260d47412fe204543f92a4d93e301ee83",
+     "size": 3069,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "3cac76e445c976394263eebf4ef12059da91720a",
+     "size": 2458142464,
+     "lfs": {
+      "oid": "2e40a0f97250db1ba25571e346b4f1b54f2c6e3c8c7c6546d475931897861dbd",
+      "size": 2458142464,
+      "pointerSize": 135
+     },
+     "xetHash": "29fe09a1bc35d4c072acfc10236c262df4f84e35de62e7813e74de22e55dc796",
+     "path": "CodeQwen1.5-7B-Chat-IQ1_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8bd3881493852ad361e8fc9fe64b77a30417d867",
+     "size": 2361411328,
+     "lfs": {
+      "oid": "5bc61aed0174730f678c860fd3432428ead7a4e35b97dbc0daa3c13b0fbfe5f2",
+      "size": 2361411328,
+      "pointerSize": 135
+     },
+     "xetHash": "a1262ed0d7d52efb15ee78abd830a5f96645f899ca791614be76d44ec77f7855",
+     "path": "CodeQwen1.5-7B-Chat-IQ1_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "26f0de2616be8d44679f135a9b47306a0b49f869",
+     "size": 3008030464,
+     "lfs": {
+      "oid": "b4d175136ad6f6e0f3ac5a510d905d05aa9e890f87cfae252fd6aca00dd99de8",
+      "size": 3008030464,
+      "pointerSize": 135
+     },
+     "xetHash": "b3e3699c4e1bbb988bf8ab65ebf33ef7199c53df87ab6c901fe42200ae5278ad",
+     "path": "CodeQwen1.5-7B-Chat-IQ2_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "26a1ed259e06c955acfb40a7af972f659c6b14ee",
+     "size": 2879055616,
+     "lfs": {
+      "oid": "d4b6f10a8e929d4000517942462f556315a62256ec1577a4d6c53df65f1414b1",
+      "size": 2879055616,
+      "pointerSize": 135
+     },
+     "xetHash": "ca2d54c2e733ec00401378edba1ff6c99d55ca5132c1c68716bdd4dd0ed35d48",
+     "path": "CodeQwen1.5-7B-Chat-IQ2_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "fc19127181afa8aeba2e1652770efe40038cf254",
+     "size": 2765113088,
+     "lfs": {
+      "oid": "58c2b09bfa93608ed02d673c1053d5aff4abee9829d7af7ec954976885b2458e",
+      "size": 2765113088,
+      "pointerSize": 135
+     },
+     "xetHash": "58d18f243e71b08125a5b65a3ba520b4c8b4d13d73f16e545a4744a272171afc",
+     "path": "CodeQwen1.5-7B-Chat-IQ2_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "68086a728a593ef8998c54d8fc05be99a18d591d",
+     "size": 2619361024,
+     "lfs": {
+      "oid": "7be201543f8a32ec56626da56bfdaaeb13ea4dbf57d4a7f0aa1ce218d6e32313",
+      "size": 2619361024,
+      "pointerSize": 135
+     },
+     "xetHash": "cb4a669facdb1a15bd9cc782ef7a36b9fa0e2bccfc3c4826d5398df1192ad6c0",
+     "path": "CodeQwen1.5-7B-Chat-IQ2_XXS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "e6b1ae964a6556a9756eeca50f32edd5237e5487",
+     "size": 3608545024,
+     "lfs": {
+      "oid": "76032bdefb4b55fe113c69dd0e3dbd1b6e482929a49a5b4c0d181b6c58520faa",
+      "size": 3608545024,
+      "pointerSize": 135
+     },
+     "xetHash": "2ed045c9b4f003ad91ba40461526142d6e4ed737a29bb4af6b94ee8e44058178",
+     "path": "CodeQwen1.5-7B-Chat-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "a9aa867e6d1d5f3964b61f70d11cb672fc4c8939",
+     "size": 3509716736,
+     "lfs": {
+      "oid": "afe446593f44ed6d78caa0df505688adb30c680e1b16ceea0acf1d14f6700031",
+      "size": 3509716736,
+      "pointerSize": 135
+     },
+     "xetHash": "e7f232baa755dbde1925a315906dc2d903bff70cf3f0068eed7c7438a829269c",
+     "path": "CodeQwen1.5-7B-Chat-IQ3_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "b423bc0cfdc25d7cfef7c18a19aa09d4f5f4c8a2",
+     "size": 3357542144,
+     "lfs": {
+      "oid": "7d0027ee12e886d49143fb14a2515a0486e61b53502eee93a8013ab25d4567b5",
+      "size": 3357542144,
+      "pointerSize": 135
+     },
+     "xetHash": "df492a2e1590d685156167eacc963a40623168a965b6373a367f3e153454c8f6",
+     "path": "CodeQwen1.5-7B-Chat-IQ3_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "b33212aa1e8ebb24fd42c19b40846562bf51686b",
+     "size": 3228231424,
+     "lfs": {
+      "oid": "11e2644b993639d87e617fa966587d318036fc18e315024459bb02f0e7eb2c89",
+      "size": 3228231424,
+      "pointerSize": 135
+     },
+     "xetHash": "1ff83a21d0f47ba57c9e861c2a405314641bdeaa170368a15e9c0b8ab705e102",
+     "path": "CodeQwen1.5-7B-Chat-IQ3_XXS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c2d6bfa5fafbe7caccbe2fc8f7a848f893de4dd6",
+     "size": 4187825920,
+     "lfs": {
+      "oid": "1ef44a1cce875593039753fa01780379c71fb16d50f91c771369c31d2548e217",
+      "size": 4187825920,
+      "pointerSize": 135
+     },
+     "xetHash": "4f07b410dbf23f137049fbab06978a2a57f3d66d7f6d8a77276c599d4c02faa4",
+     "path": "CodeQwen1.5-7B-Chat-IQ4_NL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c776f6a58704df6bb6579d86dff0864e9cef2291",
+     "size": 4030244608,
+     "lfs": {
+      "oid": "4d0f9dc29cbe3102ea5e18515ed86dd70f03c46e83718d96b37f5513fb02f16f",
+      "size": 4030244608,
+      "pointerSize": 135
+     },
+     "xetHash": "19e3a03a12297f23d42f5899d7e3f9a1136c442044c98fb5118d84a0f7e2703a",
+     "path": "CodeQwen1.5-7B-Chat-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c7b3f56fd17b1704a7fe485274f95bcc2f2eb5da",
+     "size": 3052103424,
+     "lfs": {
+      "oid": "d114a4f2483d8a0ebbfb8df8a52d5aa8d4c8ab723f4b0d7dffbf58692ebeb62a",
+      "size": 3052103424,
+      "pointerSize": 135
+     },
+     "xetHash": "afdc41af7bd6a0462e42af1c09c2ef4ed63d5158eaecc5725b2e13fa93169666",
+     "path": "CodeQwen1.5-7B-Chat-Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7fad91b7aa6a0bb02851cbf28846fcf9d332111d",
+     "size": 3986818816,
+     "lfs": {
+      "oid": "7097bd36160b8b2e32a44296409b20130b2a1652795e74b38c2dfed5279cdcee",
+      "size": 3986818816,
+      "pointerSize": 135
+     },
+     "xetHash": "500ff5ca3c70ea0894809c9e07b17c18677b6d2439c642cc9c42f07bbb44b774",
+     "path": "CodeQwen1.5-7B-Chat-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7aae39a1c427321d061a8918dc44f0dbb3518773",
+     "size": 3808626432,
+     "lfs": {
+      "oid": "676c529471a282bd43398695a8b8808c67ee99a091665a9fcf21096b6ca1bffa",
+      "size": 3808626432,
+      "pointerSize": 135
+     },
+     "xetHash": "01d30deb75f4b818b81053be0ead10594ce1e309340ff9299ea7ea62bfcc59e7",
+     "path": "CodeQwen1.5-7B-Chat-Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2e01988702143869d4d37479d274e3499a6540b7",
+     "size": 3500803840,
+     "lfs": {
+      "oid": "63200134db790075f75b8a63cb520611732aaeea07b7a15a39364bf362d78680",
+      "size": 3500803840,
+      "pointerSize": 135
+     },
+     "xetHash": "85fd44cdb6564b981077e26e29f25c516c3ba4ea9fec7d3913256cacd07eb55b",
+     "path": "CodeQwen1.5-7B-Chat-Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "abc223a5eda46a63b0f6cc93e0f1a91406484b51",
+     "size": 4738590464,
+     "lfs": {
+      "oid": "377d950f7f0b42662f84b19308e1939fd39b0bac82f486c73c89327cff07403b",
+      "size": 4738590464,
+      "pointerSize": 135
+     },
+     "xetHash": "b9af8e7f14006e848a659a15bdd269542dd89203fb66df3e1177b86de60fd10e",
+     "path": "CodeQwen1.5-7B-Chat-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "892787abcd0df5e48e74fc64027300ecea950c17",
+     "size": 4414449408,
+     "lfs": {
+      "oid": "948f0031bc275bf9e91d73952ac3e44c76f8fd3b6df048f90876ec33265d02d7",
+      "size": 4414449408,
+      "pointerSize": 135
+     },
+     "xetHash": "1a0f42b3813fedca55da8a64e26ac0679c679ba5eab3e5817e3394acd0d5c7fe",
+     "path": "CodeQwen1.5-7B-Chat-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "ad654e1f8603a8c4fbcc3a6cbab373811773b391",
+     "size": 5428160256,
+     "lfs": {
+      "oid": "ffc9674d3b6ee3dee58cf40838cb82fea13ff46d3c96ea5002ce9c6accc169ec",
+      "size": 5428160256,
+      "pointerSize": 135
+     },
+     "xetHash": "59b5f89d049188755b01f1f53e3f5dbdc91d05798d66ad7e52e5b0369710e02e",
+     "path": "CodeQwen1.5-7B-Chat-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7662bfad81cfc4ce5428d74650283f5ae4d9ca6a",
+     "size": 5148452608,
+     "lfs": {
+      "oid": "56b9f1977f0b82879fd80621985de51faf71d7b11756e89475607ebd9dcd8400",
+      "size": 5148452608,
+      "pointerSize": 135
+     },
+     "xetHash": "8c0ebcaf0d9d2138f0e07fe8e46d0af57ad6aa262ec2c4290219f456e6243d38",
+     "path": "CodeQwen1.5-7B-Chat-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "88a396b3a5d12c901f3a8cce45f0373ad0407492",
+     "size": 6377588480,
+     "lfs": {
+      "oid": "19d6b0ca3eda8d6b04ec4018a730680493e72d52d8f4730ce3ed1313320a7750",
+      "size": 6377588480,
+      "pointerSize": 135
+     },
+     "xetHash": "9266c9202d79e7c1cfc8c8d22880cf2f4e3dff9b0371683d7f343f7fc3d418ad",
+     "path": "CodeQwen1.5-7B-Chat-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f255aa33e0a6b18369466af319e3eb78d9ef5233",
+     "size": 7706773248,
+     "lfs": {
+      "oid": "09a17459e3538c33a0499c7d0f9fd12bfc12ac5632e0b207fe0986c5a92b1388",
+      "size": 7706773248,
+      "pointerSize": 135
+     },
+     "xetHash": "edc8a626bf600d7212078a39fde78182cb3d3fb8b2789330a25833e65d0baeff",
+     "path": "CodeQwen1.5-7B-Chat-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4cfdf0fab09957e02de88f4275eb2318ae1747a8",
+     "size": 4873438,
+     "lfs": {
+      "oid": "8ab641069b68fac36355f31779afe410300b6bf5272cd165efb24b722f3962b5",
+      "size": 4873438,
+      "pointerSize": 132
+     },
+     "xetHash": "37669548cea5c1cbcedbdcdee2bab3edaaba5ca097ef66a0892d37a29ce2ec99",
+     "path": "CodeQwen1.5-7B-Chat.imatrix"
+    },
+    {
+     "type": "file",
+     "oid": "c508a70216a457783de612f4607f75b646660e42",
+     "size": 7517,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/CodeQwen1.5-7B-Chat-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "661f41e2cd9aa4c2fb13ea14",
+    "id": "bartowski/CodeQwen1.5-7B-Chat-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "gguf",
+     "chat",
+     "text-generation",
+     "en",
+     "license:other",
+     "endpoints_compatible",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 831,
+    "likes": 10,
+    "modelId": "bartowski/CodeQwen1.5-7B-Chat-GGUF",
+    "author": "bartowski",
+    "sha": "1546e4cb85cb9c8b402193f01e3f8bac97398e1e",
+    "lastModified": "2024-04-17T11:42:50.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "license": "other",
+     "license_name": "tongyi-qianwen",
+     "license_link": "https://huggingface.co/Qwen/CodeQwen1.5-7B-Chat/blob/main/LICENSE",
+     "language": [
+      "en"
+     ],
+     "pipeline_tag": "text-generation",
+     "tags": [
+      "chat"
+     ],
+     "quantized_by": "bartowski"
+    },
+    "gguf": {
+     "total": 7250284544,
+     "architecture": "qwen2",
+     "context_length": 65536,
+     "chat_template": "{% for message in messages %}{% if loop.first and messages[0]['role'] != 'system' %}{{ '<|im_start|>system\nYou are a helpful assistant<|im_end|>\n' }}{% endif %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+     "bos_token": "<|endoftext|>",
+     "eos_token": "<|im_end|>",
+     "totalFileSize": 2458142464
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-IQ1_M.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-IQ1_S.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-IQ2_M.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-IQ2_S.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-IQ2_XS.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-IQ2_XXS.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-IQ3_S.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-IQ3_XS.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-IQ3_XXS.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-IQ4_NL.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-Q2_K.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-Q6_K.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat-Q8_0.gguf"
+     },
+     {
+      "rfilename": "CodeQwen1.5-7B-Chat.imatrix"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [],
+    "createdAt": "2024-04-17T03:28:34.000Z",
+    "usedStorage": 86180460254
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/resolve/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/blob/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/resolve/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 23 metadata entries, chat template checked (327 characters)",
+   "evidence": "GGUF v3 · template=327 chars · suspicious=none",
+   "evidenceNote": "https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF/blob/1546e4cb85cb9c8b402193f01e3f8bac97398e1e/CodeQwen1.5-7B-Chat-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

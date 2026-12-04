@@ -1,0 +1,436 @@
+{
+ "stack": "chat-nemotron-mini-4b",
+ "repo": "bartowski/Nemotron-Mini-4B-Instruct-GGUF",
+ "revision": "fb49cde090c86092d89905bea2ffc41c23c2615e",
+ "fetchedAt": "2026-12-03T21:59:28.276Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/Nemotron-Mini-4B-Instruct-GGUF/tree/fb49cde090c86092d89905bea2ffc41c23c2615e?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "fb34bdb44db1617ed660f9e30138547ea7205787",
+     "size": 2918,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "8c05dd15b44ab52d3a6392e02d98352a4583bf33",
+     "size": 2184092736,
+     "lfs": {
+      "oid": "603beac8e7a39c74a16770c7f6bcee15b5010be0d152765e5d43075a1f886d94",
+      "size": 2184092736,
+      "pointerSize": 135
+     },
+     "xetHash": "435f023fd47eada1f907c73674f380af9b03967c8515be66872782f3d68b1277",
+     "path": "Nemotron-Mini-4B-Instruct-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "1f49e13efd7abc163a33ba7e023d2d6e822e4c95",
+     "size": 2461260864,
+     "lfs": {
+      "oid": "9bcaa30cb040d54a4daa2c42d22750b3491136b94274948a0b124ad17cc9c470",
+      "size": 2461260864,
+      "pointerSize": 135
+     },
+     "xetHash": "2e59897b4f4dc2f5acad08f67bfb23dfb3e0af13e0290c889311a1e6b66e5af6",
+     "path": "Nemotron-Mini-4B-Instruct-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "e34e8112af5e94cc7d4935e6dabfe0e15c0a2d1a",
+     "size": 2452954176,
+     "lfs": {
+      "oid": "f0d8719ccce6f1db4a4db64530ec6536b62bb0c433e2dc363ae5ed4c42d49ad4",
+      "size": 2452954176,
+      "pointerSize": 135
+     },
+     "xetHash": "6912f86097b4bc39248822367278ece76f998c8af32be18fac301edbf060fd0e",
+     "path": "Nemotron-Mini-4B-Instruct-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "fcce05e67698528ea92f644378e73eee0be9ac80",
+     "size": 3141082176,
+     "lfs": {
+      "oid": "184962ffa73badcba10c6557e656f42ceeacc9ef93f8bbd6967f6926ed0148d0",
+      "size": 3141082176,
+      "pointerSize": 135
+     },
+     "xetHash": "e1d99411a5d2a6481219b9fc787c7025a121c53bbbd631d92c25771afad5c0ea",
+     "path": "Nemotron-Mini-4B-Instruct-Q3_K_XL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "35b82ebae3c268c255d2b7e6127ca2db42b61aa1",
+     "size": 2574703680,
+     "lfs": {
+      "oid": "ef4af9471ef1e2c538f05063ecc41387ef8c720ccad30f93e9caf8c0af5c6696",
+      "size": 2574703680,
+      "pointerSize": 135
+     },
+     "xetHash": "60febc7f037bdfecfd8a0b893a8d1499e6edff81e1bc1b821eddeafd54cdecac",
+     "path": "Nemotron-Mini-4B-Instruct-Q4_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "188e3ae2ec1301926354fc6168738b8f353d3f77",
+     "size": 2567625792,
+     "lfs": {
+      "oid": "5987bf8d5ef5a9756a471edf9a64c735954d363d5b77be8dd0156802325d3504",
+      "size": 2567625792,
+      "pointerSize": 135
+     },
+     "xetHash": "65f94bebc749b392bff500e4db47f0e36c22b37996a4f78e1e5be0f53f377ce3",
+     "path": "Nemotron-Mini-4B-Instruct-Q4_0_4_4.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "15b90f1e15e0b2d4269eb1102778dbda85ae3015",
+     "size": 2567625792,
+     "lfs": {
+      "oid": "7c64d479b7d4988a3450cb63c8ed0c2cea07fa283af147251d7729ecc2acc1ba",
+      "size": 2567625792,
+      "pointerSize": 135
+     },
+     "xetHash": "d9cb75e53f13cfde8d39903f95b0b0bab9d7ce7ea1d368c5219109ccf35dfbe6",
+     "path": "Nemotron-Mini-4B-Instruct-Q4_0_4_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "24ad7b07480302da70aeea06695c0de04339905d",
+     "size": 2567625792,
+     "lfs": {
+      "oid": "f258902b5425d0fa31284bc917f82b875eb246bed126c94595b61d4b8da49c16",
+      "size": 2567625792,
+      "pointerSize": 135
+     },
+     "xetHash": "ad9fdc8f3f7bb4f69a9b1206b99d6bf96133ddd12bc71adc3e629250c00d456b",
+     "path": "Nemotron-Mini-4B-Instruct-Q4_0_8_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "59d9dd8fa4aa9a4d2f267406ddc35277f0754667",
+     "size": 3281067072,
+     "lfs": {
+      "oid": "051edb8061a9ae18916e59b5ea575668caee3a11c23058eb2d4698ad049e831d",
+      "size": 3281067072,
+      "pointerSize": 135
+     },
+     "xetHash": "1e009f0259d3155a39dca252b2f124e8a2253590eac05204bc40ced80d870881",
+     "path": "Nemotron-Mini-4B-Instruct-Q4_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "5f99c27efe1a69d075abc7b88d6cc4cb2dc66bbc",
+     "size": 2697387072,
+     "lfs": {
+      "oid": "2bf02846dbd45e9580b9338b90505fb54e00d185713d4b7f06699e2d5d298e48",
+      "size": 2697387072,
+      "pointerSize": 135
+     },
+     "xetHash": "b1af12e8d4aaa6c418c5b60ee9f8301adf2eda5bf4b097b91d4a35b7060e7eb8",
+     "path": "Nemotron-Mini-4B-Instruct-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f2cfb4a741b16c35b153980133ac4b6c1b0f3470",
+     "size": 2583354432,
+     "lfs": {
+      "oid": "2321664dc50623f8c1a7ef800b515038392da492dcc67c10518d307265f97ad5",
+      "size": 2583354432,
+      "pointerSize": 135
+     },
+     "xetHash": "4cb22c3e125002b1efce39b8c5898660e7c92e1c80ea8d0972e9a8fa10b71620",
+     "path": "Nemotron-Mini-4B-Instruct-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8283943a222e3fb7c3e49a1dda12c7d3407a8780",
+     "size": 3545308224,
+     "lfs": {
+      "oid": "4662f7e017d61de3a011d6b8420ce75046997c90f99fe392f7e1478e59302e6c",
+      "size": 3545308224,
+      "pointerSize": 135
+     },
+     "xetHash": "24bde9075131b51a3af24ab851fd5f8b1c99b498ad84d7308e847dca8cbe6a48",
+     "path": "Nemotron-Mini-4B-Instruct-Q5_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "eab0521b4b49dfc67f098675ee040981b2089699",
+     "size": 3059932224,
+     "lfs": {
+      "oid": "6230395444f14a10e4675e4d625183ae3c094567ddfe757991c0909f0f21c2d8",
+      "size": 3059932224,
+      "pointerSize": 135
+     },
+     "xetHash": "8ecbefd543cc1fc2360a3df2d0ba7b261010d9fd8fe7e7194d2c2ee8f527c314",
+     "path": "Nemotron-Mini-4B-Instruct-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "80de084ad6ea250b6f016064bd17739567f3f383",
+     "size": 2993085504,
+     "lfs": {
+      "oid": "47b8be9f954aa13e9cbc96096308e56dd90243bf28568f0da43344609dfda922",
+      "size": 2993085504,
+      "pointerSize": 135
+     },
+     "xetHash": "8573b01ba74c8c0c8c99fc43efb898bd16509b6f9edb5a81214e4d2fdc8e0751",
+     "path": "Nemotron-Mini-4B-Instruct-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2487367ba6e2e77dcd31b86a9e4ddf9fcd603284",
+     "size": 3445136448,
+     "lfs": {
+      "oid": "3232032ab9c700437447441893be0735d523db659412fc0f6dc24d9a2a293a4d",
+      "size": 3445136448,
+      "pointerSize": 135
+     },
+     "xetHash": "19a45b4eb9ca9bd613b28142e1fc8edd2c3aaf1b6d1c93034bbfd4fd3b9a1ce8",
+     "path": "Nemotron-Mini-4B-Instruct-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "92931ad349979f39f3c96e8dc3cf498c53900efd",
+     "size": 3826064448,
+     "lfs": {
+      "oid": "78c70e1cd078576b57f8ba1dda6c626a24fcaf2a85331680eb1e7e7fbf2ec42b",
+      "size": 3826064448,
+      "pointerSize": 135
+     },
+     "xetHash": "ba4a91295fbdf0729c894e4ab5ac7b64411f8e9228f24ec6124d45012079bff6",
+     "path": "Nemotron-Mini-4B-Instruct-Q6_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "16be18e54ce20c3e40be46bc544b70c7a9753a47",
+     "size": 4459928640,
+     "lfs": {
+      "oid": "8ed6d148ded733d4401495e44dc834ffa79e8cfee6f44d8fb60808dddd78b8eb",
+      "size": 4459928640,
+      "pointerSize": 135
+     },
+     "xetHash": "d54778a7df1a0c490f312a9257fd43f42d4b5f4ff2375042756450fb84ad08f6",
+     "path": "Nemotron-Mini-4B-Instruct-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "5b32d8155e485d9dfd9ce49506fd4fb9d17a1021",
+     "size": 8388156192,
+     "lfs": {
+      "oid": "a83fbc63c044779ed75ee1f0492e9507da83d470bc9f7953b84901b24c7b341d",
+      "size": 8388156192,
+      "pointerSize": 135
+     },
+     "xetHash": "a36dfdc0024039e6641821a2c50db975cedcddc2a8ca1d217a2d6ba8a77a8367",
+     "path": "Nemotron-Mini-4B-Instruct-f16.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4d9e51137812fcda32931a22cb9b24fa49b99fc7",
+     "size": 3152084,
+     "lfs": {
+      "oid": "38f3594e99beb4bb6516a2e8efed23111a9e170ac872f183129d93730dd0cd5d",
+      "size": 3152084,
+      "pointerSize": 132
+     },
+     "xetHash": "20c7bca3c1257577b4e087229e0f4d086f70a90c9736eb35c2dd8c198c295cda",
+     "path": "Nemotron-Mini-4B-Instruct.imatrix"
+    },
+    {
+     "type": "file",
+     "oid": "f3896c9c7c8e397cdc8f8c6f21363516dd1c34c1",
+     "size": 9260,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/Nemotron-Mini-4B-Instruct-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "66e47dfa7234dc2560d32aaa",
+    "id": "bartowski/Nemotron-Mini-4B-Instruct-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "library_name": "nemo",
+    "tags": [
+     "nemo",
+     "gguf",
+     "text-generation",
+     "en",
+     "base_model:nvidia/Nemotron-Mini-4B-Instruct",
+     "base_model:quantized:nvidia/Nemotron-Mini-4B-Instruct",
+     "license:other",
+     "endpoints_compatible",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 2824,
+    "likes": 21,
+    "modelId": "bartowski/Nemotron-Mini-4B-Instruct-GGUF",
+    "author": "bartowski",
+    "sha": "fb49cde090c86092d89905bea2ffc41c23c2615e",
+    "lastModified": "2024-09-13T18:32:25.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "base_model": "nvidia/Nemotron-Mini-4B-Instruct",
+     "language": [
+      "en"
+     ],
+     "library_name": "nemo",
+     "license": "other",
+     "license_name": "nvidia-community-model-license",
+     "license_link": "https://huggingface.co/nvidia/Nemotron-Mini-4B-Instruct/blob/main/nvidia-community-model-license-aug2024.pdf",
+     "pipeline_tag": "text-generation",
+     "quantized_by": "bartowski"
+    },
+    "gguf": {
+     "total": 4190509056,
+     "architecture": "nemotron",
+     "context_length": 4096,
+     "chat_template": "{{'<extra_id_0>System'}}{% for message in messages %}{% if message['role'] == 'system' %}{{'\n' + message['content'].strip()}}{% if tools or contexts %}{{'\n'}}{% endif %}{% endif %}{% endfor %}{% if tools %}{% for tool in tools %}{{ '\n<tool> ' + tool|tojson + ' </tool>' }}{% endfor %}{% endif %}{% if contexts %}{% if tools %}{{'\n'}}{% endif %}{% for context in contexts %}{{ '\n<context> ' + context.strip() + ' </context>' }}{% endfor %}{% endif %}{{'\n\n'}}{% for message in messages %}{% if message['role'] == 'user' %}{{ '<extra_id_1>User\n' + message['content'].strip() + '\n' }}{% elif message['role'] == 'assistant' %}{{ '<extra_id_1>Assistant\n' + message['content'].strip() + '\n' }}{% elif message['role'] == 'tool' %}{{ '<extra_id_1>Tool\n' + message['content'].strip() + '\n' }}{% endif %}{% endfor %}{{'<extra_id_1>Assistant\n'}}",
+     "bos_token": "<s>",
+     "eos_token": "</s>",
+     "totalFileSize": 8388156192
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q3_K_XL.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q4_0.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q4_0_4_4.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q4_0_4_8.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q4_0_8_8.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q4_K_L.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q5_K_L.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q6_K.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q6_K_L.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-Q8_0.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct-f16.gguf"
+     },
+     {
+      "rfilename": "Nemotron-Mini-4B-Instruct.imatrix"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "build-small-hackathon/InsureChat",
+     "build-small-hackathon/Care-Circle-Voice-Journal",
+     "nkeer1/InsureChat"
+    ],
+    "createdAt": "2024-09-13T18:01:30.000Z",
+    "usedStorage": 58838709180
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/Nemotron-Mini-4B-Instruct-GGUF/resolve/fb49cde090c86092d89905bea2ffc41c23c2615e/Nemotron-Mini-4B-Instruct-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/Nemotron-Mini-4B-Instruct-GGUF/blob/fb49cde090c86092d89905bea2ffc41c23c2615e/Nemotron-Mini-4B-Instruct-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Nemotron-Mini-4B-Instruct-GGUF/resolve/fb49cde090c86092d89905bea2ffc41c23c2615e/Nemotron-Mini-4B-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 42 metadata entries, no embedded chat template",
+   "evidence": "GGUF v3 · 42 metadata entries · template=none",
+   "evidenceNote": "https://huggingface.co/bartowski/Nemotron-Mini-4B-Instruct-GGUF/blob/fb49cde090c86092d89905bea2ffc41c23c2615e/Nemotron-Mini-4B-Instruct-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/nvidia/Nemotron-Mini-4B-Instruct",
+   "cached": true,
+   "resolved": {
+    "repo": "nvidia/Nemotron-Mini-4B-Instruct",
+    "lizenz": "nvidia-open-model-license",
+    "link": "https://huggingface.co/nvidia/Nemotron-Mini-4B-Instruct/blob/791833e92ebddb0bc2c1007f6d2b6764f886a2ae/LICENSE",
+    "sha": "791833e92ebddb0bc2c1007f6d2b6764f886a2ae",
+    "gelesen": true
+   }
+  }
+ }
+}

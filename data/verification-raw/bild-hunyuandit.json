@@ -1,0 +1,750 @@
+{
+ "stack": "bild-hunyuandit",
+ "repo": "Tencent-Hunyuan/HunyuanDiT",
+ "revision": "b47a590cac7a3e1a973036700e45b3fe457e2239",
+ "fetchedAt": "2026-12-03T21:59:36.429Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/Tencent-Hunyuan/HunyuanDiT/tree/b47a590cac7a3e1a973036700e45b3fe457e2239?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "a903f9324d1fd479063609f3b8ed729d9456c9b3",
+     "size": 0,
+     "path": "asset"
+    },
+    {
+     "type": "directory",
+     "oid": "6118f74836913a51cdca8d3a04172d7da67413f9",
+     "size": 0,
+     "path": "dialoggen"
+    },
+    {
+     "type": "directory",
+     "oid": "ee9f63173cd8e61005bd761936a817f61fa2e2b0",
+     "size": 0,
+     "path": "dialoggen/openai"
+    },
+    {
+     "type": "directory",
+     "oid": "71ef675b257abe9cea88cd58b6f85c329c8df375",
+     "size": 0,
+     "path": "dialoggen/openai/clip-vit-large-patch14-336"
+    },
+    {
+     "type": "directory",
+     "oid": "05fca3511d29cdf19733b47f3d4ed046d4a7e1b4",
+     "size": 0,
+     "path": "t2i"
+    },
+    {
+     "type": "directory",
+     "oid": "c31122aec8f7b2ba2e7bdcaeeef957045aec33cd",
+     "size": 0,
+     "path": "t2i/clip_text_encoder"
+    },
+    {
+     "type": "directory",
+     "oid": "11e1de4b344aadc012749c605d79fb68c3efbfbf",
+     "size": 0,
+     "path": "t2i/model"
+    },
+    {
+     "type": "directory",
+     "oid": "7f01639d823c00e4c42a521a00963bbfb1a14a06",
+     "size": 0,
+     "path": "t2i/mt5"
+    },
+    {
+     "type": "directory",
+     "oid": "00ac35d6a7c20cc7a60bff1d406d48b977bb9942",
+     "size": 0,
+     "path": "t2i/sdxl-vae-fp16-fix"
+    },
+    {
+     "type": "directory",
+     "oid": "a5b315a19db84cacefa49a2e80f167b527165454",
+     "size": 0,
+     "path": "t2i/tokenizer"
+    },
+    {
+     "type": "file",
+     "oid": "20affc57eefc14f7b040639a8501e6208c2cbec9",
+     "size": 1706,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "61ea65d146896b65b1e843ba04c10315e820912c",
+     "size": 14614,
+     "path": "LICENSE.txt"
+    },
+    {
+     "type": "file",
+     "oid": "f67381277b8500990cb3f3333a66480f1dcbfe79",
+     "size": 21564,
+     "path": "Notice"
+    },
+    {
+     "type": "file",
+     "oid": "6acf51b34a95b0120451f68c9b99522570424803",
+     "size": 15441,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "80a12590aacd378fb615d095f49d8a2b8328d395",
+     "size": 6060348,
+     "lfs": {
+      "oid": "c5761413a7c2b15adb83dcad04c3b56c6358debd3a354dfd559919b611c9fb52",
+      "size": 6060348,
+      "pointerSize": 132
+     },
+     "xetHash": "6a9d1f02604b082b59ec477748467ab09ad67a4a453c2094e262b1b45daa9fc6",
+     "path": "asset/chinese elements understanding.png"
+    },
+    {
+     "type": "file",
+     "oid": "5a47da501a4503d7b63444f3ebc02be14ba7094c",
+     "size": 125529,
+     "path": "asset/cover.png"
+    },
+    {
+     "type": "file",
+     "oid": "d54ac4353462f052fdf5af6d8549d26efafa6dcd",
+     "size": 364152,
+     "path": "asset/framework.png"
+    },
+    {
+     "type": "file",
+     "oid": "500d7aa19ee3ae60ce5c1d5610e83819a31dc5ae",
+     "size": 73219,
+     "path": "asset/logo.png"
+    },
+    {
+     "type": "file",
+     "oid": "0a1c7379115c50b6887781597bc0addf53b6d2b8",
+     "size": 5146571,
+     "lfs": {
+      "oid": "8060c105db0cc40a83a89443096c8b95b2838da57fd04d4ddf828328dce8811e",
+      "size": 5146571,
+      "pointerSize": 132
+     },
+     "xetHash": "f5ca724a5c0ece3709dc0ee901d894a864586f74fff29e8e8eb09bb0438cd110",
+     "path": "asset/long text understanding.png"
+    },
+    {
+     "type": "file",
+     "oid": "b5354af5e6c9bac7cc91fb70a5ffe375d7b97b72",
+     "size": 297197,
+     "path": "asset/mllm.png"
+    },
+    {
+     "type": "file",
+     "oid": "8ed651c2e884cd80467f4b9dc855fe2588493a24",
+     "size": 511977,
+     "path": "asset/radar.png"
+    },
+    {
+     "type": "file",
+     "oid": "4bc76d2269e403639e56737b8cd1fec2909b8830",
+     "size": 1596,
+     "path": "dialoggen/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "69b7806611a4865cd48c3e991dbd7d8312e0c5d3",
+     "size": 111,
+     "path": "dialoggen/generation_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d1181696d050288c5bd5c0aa5227075abae6ce01",
+     "size": 4943170528,
+     "lfs": {
+      "oid": "637b0ec71c788f9f66299c2584c8b0fcf4526bbc039ad38ceb38e5490f9af1ed",
+      "size": 4943170528,
+      "pointerSize": 135
+     },
+     "xetHash": "49020616fef024aa278ede00b7856cf2114f6a3fa85e23f97e497f4b9ff6936f",
+     "path": "dialoggen/model-00001-of-00004.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "8a26c1eb101c72758db34595ec6a6b6483fe3a17",
+     "size": 4999819232,
+     "lfs": {
+      "oid": "44a76e4d75f4a8f4f50bde7def9e8f34ed3cfd6aa581ec72e6f89da2af400450",
+      "size": 4999819232,
+      "pointerSize": 135
+     },
+     "xetHash": "75aca5180346ff399aeca1028bb84794d33bad980bdc5e1ad069bc491ccff178",
+     "path": "dialoggen/model-00002-of-00004.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "0ced08520ff71e104582fd11c16a91a9734568b6",
+     "size": 4927407880,
+     "lfs": {
+      "oid": "caa253af62d8d3462e0bc8b1dbfd8deef144bc648b918c5321e2e66be55fc361",
+      "size": 4927407880,
+      "pointerSize": 135
+     },
+     "xetHash": "4da6ca7ef87c04c9eedf4e147182024a1eee4bb43234566fde9207ee8d93e7d1",
+     "path": "dialoggen/model-00003-of-00004.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "386f95afa8c27e4e1fbbfbe1d07c894d3ecb567d",
+     "size": 262144128,
+     "lfs": {
+      "oid": "cd131cf8ade9f39ba17b218d832cedd32eb709969ec02aaf1faec69b22830695",
+      "size": 262144128,
+      "pointerSize": 134
+     },
+     "xetHash": "288f5729ffb7c47826a9980ef21d7a31058abfb22bd380d131d4fc677162d70a",
+     "path": "dialoggen/model-00004-of-00004.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "927da5be7e6e3ec29d3a967a09ba6a421d7a2191",
+     "size": 73215,
+     "path": "dialoggen/model.safetensors.index.json"
+    },
+    {
+     "type": "file",
+     "oid": "119dfc21c8e97d46a9be63cc69039ea5ef40d387",
+     "size": 1045,
+     "path": "dialoggen/openai/clip-vit-large-patch14-336/README.md"
+    },
+    {
+     "type": "file",
+     "oid": "e9c5a5dc325b017eda0b6e802f79283a1f68bf27",
+     "size": 4757,
+     "path": "dialoggen/openai/clip-vit-large-patch14-336/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "bbfec752c9a675946c6dce106def6f35c882dcc2",
+     "size": 524657,
+     "path": "dialoggen/openai/clip-vit-large-patch14-336/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "a4604d0a1564fa0c45a6ff087bada5066a6335ea",
+     "size": 316,
+     "path": "dialoggen/openai/clip-vit-large-patch14-336/preprocessor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d599938f87909461098a7856a49c4842c84fc214",
+     "size": 1711974081,
+     "lfs": {
+      "oid": "c6032c2e0caae3dc2d4fba35535fa6307dbb49df59c7e182b1bc4b3329b81801",
+      "size": 1711974081,
+      "pointerSize": 135
+     },
+     "xetHash": "1d292ee69fba9d1360d4927a13347f3c89ba7381dec861a283ba0c383142214c",
+     "path": "dialoggen/openai/clip-vit-large-patch14-336/pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "9bfb42aa97dcd61e89f279ccaee988bccb4fabae",
+     "size": 389,
+     "path": "dialoggen/openai/clip-vit-large-patch14-336/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "b9b9abad1937d9d1b0aaaa53e647ad468bab050b",
+     "size": 1712454232,
+     "lfs": {
+      "oid": "d12828ca8f0f3c92194f277b7d893da7f2fb7824d0b99dedb305eb48eb46bb7f",
+      "size": 1712454232,
+      "pointerSize": 135
+     },
+     "xetHash": "27b186d0cd6352b9ffdc467ef894acb097fc0adddc7d2ba6b278242bc34d1688",
+     "path": "dialoggen/openai/clip-vit-large-patch14-336/tf_model.h5"
+    },
+    {
+     "type": "file",
+     "oid": "564c0ebd5ce29c4ee4864004aee693deadd3128c",
+     "size": 2224041,
+     "path": "dialoggen/openai/clip-vit-large-patch14-336/tokenizer.json"
+    },
+    {
+     "type": "file",
+     "oid": "24feaf785502565f990d348aafa501c254710ed8",
+     "size": 844,
+     "path": "dialoggen/openai/clip-vit-large-patch14-336/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "182766ce89b439768edadda342519f33802f5364",
+     "size": 862328,
+     "path": "dialoggen/openai/clip-vit-large-patch14-336/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "8bedc05a6476080d7f473a9da72394f2cee48340",
+     "size": 552,
+     "path": "dialoggen/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "8b443ef19c2a19acc3ac64fb9c3db4a72921dff6",
+     "size": 493443,
+     "lfs": {
+      "oid": "dadfd56d766715c61d2ef780a525ab43b8e6da4de6865bda3d95fdef5e134055",
+      "size": 493443,
+      "pointerSize": 131
+     },
+     "xetHash": "1e090c2d2774ea7875da72d682c12600bd69085e9c28674b917a49fe82ccffe2",
+     "path": "dialoggen/tokenizer.model"
+    },
+    {
+     "type": "file",
+     "oid": "56dd3e8f4369780fc8bccc1c18056808a2a49e68",
+     "size": 1462,
+     "path": "dialoggen/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "f6298741b427e1045bae70d7f7c62b53641ad0a5",
+     "size": 896,
+     "path": "t2i/clip_text_encoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "5edf4df1f8bea17039f6c820e4d6adc55d53b349",
+     "size": 3936679395,
+     "lfs": {
+      "oid": "77fd65c751513310fe575e0ef59963743f89a4955ee5c79d7468157b27e83c51",
+      "size": 3936679395,
+      "pointerSize": 135
+     },
+     "xetHash": "e8748cad497cb9077b0a962bf6093d67f5842eeed750bbdbd9a66853b9dc1c95",
+     "path": "t2i/clip_text_encoder/pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "7e8c67c36b3bcadc4fe21b75a2821c67e45db08e",
+     "size": 6066597742,
+     "lfs": {
+      "oid": "36026b30b7ebc21108c982eede644f64f6d146239f4ea7f54300cd4773fe5a7a",
+      "size": 6066597742,
+      "pointerSize": 135
+     },
+     "xetHash": "dde788b2177dde4911d5a65476a7f2b6bc70c60be5531a29cc22a6b4a0d1ae4e",
+     "path": "t2i/model/pytorch_model_ema.pt"
+    },
+    {
+     "type": "file",
+     "oid": "3920eedffd557d32595dbb38c03f08c4c56bb41e",
+     "size": 3033263250,
+     "lfs": {
+      "oid": "cf33df270f0a95901b9eb0c9751dfcf654144372ed6530118ec95947a251a048",
+      "size": 3033263250,
+      "pointerSize": 135
+     },
+     "xetHash": "b5e78940b838aae7231a669ba46e7943cafb745247aab96f301986f9492c3d90",
+     "path": "t2i/model/pytorch_model_module.pt"
+    },
+    {
+     "type": "file",
+     "oid": "f1fd4afc0ad6bfae88cc2a1af9b2e03e26080ffc",
+     "size": 2827,
+     "path": "t2i/mt5/README.md"
+    },
+    {
+     "type": "file",
+     "oid": "a9f8cc780dd2b8a4cd8af99b90263c3dc41a842a",
+     "size": 688,
+     "path": "t2i/mt5/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d52815623b46b7db1c4b957b5a83a8ad30b0146a",
+     "size": 147,
+     "path": "t2i/mt5/generation_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "95484832815c1f5bc9498e9a4c5eb3649c9bdb38",
+     "size": 14970735570,
+     "lfs": {
+      "oid": "e32f17c56414bb6834731148889b4314c2b6532824346a55ab7c1c54eb394dce",
+      "size": 14970735570,
+      "pointerSize": 136
+     },
+     "xetHash": "d1c495a669b70d872eadc5d136d596018292cb69af0a1d44daff82ef62d37753",
+     "path": "t2i/mt5/pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "6dc4d430ddbd24171268d73da061ce9f0b092911",
+     "size": 65,
+     "path": "t2i/mt5/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "e417801865fd66bd40f9d45d46b6d0d0c2aa36b6",
+     "size": 4309802,
+     "lfs": {
+      "oid": "ef78f86560d809067d12bac6c09f19a462cb3af3f54d2b8acbba26e1433125d6",
+      "size": 4309802,
+      "pointerSize": 132
+     },
+     "xetHash": "c002d43daac2cff8ed238836274d14498980e85c24cfd4076159b27131e91e77",
+     "path": "t2i/mt5/spiece.model"
+    },
+    {
+     "type": "file",
+     "oid": "712e82c8fde9e07d534178c2dfbdd063572d00c4",
+     "size": 376,
+     "path": "t2i/mt5/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "a0fc2b4620b60f1e599418c4de1c3d5e45db875a",
+     "size": 631,
+     "path": "t2i/sdxl-vae-fp16-fix/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "a1f44c213105683604fdcb072bfe8da77c6cfaf5",
+     "size": 334712113,
+     "lfs": {
+      "oid": "37eb3e09ae1ce3d6891ddf809ca927b618e501091142cf07fdd9cd170e3a046f",
+      "size": 334712113,
+      "pointerSize": 134
+     },
+     "xetHash": "5265579dfd0a55dfe9c620b29496eeec9cc530d8259207d7c5ecd265e5ebc726",
+     "path": "t2i/sdxl-vae-fp16-fix/diffusion_pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "15f9a8f8da4643044029d5db07d8eabb19970113",
+     "size": 334643238,
+     "lfs": {
+      "oid": "1b909373b28f2137098b0fd9dbc6f97f8410854f31f84ddc9fa04b077b0ace2c",
+      "size": 334643238,
+      "pointerSize": 134
+     },
+     "xetHash": "5931b71de20c950c303f4262fab96ff0999b6be75af78fa590811eaeadd89ad5",
+     "path": "t2i/sdxl-vae-fp16-fix/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "a8b3208c2884c4efb86e49300fdd3dc877220cdf",
+     "size": 125,
+     "path": "t2i/tokenizer/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "a14356073e11a885074a7cdbddc749463cefd911",
+     "size": 559,
+     "path": "t2i/tokenizer/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "6246906805d02aca01714c71e4c8d77b69a7a131",
+     "size": 316627,
+     "path": "t2i/tokenizer/vocab.txt"
+    },
+    {
+     "type": "file",
+     "oid": "ca4f9781030019ab9b253c6dcb8c7878b6dc87a5",
+     "size": 109540,
+     "path": "t2i/tokenizer/vocab_org.txt"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/Tencent-Hunyuan/HunyuanDiT?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "6641de4c3b2643b9e21cac9b",
+    "id": "Tencent-Hunyuan/HunyuanDiT",
+    "private": false,
+    "library_name": "hunyuan-dit",
+    "tags": [
+     "hunyuan-dit",
+     "diffusers",
+     "safetensors",
+     "en",
+     "zh",
+     "arxiv:2405.08748",
+     "arxiv:2403.08857",
+     "license:other",
+     "region:us"
+    ],
+    "downloads": 0,
+    "likes": 507,
+    "modelId": "Tencent-Hunyuan/HunyuanDiT",
+    "author": "Tencent-Hunyuan",
+    "sha": "b47a590cac7a3e1a973036700e45b3fe457e2239",
+    "lastModified": "2024-06-19T03:43:54.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "library_name": "hunyuan-dit",
+     "license": "other",
+     "license_name": "tencent-hunyuan-community",
+     "license_link": "https://huggingface.co/Tencent-Hunyuan/HunyuanDiT/blob/main/LICENSE.txt",
+     "language": [
+      "en",
+      "zh"
+     ]
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "LICENSE.txt"
+     },
+     {
+      "rfilename": "Notice"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "asset/chinese elements understanding.png"
+     },
+     {
+      "rfilename": "asset/cover.png"
+     },
+     {
+      "rfilename": "asset/framework.png"
+     },
+     {
+      "rfilename": "asset/logo.png"
+     },
+     {
+      "rfilename": "asset/long text understanding.png"
+     },
+     {
+      "rfilename": "asset/mllm.png"
+     },
+     {
+      "rfilename": "asset/radar.png"
+     },
+     {
+      "rfilename": "dialoggen/config.json"
+     },
+     {
+      "rfilename": "dialoggen/generation_config.json"
+     },
+     {
+      "rfilename": "dialoggen/model-00001-of-00004.safetensors"
+     },
+     {
+      "rfilename": "dialoggen/model-00002-of-00004.safetensors"
+     },
+     {
+      "rfilename": "dialoggen/model-00003-of-00004.safetensors"
+     },
+     {
+      "rfilename": "dialoggen/model-00004-of-00004.safetensors"
+     },
+     {
+      "rfilename": "dialoggen/model.safetensors.index.json"
+     },
+     {
+      "rfilename": "dialoggen/openai/clip-vit-large-patch14-336/README.md"
+     },
+     {
+      "rfilename": "dialoggen/openai/clip-vit-large-patch14-336/config.json"
+     },
+     {
+      "rfilename": "dialoggen/openai/clip-vit-large-patch14-336/merges.txt"
+     },
+     {
+      "rfilename": "dialoggen/openai/clip-vit-large-patch14-336/preprocessor_config.json"
+     },
+     {
+      "rfilename": "dialoggen/openai/clip-vit-large-patch14-336/pytorch_model.bin"
+     },
+     {
+      "rfilename": "dialoggen/openai/clip-vit-large-patch14-336/special_tokens_map.json"
+     },
+     {
+      "rfilename": "dialoggen/openai/clip-vit-large-patch14-336/tf_model.h5"
+     },
+     {
+      "rfilename": "dialoggen/openai/clip-vit-large-patch14-336/tokenizer.json"
+     },
+     {
+      "rfilename": "dialoggen/openai/clip-vit-large-patch14-336/tokenizer_config.json"
+     },
+     {
+      "rfilename": "dialoggen/openai/clip-vit-large-patch14-336/vocab.json"
+     },
+     {
+      "rfilename": "dialoggen/special_tokens_map.json"
+     },
+     {
+      "rfilename": "dialoggen/tokenizer.model"
+     },
+     {
+      "rfilename": "dialoggen/tokenizer_config.json"
+     },
+     {
+      "rfilename": "t2i/clip_text_encoder/config.json"
+     },
+     {
+      "rfilename": "t2i/clip_text_encoder/pytorch_model.bin"
+     },
+     {
+      "rfilename": "t2i/model/pytorch_model_ema.pt"
+     },
+     {
+      "rfilename": "t2i/model/pytorch_model_module.pt"
+     },
+     {
+      "rfilename": "t2i/mt5/README.md"
+     },
+     {
+      "rfilename": "t2i/mt5/config.json"
+     },
+     {
+      "rfilename": "t2i/mt5/generation_config.json"
+     },
+     {
+      "rfilename": "t2i/mt5/pytorch_model.bin"
+     },
+     {
+      "rfilename": "t2i/mt5/special_tokens_map.json"
+     },
+     {
+      "rfilename": "t2i/mt5/spiece.model"
+     },
+     {
+      "rfilename": "t2i/mt5/tokenizer_config.json"
+     },
+     {
+      "rfilename": "t2i/sdxl-vae-fp16-fix/config.json"
+     },
+     {
+      "rfilename": "t2i/sdxl-vae-fp16-fix/diffusion_pytorch_model.bin"
+     },
+     {
+      "rfilename": "t2i/sdxl-vae-fp16-fix/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "t2i/tokenizer/special_tokens_map.json"
+     },
+     {
+      "rfilename": "t2i/tokenizer/tokenizer_config.json"
+     },
+     {
+      "rfilename": "t2i/tokenizer/vocab.txt"
+     },
+     {
+      "rfilename": "t2i/tokenizer/vocab_org.txt"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "Tencent-Hunyuan/HunyuanDiT",
+     "alexnasa/PartCrafter",
+     "VAST-AI/DetailGen3D",
+     "vilarin/Diffutoon-ExVideo",
+     "haodongli/DVD",
+     "alexnasa/ReCamMaster-ZEROGPU",
+     "fffiloni/Stand-In",
+     "jbilcke-hf/OmniAvatar",
+     "modelscope/DiffSynth-Painter",
+     "hugging-apps/t3-video-4k",
+     "rahul7star/PusaV1",
+     "GrantMeAccess/HunyuanDiT",
+     "jbilcke-hf/ReCamMaster",
+     "paulpanwang/PartCrafter",
+     "Kunbyte/Lumen",
+     "kevinwang676/Diffutoon",
+     "hugging-apps/lip-forcing",
+     "amiedd/3DPartAlchemy",
+     "fffiloni/Relit-LIVE-ZeroGPU-demo",
+     "stdKonjac/sparkle-video-background-replacement-2605",
+     "cocktailpeanut/HunyuanDiT",
+     "wedyanessam/Real_Time_Interactive_Avatar_v2",
+     "tohid4n/PartCrafter",
+     "Fergusmacleod/Stand-In",
+     "Carlosxxxxxx/Stand-In",
+     "simonpick/DetailGen3D",
+     "legacymiles/halocine-demoz",
+     "arun46/Searchable-PDF-Generator-HunyuanDiT",
+     "ryancostolnick/PartCrafter",
+     "maultier/PartCrafter",
+     "AbuNadirMir/OmniAvatar",
+     "theYiran/PartCrafter",
+     "yyooggaa/PartCrafter",
+     "Kyryll/OmniAvatar",
+     "dsr2026/dsr",
+     "x10z/ReCamMaster",
+     "aryan3dalpha/PartCrafter",
+     "Gh3tt0b0y/PartCrafter",
+     "jalfonsosm/PartCrafter",
+     "Nikos9696/PartCrafter",
+     "hyperdrive/PartCrafter",
+     "soap2612/PartCrafter",
+     "MysteryPancake/DVD_BW",
+     "lukas602/PartCrafter",
+     "Lunael/Stand-In",
+     "multimodalart/HunyuanDiT-zerogpu",
+     "suvadityamuk/omniroam-studio",
+     "hugging-apps/echo-memory",
+     "sarahyung/PartCrafter",
+     "desirel/Wan-Dancer-14B",
+     "Wayne-King/echo-memory",
+     "Bautigyhjkgyhgk/lip-forcing-fixed",
+     "ala-la/PartCrafter-eval",
+     "hugging-apps/lemonade666-ex-omni-2d",
+     "wmobilas/PartCrafter",
+     "peterkros/stand-in-ip2v",
+     "Vanghelium/eco-omniroam",
+     "hugging-apps/flexpart",
+     "HumbertCheung/PartCrafter-kart",
+     "Ori387/PartCrafter",
+     "kinzezr/PartCrafter"
+    ],
+    "createdAt": "2024-05-13T09:33:00.000Z",
+    "usedStorage": 62141300387
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/Tencent-Hunyuan/HunyuanDiT/resolve/b47a590cac7a3e1a973036700e45b3fe457e2239/dialoggen/model-00001-of-00004.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/Tencent-Hunyuan/HunyuanDiT/blob/b47a590cac7a3e1a973036700e45b3fe457e2239/dialoggen/model-00001-of-00004.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/Tencent-Hunyuan/HunyuanDiT/resolve/b47a590cac7a3e1a973036700e45b3fe457e2239/dialoggen/model-00001-of-00004.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

@@ -1,0 +1,504 @@
+{
+ "stack": "bild-dreamshaper8",
+ "repo": "Lykon/dreamshaper-8",
+ "revision": "a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917",
+ "fetchedAt": "2026-12-03T21:59:35.222Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/Lykon/dreamshaper-8/tree/a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "aa536c4ea18073388b5b0bc791057a7296a00398",
+     "size": 0,
+     "path": "feature_extractor"
+    },
+    {
+     "type": "directory",
+     "oid": "8c49875b6ec895b88bfc420c5406023e68a524ae",
+     "size": 0,
+     "path": "safety_checker"
+    },
+    {
+     "type": "directory",
+     "oid": "225295d4929200262013527790e1fc9726f34428",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "4135f23c9b05700300347992dfb54a002e929e56",
+     "size": 0,
+     "path": "text_encoder"
+    },
+    {
+     "type": "directory",
+     "oid": "ac353610e671b97fdae68cfa09a2b0bf2067b812",
+     "size": 0,
+     "path": "tokenizer"
+    },
+    {
+     "type": "directory",
+     "oid": "60dae27b2a02c413e30aabd715cf4acb7dbdc8df",
+     "size": 0,
+     "path": "unet"
+    },
+    {
+     "type": "directory",
+     "oid": "ba812b8985ca8ba62ad00ee1e0f9b86e7aba9770",
+     "size": 0,
+     "path": "vae"
+    },
+    {
+     "type": "file",
+     "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+     "size": 1519,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "71330df761a37327da4510ab8ea461cca44ac3c0",
+     "size": 2421,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "e0675735fd0052745f2f7b7291e4aa7859389998",
+     "size": 520,
+     "path": "feature_extractor/preprocessor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "fd8c172e175b02fc59f43cacf92cca48302a39e2",
+     "size": 374826,
+     "path": "image.png"
+    },
+    {
+     "type": "file",
+     "oid": "9584de47e940a1cff5abd39f6348ea76895ca004",
+     "size": 642,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "e4a1e17c03e6ed1d5205a5fb6e08b1d0d5822612",
+     "size": 796,
+     "path": "safety_checker/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "bfbbf684b4a9f55fcd69672a74736f095e4084ed",
+     "size": 608016280,
+     "lfs": {
+      "oid": "57ecdfa243b170f9b4cb3eefaf0f64552ef78fc0bf0eb1c5b9675308447184f6",
+      "size": 608016280,
+      "pointerSize": 134
+     },
+     "xetHash": "df74c1241840da9ee48bf7392f9ea3df3886aa864aec6a03298e6f6d1b08db86",
+     "path": "safety_checker/model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "3664190c342ff99f7f7ab5bda9648e375ef361e0",
+     "size": 1215979664,
+     "lfs": {
+      "oid": "fb351a5ded815c3ff744968ad9c6b218d071b9d313d04f35e813b84b4c0ffde8",
+      "size": 1215979664,
+      "pointerSize": 135
+     },
+     "xetHash": "606cf8682e672adf44f1ab5f51410e1a30b3243339e7629432dcfcda2cc67a68",
+     "path": "safety_checker/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "a63f334bd6446e1cd3d49f32dac82fd45d0fff53",
+     "size": 614,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "8500de75f41891f1ebdf7c9e55aca67f39f6ddfe",
+     "size": 724,
+     "path": "text_encoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "90f325c92906ad39ebd3c3c40e5c814c75d6e7a4",
+     "size": 246144152,
+     "lfs": {
+      "oid": "fda1f312e49f667179f53878e6ac717d8f37d6119cc5adb76fba88895b94d0a7",
+      "size": 246144152,
+      "pointerSize": 134
+     },
+     "xetHash": "ab4b856d2a8e9a0d40da21890fa942b91aa58d557d8d49d630d18fc0d52212ec",
+     "path": "text_encoder/model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "71b3ef9e272aa3c58bd1f30b5e6e39b345580688",
+     "size": 492265168,
+     "lfs": {
+      "oid": "5cd76eb3ed326974cfd66795384e890742dfdb5a80f5f4e4cb1547d51ec75d86",
+      "size": 492265168,
+      "pointerSize": 134
+     },
+     "xetHash": "d6eea1a5502c7044cf7c14a2bfc85bbf2af2534dec45ee7064f8926eaf2b36b7",
+     "path": "text_encoder/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "2c2130b544c0c5a72d5d00da071ba130a9800fb2",
+     "size": 472,
+     "path": "tokenizer/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "2e8612a429492973fe60635b3f44a28b065cfac0",
+     "size": 737,
+     "path": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+     "size": 1059962,
+     "path": "tokenizer/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "f56ddd2e37ddc89a5b759fafd3f61b494088a087",
+     "size": 1868,
+     "path": "unet/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "4f8e8cb73a7c8719ad424dab8a99896ae7bda0b2",
+     "size": 1719125304,
+     "lfs": {
+      "oid": "ac0a7f112b9485d3e0c492fad89891ba82c60d7b09653bf5083b5a2b592828f3",
+      "size": 1719125304,
+      "pointerSize": 135
+     },
+     "xetHash": "1ea2a1068e79a99b2f5ba7c2be345a1f0c6c8ffa2ce725f7f332949a9cdcff86",
+     "path": "unet/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "5fc363799d5baef782ccbe45646ee4667666db00",
+     "size": 3438167536,
+     "lfs": {
+      "oid": "89b54dc332757e6fff8caef7399e8061833d7d668d42fdbcc02b3e366921c5a6",
+      "size": 3438167536,
+      "pointerSize": 135
+     },
+     "xetHash": "68ddc108c3802fedacc21da6ce44c2987bd1a13dc684a80740c5d5c340f11722",
+     "path": "unet/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "784a450cb1ee4cd0d8e71e6a5c21eddb9016779e",
+     "size": 756,
+     "path": "vae/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "97c30182822ccc90301740aede01d4b620eb93d1",
+     "size": 167335342,
+     "lfs": {
+      "oid": "ff38c7ec66a4ae76f466a3ade876522bff4fea8add1981cc433f518666cea33d",
+      "size": 167335342,
+      "pointerSize": 134
+     },
+     "xetHash": "5f6054c1f1cb2bac9aa56036c1ecd3ad89a423738a32987553f745b96c993902",
+     "path": "vae/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "59426d13c2facc6c8fc63a36300d84b421931b4a",
+     "size": 334643268,
+     "lfs": {
+      "oid": "a02c00c3ec17e99528f0ce53bcc508729ce9f9d3e653eb1cbc99a5da0030446f",
+      "size": 334643268,
+      "pointerSize": 134
+     },
+     "xetHash": "1dac4ad9d30f19d8130a7d1fdd955c6a21b0c915f5e7c7b9d13920e17109973c",
+     "path": "vae/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/Lykon/dreamshaper-8?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "64ea2d02b36ed038b65f4a64",
+    "id": "Lykon/dreamshaper-8",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "stable-diffusion",
+     "stable-diffusion-diffusers",
+     "text-to-image",
+     "art",
+     "artistic",
+     "anime",
+     "dreamshaper",
+     "en",
+     "license:creativeml-openrail-m",
+     "endpoints_compatible",
+     "diffusers:StableDiffusionPipeline",
+     "region:us"
+    ],
+    "downloads": 89710,
+    "likes": 159,
+    "modelId": "Lykon/dreamshaper-8",
+    "author": "Lykon",
+    "sha": "a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917",
+    "lastModified": "2023-12-07T10:14:28.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "StableDiffusionPipeline"
+     }
+    },
+    "cardData": {
+     "language": [
+      "en"
+     ],
+     "license": "creativeml-openrail-m",
+     "tags": [
+      "stable-diffusion",
+      "stable-diffusion-diffusers",
+      "text-to-image",
+      "art",
+      "artistic",
+      "diffusers",
+      "anime",
+      "dreamshaper"
+     ],
+     "duplicated_from": "lykon/dreamshaper-8",
+     "pipeline_tag": "text-to-image"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "feature_extractor/preprocessor_config.json"
+     },
+     {
+      "rfilename": "image.png"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "safety_checker/config.json"
+     },
+     {
+      "rfilename": "safety_checker/model.fp16.safetensors"
+     },
+     {
+      "rfilename": "safety_checker/model.safetensors"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "text_encoder/config.json"
+     },
+     {
+      "rfilename": "text_encoder/model.fp16.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/model.safetensors"
+     },
+     {
+      "rfilename": "tokenizer/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer/vocab.json"
+     },
+     {
+      "rfilename": "unet/config.json"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "vae/config.json"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "hansyan/perflow-triposr",
+     "Krebzonide/SDXL-Turbo-With-Refiner",
+     "Huage001/LinFusion-SD-v1.5",
+     "rupeshs/fastsdcpu",
+     "Deadmon/Ip-Adapter-FaceID",
+     "Zyan11/LocalAI-Amlan-Edition",
+     "michaelj/testlcm",
+     "iocalangiu/genvis-face-rotation",
+     "Davex256/LocalAI-Amlan-Edition",
+     "michaelj/FastAPI_lcm_docker",
+     "clone3/FastGUI",
+     "educatedlucifer12/whisper-ai",
+     "tejani/Another",
+     "tejani/testlcm2",
+     "MikaelAthar/atharium-render",
+     "Umairbdxn/fastsdcpu",
+     "ArtelTaleb/generator-3000",
+     "gsstec/sci-image",
+     "Fannilu/generador_IA",
+     "Ryy12/stable-diffusion-lora-demo",
+     "inTimeZ/Lykon-dreamshaper-8",
+     "Kano001/dreamshaper-8",
+     "clockfree/Lykon-dreamshaper-8",
+     "Krebzonide/SD-Minimum-Code-Example",
+     "djrana/dreamshaperv8",
+     "nikhil61191/FairComputeStableDifussionDemo",
+     "cocktailpeanut/perflow-triposr",
+     "tsi-org/perflow-triposr",
+     "rutwik1440/text-to-image",
+     "seawolf2357/tex3",
+     "bilegentile/fastsdtest",
+     "ZeqiangLai/OpenDMD",
+     "bigskaven/perflow-triposr",
+     "hfai-aam/easy-diffusion",
+     "Rodneyontherock1067/fastsdcpu",
+     "JoPmt/DiffuseCraft_tstng",
+     "Baraaqasem/Chat",
+     "andreavitor/fastsdcpu",
+     "quangnhat/QNT-ByteDance",
+     "YoBatM/FastStableDifussion",
+     "abdalraheemdmd/story-image-api",
+     "K00B404/SDXL-Turbo-With-Refiner",
+     "tejani/testlcm",
+     "tejani/testlcmChange",
+     "vijiths2c/labs",
+     "kani18/Text-to-3D",
+     "charliebaby2023/testlcm",
+     "tejani/fastsdcpu",
+     "tejani/NewApp",
+     "pikkyi/pikkyi-lora",
+     "tejani/testlcms",
+     "pikkyi/pikkyi-logo",
+     "Divyansh-87/MythicMorph-Create_your_own_mythical_creatures",
+     "tejani/fastsdcpu2",
+     "tejani/fastsdcpuClone",
+     "tejani/FaceMask",
+     "Andrewlin238/Surreal_Video_Creator",
+     "ryananacaya/wisdomteller-art101",
+     "ryananacaya/wisdomteller",
+     "RAM0976/image.ai",
+     "Skyb1/inflatable_gen",
+     "DreamDebris/DreamDebris.ai",
+     "SaraMeckawy/Interior",
+     "pragyan25t/artvida-ai-generator",
+     "Mano5108/back-img-pro",
+     "yukee1992/sd-xl-book-illustrator",
+     "kokoit555/GenImages_ControlNet",
+     "NOBUYOSHI1102/shuyoshi-sd-api",
+     "Suchit03/image-agent",
+     "minee61/device-helper-picture",
+     "casperbankerson/perflow-triposr",
+     "SpeakCodesApp/SpeakCodeQR_Invisible_Public",
+     "kentuckygurl/clip",
+     "karthikeya1212/admaker",
+     "creativequalityaus/SCARLETTMAYFAN",
+     "Pallavi1810/AI-Image-Studio",
+     "spac333/game-character-generator",
+     "hasso2021/AI_Creative_Studio",
+     "Lasur123/pixelweave-ai-text-to-image-alchemy-studio",
+     "ryanwatson-hei/testSpace",
+     "ryanheida/ep17-image-generation",
+     "mayur-waghchoure/perflow-triposr",
+     "Pollino21/RealHuman-Generator",
+     "LovnishVerma/Z-Image-Turbo",
+     "rukmininazre/dreamshaper-workbench",
+     "soye/FEAT",
+     "faiz0983/Versatile_Art",
+     "akarshrajsingh7/sd-turbo-demo",
+     "Alptekinege/FastGUI",
+     "Darkwindway/ai-interior-designer",
+     "eraykrtln/ai-multimedia-studio",
+     "hsomani/jewelry-design-generator",
+     "Shef370/ai-content-generator",
+     "kines9661/whisper-ai",
+     "yukee1992/Video_image_generator",
+     "yukee1992/Image_generator",
+     "rupesh13r/image-gen-api",
+     "Kingoteam/fastsdcpu",
+     "asifyt123/paws-roots-engine",
+     "Azeem123456/Ai_Avatar_Generator"
+    ],
+    "createdAt": "2023-08-26T16:49:06.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 859520964
+     },
+     "total": 859520964
+    },
+    "usedStorage": 8221676714
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/Lykon/dreamshaper-8/resolve/a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917/unet/diffusion_pytorch_model.fp16.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/Lykon/dreamshaper-8/blob/a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917/unet/diffusion_pytorch_model.fp16.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/Lykon/dreamshaper-8/resolve/a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

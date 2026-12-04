@@ -1,0 +1,1858 @@
+[
+  {
+    "name": "llama.cpp",
+    "titel": "llama.cpp",
+    "kurzbeschreibung": "C++-Laufzeit für GGUF-Modelle auf CPU, Metal, CUDA und Vulkan.",
+    "en": {
+      "titel": "llama.cpp",
+      "kurzbeschreibung": "C++ runtime for GGUF models on CPU, Metal, CUDA and Vulkan."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++",
+    "lizenz": "MIT",
+    "repo": "https://github.com/ggml-org/llama.cpp",
+    "docs": "https://github.com/ggml-org/llama.cpp/tree/master/docs",
+    "download": "https://github.com/ggml-org/llama.cpp/releases",
+    "install": "brew install llama.cpp"
+  },
+  {
+    "name": "ollama",
+    "titel": "Ollama",
+    "kurzbeschreibung": "Lokale Modelle per CLI und REST-API verwalten und ausführen.",
+    "en": {
+      "titel": "Ollama",
+      "kurzbeschreibung": "Run and manage local models from a CLI and REST API."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Go",
+    "lizenz": "MIT",
+    "repo": "https://github.com/ollama/ollama",
+    "docs": "https://github.com/ollama/ollama/tree/main/docs",
+    "download": "https://ollama.com/download",
+    "install": "brew install ollama"
+  },
+  {
+    "name": "vllm",
+    "titel": "vLLM",
+    "kurzbeschreibung": "Schneller Inference-Server mit PagedAttention für GPUs.",
+    "en": {
+      "titel": "vLLM",
+      "kurzbeschreibung": "Fast inference server with PagedAttention for GPUs."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/vllm-project/vllm",
+    "docs": "https://docs.vllm.ai",
+    "download": "https://pypi.org/project/vllm/",
+    "install": "pip install vllm"
+  },
+  {
+    "name": "onnx-runtime",
+    "titel": "ONNX Runtime",
+    "kurzbeschreibung": "Führt ONNX-Modelle auf CPU, GPU und NPU aus.",
+    "en": {
+      "titel": "ONNX Runtime",
+      "kurzbeschreibung": "Runs ONNX models on CPU, GPU and NPU."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/microsoft/onnxruntime",
+    "docs": "https://onnxruntime.ai/docs",
+    "download": "https://pypi.org/project/onnxruntime/",
+    "install": "pip install onnxruntime"
+  },
+  {
+    "name": "sglang",
+    "titel": "SGLang",
+    "kurzbeschreibung": "Serving-Engine für schnelle Generierung, strukturierte Ausgaben und Batch-Läufe.",
+    "en": {
+      "titel": "SGLang",
+      "kurzbeschreibung": "Serving engine for fast generation, structured outputs and batch workloads."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, Rust",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/sgl-project/sglang",
+    "docs": "https://docs.sglang.ai",
+    "download": "https://pypi.org/project/sglang/",
+    "install": "pip install \"sglang[all]\""
+  },
+  {
+    "name": "tensorrt-llm",
+    "titel": "TensorRT-LLM",
+    "kurzbeschreibung": "NVIDIA-Bibliothek für optimierte LLM-Inference auf Tensor-Core-GPUs.",
+    "en": {
+      "titel": "TensorRT-LLM",
+      "kurzbeschreibung": "NVIDIA library for optimised LLM inference on Tensor Core GPUs."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, C++",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/NVIDIA/TensorRT-LLM",
+    "docs": "https://nvidia.github.io/TensorRT-LLM/",
+    "download": "https://github.com/NVIDIA/TensorRT-LLM/releases",
+    "install": "pip install tensorrt-llm --extra-index-url https://pypi.nvidia.com"
+  },
+  {
+    "name": "mlx",
+    "titel": "MLX",
+    "kurzbeschreibung": "Apple-Framework für Machine-Learning-Berechnungen auf Apple Silicon.",
+    "en": {
+      "titel": "MLX",
+      "kurzbeschreibung": "Apple framework for machine learning computation on Apple Silicon."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Swift, Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/ml-explore/mlx",
+    "docs": "https://ml-explore.github.io/mlx/build/html/index.html",
+    "download": "https://pypi.org/project/mlx/",
+    "install": "pip install mlx"
+  },
+  {
+    "name": "mlx-lm",
+    "titel": "MLX-LM",
+    "kurzbeschreibung": "Sprachmodelle mit MLX auf Apple Silicon laden und ausführen.",
+    "en": {
+      "titel": "MLX-LM",
+      "kurzbeschreibung": "Load and run language models with MLX on Apple Silicon."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/ml-explore/mlx-lm",
+    "docs": "https://github.com/ml-explore/mlx-lm",
+    "download": "https://pypi.org/project/mlx-lm/",
+    "install": "pip install mlx-lm"
+  },
+  {
+    "name": "candle",
+    "titel": "Candle",
+    "kurzbeschreibung": "Rust-Bibliothek für Tensoren und Modelle, inklusive GGUF-Unterstützung.",
+    "en": {
+      "titel": "Candle",
+      "kurzbeschreibung": "Rust library for tensors and models, including GGUF support."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Rust",
+    "lizenz": "MIT / Apache-2.0",
+    "repo": "https://github.com/huggingface/candle",
+    "docs": "https://huggingface.github.io/candle/",
+    "download": "https://github.com/huggingface/candle/releases",
+    "install": "cargo add candle-core"
+  },
+  {
+    "name": "exllamav2",
+    "titel": "ExLlamaV2",
+    "kurzbeschreibung": "Inference für gewichtete Modelle auf GPUs mit eigener Quantisierung.",
+    "en": {
+      "titel": "ExLlamaV2",
+      "kurzbeschreibung": "GPU inference for quantised models with its own quantisation formats."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, CUDA",
+    "lizenz": "MIT",
+    "repo": "https://github.com/turboderp-org/exllamav2",
+    "docs": "https://github.com/turboderp-org/exllamav2",
+    "download": "https://pypi.org/project/exllamav2/",
+    "install": "pip install exllamav2"
+  },
+  {
+    "name": "localai",
+    "titel": "LocalAI",
+    "kurzbeschreibung": "Selbst gehosteter OpenAI-kompatibler Server für Text-, Bild- und Audio-Modelle.",
+    "en": {
+      "titel": "LocalAI",
+      "kurzbeschreibung": "Self-hosted OpenAI-compatible server for text, image and audio models."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Go",
+    "lizenz": "MIT",
+    "repo": "https://github.com/mudler/LocalAI",
+    "docs": "https://localai.io",
+    "download": "https://github.com/mudler/LocalAI/releases",
+    "install": "docker run -p 8080:8080 --name local-ai -ti localai/localai:latest-aio-cpu"
+  },
+  {
+    "name": "text-generation-inference",
+    "titel": "Text Generation Inference",
+    "kurzbeschreibung": "Hugging-Face-Inference-Server für Textmodelle mit kontinuierlichem Batching.",
+    "en": {
+      "titel": "Text Generation Inference",
+      "kurzbeschreibung": "Hugging Face inference server for text models with continuous batching."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, Rust",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/text-generation-inference",
+    "docs": "https://huggingface.co/docs/text-generation-inference",
+    "download": "https://pypi.org/project/text-generation/",
+    "install": "pip install text-generation"
+  },
+  {
+    "name": "mlc-llm",
+    "titel": "MLC LLM",
+    "kurzbeschreibung": "Compiliert Modelle für verschiedene GPUs und Plattformen, inklusive WebGPU.",
+    "en": {
+      "titel": "MLC LLM",
+      "kurzbeschreibung": "Compiles models for several GPUs and platforms, including WebGPU."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, C++",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/mlc-ai/mlc-llm",
+    "docs": "https://llm.mlc.ai/docs/",
+    "download": "https://pypi.org/project/mlc-llm/",
+    "install": "pip install mlc-llm"
+  },
+  {
+    "name": "openvino",
+    "titel": "OpenVINO",
+    "kurzbeschreibung": "Intel-Toolkit zum Optimieren und Ausführen von Modellen auf CPU, GPU und NPU.",
+    "en": {
+      "titel": "OpenVINO",
+      "kurzbeschreibung": "Intel toolkit to optimise and run models on CPU, GPU and NPU."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/openvinotoolkit/openvino",
+    "docs": "https://docs.openvino.ai",
+    "download": "https://pypi.org/project/openvino/",
+    "install": "pip install openvino"
+  },
+  {
+    "name": "ray-serve",
+    "titel": "Ray Serve",
+    "kurzbeschreibung": "Modell-Server auf Ray für mehrere Modelle und mehrere Replicas.",
+    "en": {
+      "titel": "Ray Serve",
+      "kurzbeschreibung": "Model server on Ray for multiple models and multiple replicas."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/ray-project/ray",
+    "docs": "https://docs.ray.io/en/latest/serve/index.html",
+    "download": "https://pypi.org/project/ray/",
+    "install": "pip install \"ray[serve]\""
+  },
+  {
+    "name": "llama-cpp-python",
+    "titel": "llama-cpp-python",
+    "kurzbeschreibung": "Python-Bindings für llama.cpp mit OpenAI-kompatiblem Server.",
+    "en": {
+      "titel": "llama-cpp-python",
+      "kurzbeschreibung": "Python bindings for llama.cpp with an OpenAI-compatible server."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, C++",
+    "lizenz": "MIT",
+    "repo": "https://github.com/abetlen/llama-cpp-python",
+    "docs": "https://llama-cpp-python.readthedocs.io",
+    "download": "https://pypi.org/project/llama-cpp-python/",
+    "install": "pip install llama-cpp-python"
+  },
+  {
+    "name": "mistral-rs",
+    "titel": "mistral.rs",
+    "kurzbeschreibung": "Rust-Inference-Engine für Text- und Bildmodelle mit mehreren Quantisierungsformaten.",
+    "en": {
+      "titel": "mistral.rs",
+      "kurzbeschreibung": "Rust inference engine for text and vision models with several quantisation formats."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Rust",
+    "lizenz": "MIT",
+    "repo": "https://github.com/EricLBuehler/mistral.rs",
+    "docs": "https://github.com/EricLBuehler/mistral.rs",
+    "download": "https://pypi.org/project/mistralrs/",
+    "install": "pip install mistralrs"
+  },
+  {
+    "name": "ramalama",
+    "titel": "RamaLama",
+    "kurzbeschreibung": "Container-Werkzeug, das Modelle über OCI-Images startet.",
+    "en": {
+      "titel": "RamaLama",
+      "kurzbeschreibung": "Container tool that runs models from OCI images."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/containers/ramalama",
+    "docs": "https://github.com/containers/ramalama/tree/main/docs",
+    "download": "https://pypi.org/project/ramalama/",
+    "install": "pip install ramalama"
+  },
+  {
+    "name": "fastchat",
+    "titel": "FastChat",
+    "kurzbeschreibung": "Serve- und Chat-Stack für offene Modelle mit OpenAI-kompatibler API.",
+    "en": {
+      "titel": "FastChat",
+      "kurzbeschreibung": "Serving and chat stack for open models with an OpenAI-compatible API."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/lm-sys/FastChat",
+    "docs": "https://github.com/lm-sys/FastChat",
+    "download": "https://pypi.org/project/fschat/",
+    "install": "pip install \"fschat[model_worker,webui]\""
+  },
+  {
+    "name": "xinference",
+    "titel": "Xinference",
+    "kurzbeschreibung": "Server für Sprach-, Embedding- und Bildmodelle mit einheitlicher API.",
+    "en": {
+      "titel": "Xinference",
+      "kurzbeschreibung": "Server for language, embedding and image models behind one API."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/xorbitsai/inference",
+    "docs": "https://inference.readthedocs.io",
+    "download": "https://pypi.org/project/xinference/",
+    "install": "pip install \"xinference[all]\""
+  },
+  {
+    "name": "lmdeploy",
+    "titel": "LMDeploy",
+    "kurzbeschreibung": "Toolkit für komprimierte Modelle und schnelle Inference auf GPUs.",
+    "en": {
+      "titel": "LMDeploy",
+      "kurzbeschreibung": "Toolkit for compressed models and fast GPU inference."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/InternLM/lmdeploy",
+    "docs": "https://lmdeploy.readthedocs.io",
+    "download": "https://pypi.org/project/lmdeploy/",
+    "install": "pip install lmdeploy"
+  },
+  {
+    "name": "ctranslate2",
+    "titel": "CTranslate2",
+    "kurzbeschreibung": "C++-Bibliothek für Transformer-Inference, Basis von faster-whisper.",
+    "en": {
+      "titel": "CTranslate2",
+      "kurzbeschreibung": "C++ library for Transformer inference and the engine behind faster-whisper."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/OpenNMT/CTranslate2",
+    "docs": "https://opennmt.net/CTranslate2/",
+    "download": "https://pypi.org/project/ctranslate2/",
+    "install": "pip install ctranslate2"
+  },
+  {
+    "name": "apache-tvm",
+    "titel": "Apache TVM",
+    "kurzbeschreibung": "Compiler-Stack, der Modelle für CPUs, GPUs und Beschleuniger übersetzt.",
+    "en": {
+      "titel": "Apache TVM",
+      "kurzbeschreibung": "Compiler stack that translates models for CPUs, GPUs and accelerators."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/apache/tvm",
+    "docs": "https://tvm.apache.org/docs/",
+    "download": "https://pypi.org/project/apache-tvm/",
+    "install": "pip install apache-tvm"
+  },
+  {
+    "name": "openvino-genai",
+    "titel": "OpenVINO GenAI",
+    "kurzbeschreibung": "Ergänzung zu OpenVINO für generative Pipelines wie Text- und Bildgenerierung.",
+    "en": {
+      "titel": "OpenVINO GenAI",
+      "kurzbeschreibung": "OpenVINO add-on for generative pipelines such as text and image generation."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/openvinotoolkit/openvino.genai",
+    "docs": "https://openvinotoolkit.github.io/openvino.genai/",
+    "download": "https://pypi.org/project/openvino-genai/",
+    "install": "pip install openvino-genai"
+  },
+  {
+    "name": "executorch",
+    "titel": "ExecuTorch",
+    "kurzbeschreibung": "PyTorch-Laufzeit für On-Device-Inference auf Mobilgeräten und Edge-Hardware.",
+    "en": {
+      "titel": "ExecuTorch",
+      "kurzbeschreibung": "PyTorch runtime for on-device inference on mobile and edge hardware."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Python",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/pytorch/executorch",
+    "docs": "https://docs.pytorch.org/executorch/stable/",
+    "download": "https://pypi.org/project/executorch/",
+    "install": "pip install executorch"
+  },
+  {
+    "name": "jan",
+    "titel": "Jan",
+    "kurzbeschreibung": "Desktop-App, die lokale Modelle über eine Oberfläche und lokale API bereitstellt.",
+    "en": {
+      "titel": "Jan",
+      "kurzbeschreibung": "Desktop app that serves local models through a UI and a local API."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "TypeScript",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/janhq/jan",
+    "docs": "https://jan.ai/docs",
+    "download": "https://jan.ai/download",
+    "install": "brew install --cask jan"
+  },
+  {
+    "name": "pytorch",
+    "titel": "PyTorch",
+    "kurzbeschreibung": "Framework für Training und Inference eigener Modelle.",
+    "en": {
+      "titel": "PyTorch",
+      "kurzbeschreibung": "Framework for training and running your own models."
+    },
+    "kategorie": "Training",
+    "sprache": "Python, C++",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/pytorch/pytorch",
+    "docs": "https://pytorch.org/docs",
+    "download": "https://pytorch.org/get-started/locally/",
+    "install": "pip install torch"
+  },
+  {
+    "name": "transformers",
+    "titel": "Transformers",
+    "kurzbeschreibung": "Modelle, Tokenizer und Pipelines für Text, Bild und Audio.",
+    "en": {
+      "titel": "Transformers",
+      "kurzbeschreibung": "Models, tokenizers and pipelines for text, image and audio."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/transformers",
+    "docs": "https://huggingface.co/docs/transformers",
+    "download": "https://pypi.org/project/transformers/",
+    "install": "pip install transformers"
+  },
+  {
+    "name": "diffusers",
+    "titel": "Diffusers",
+    "kurzbeschreibung": "Diffusionsmodelle für Bild- und Videogenerierung.",
+    "en": {
+      "titel": "Diffusers",
+      "kurzbeschreibung": "Diffusion models for image and video generation."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/diffusers",
+    "docs": "https://huggingface.co/docs/diffusers",
+    "download": "https://pypi.org/project/diffusers/",
+    "install": "pip install diffusers"
+  },
+  {
+    "name": "peft",
+    "titel": "PEFT",
+    "kurzbeschreibung": "Parameter-effizientes Fine-Tuning mit LoRA und verwandten Verfahren.",
+    "en": {
+      "titel": "PEFT",
+      "kurzbeschreibung": "Parameter-efficient fine-tuning with LoRA and related methods."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/peft",
+    "docs": "https://huggingface.co/docs/peft",
+    "download": "https://pypi.org/project/peft/",
+    "install": "pip install peft"
+  },
+  {
+    "name": "trl",
+    "titel": "TRL",
+    "kurzbeschreibung": "Trainingsverfahren für Sprachmodelle wie SFT, DPO und Reward Modeling.",
+    "en": {
+      "titel": "TRL",
+      "kurzbeschreibung": "Training methods for language models such as SFT, DPO and reward modelling."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/trl",
+    "docs": "https://huggingface.co/docs/trl",
+    "download": "https://pypi.org/project/trl/",
+    "install": "pip install trl"
+  },
+  {
+    "name": "accelerate",
+    "titel": "Accelerate",
+    "kurzbeschreibung": "Verteiltes Training und gemischte Präzision ohne eigene Launcher-Logik.",
+    "en": {
+      "titel": "Accelerate",
+      "kurzbeschreibung": "Distributed training and mixed precision without custom launcher code."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/accelerate",
+    "docs": "https://huggingface.co/docs/accelerate",
+    "download": "https://pypi.org/project/accelerate/",
+    "install": "pip install accelerate"
+  },
+  {
+    "name": "deepspeed",
+    "titel": "DeepSpeed",
+    "kurzbeschreibung": "ZeRO-Optimierungen für das Training großer Modelle über mehrere GPUs.",
+    "en": {
+      "titel": "DeepSpeed",
+      "kurzbeschreibung": "ZeRO optimisations for training large models across multiple GPUs."
+    },
+    "kategorie": "Training",
+    "sprache": "Python, C++",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/deepspeedai/DeepSpeed",
+    "docs": "https://www.deepspeed.ai/",
+    "download": "https://pypi.org/project/deepspeed/",
+    "install": "pip install deepspeed"
+  },
+  {
+    "name": "bitsandbytes",
+    "titel": "bitsandbytes",
+    "kurzbeschreibung": "Quantisierung in 8 und 4 Bit für Training und Inference auf GPUs.",
+    "en": {
+      "titel": "bitsandbytes",
+      "kurzbeschreibung": "8-bit and 4-bit quantisation for training and inference on GPUs."
+    },
+    "kategorie": "Training",
+    "sprache": "Python, C++",
+    "lizenz": "MIT",
+    "repo": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+    "docs": "https://huggingface.co/docs/bitsandbytes",
+    "download": "https://pypi.org/project/bitsandbytes/",
+    "install": "pip install bitsandbytes"
+  },
+  {
+    "name": "axolotl",
+    "titel": "Axolotl",
+    "kurzbeschreibung": "Fine-Tuning über YAML-Konfigurationen für viele offene Modellfamilien.",
+    "en": {
+      "titel": "Axolotl",
+      "kurzbeschreibung": "Fine-tuning driven by YAML configs across many open model families."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/axolotl-ai-cloud/axolotl",
+    "docs": "https://docs.axolotl.ai/",
+    "download": "https://pypi.org/project/axolotl/",
+    "install": "pip install axolotl"
+  },
+  {
+    "name": "unsloth",
+    "titel": "Unsloth",
+    "kurzbeschreibung": "Schnelleres Fine-Tuning offener Modelle mit geringem Speicherbedarf.",
+    "en": {
+      "titel": "Unsloth",
+      "kurzbeschreibung": "Faster fine-tuning of open models with a small memory footprint."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/unslothai/unsloth",
+    "docs": "https://docs.unsloth.ai/",
+    "download": "https://pypi.org/project/unsloth/",
+    "install": "pip install unsloth"
+  },
+  {
+    "name": "llama-factory",
+    "titel": "LLaMA-Factory",
+    "kurzbeschreibung": "Web-Oberfläche und CLI zum Trainieren vieler offener Modelle.",
+    "en": {
+      "titel": "LLaMA-Factory",
+      "kurzbeschreibung": "Web UI and CLI for training many open models."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/hiyouga/LLaMA-Factory",
+    "docs": "https://llamafactory.readthedocs.io/",
+    "download": "https://pypi.org/project/llamafactory/",
+    "install": "pip install llamafactory"
+  },
+  {
+    "name": "torchtune",
+    "titel": "torchtune",
+    "kurzbeschreibung": "PyTorch-Bibliothek für nachvollziehbares Fine-Tuning mit Rezepten.",
+    "en": {
+      "titel": "torchtune",
+      "kurzbeschreibung": "PyTorch library for readable fine-tuning built around recipes."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/meta-pytorch/torchtune",
+    "docs": "https://docs.pytorch.org/torchtune/stable/",
+    "download": "https://pypi.org/project/torchtune/",
+    "install": "pip install torchtune"
+  },
+  {
+    "name": "megatron-lm",
+    "titel": "Megatron-LM",
+    "kurzbeschreibung": "NVIDIA-Bibliothek für Tensor- und Pipeline-Parallelismus großer Modelle.",
+    "en": {
+      "titel": "Megatron-LM",
+      "kurzbeschreibung": "NVIDIA library for tensor and pipeline parallelism on large models."
+    },
+    "kategorie": "Training",
+    "sprache": "Python, C++",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/NVIDIA/Megatron-LM",
+    "docs": "https://github.com/NVIDIA/Megatron-LM/tree/main/docs",
+    "download": "https://pypi.org/project/megatron-core/",
+    "install": "pip install megatron-core"
+  },
+  {
+    "name": "jax",
+    "titel": "JAX",
+    "kurzbeschreibung": "Numerisches Rechnen mit automatischer Differenzierung und XLA-Kompilierung.",
+    "en": {
+      "titel": "JAX",
+      "kurzbeschreibung": "Numerical computing with automatic differentiation and XLA compilation."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/jax-ml/jax",
+    "docs": "https://docs.jax.dev/",
+    "download": "https://pypi.org/project/jax/",
+    "install": "pip install jax"
+  },
+  {
+    "name": "flax",
+    "titel": "Flax",
+    "kurzbeschreibung": "Neuronale Netze auf JAX mit funktionalem Modell- und Zustandsmodell.",
+    "en": {
+      "titel": "Flax",
+      "kurzbeschreibung": "Neural networks on JAX with a functional model and state design."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/google/flax",
+    "docs": "https://flax.readthedocs.io/",
+    "download": "https://pypi.org/project/flax/",
+    "install": "pip install flax"
+  },
+  {
+    "name": "optax",
+    "titel": "Optax",
+    "kurzbeschreibung": "Optimierer und Gradiententransformationen für JAX.",
+    "en": {
+      "titel": "Optax",
+      "kurzbeschreibung": "Optimisers and gradient transformations for JAX."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/google-deepmind/optax",
+    "docs": "https://optax.readthedocs.io/",
+    "download": "https://pypi.org/project/optax/",
+    "install": "pip install optax"
+  },
+  {
+    "name": "keras",
+    "titel": "Keras",
+    "kurzbeschreibung": "Hohe API für neuronale Netze mit mehreren Backends.",
+    "en": {
+      "titel": "Keras",
+      "kurzbeschreibung": "High-level API for neural networks with several backends."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/keras-team/keras",
+    "docs": "https://keras.io/",
+    "download": "https://pypi.org/project/keras/",
+    "install": "pip install keras"
+  },
+  {
+    "name": "scikit-learn",
+    "titel": "scikit-learn",
+    "kurzbeschreibung": "Klassisches maschinelles Lernen mit einheitlicher Estimator-API.",
+    "en": {
+      "titel": "scikit-learn",
+      "kurzbeschreibung": "Classical machine learning behind one consistent estimator API."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/scikit-learn/scikit-learn",
+    "docs": "https://scikit-learn.org/stable/",
+    "download": "https://pypi.org/project/scikit-learn/",
+    "install": "pip install scikit-learn"
+  },
+  {
+    "name": "xgboost",
+    "titel": "XGBoost",
+    "kurzbeschreibung": "Gradient Boosting für tabellarische Daten mit GPU-Unterstützung.",
+    "en": {
+      "titel": "XGBoost",
+      "kurzbeschreibung": "Gradient boosting for tabular data with GPU support."
+    },
+    "kategorie": "Training",
+    "sprache": "Python, C++",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/dmlc/xgboost",
+    "docs": "https://xgboost.readthedocs.io/",
+    "download": "https://pypi.org/project/xgboost/",
+    "install": "pip install xgboost"
+  },
+  {
+    "name": "lightgbm",
+    "titel": "LightGBM",
+    "kurzbeschreibung": "Schnelles Gradient Boosting mit histogrammbasiertem Lernen.",
+    "en": {
+      "titel": "LightGBM",
+      "kurzbeschreibung": "Fast gradient boosting built on histogram-based learning."
+    },
+    "kategorie": "Training",
+    "sprache": "Python, C++",
+    "lizenz": "MIT",
+    "repo": "https://github.com/microsoft/LightGBM",
+    "docs": "https://lightgbm.readthedocs.io/",
+    "download": "https://pypi.org/project/lightgbm/",
+    "install": "pip install lightgbm"
+  },
+  {
+    "name": "mlflow",
+    "titel": "MLflow",
+    "kurzbeschreibung": "Experimente, Metriken und Modelle versioniert verwalten.",
+    "en": {
+      "titel": "MLflow",
+      "kurzbeschreibung": "Track experiments, metrics and models with versioning."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/mlflow/mlflow",
+    "docs": "https://mlflow.org/docs/latest/",
+    "download": "https://pypi.org/project/mlflow/",
+    "install": "pip install mlflow"
+  },
+  {
+    "name": "dvc",
+    "titel": "DVC",
+    "kurzbeschreibung": "Daten und Modelle versionieren, ohne sie ins Repository zu legen.",
+    "en": {
+      "titel": "DVC",
+      "kurzbeschreibung": "Version data and models without storing them in the repository."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/iterative/dvc",
+    "docs": "https://dvc.org/doc",
+    "download": "https://pypi.org/project/dvc/",
+    "install": "pip install dvc"
+  },
+  {
+    "name": "colossalai",
+    "titel": "Colossal-AI",
+    "kurzbeschreibung": "Systeme für großskaliges Training mit Speicheroptimierungen.",
+    "en": {
+      "titel": "Colossal-AI",
+      "kurzbeschreibung": "Systems for large-scale training with memory optimisations."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/hpcaitech/ColossalAI",
+    "docs": "https://colossalai.org/",
+    "download": "https://pypi.org/project/colossalai/",
+    "install": "pip install colossalai"
+  },
+  {
+    "name": "mmengine",
+    "titel": "MMEngine",
+    "kurzbeschreibung": "Trainings-Engine mit Runnern, Hooks und Konfigurationssystem.",
+    "en": {
+      "titel": "MMEngine",
+      "kurzbeschreibung": "Training engine with runners, hooks and a config system."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/open-mmlab/mmengine",
+    "docs": "https://mmengine.readthedocs.io/",
+    "download": "https://pypi.org/project/mmengine/",
+    "install": "pip install mmengine"
+  },
+  {
+    "name": "timm",
+    "titel": "timm",
+    "kurzbeschreibung": "Sammlung vortrainierter Vision-Modelle und Trainingsrezepte.",
+    "en": {
+      "titel": "timm",
+      "kurzbeschreibung": "Collection of pretrained vision models and training recipes."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/pytorch-image-models",
+    "docs": "https://huggingface.co/docs/timm",
+    "download": "https://pypi.org/project/timm/",
+    "install": "pip install timm"
+  },
+  {
+    "name": "pytorch-lightning",
+    "titel": "PyTorch Lightning",
+    "kurzbeschreibung": "Struktur für PyTorch-Training mit Loop, Logging und Checkpoints.",
+    "en": {
+      "titel": "PyTorch Lightning",
+      "kurzbeschreibung": "Structure for PyTorch training with loop, logging and checkpoints."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/Lightning-AI/pytorch-lightning",
+    "docs": "https://lightning.ai/docs/pytorch/stable/",
+    "download": "https://pypi.org/project/pytorch-lightning/",
+    "install": "pip install pytorch-lightning"
+  },
+  {
+    "name": "langchain",
+    "titel": "LangChain",
+    "kurzbeschreibung": "Bausteine für Anwendungen mit Sprachmodellen, Tools und Ketten.",
+    "en": {
+      "titel": "LangChain",
+      "kurzbeschreibung": "Building blocks for applications with language models, tools and chains."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/langchain-ai/langchain",
+    "docs": "https://python.langchain.com",
+    "download": "https://pypi.org/project/langchain/",
+    "install": "pip install langchain"
+  },
+  {
+    "name": "llamaindex",
+    "titel": "LlamaIndex",
+    "kurzbeschreibung": "Eigene Daten anbinden und durchsuchen für RAG-Anwendungen.",
+    "en": {
+      "titel": "LlamaIndex",
+      "kurzbeschreibung": "Connect and search your own data for RAG applications."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/run-llama/llama_index",
+    "docs": "https://docs.llamaindex.ai",
+    "download": "https://pypi.org/project/llama-index/",
+    "install": "pip install llama-index"
+  },
+  {
+    "name": "sentence-transformers",
+    "titel": "sentence-transformers",
+    "kurzbeschreibung": "Embeddings für Suche, Clustering und Ähnlichkeit.",
+    "en": {
+      "titel": "sentence-transformers",
+      "kurzbeschreibung": "Embeddings for search, clustering and similarity."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/UKPLab/sentence-transformers",
+    "docs": "https://sbert.net",
+    "download": "https://pypi.org/project/sentence-transformers/",
+    "install": "pip install -U sentence-transformers"
+  },
+  {
+    "name": "gradio",
+    "titel": "Gradio",
+    "kurzbeschreibung": "Web-Oberflächen für Modelle und Demos in wenigen Zeilen.",
+    "en": {
+      "titel": "Gradio",
+      "kurzbeschreibung": "Web interfaces for models and demos in a few lines."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/gradio-app/gradio",
+    "docs": "https://www.gradio.app/docs",
+    "download": "https://pypi.org/project/gradio/",
+    "install": "pip install gradio"
+  },
+  {
+    "name": "haystack",
+    "titel": "Haystack",
+    "kurzbeschreibung": "Pipeline-Framework für Suche, Frage-Antwort und Agenten mit eigenen Dokumenten.",
+    "en": {
+      "titel": "Haystack",
+      "kurzbeschreibung": "Pipeline framework for search, question answering and agents over your documents."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/deepset-ai/haystack",
+    "docs": "https://docs.haystack.deepset.ai",
+    "download": "https://pypi.org/project/haystack-ai/",
+    "install": "pip install haystack-ai"
+  },
+  {
+    "name": "open-webui",
+    "titel": "Open WebUI",
+    "kurzbeschreibung": "Selbst gehostete Chat-Oberfläche für lokale Modelle über Ollama und OpenAI-kompatible APIs.",
+    "en": {
+      "titel": "Open WebUI",
+      "kurzbeschreibung": "Self-hosted chat interface for local models via Ollama and OpenAI-compatible APIs."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python, TypeScript",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/open-webui/open-webui",
+    "docs": "https://docs.openwebui.com",
+    "download": "https://github.com/open-webui/open-webui/releases",
+    "install": "pip install open-webui"
+  },
+  {
+    "name": "dify",
+    "titel": "Dify",
+    "kurzbeschreibung": "Plattform für LLM-Apps mit visuellen Workflows, RAG-Pipelines und Agenten.",
+    "en": {
+      "titel": "Dify",
+      "kurzbeschreibung": "Platform for LLM apps with visual workflows, RAG pipelines and agents."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "TypeScript, Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/langgenius/dify",
+    "docs": "https://docs.dify.ai",
+    "download": "https://github.com/langgenius/dify/releases",
+    "install": "git clone https://github.com/langgenius/dify && cd dify/docker && cp .env.example .env && docker compose up -d"
+  },
+  {
+    "name": "flowise",
+    "titel": "Flowise",
+    "kurzbeschreibung": "Drag-and-Drop-Editor für Chatbots, RAG-Ketten und Agenten.",
+    "en": {
+      "titel": "Flowise",
+      "kurzbeschreibung": "Drag-and-drop editor for chatbots, RAG chains and agents."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "TypeScript",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/FlowiseAI/Flowise",
+    "docs": "https://docs.flowiseai.com",
+    "download": "https://github.com/FlowiseAI/Flowise/releases",
+    "install": "npm install -g flowise"
+  },
+  {
+    "name": "n8n",
+    "titel": "n8n",
+    "kurzbeschreibung": "Workflow-Automatisierung mit LLM-Knoten und hunderten Integrationen.",
+    "en": {
+      "titel": "n8n",
+      "kurzbeschreibung": "Workflow automation with LLM nodes and hundreds of integrations."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "TypeScript",
+    "lizenz": "Sustainable Use License",
+    "repo": "https://github.com/n8n-io/n8n",
+    "docs": "https://docs.n8n.io",
+    "download": "https://github.com/n8n-io/n8n/releases",
+    "install": "npm install -g n8n"
+  },
+  {
+    "name": "streamlit",
+    "titel": "Streamlit",
+    "kurzbeschreibung": "Daten- und Modell-Apps als Python-Skript mit sofortigem Reload.",
+    "en": {
+      "titel": "Streamlit",
+      "kurzbeschreibung": "Data and model apps as a Python script with instant reload."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/streamlit/streamlit",
+    "docs": "https://docs.streamlit.io",
+    "download": "https://pypi.org/project/streamlit/",
+    "install": "pip install streamlit"
+  },
+  {
+    "name": "chainlit",
+    "titel": "Chainlit",
+    "kurzbeschreibung": "Chat-Oberfläche für LLM-Apps mit Streaming, Schritten und Rückfragen.",
+    "en": {
+      "titel": "Chainlit",
+      "kurzbeschreibung": "Chat interface for LLM apps with streaming, steps and follow-up questions."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python, TypeScript",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/Chainlit/chainlit",
+    "docs": "https://docs.chainlit.io",
+    "download": "https://pypi.org/project/chainlit/",
+    "install": "pip install chainlit"
+  },
+  {
+    "name": "librechat",
+    "titel": "LibreChat",
+    "kurzbeschreibung": "Chat-Oberfläche mit mehreren Anbietern, Plugins und Nutzerverwaltung.",
+    "en": {
+      "titel": "LibreChat",
+      "kurzbeschreibung": "Chat interface with multiple providers, plugins and user management."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "TypeScript",
+    "lizenz": "MIT",
+    "repo": "https://github.com/danny-avila/LibreChat",
+    "docs": "https://docs.librechat.ai",
+    "download": "https://github.com/danny-avila/LibreChat/releases",
+    "install": "git clone https://github.com/danny-avila/LibreChat && cd LibreChat && cp .env.example .env && docker compose up"
+  },
+  {
+    "name": "lobe-chat",
+    "titel": "Lobe Chat",
+    "kurzbeschreibung": "Moderne Chat-Oberfläche mit Plugins, Wissensbasis und Selbsthosting per Docker.",
+    "en": {
+      "titel": "Lobe Chat",
+      "kurzbeschreibung": "Modern chat interface with plugins, knowledge base and Docker self-hosting."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "TypeScript",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/lobehub/lobe-chat",
+    "docs": "https://lobehub.com/docs",
+    "download": "https://github.com/lobehub/lobe-chat/releases",
+    "install": "docker run -d -p 3210:3210 lobehub/lobe-chat"
+  },
+  {
+    "name": "anything-llm",
+    "titel": "AnythingLLM",
+    "kurzbeschreibung": "Dokumente hochladen und als Wissensbasis für Chat und Agenten nutzen.",
+    "en": {
+      "titel": "AnythingLLM",
+      "kurzbeschreibung": "Upload documents and use them as a knowledge base for chat and agents."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "JavaScript",
+    "lizenz": "MIT",
+    "repo": "https://github.com/Mintplex-Labs/anything-llm",
+    "docs": "https://docs.anythingllm.com",
+    "download": "https://github.com/Mintplex-Labs/anything-llm/releases",
+    "install": "docker run -d -p 3001:3001 mintplexlabs/anythingllm"
+  },
+  {
+    "name": "aider",
+    "titel": "Aider",
+    "kurzbeschreibung": "Terminal-Assistent, der Änderungen direkt im Git-Repository umsetzt.",
+    "en": {
+      "titel": "Aider",
+      "kurzbeschreibung": "Terminal assistant that makes changes directly in your git repository."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/Aider-AI/aider",
+    "docs": "https://aider.chat/docs",
+    "download": "https://pypi.org/project/aider-chat/",
+    "install": "pip install aider-chat"
+  },
+  {
+    "name": "openhands",
+    "titel": "OpenHands",
+    "kurzbeschreibung": "Agenten-Plattform, die Aufgaben in einer sandboxed Umgebung ausführt.",
+    "en": {
+      "titel": "OpenHands",
+      "kurzbeschreibung": "Agent platform that runs tasks inside a sandboxed environment."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python, TypeScript",
+    "lizenz": "MIT",
+    "repo": "https://github.com/All-Hands-AI/OpenHands",
+    "docs": "https://docs.all-hands.dev",
+    "download": "https://github.com/All-Hands-AI/OpenHands/releases",
+    "install": "docker run -it --rm -p 3000:3000 docker.all-hands.dev/all-hands-ai/openhands:latest"
+  },
+  {
+    "name": "crewai",
+    "titel": "CrewAI",
+    "kurzbeschreibung": "Mehrere Rollen und Aufgaben als Team von Agenten orchestrieren.",
+    "en": {
+      "titel": "CrewAI",
+      "kurzbeschreibung": "Orchestrate roles and tasks as a team of agents."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/crewAIInc/crewAI",
+    "docs": "https://docs.crewai.com",
+    "download": "https://pypi.org/project/crewai/",
+    "install": "pip install crewai"
+  },
+  {
+    "name": "autogen",
+    "titel": "AutoGen",
+    "kurzbeschreibung": "Framework für miteinander sprechende Agenten von Microsoft.",
+    "en": {
+      "titel": "AutoGen",
+      "kurzbeschreibung": "Microsoft framework for agents that talk to each other."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python, .NET",
+    "lizenz": "MIT",
+    "repo": "https://github.com/microsoft/autogen",
+    "docs": "https://microsoft.github.io/autogen",
+    "download": "https://pypi.org/project/autogen-agentchat/",
+    "install": "pip install autogen-agentchat"
+  },
+  {
+    "name": "langgraph",
+    "titel": "LangGraph",
+    "kurzbeschreibung": "Zustandsbehaftete Agenten als Graph mit Schleifen und Kontrollpunkten.",
+    "en": {
+      "titel": "LangGraph",
+      "kurzbeschreibung": "Stateful agents as a graph with loops and checkpoints."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python, TypeScript",
+    "lizenz": "MIT",
+    "repo": "https://github.com/langchain-ai/langgraph",
+    "docs": "https://langchain-ai.github.io/langgraph",
+    "download": "https://pypi.org/project/langgraph/",
+    "install": "pip install langgraph"
+  },
+  {
+    "name": "semantic-kernel",
+    "titel": "Semantic Kernel",
+    "kurzbeschreibung": "Microsoft-SDK, das LLMs, Plugins und Planner in C#, Python und Java verbindet.",
+    "en": {
+      "titel": "Semantic Kernel",
+      "kurzbeschreibung": "Microsoft SDK connecting LLMs, plugins and planners in C#, Python and Java."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "C#, Python, Java",
+    "lizenz": "MIT",
+    "repo": "https://github.com/microsoft/semantic-kernel",
+    "docs": "https://learn.microsoft.com/semantic-kernel",
+    "download": "https://pypi.org/project/semantic-kernel/",
+    "install": "pip install semantic-kernel"
+  },
+  {
+    "name": "instructor",
+    "titel": "Instructor",
+    "kurzbeschreibung": "Strukturierte, validierte Modellantworten über Pydantic-Modelle.",
+    "en": {
+      "titel": "Instructor",
+      "kurzbeschreibung": "Structured, validated model responses through Pydantic models."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/567-labs/instructor",
+    "docs": "https://python.useinstructor.com",
+    "download": "https://pypi.org/project/instructor/",
+    "install": "pip install instructor"
+  },
+  {
+    "name": "pydantic-ai",
+    "titel": "PydanticAI",
+    "kurzbeschreibung": "Agenten-Framework mit typisierten Ein- und Ausgaben aus dem Pydantic-Team.",
+    "en": {
+      "titel": "PydanticAI",
+      "kurzbeschreibung": "Agent framework with typed inputs and outputs from the Pydantic team."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/pydantic/pydantic-ai",
+    "docs": "https://ai.pydantic.dev",
+    "download": "https://pypi.org/project/pydantic-ai/",
+    "install": "pip install pydantic-ai"
+  },
+  {
+    "name": "ragas",
+    "titel": "RAGAS",
+    "kurzbeschreibung": "Bewertet RAG-Pipelines mit Metriken für Treue, Relevanz und Kontext.",
+    "en": {
+      "titel": "RAGAS",
+      "kurzbeschreibung": "Evaluates RAG pipelines with metrics for faithfulness, relevance and context."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/explodinggradients/ragas",
+    "docs": "https://docs.ragas.io",
+    "download": "https://pypi.org/project/ragas/",
+    "install": "pip install ragas"
+  },
+  {
+    "name": "chroma",
+    "titel": "Chroma",
+    "kurzbeschreibung": "Embedding-Datenbank für lokale RAG-Prototypen mit Python-API.",
+    "en": {
+      "titel": "Chroma",
+      "kurzbeschreibung": "Embedding database for local RAG prototypes with a Python API."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python, Rust",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/chroma-core/chroma",
+    "docs": "https://docs.trychroma.com",
+    "download": "https://pypi.org/project/chromadb/",
+    "install": "pip install chromadb"
+  },
+  {
+    "name": "qdrant",
+    "titel": "Qdrant",
+    "kurzbeschreibung": "Vektor-Suchmaschine in Rust mit Filtern und Docker-Betrieb.",
+    "en": {
+      "titel": "Qdrant",
+      "kurzbeschreibung": "Vector search engine in Rust with filters and Docker deployment."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Rust",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/qdrant/qdrant",
+    "docs": "https://qdrant.tech/documentation/",
+    "download": "https://github.com/qdrant/qdrant/releases",
+    "install": "docker run -p 6333:6333 qdrant/qdrant"
+  },
+  {
+    "name": "faiss",
+    "titel": "FAISS",
+    "kurzbeschreibung": "Bibliothek für schnelle Ähnlichkeitssuche über große Vektormengen.",
+    "en": {
+      "titel": "FAISS",
+      "kurzbeschreibung": "Library for fast similarity search over large sets of vectors."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "C++, Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/facebookresearch/faiss",
+    "docs": "https://github.com/facebookresearch/faiss/wiki",
+    "download": "https://pypi.org/project/faiss-cpu/",
+    "install": "pip install faiss-cpu"
+  },
+  {
+    "name": "lancedb",
+    "titel": "LanceDB",
+    "kurzbeschreibung": "Eingebettete Vektor-Datenbank auf Lance-Spaltenformat ohne Server.",
+    "en": {
+      "titel": "LanceDB",
+      "kurzbeschreibung": "Embedded vector database on the Lance columnar format, no server needed."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Rust, Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/lancedb/lancedb",
+    "docs": "https://lancedb.github.io/lancedb/",
+    "download": "https://pypi.org/project/lancedb/",
+    "install": "pip install lancedb"
+  },
+  {
+    "name": "pgvector",
+    "titel": "pgvector",
+    "kurzbeschreibung": "Vektor-Erweiterung für PostgreSQL mit Distanzoperatoren und Indexen.",
+    "en": {
+      "titel": "pgvector",
+      "kurzbeschreibung": "Vector extension for PostgreSQL with distance operators and indexes."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "C",
+    "lizenz": "PostgreSQL",
+    "repo": "https://github.com/pgvector/pgvector",
+    "docs": "https://github.com/pgvector/pgvector#readme",
+    "download": "https://github.com/pgvector/pgvector/releases",
+    "install": "git clone https://github.com/pgvector/pgvector && cd pgvector && make && make install"
+  },
+  {
+    "name": "continue",
+    "titel": "Continue",
+    "kurzbeschreibung": "Open-Source-Assistent für VS Code und JetBrains mit eigenen Modellen.",
+    "en": {
+      "titel": "Continue",
+      "kurzbeschreibung": "Open-source assistant for VS Code and JetBrains with your own models."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "TypeScript",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/continuedev/continue",
+    "docs": "https://docs.continue.dev",
+    "download": "https://github.com/continuedev/continue/releases",
+    "install": "code --install-extension Continue.continue"
+  },
+  {
+    "name": "ragflow",
+    "titel": "RAGFlow",
+    "kurzbeschreibung": "RAG-Engine mit Dokumentenparsing, Chunk-Vorschau und Docker-Stack.",
+    "en": {
+      "titel": "RAGFlow",
+      "kurzbeschreibung": "RAG engine with document parsing, chunk preview and a Docker stack."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python, TypeScript",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/infiniflow/ragflow",
+    "docs": "https://ragflow.io/docs",
+    "download": "https://github.com/infiniflow/ragflow/releases",
+    "install": "git clone https://github.com/infiniflow/ragflow && cd ragflow/docker && docker compose -f docker-compose.yml up -d"
+  },
+  {
+    "name": "khoj",
+    "titel": "Khoj",
+    "kurzbeschreibung": "Persönlicher Assistent, der eigene Notizen und Dokumente durchsucht.",
+    "en": {
+      "titel": "Khoj",
+      "kurzbeschreibung": "Personal assistant that searches your own notes and documents."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "Python",
+    "lizenz": "AGPL-3.0",
+    "repo": "https://github.com/khoj-ai/khoj",
+    "docs": "https://docs.khoj.dev",
+    "download": "https://pypi.org/project/khoj-assistant/",
+    "install": "pip install khoj-assistant"
+  },
+  {
+    "name": "sillytavern",
+    "titel": "SillyTavern",
+    "kurzbeschreibung": "Frontend für Rollenspiel-Chats mit Charakterkarten und vielen Backends.",
+    "en": {
+      "titel": "SillyTavern",
+      "kurzbeschreibung": "Frontend for roleplay chats with character cards and many backends."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "JavaScript",
+    "lizenz": "AGPL-3.0",
+    "repo": "https://github.com/SillyTavern/SillyTavern",
+    "docs": "https://docs.sillytavern.app",
+    "download": "https://github.com/SillyTavern/SillyTavern/releases",
+    "install": "git clone https://github.com/SillyTavern/SillyTavern && cd SillyTavern && npm install"
+  },
+  {
+    "name": "chatbox",
+    "titel": "Chatbox",
+    "kurzbeschreibung": "Desktop-Client für lokale und entfernte Modelle auf macOS, Windows und Linux.",
+    "en": {
+      "titel": "Chatbox",
+      "kurzbeschreibung": "Desktop client for local and remote models on macOS, Windows and Linux."
+    },
+    "kategorie": "Anwendungen",
+    "sprache": "TypeScript",
+    "lizenz": "GPL-3.0",
+    "repo": "https://github.com/chatboxai/chatbox",
+    "docs": "https://docs.chatboxai.app",
+    "download": "https://github.com/chatboxai/chatbox/releases",
+    "install": "brew install --cask chatbox"
+  },
+  {
+    "name": "comfyui",
+    "titel": "ComfyUI",
+    "kurzbeschreibung": "Node-Editor für Bild-Workflows mit Diffusionsmodellen.",
+    "en": {
+      "titel": "ComfyUI",
+      "kurzbeschreibung": "Node editor for image workflows with diffusion models."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "GPL-3.0",
+    "repo": "https://github.com/comfyanonymous/ComfyUI",
+    "docs": "https://docs.comfy.org",
+    "download": "https://github.com/comfyanonymous/ComfyUI/releases",
+    "install": "git clone https://github.com/comfyanonymous/ComfyUI && cd ComfyUI && pip install -r requirements.txt"
+  },
+  {
+    "name": "whisper-cpp",
+    "titel": "whisper.cpp",
+    "kurzbeschreibung": "C++-Port von Whisper für Transkription auf CPU und Apple Silicon.",
+    "en": {
+      "titel": "whisper.cpp",
+      "kurzbeschreibung": "C++ port of Whisper for transcription on CPU and Apple Silicon."
+    },
+    "kategorie": "Medien",
+    "sprache": "C++",
+    "lizenz": "MIT",
+    "repo": "https://github.com/ggml-org/whisper.cpp",
+    "docs": "https://github.com/ggml-org/whisper.cpp/tree/master/examples",
+    "download": "https://github.com/ggml-org/whisper.cpp/releases",
+    "install": "brew install whisper-cpp"
+  },
+  {
+    "name": "stable-diffusion-webui",
+    "titel": "Stable Diffusion WebUI",
+    "kurzbeschreibung": "Browser-Oberfläche für Stable-Diffusion-Modelle mit Erweiterungen und Batch-Generierung.",
+    "en": {
+      "titel": "Stable Diffusion WebUI",
+      "kurzbeschreibung": "Browser interface for Stable Diffusion models with extensions and batch generation."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "AGPL-3.0",
+    "repo": "https://github.com/AUTOMATIC1111/stable-diffusion-webui",
+    "docs": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki",
+    "download": "https://github.com/AUTOMATIC1111/stable-diffusion-webui/releases",
+    "install": "git clone https://github.com/AUTOMATIC1111/stable-diffusion-webui && cd stable-diffusion-webui && ./webui.sh"
+  },
+  {
+    "name": "stable-diffusion-webui-forge",
+    "titel": "Stable Diffusion WebUI Forge",
+    "kurzbeschreibung": "Weiterentwicklung der Stable-Diffusion-WebUI mit optimiertem Speicherverbrauch.",
+    "en": {
+      "titel": "Stable Diffusion WebUI Forge",
+      "kurzbeschreibung": "A continuation of the Stable Diffusion WebUI with optimised memory use."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "AGPL-3.0",
+    "repo": "https://github.com/lllyasviel/stable-diffusion-webui-forge",
+    "docs": "https://github.com/lllyasviel/stable-diffusion-webui-forge/wiki",
+    "download": "https://github.com/lllyasviel/stable-diffusion-webui-forge/releases",
+    "install": "git clone https://github.com/lllyasviel/stable-diffusion-webui-forge && cd stable-diffusion-webui-forge && ./webui.sh"
+  },
+  {
+    "name": "invokeai",
+    "titel": "InvokeAI",
+    "kurzbeschreibung": "Lokale Arbeitsumgebung für Bildgenerierung mit Canvas, Layern und Modellverwaltung.",
+    "en": {
+      "titel": "InvokeAI",
+      "kurzbeschreibung": "Local image generation workspace with a canvas, layers and model management."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/invoke-ai/InvokeAI",
+    "docs": "https://invoke-ai.github.io/InvokeAI/",
+    "download": "https://github.com/invoke-ai/InvokeAI/releases",
+    "install": "pip install invokeai"
+  },
+  {
+    "name": "fooocus",
+    "titel": "Fooocus",
+    "kurzbeschreibung": "Vereinfachte SDXL-Oberfläche, die viele Einstellungen automatisch setzt.",
+    "en": {
+      "titel": "Fooocus",
+      "kurzbeschreibung": "Simplified SDXL interface that sets most options automatically."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "GPL-3.0",
+    "repo": "https://github.com/lllyasviel/Fooocus",
+    "docs": "https://github.com/lllyasviel/Fooocus/blob/main/readme.md",
+    "download": "https://github.com/lllyasviel/Fooocus/releases",
+    "install": "git clone https://github.com/lllyasviel/Fooocus && cd Fooocus && python entry_with_update.py"
+  },
+  {
+    "name": "swarmui",
+    "titel": "SwarmUI",
+    "kurzbeschreibung": "Web-Oberfläche, die mehrere Backends wie ComfyUI und StableSwarm verwaltet.",
+    "en": {
+      "titel": "SwarmUI",
+      "kurzbeschreibung": "Web interface that manages several backends such as ComfyUI and StableSwarm."
+    },
+    "kategorie": "Medien",
+    "sprache": "C#, Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/mcmonkeyprojects/SwarmUI",
+    "docs": "https://github.com/mcmonkeyprojects/SwarmUI/blob/master/docs/README.md",
+    "download": "https://github.com/mcmonkeyprojects/SwarmUI/releases",
+    "install": "git clone https://github.com/mcmonkeyprojects/SwarmUI && cd SwarmUI && ./launch-linux.sh"
+  },
+  {
+    "name": "faster-whisper",
+    "titel": "faster-whisper",
+    "kurzbeschreibung": "Whisper-Transkription über CTranslate2 mit geringerem Speicherbedarf.",
+    "en": {
+      "titel": "faster-whisper",
+      "kurzbeschreibung": "Whisper transcription through CTranslate2 with a lower memory footprint."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/SYSTRAN/faster-whisper",
+    "docs": "https://github.com/SYSTRAN/faster-whisper",
+    "download": "https://pypi.org/project/faster-whisper/",
+    "install": "pip install faster-whisper"
+  },
+  {
+    "name": "whisperx",
+    "titel": "WhisperX",
+    "kurzbeschreibung": "Transkription mit Wort-Zeitstempeln, Alignment und Sprechertrennung.",
+    "en": {
+      "titel": "WhisperX",
+      "kurzbeschreibung": "Transcription with word-level timestamps, alignment and speaker diarisation."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "BSD-2-Clause",
+    "repo": "https://github.com/m-bain/whisperX",
+    "docs": "https://github.com/m-bain/whisperX",
+    "download": "https://pypi.org/project/whisperx/",
+    "install": "pip install whisperx"
+  },
+  {
+    "name": "whisper",
+    "titel": "Whisper",
+    "kurzbeschreibung": "Referenzimplementierung von OpenAIs mehrsprachiger Spracherkennung.",
+    "en": {
+      "titel": "Whisper",
+      "kurzbeschreibung": "Reference implementation of OpenAI's multilingual speech recognition."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/openai/whisper",
+    "docs": "https://github.com/openai/whisper",
+    "download": "https://pypi.org/project/openai-whisper/",
+    "install": "pip install -U openai-whisper"
+  },
+  {
+    "name": "coqui-tts",
+    "titel": "Coqui TTS",
+    "kurzbeschreibung": "Gepflegter Fork von Coqui TTS für Sprachsynthese mit vortrainierten Stimmen.",
+    "en": {
+      "titel": "Coqui TTS",
+      "kurzbeschreibung": "Maintained fork of Coqui TTS for speech synthesis with pretrained voices."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MPL-2.0",
+    "repo": "https://github.com/idiap/coqui-ai-TTS",
+    "docs": "https://github.com/idiap/coqui-ai-TTS",
+    "download": "https://pypi.org/project/coqui-tts/",
+    "install": "pip install coqui-tts"
+  },
+  {
+    "name": "piper",
+    "titel": "Piper",
+    "kurzbeschreibung": "Schnelle neuronale Sprachsynthese für lokale Assistenten und Offline-Betrieb.",
+    "en": {
+      "titel": "Piper",
+      "kurzbeschreibung": "Fast neural speech synthesis for local assistants and offline use."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python, C++",
+    "lizenz": "GPL-3.0",
+    "repo": "https://github.com/OHF-Voice/piper1-gpl",
+    "docs": "https://github.com/OHF-Voice/piper1-gpl",
+    "download": "https://pypi.org/project/piper-tts/",
+    "install": "pip install piper-tts"
+  },
+  {
+    "name": "kokoro",
+    "titel": "Kokoro",
+    "kurzbeschreibung": "Kompaktes TTS-Modell mit 82M Parametern für schnelle Sprachausgabe.",
+    "en": {
+      "titel": "Kokoro",
+      "kurzbeschreibung": "Compact 82M parameter TTS model for fast speech output."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/hexgrad/kokoro",
+    "docs": "https://github.com/hexgrad/kokoro",
+    "download": "https://pypi.org/project/kokoro/",
+    "install": "pip install -U kokoro"
+  },
+  {
+    "name": "bark",
+    "titel": "Bark",
+    "kurzbeschreibung": "Text-to-Audio-Modell von Suno für Sprache, Musik und Geräusche.",
+    "en": {
+      "titel": "Bark",
+      "kurzbeschreibung": "Text-to-audio model from Suno for speech, music and sound effects."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/suno-ai/bark",
+    "docs": "https://github.com/suno-ai/bark",
+    "download": "https://github.com/suno-ai/bark/releases",
+    "install": "pip install git+https://github.com/suno-ai/bark.git"
+  },
+  {
+    "name": "f5-tts",
+    "titel": "F5-TTS",
+    "kurzbeschreibung": "Flow-Matching-TTS mit Stimmenklonung aus kurzen Referenzaufnahmen.",
+    "en": {
+      "titel": "F5-TTS",
+      "kurzbeschreibung": "Flow-matching TTS with voice cloning from short reference clips."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/SWivid/F5-TTS",
+    "docs": "https://github.com/SWivid/F5-TTS",
+    "download": "https://pypi.org/project/f5-tts/",
+    "install": "pip install f5-tts"
+  },
+  {
+    "name": "rvc",
+    "titel": "RVC",
+    "kurzbeschreibung": "Voice-Conversion-Tool, das Stimmen mit eigenen Datensätzen trainiert.",
+    "en": {
+      "titel": "RVC",
+      "kurzbeschreibung": "Voice conversion tool that trains voices on your own recordings."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI",
+    "docs": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/blob/main/docs/en/README.en.md",
+    "download": "https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI/releases",
+    "install": "git clone https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-WebUI && cd Retrieval-based-Voice-Conversion-WebUI && pip install -r requirements.txt"
+  },
+  {
+    "name": "demucs",
+    "titel": "Demucs",
+    "kurzbeschreibung": "Trennt Musik in Gesang, Schlagzeug, Bass und restliche Instrumente.",
+    "en": {
+      "titel": "Demucs",
+      "kurzbeschreibung": "Separates music into vocals, drums, bass and other instruments."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/adefossez/demucs",
+    "docs": "https://github.com/adefossez/demucs",
+    "download": "https://pypi.org/project/demucs/",
+    "install": "pip install -U demucs"
+  },
+  {
+    "name": "audiocraft",
+    "titel": "AudioCraft",
+    "kurzbeschreibung": "Musik- und Audiogenerierung von Meta mit MusicGen und AudioGen.",
+    "en": {
+      "titel": "AudioCraft",
+      "kurzbeschreibung": "Music and audio generation from Meta with MusicGen and AudioGen."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/facebookresearch/audiocraft",
+    "docs": "https://github.com/facebookresearch/audiocraft",
+    "download": "https://pypi.org/project/audiocraft/",
+    "install": "pip install audiocraft"
+  },
+  {
+    "name": "real-esrgan",
+    "titel": "Real-ESRGAN",
+    "kurzbeschreibung": "Upscaling und Restaurierung von Bildern mit ESRGAN-Modellen.",
+    "en": {
+      "titel": "Real-ESRGAN",
+      "kurzbeschreibung": "Image upscaling and restoration with ESRGAN models."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/xinntao/Real-ESRGAN",
+    "docs": "https://github.com/xinntao/Real-ESRGAN",
+    "download": "https://github.com/xinntao/Real-ESRGAN/releases",
+    "install": "pip install realesrgan"
+  },
+  {
+    "name": "rembg",
+    "titel": "rembg",
+    "kurzbeschreibung": "Entfernt Hintergründe aus Bildern über ONNX-Modelle.",
+    "en": {
+      "titel": "rembg",
+      "kurzbeschreibung": "Removes image backgrounds with ONNX models."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/danielgatis/rembg",
+    "docs": "https://github.com/danielgatis/rembg",
+    "download": "https://pypi.org/project/rembg/",
+    "install": "pip install rembg"
+  },
+  {
+    "name": "ffmpeg",
+    "titel": "FFmpeg",
+    "kurzbeschreibung": "Kommandozeilen-Werkzeug zum Konvertieren, Schneiden und Kodieren von Audio und Video.",
+    "en": {
+      "titel": "FFmpeg",
+      "kurzbeschreibung": "Command-line tool for converting, cutting and encoding audio and video."
+    },
+    "kategorie": "Medien",
+    "sprache": "C",
+    "lizenz": "LGPL-2.1-or-later",
+    "repo": "https://github.com/FFmpeg/FFmpeg",
+    "docs": "https://ffmpeg.org/documentation.html",
+    "download": "https://ffmpeg.org/download.html",
+    "install": "brew install ffmpeg"
+  },
+  {
+    "name": "opencv",
+    "titel": "OpenCV",
+    "kurzbeschreibung": "Bildverarbeitungsbibliothek für Filter, Analyse und Kamerastreams.",
+    "en": {
+      "titel": "OpenCV",
+      "kurzbeschreibung": "Computer vision library for filters, analysis and camera streams."
+    },
+    "kategorie": "Medien",
+    "sprache": "C++, Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/opencv/opencv",
+    "docs": "https://github.com/opencv/opencv/wiki",
+    "download": "https://pypi.org/project/opencv-python/",
+    "install": "pip install opencv-python"
+  },
+  {
+    "name": "moviepy",
+    "titel": "MoviePy",
+    "kurzbeschreibung": "Python-Bibliothek zum Schneiden und Zusammensetzen von Videos.",
+    "en": {
+      "titel": "MoviePy",
+      "kurzbeschreibung": "Python library for cutting and assembling video."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/Zulko/moviepy",
+    "docs": "https://zulko.github.io/moviepy/",
+    "download": "https://pypi.org/project/moviepy/",
+    "install": "pip install moviepy"
+  },
+  {
+    "name": "animatediff",
+    "titel": "AnimateDiff",
+    "kurzbeschreibung": "Animiert Stable-Diffusion-Modelle für kurze Videoclips.",
+    "en": {
+      "titel": "AnimateDiff",
+      "kurzbeschreibung": "Animates Stable Diffusion models into short video clips."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/guoyww/AnimateDiff",
+    "docs": "https://github.com/guoyww/AnimateDiff",
+    "download": "https://github.com/guoyww/AnimateDiff",
+    "install": "git clone https://github.com/guoyww/AnimateDiff && cd AnimateDiff && pip install -r requirements.txt"
+  },
+  {
+    "name": "wan2-1",
+    "titel": "Wan2.1",
+    "kurzbeschreibung": "Offene Videomodelle von Alibaba für Text-zu-Video und Bild-zu-Video.",
+    "en": {
+      "titel": "Wan2.1",
+      "kurzbeschreibung": "Open video models from Alibaba for text-to-video and image-to-video."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/Wan-Video/Wan2.1",
+    "docs": "https://github.com/Wan-Video/Wan2.1",
+    "download": "https://github.com/Wan-Video/Wan2.1",
+    "install": "git clone https://github.com/Wan-Video/Wan2.1 && cd Wan2.1 && pip install -r requirements.txt"
+  },
+  {
+    "name": "ltx-video",
+    "titel": "LTX-Video",
+    "kurzbeschreibung": "Schnelles Videomodell von Lightricks für Text- und Bild-zu-Video.",
+    "en": {
+      "titel": "LTX-Video",
+      "kurzbeschreibung": "Fast video model from Lightricks for text-to-video and image-to-video."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/Lightricks/LTX-Video",
+    "docs": "https://github.com/Lightricks/LTX-Video",
+    "download": "https://github.com/Lightricks/LTX-Video",
+    "install": "git clone https://github.com/Lightricks/LTX-Video && cd LTX-Video && pip install -r requirements.txt"
+  },
+  {
+    "name": "framepack",
+    "titel": "FramePack",
+    "kurzbeschreibung": "Video-Generierung mit fester Speichernutzung, auch auf kleineren GPUs.",
+    "en": {
+      "titel": "FramePack",
+      "kurzbeschreibung": "Video generation with constant memory use, including smaller GPUs."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/lllyasviel/FramePack",
+    "docs": "https://github.com/lllyasviel/FramePack",
+    "download": "https://github.com/lllyasviel/FramePack",
+    "install": "git clone https://github.com/lllyasviel/FramePack && cd FramePack && pip install -r requirements.txt"
+  },
+  {
+    "name": "ultimate-vocal-remover",
+    "titel": "Ultimate Vocal Remover",
+    "kurzbeschreibung": "Grafische Oberfläche zum Trennen von Gesang und Instrumentals.",
+    "en": {
+      "titel": "Ultimate Vocal Remover",
+      "kurzbeschreibung": "Desktop interface for separating vocals and instrumentals."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/Anjok07/ultimatevocalremovergui",
+    "docs": "https://github.com/Anjok07/ultimatevocalremovergui",
+    "download": "https://github.com/Anjok07/ultimatevocalremovergui/releases",
+    "install": "git clone https://github.com/Anjok07/ultimatevocalremovergui && cd ultimatevocalremovergui && pip install -r requirements.txt"
+  },
+  {
+    "name": "spleeter",
+    "titel": "Spleeter",
+    "kurzbeschreibung": "Stem-Separation von Deezer mit vortrainierten Modellen.",
+    "en": {
+      "titel": "Spleeter",
+      "kurzbeschreibung": "Stem separation from Deezer with pretrained models."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/deezer/spleeter",
+    "docs": "https://github.com/deezer/spleeter",
+    "download": "https://pypi.org/project/spleeter/",
+    "install": "pip install spleeter"
+  },
+  {
+    "name": "stable-diffusion-cpp",
+    "titel": "stable-diffusion.cpp",
+    "kurzbeschreibung": "C++-Implementierung von Stable Diffusion für GGUF-Modelle ohne Python.",
+    "en": {
+      "titel": "stable-diffusion.cpp",
+      "kurzbeschreibung": "C++ implementation of Stable Diffusion for GGUF models without Python."
+    },
+    "kategorie": "Medien",
+    "sprache": "C++",
+    "lizenz": "MIT",
+    "repo": "https://github.com/leejet/stable-diffusion.cpp",
+    "docs": "https://github.com/leejet/stable-diffusion.cpp",
+    "download": "https://github.com/leejet/stable-diffusion.cpp/releases",
+    "install": "git clone https://github.com/leejet/stable-diffusion.cpp && cd stable-diffusion.cpp && cmake -B build && cmake --build build --config Release"
+  },
+  {
+    "name": "hunyuanvideo",
+    "titel": "HunyuanVideo",
+    "kurzbeschreibung": "Offenes Videomodell von Tencent für Text-zu-Video.",
+    "en": {
+      "titel": "HunyuanVideo",
+      "kurzbeschreibung": "Open video model from Tencent for text-to-video."
+    },
+    "kategorie": "Medien",
+    "sprache": "Python",
+    "lizenz": "Tencent Hunyuan Community License",
+    "repo": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+    "docs": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+    "download": "https://github.com/Tencent-Hunyuan/HunyuanVideo",
+    "install": "git clone https://github.com/Tencent-Hunyuan/HunyuanVideo && cd HunyuanVideo && pip install -r requirements.txt"
+  }
+]

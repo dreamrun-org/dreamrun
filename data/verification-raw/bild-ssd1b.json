@@ -1,0 +1,566 @@
+{
+ "stack": "bild-ssd1b",
+ "repo": "segmind/SSD-1B",
+ "revision": "60987f37e94cd59c36b1cba832b9f97b57395a10",
+ "fetchedAt": "2026-12-03T21:59:39.907Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/segmind/SSD-1B/tree/60987f37e94cd59c36b1cba832b9f97b57395a10?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "3a86e6762a66b271d938eb2d3c8c56a07e624225",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "d3e3cf2746b12700092a18035b8800032da9e877",
+     "size": 0,
+     "path": "text_encoder"
+    },
+    {
+     "type": "directory",
+     "oid": "2bc2c93300eab86faa6e28365f387bbe860e9d60",
+     "size": 0,
+     "path": "text_encoder_2"
+    },
+    {
+     "type": "directory",
+     "oid": "ac353610e671b97fdae68cfa09a2b0bf2067b812",
+     "size": 0,
+     "path": "tokenizer"
+    },
+    {
+     "type": "directory",
+     "oid": "d470d78114d4e4b3ea54482c9d6138dc262390fc",
+     "size": 0,
+     "path": "tokenizer_2"
+    },
+    {
+     "type": "directory",
+     "oid": "fdf8b1fc7ef309881bb726684d74352355abe644",
+     "size": 0,
+     "path": "unet"
+    },
+    {
+     "type": "directory",
+     "oid": "4a214d6f45e2f42a423dcf557a4d0b6d42158ec7",
+     "size": 0,
+     "path": "vae"
+    },
+    {
+     "type": "file",
+     "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+     "size": 1519,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "b1cacae0faae2aa635228b1cd1ea59ec4993ef5a",
+     "size": 10772,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "9768d5f307c1a285804384083172fb0b13ec1cb1",
+     "size": 4465671322,
+     "lfs": {
+      "oid": "1895a00bfc769a00b0c0c43a95e433e79e9db8a85402b45a33e8448785bde94d",
+      "size": 4465671322,
+      "pointerSize": 135
+     },
+     "xetHash": "2ea9bf2f2574459ada7d865e05481c8b1e1a827a3d0b14a42daee115551fc23f",
+     "path": "SSD-1B-A1111.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "7409e5911b5517af332531abfc8a2fdeca7bd06f",
+     "size": 4465933050,
+     "lfs": {
+      "oid": "7cb406ec0662e91570a79f3c4fb8f0ea5325bffe6af5d9382edae838698f72bd",
+      "size": 4465933050,
+      "pointerSize": 135
+     },
+     "xetHash": "91d9043d1b4d37f2b6159cb642076f86919a51c569abf87d60dd154489e9948f",
+     "path": "SSD-1B-modelspec.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "46049edfa07fb635b2f1143f74ee9852809cc332",
+     "size": 4465671506,
+     "lfs": {
+      "oid": "0bf1ce6b065a6b969ab02dc8e8fa21eb20ee189b10935c49ce68c77a7e432c1c",
+      "size": 4465671506,
+      "pointerSize": 135
+     },
+     "xetHash": "ce5ca98351c766b53ca17161f5968e4271eb1b433334d587a7c4fff46a084ffd",
+     "path": "SSD-1B.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "547822297d77f010d2ca87615fe67b6e585eb40a",
+     "size": 577,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "003c45eccdab236b7a35d12516f3a960a53ea3bc",
+     "size": 474,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "848fc7cd1e0f11b451c64e2a31ce73fc12f2ae65",
+     "size": 560,
+     "path": "text_encoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d3ca868c0479a525f0e7fd99704796f4a9cec97d",
+     "size": 246144864,
+     "lfs": {
+      "oid": "5487ea0eee9c9a9bff8abd097908d4deff3ae1fa87b3b67397f8b9538139d447",
+      "size": 246144864,
+      "pointerSize": 134
+     },
+     "xetHash": "1fd87286d81293bd237084faf8acf4344b4700f0f02a76abd01d2f7265680de2",
+     "path": "text_encoder/model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "2bad586866022f2a67bced4d8bca13ce2e9930c8",
+     "size": 492265880,
+     "lfs": {
+      "oid": "8377b1ca9d88fe06ec483dd7b3cfc62e5e8dbf8ddd252f455e79d659fa0553c5",
+      "size": 492265880,
+      "pointerSize": 134
+     },
+     "xetHash": "faad0c504d86d94e8c9e925e82fc0babed3b8173de28fa0886793a1b3f3995dd",
+     "path": "text_encoder/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "f6aa15cd32ced05793c21ec5c1b3db01cc08fa9b",
+     "size": 570,
+     "path": "text_encoder_2/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "cff286b21065f4802e34319eb468b9bb0bdc4d1f",
+     "size": 1389382880,
+     "lfs": {
+      "oid": "d3df577f6e3799c8e1bd9b40e30133710e02e8e25d0ce48cdcc790e7dfe12d6d",
+      "size": 1389382880,
+      "pointerSize": 135
+     },
+     "xetHash": "1f05b3b3fc7cc1f7a7c3483729b9806c3f4482232e479a5e0dd3e714966d6da8",
+     "path": "text_encoder_2/model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "92353ddeb6af57dc05de0aa0ef6503b6a4ee53f8",
+     "size": 2778702976,
+     "lfs": {
+      "oid": "b84f413eebecbd049b72874c1df533a516510cb5a2489ae58c7e320209cf0ebe",
+      "size": 2778702976,
+      "pointerSize": 135
+     },
+     "xetHash": "c29f5d3db468fccfad767fa93d59b7cd0fbf9feb049dbf3682e26bbfab8ef809",
+     "path": "text_encoder_2/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "2c2130b544c0c5a72d5d00da071ba130a9800fb2",
+     "size": 472,
+     "path": "tokenizer/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "2e8612a429492973fe60635b3f44a28b065cfac0",
+     "size": 737,
+     "path": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+     "size": 1059962,
+     "path": "tokenizer/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer_2/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "ae0c5be6f35217e51c4c000fd325d8de0294e99c",
+     "size": 460,
+     "path": "tokenizer_2/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "a8438e020c4497a429240d6b89e0bf9a6e2ffa92",
+     "size": 725,
+     "path": "tokenizer_2/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+     "size": 1059962,
+     "path": "tokenizer_2/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "59e8af9f881d72a9e3f76bcec94355c23dd949dc",
+     "size": 1768,
+     "path": "unet/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "e5d3a403893401fbeb05d4d69b3dfad21cbf922a",
+     "size": 2662790608,
+     "lfs": {
+      "oid": "40d8ea9159f3e875278dacc7879442d58c45850cf13c62f5e26681061c51829a",
+      "size": 2662790608,
+      "pointerSize": 135
+     },
+     "xetHash": "c9a58b792dc45ab75f96a2296d6886136e1be749e08834d9f4a5a3ba027dd11b",
+     "path": "unet/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "d7134a4f95d5e99795a142d3d5b078d25c15b2d9",
+     "size": 5325459760,
+     "lfs": {
+      "oid": "02ed8ebd0ed55aec686fcf20946d7a1659a31f9f8d9c3798cd254ba6b67434ca",
+      "size": 5325459760,
+      "pointerSize": 135
+     },
+     "xetHash": "8678680451ad3e122315bb2ef9348c304396e894f4fbbdd37c4559e0961e0675",
+     "path": "unet/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "0600cbb509250f4219b8fa7987fc5320ec9fe45b",
+     "size": 602,
+     "path": "vae/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "c4663db966f401ce4f88d6b895023bf966ed6f92",
+     "size": 167335342,
+     "lfs": {
+      "oid": "6353737672c94b96174cb590f711eac6edf2fcce5b6e91aa9d73c5adc589ee48",
+      "size": 167335342,
+      "pointerSize": 134
+     },
+     "xetHash": "01e7a673a361e9764c0cc8d373e002ac9554e8a4b1f9e9c2e7b58f8af31b1801",
+     "path": "vae/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "4c1622aabca6d653aff336025ebd82e98f9545a6",
+     "size": 334643268,
+     "lfs": {
+      "oid": "78f6189c8492013e3cac81637a1f657f790a237387f8a9dfd6bfa5fee28eb646",
+      "size": 334643268,
+      "pointerSize": 134
+     },
+     "xetHash": "3f4876c4b36b6239c358032bdee9a1054f5dacb7e840d112e3fd28f5fc5da5be",
+     "path": "vae/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/segmind/SSD-1B?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "6530bc1e89d9cf492cf92d7f",
+    "id": "segmind/SSD-1B",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "text-to-image",
+     "ultra-realistic",
+     "stable-diffusion",
+     "distilled-model",
+     "knowledge-distillation",
+     "dataset:zzliang/GRIT",
+     "dataset:wanng/midjourney-v5-202304-clean",
+     "arxiv:2401.02677",
+     "license:apache-2.0",
+     "endpoints_compatible",
+     "diffusers:StableDiffusionXLPipeline",
+     "region:us"
+    ],
+    "downloads": 30541,
+    "likes": 843,
+    "modelId": "segmind/SSD-1B",
+    "author": "segmind",
+    "sha": "60987f37e94cd59c36b1cba832b9f97b57395a10",
+    "lastModified": "2024-01-08T04:26:34.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "StableDiffusionXLPipeline"
+     }
+    },
+    "cardData": {
+     "license": "apache-2.0",
+     "tags": [
+      "text-to-image",
+      "ultra-realistic",
+      "text-to-image",
+      "stable-diffusion",
+      "distilled-model",
+      "knowledge-distillation"
+     ],
+     "pinned": true,
+     "datasets": [
+      "zzliang/GRIT",
+      "wanng/midjourney-v5-202304-clean"
+     ],
+     "library_name": "diffusers"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "SSD-1B-A1111.safetensors"
+     },
+     {
+      "rfilename": "SSD-1B-modelspec.safetensors"
+     },
+     {
+      "rfilename": "SSD-1B.safetensors"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "text_encoder/config.json"
+     },
+     {
+      "rfilename": "text_encoder/model.fp16.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/model.safetensors"
+     },
+     {
+      "rfilename": "text_encoder_2/config.json"
+     },
+     {
+      "rfilename": "text_encoder_2/model.fp16.safetensors"
+     },
+     {
+      "rfilename": "text_encoder_2/model.safetensors"
+     },
+     {
+      "rfilename": "tokenizer/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer/vocab.json"
+     },
+     {
+      "rfilename": "tokenizer_2/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer_2/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer_2/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer_2/vocab.json"
+     },
+     {
+      "rfilename": "unet/config.json"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "vae/config.json"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "Aura-Studio/AuraImage_2.0",
+     "6chan/Cobra",
+     "Liyew/diffeval-leaderboard",
+     "segmind/Segmind-Stable-Diffusion",
+     "Nymbo/HH-ImgGen",
+     "MykolaL/StableDesign",
+     "TencentARC/ColorFlow",
+     "jeasinema/UltraEdit-SD3",
+     "prs-eth/rollingdepth",
+     "PeepDaSlan9/B2BMGMT_Text-to-Image",
+     "rupeshs/fastsdcpu",
+     "ruslanmv/Text-to-Image",
+     "JournalistsonHF/text-to-image-bias",
+     "LTT/DiMeR",
+     "theSure/Omnieraser",
+     "multimodalart/Cosmos-Predict2-2B",
+     "miittnnss/play-with-sd-models",
+     "rahul7star/ai-toolkit",
+     "LTT/Kiss3DGen",
+     "jiuface/ai-model-002",
+     "fffiloni/Cobra",
+     "Bton/aidiffusion",
+     "michaelj/testlcm",
+     "alecinvan/text-to-image",
+     "JunhaoZhuang/Cobra",
+     "vkthakur88/segmind-SSD-1B",
+     "openskyml/diffusion-models-leaderboard-template",
+     "ilhamap/text-to-image",
+     "ruslanmv/ai-image-server",
+     "Omnibus/top-20-flood",
+     "PlatypusEnigma/HH-ImgGen",
+     "BeppeSvensson/HH-ImgGen",
+     "michaelj/FastAPI_lcm_docker",
+     "Omnibus/top-20-img-img-tint",
+     "evijit/text-to-image-bias",
+     "K00B404/HH-ImgGen",
+     "clone3/FastGUI",
+     "APGASU/RefEdit-SD3",
+     "buxiangzhiren/GeoRemover",
+     "Speedofmastery/orynxml-backend",
+     "educatedlucifer12/whisper-ai",
+     "S-Dreamer/pornmasterPro_noobV3VAE",
+     "liliyRehtina/Stable-Diffusion-XL-two",
+     "Jody36565/segmind-SSD-1B",
+     "Arjun098/segmind-SSD-1B",
+     "sceleten/BruhFusion",
+     "AhmedMagdy7/segmind-SSD-1B",
+     "Bellamy66/segmind-SSD-1B",
+     "Omnibus/Mixtral-RPG-image",
+     "JoPmt/Txt2Img_Seg_SSD_1B",
+     "johann22/chat-diffusion",
+     "johann22/mixtral-diffusion",
+     "Omnibus/top-20",
+     "Omnibus/top-20-img-img-basic",
+     "Omnibus/meme_diffusion",
+     "thunghiemdinh/segmind-SSD-1B",
+     "PeepDaSlan9/B2BMGMT_segmind-SSD-1B",
+     "qbikmuzik/Newgenimg",
+     "ChandanaShastri/ImaJewel",
+     "tejani/Another",
+     "tejani/testlcm2",
+     "FlowChef/RefEdit-SD3",
+     "Nathyboy/SD-deploy-2",
+     "Umairbdxn/fastsdcpu",
+     "gsstec/sci-image",
+     "ZedrixTNDK/ZGenerator",
+     "mattringer1977/pornmasterPro_noobV3VAE",
+     "prasadpatil25/memory-studio",
+     "liliyRehtina/Stable-Diffusion-SDXL-Upscaler-five",
+     "imjunaidafzal/Segmind-Stable-Diffusion",
+     "tonic-ai/Segmind-Stable-Diffusion",
+     "originalbox/segmind-SSD-1B",
+     "CKM12/segmind-SSD-1B",
+     "Desma9394/segmind-SSD-1B",
+     "LethalLuck/segmind-SSD-1B",
+     "MacMahesh/photogenic",
+     "MacMahesh/segmind-SSD-1B",
+     "DivineRock/segmind-SSD-1B",
+     "beardglitch/segmind-SSD-1B",
+     "laishi/segmind-SSD-1B",
+     "beardglitch/segmind-SSD-1Bd",
+     "mehranandi/segmind-SSD-1B",
+     "lx332388455/segmind-SSD-1B",
+     "sssssssssssssssssssssssssssssssssssssssass/segmind-SSD-1B",
+     "lingkoai/segmind-SSD-1B",
+     "Wakarimashita01/segmind-SSD-1B",
+     "Hamdininja/segmind-SSD-1B",
+     "jbilcke-hf/lcm-lora-ssd-1b",
+     "diego2554/segmind-SSD-1B",
+     "rajsecrets0/SSD-1B",
+     "He155617/segmind-SSD-1B",
+     "ruslanmv/ai-fast-image-server",
+     "ilhamap/AI-Diffusion",
+     "johann22/chat-diffusion-describe",
+     "OxMarco/segmind-SSD-1B",
+     "Ifeanyi/Segmind-Image-Generator",
+     "teum254/segmind-SSD-1B254",
+     "teum254/segmind-SSD-1B226374848",
+     "ysharma/Segmind-Image-Generator",
+     "Studiobotxyz/StudioImage"
+    ],
+    "createdAt": "2023-10-19T05:18:22.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 1331334404
+     },
+     "total": 1331334404
+    },
+    "usedStorage": 28747978639
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/segmind/SSD-1B/resolve/60987f37e94cd59c36b1cba832b9f97b57395a10/unet/diffusion_pytorch_model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/segmind/SSD-1B/blob/60987f37e94cd59c36b1cba832b9f97b57395a10/unet/diffusion_pytorch_model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/segmind/SSD-1B/resolve/60987f37e94cd59c36b1cba832b9f97b57395a10/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

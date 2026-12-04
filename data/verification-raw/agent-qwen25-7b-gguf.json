@@ -1,0 +1,29 @@
+{
+ "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF/resolve/bb5d59e06d9551d752d08b292a50eb208b07ab1f/qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+ "version": 3,
+ "tensors": 280,
+ "metadataPairs": 29,
+ "complete": false,
+ "metadata": {
+  "general.architecture": "qwen2",
+  "general.type": "model",
+  "general.name": "qwen2.5-7b-instruct",
+  "general.version": "v0.1",
+  "general.finetune": "qwen2.5-7b-instruct",
+  "general.size_label": "7.6B",
+  "qwen2.block_count": 28,
+  "qwen2.context_length": 131072,
+  "qwen2.embedding_length": 3584,
+  "qwen2.feed_forward_length": 18944,
+  "qwen2.attention.head_count": 28,
+  "qwen2.attention.head_count_kv": 4,
+  "qwen2.rope.freq_base": 1000000,
+  "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-7,
+  "general.file_type": 15,
+  "tokenizer.ggml.model": "gpt2",
+  "tokenizer.ggml.pre": "qwen2",
+  "tokenizer.ggml.tokens": "[152064 Einträge]",
+  "tokenizer.ggml.token_type": "[152064 Einträge]"
+ },
+ "chatTemplate": null
+}

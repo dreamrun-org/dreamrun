@@ -1,0 +1,573 @@
+{
+ "stack": "doc-bge-reranker-base",
+ "repo": "BAAI/bge-reranker-base",
+ "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+ "fetchedAt": "2026-12-03T22:00:10.563Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/BAAI/bge-reranker-base/tree/2cfc18c9415c912f9d8155881c133215df768a70?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "c62510d32ff1acda3af5c0fa34fb3036d08b4f53",
+     "size": 0,
+     "path": "onnx"
+    },
+    {
+     "type": "file",
+     "oid": "c4cb545ce9c9bbbff6607aa2f92b4a57a0851402",
+     "size": 1562,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "0b2caedc18bbbcf3270effb2e13f7ff06cdb8b16",
+     "size": 34111,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "ff248a5f7d76e27b10778b3c593c9fba1df4c448",
+     "size": 799,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "2602cf45b8859e9f240d6bd2e01e3d0b22d589c8",
+     "size": 1112206140,
+     "lfs": {
+      "oid": "ced967c45fd1902eb92716c9ceeca7c95a936770ea9db611f5a841b926e33fbd",
+      "size": 1112206140,
+      "pointerSize": 135
+     },
+     "xetHash": "bf8c455a4edf7b98c47b11db2762a8426b9bc14f2572423fff7d3807507058de",
+     "path": "model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "7cffd43d08010a85ce68bd21bb82b64976a0caff",
+     "size": 1112459588,
+     "lfs": {
+      "oid": "15b9a8c3da82eddf263df571281166e00e9308fe19d077084b642ebfcaf06d2b",
+      "size": 1112459588,
+      "pointerSize": 135
+     },
+     "xetHash": "ae4ec7e1239dd94f9324154080a15fb78cf092ba68f0632a54c5ed0cc19c089e",
+     "path": "onnx/model.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "f860ba76cd5e92ef95baa4926c944cc364f16bbb",
+     "size": 1112251061,
+     "lfs": {
+      "oid": "5b475bec40425c52229bbc63f9f50e290315c29f4e52c8f8dd404a159c0469fa",
+      "size": 1112251061,
+      "pointerSize": 135
+     },
+     "xetHash": "aa5bae82bf949b3fde1a011493dcfe97f98f8bac216ac2e08fa5774d75e04682",
+     "path": "pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "7a3f40a75f870bc1f21700cd414dc2acc431583c",
+     "size": 5069051,
+     "lfs": {
+      "oid": "cfc8146abe2a0488e9e2a0c56de7952f7c11ab059eca145a0a727afce0db2865",
+      "size": 5069051,
+      "pointerSize": 132
+     },
+     "xetHash": "8b03b9e079abc849bdd27d0942fa6a77f9e7836db188512be97e4b3d52f415a8",
+     "path": "sentencepiece.bpe.model"
+    },
+    {
+     "type": "file",
+     "oid": "68171d1ff68b731a33d119708476692c094a466b",
+     "size": 279,
+     "path": "special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "a128fc2756518dd55d7cad49e3b6663d01a07f95",
+     "size": 17098107,
+     "lfs": {
+      "oid": "9eb652ac4e40cc093272bbbe0f55d521cf67570060227109b5cdc20945a4489e",
+      "size": 17098107,
+      "pointerSize": 133
+     },
+     "xetHash": "102f0d914b2fee61c19ae2682f0044f9d3cdfd317cec4e063da23a68b374bec4",
+     "path": "tokenizer.json"
+    },
+    {
+     "type": "file",
+     "oid": "059214673d9d6d2ee319411e2ffec8c024b816d5",
+     "size": 443,
+     "path": "tokenizer_config.json"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/BAAI/bge-reranker-base?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "64ff084ce69fc4d5269e99f6",
+    "id": "BAAI/bge-reranker-base",
+    "private": false,
+    "pipeline_tag": "text-classification",
+    "library_name": "sentence-transformers",
+    "tags": [
+     "sentence-transformers",
+     "pytorch",
+     "onnx",
+     "safetensors",
+     "xlm-roberta",
+     "mteb",
+     "text-embeddings-inference",
+     "text-classification",
+     "en",
+     "zh",
+     "arxiv:2401.03462",
+     "arxiv:2312.15503",
+     "arxiv:2311.13534",
+     "arxiv:2310.07554",
+     "arxiv:2309.07597",
+     "license:mit",
+     "model-index",
+     "endpoints_compatible",
+     "deploy:azure",
+     "region:us"
+    ],
+    "downloads": 1524897,
+    "likes": 248,
+    "modelId": "BAAI/bge-reranker-base",
+    "author": "BAAI",
+    "sha": "2cfc18c9415c912f9d8155881c133215df768a70",
+    "lastModified": "2024-06-24T14:10:03.000Z",
+    "gated": false,
+    "disabled": false,
+    "mask_token": "<mask>",
+    "widgetData": [
+     {
+      "text": "I like you. I love you"
+     }
+    ],
+    "model-index": [
+     {
+      "name": "bge-reranker-base",
+      "results": [
+       {
+        "task": {
+         "type": "Reranking"
+        },
+        "dataset": {
+         "type": "C-MTEB/CMedQAv1-reranking",
+         "name": "MTEB CMedQAv1",
+         "config": "default",
+         "split": "test",
+         "revision": "None"
+        },
+        "metrics": [
+         {
+          "type": "map",
+          "value": 81.27206722525007,
+          "verified": false
+         },
+         {
+          "type": "mrr",
+          "value": 84.14238095238095,
+          "verified": false
+         }
+        ]
+       },
+       {
+        "task": {
+         "type": "Reranking"
+        },
+        "dataset": {
+         "type": "C-MTEB/CMedQAv2-reranking",
+         "name": "MTEB CMedQAv2",
+         "config": "default",
+         "split": "test",
+         "revision": "None"
+        },
+        "metrics": [
+         {
+          "type": "map",
+          "value": 84.10369934291236,
+          "verified": false
+         },
+         {
+          "type": "mrr",
+          "value": 86.79376984126984,
+          "verified": false
+         }
+        ]
+       },
+       {
+        "task": {
+         "type": "Reranking"
+        },
+        "dataset": {
+         "type": "C-MTEB/Mmarco-reranking",
+         "name": "MTEB MMarcoReranking",
+         "config": "default",
+         "split": "dev",
+         "revision": "None"
+        },
+        "metrics": [
+         {
+          "type": "map",
+          "value": 35.4600511272538,
+          "verified": false
+         },
+         {
+          "type": "mrr",
+          "value": 34.60238095238095,
+          "verified": false
+         }
+        ]
+       },
+       {
+        "task": {
+         "type": "Reranking"
+        },
+        "dataset": {
+         "type": "C-MTEB/T2Reranking",
+         "name": "MTEB T2Reranking",
+         "config": "default",
+         "split": "dev",
+         "revision": "None"
+        },
+        "metrics": [
+         {
+          "type": "map",
+          "value": 67.27728847727172,
+          "verified": false
+         },
+         {
+          "type": "mrr",
+          "value": 77.1315192743764,
+          "verified": false
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "config": {
+     "architectures": [
+      "XLMRobertaForSequenceClassification"
+     ],
+     "model_type": "xlm-roberta",
+     "tokenizer_config": {
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "unk_token": "<unk>",
+      "sep_token": "</s>",
+      "pad_token": "<pad>",
+      "cls_token": "<s>",
+      "mask_token": {
+       "__type": "AddedToken",
+       "content": "<mask>",
+       "lstrip": true,
+       "normalized": true,
+       "rstrip": false,
+       "single_word": false
+      }
+     }
+    },
+    "cardData": {
+     "license": "mit",
+     "language": [
+      "en",
+      "zh"
+     ],
+     "tags": [
+      "mteb",
+      "text-embeddings-inference"
+     ],
+     "model-index": [
+      {
+       "name": "bge-reranker-base",
+       "results": [
+        {
+         "task": {
+          "type": "Reranking"
+         },
+         "dataset": {
+          "type": "C-MTEB/CMedQAv1-reranking",
+          "name": "MTEB CMedQAv1",
+          "config": "default",
+          "split": "test",
+          "revision": "None"
+         },
+         "metrics": [
+          {
+           "type": "map",
+           "value": 81.27206722525007,
+           "verified": false
+          },
+          {
+           "type": "mrr",
+           "value": 84.14238095238095,
+           "verified": false
+          }
+         ]
+        },
+        {
+         "task": {
+          "type": "Reranking"
+         },
+         "dataset": {
+          "type": "C-MTEB/CMedQAv2-reranking",
+          "name": "MTEB CMedQAv2",
+          "config": "default",
+          "split": "test",
+          "revision": "None"
+         },
+         "metrics": [
+          {
+           "type": "map",
+           "value": 84.10369934291236,
+           "verified": false
+          },
+          {
+           "type": "mrr",
+           "value": 86.79376984126984,
+           "verified": false
+          }
+         ]
+        },
+        {
+         "task": {
+          "type": "Reranking"
+         },
+         "dataset": {
+          "type": "C-MTEB/Mmarco-reranking",
+          "name": "MTEB MMarcoReranking",
+          "config": "default",
+          "split": "dev",
+          "revision": "None"
+         },
+         "metrics": [
+          {
+           "type": "map",
+           "value": 35.4600511272538,
+           "verified": false
+          },
+          {
+           "type": "mrr",
+           "value": 34.60238095238095,
+           "verified": false
+          }
+         ]
+        },
+        {
+         "task": {
+          "type": "Reranking"
+         },
+         "dataset": {
+          "type": "C-MTEB/T2Reranking",
+          "name": "MTEB T2Reranking",
+          "config": "default",
+          "split": "dev",
+          "revision": "None"
+         },
+         "metrics": [
+          {
+           "type": "map",
+           "value": 67.27728847727172,
+           "verified": false
+          },
+          {
+           "type": "mrr",
+           "value": 77.1315192743764,
+           "verified": false
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "pipeline_tag": "text-classification",
+     "library_name": "sentence-transformers"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "model.safetensors"
+     },
+     {
+      "rfilename": "onnx/model.onnx"
+     },
+     {
+      "rfilename": "pytorch_model.bin"
+     },
+     {
+      "rfilename": "sentencepiece.bpe.model"
+     },
+     {
+      "rfilename": "special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer.json"
+     },
+     {
+      "rfilename": "tokenizer_config.json"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "hysts/daily-papers",
+     "embedl/hfviewer",
+     "mteb/leaderboard_legacy",
+     "emanforhelp/model-pulse",
+     "lightmate/llm-chatbot",
+     "lingyit1108/ragtest-sakimilo",
+     "SmileXing/leaderboard",
+     "RAMYASRI-39/CHEERFUL_CBSE-10-sci",
+     "Zulelee/langchain-chatchat",
+     "NCTCMumbai/Expenditure_observer_bot",
+     "kbsss/medical-qa-chatbot",
+     "InsafDost/InsafDostAI",
+     "kbsss/healthcare-qa-api",
+     "build-small-hackathon/Omniscient-Novel-Reader",
+     "Harshavard21/FinRAG",
+     "Warlord-K/AVA-Ollama",
+     "malvika2003/openvino_notebooks",
+     "TillLangbein/The_DORACLE",
+     "RAMYASRI-39/CHEERFUL_CBSE-9-sci",
+     "Y-Mangoes/Semantic-Search",
+     "emartinez1015/aipai",
+     "TuNan52/Mini-RAG",
+     "bhavikhpatelhf/legal-assistant",
+     "UniverseTBD/talkfinder-astro",
+     "rid-saw/rag-research-assistant",
+     "Mister2005/Cross-Encoder-Reranking-API",
+     "hihatran/qna-bot",
+     "jaysj0226/recipe-rag-chatbot",
+     "Zachurban/Housingmind",
+     "umairali64488/doctor",
+     "kalpkanungo/Reflex_rag",
+     "amrmohamedali/Labor_law",
+     "Malvenoak/boardgames-rag",
+     "bluegum/eldercare-rag",
+     "akshayyy1/vector-auditor",
+     "bhumilshah/aegis-backend",
+     "Nagendravarma/Health-Insurance-RAG",
+     "loklybykhan/openglob-search-backend",
+     "Nagendravarma/Health-Insurance-Copilot",
+     "Bakemono1707/f1-reg-rag",
+     "SaiPranav09/NyayLens-API",
+     "alpha24-rz/orlith-ai",
+     "proaugust/cur_index",
+     "nightKing29/medirag-pro",
+     "SachNDev/multimodal-rag",
+     "virennsinggh/viren-rag-backend",
+     "dhwaniv/Anveshan",
+     "scholarly360/contracts_information_retrieval",
+     "ALVHB95/TFM_DataScience_APP",
+     "kpal002/Epitomea-demo-V2",
+     "kpal002/FinWise_Explorer",
+     "makanaiii/ragtest-sakimilo",
+     "frasan/test-flask-app",
+     "mrneuralnet/mle-case-study",
+     "NCTCMumbai/Customs_Manual_Chatbot",
+     "abhinavshrivastva/RAG",
+     "Arthur-75/Space_forSer",
+     "thenativefox/RAG",
+     "ZoniaChatbot/ZoniaQwen",
+     "clairedhx/PHE_Outil_IA",
+     "Elbachaik/KYC_Bot",
+     "Elbachaik/KYCSud_Bot",
+     "NCTCMumbai/Adwitiya_quizbot_2.0",
+     "RAMYASRI-39/STUDENTS_QUIZBOT",
+     "RAMYASRI-39/CHEERFUL_CBSE_10_SOCIAL",
+     "JiakaiDu/RAG_Test",
+     "scholarly360/contracts-information-retrieval-openai-gpt35",
+     "NCTCMumbai/Adwitiya_chat_and_quizbot",
+     "Jashan1/Finance-RAG",
+     "prabaerode/CBSE-10-science",
+     "RAMYASRI-39/SocLinguaBot22-10std",
+     "RAMYASRI-39/Suthukeny_Science_Quizzer_10",
+     "RAMYASRI-39/SciLinguaBot_9",
+     "pradeepodela/local-search-gpt",
+     "melnnnnn/rag-llm",
+     "RAMYASRI-39/to_workout",
+     "jagadeshwaran/Mutlilinguabot_science_10",
+     "Docfile/LegalS",
+     "Anupam251272/STUDENTS_QUIZBOT-AJ",
+     "mtyrrell/audit_assistant",
+     "VladB46/Rag-Zega",
+     "sq66/leaderboard_legacy",
+     "borkutip/eu-law",
+     "Hansiduyapa/toniclk_customer_support",
+     "dalide/her2-rag-chatbot",
+     "dasomaru/docker-api",
+     "danielle2003/nlp-ca",
+     "Ricardoqs/movie_search",
+     "Lakshmi16224/RAG-Based-NLP-Tutor-Model",
+     "dasomaru/gemma",
+     "sergiopaniego/CVPR2025",
+     "ColdSlim/DermalCare",
+     "gaonkarrs/rag-eval-dashboard",
+     "rameshmoorthy/10_science_bot",
+     "RAMYASRI-39/10_New_science",
+     "rameshmoorthy/chatbot_cbse_22_lang",
+     "rameshmoorthy/test_bot",
+     "yanciyuyu/1",
+     "Chengyanci/11",
+     "ahmed-ouka/eniad-backend"
+    ],
+    "createdAt": "2023-09-11T12:30:04.000Z",
+    "safetensors": {
+     "parameters": {
+      "I64": 514,
+      "F32": 278044417
+     },
+     "total": 278044931
+    },
+    "inference": "warm",
+    "usedStorage": 4488588226
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/BAAI/bge-reranker-base/resolve/2cfc18c9415c912f9d8155881c133215df768a70/model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/BAAI/bge-reranker-base/blob/2cfc18c9415c912f9d8155881c133215df768a70/model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-reranker-base/resolve/2cfc18c9415c912f9d8155881c133215df768a70/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

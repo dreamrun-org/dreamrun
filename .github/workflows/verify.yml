@@ -1,0 +1,81 @@
+name: Verify stacks
+
+# Re-runs the Hugging Face checks, the own picklescan/GGUF scan and regenerates
+# the bundles. The result is proposed as a pull request instead of being pushed.
+on:
+  schedule:
+    - cron: '0 4 * * 1'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'data/stack-*.json'
+      - 'data/stacks.json'
+      - 'scripts/verify-stacks.ts'
+      - 'scripts/generate-bundles.mjs'
+      - 'scripts/bundles.mjs'
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: verify-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  verify:
+    name: Check models, licences and scans
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies
+        run: |
+          if command -v bun >/dev/null 2>&1; then
+            bun install --frozen-lockfile
+          else
+            npm install --no-audit --no-fund
+          fi
+
+      - name: Install picklescan for the own pickle scan
+        run: python3 -m pip install --upgrade picklescan
+
+      - name: Run verification
+        run: node scripts/verify-stacks.ts
+
+      - name: Validate the regenerated manifests
+        run: node scripts/validate-manifests.mjs
+
+      - name: Check translations
+        run: node scripts/check-i18n.mjs
+
+      - name: Propose the updated data as a pull request
+        uses: peter-evans/create-pull-request@v6
+        with:
+          commit-message: 'chore: refresh stack verification'
+          title: 'chore: refresh stack verification'
+          body: |
+            Automated run of `scripts/verify-stacks.ts`.
+
+            - Model files, revisions, checksums and licences re-queried from the Hugging Face Hub API
+            - Own picklescan/GGUF scan refreshed
+            - `dream.yaml`, README, start scripts and bundles regenerated
+            - Raw evidence in `data/verification-raw/`
+          branch: verify/refresh
+          delete-branch: true
+          add-paths: |
+            data/stacks.json
+            data/bundles.json
+            data/verification-raw
+            public/downloads

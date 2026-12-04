@@ -1,0 +1,1159 @@
+[
+  {
+    "name": "code-qwen25-05b",
+    "titel": "Qwen2.5 Coder 0.5B",
+    "kurzbeschreibung": "Kleinstes Qwen-Coder-Modell für Vervollständigung auf schwacher Hardware.",
+    "beschreibung": "Qwen2.5 Coder 0.5B (Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF) als Q4_K_M mit 0,49 GB Gewichten. Es reicht für kurze Snippets und einfache Erklärungen, nicht für größere Umbauten.",
+    "en": {
+      "titel": "Qwen2.5 Coder 0.5B",
+      "kurzbeschreibung": "The smallest Qwen coder model for completion on weak hardware.",
+      "beschreibung": "Qwen2.5 Coder 0.5B (Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF) as Q4_K_M with 0.49 GB of weights. It is enough for short snippets and simple explanations, not for larger refactors.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (0.49 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (0,49 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+      "revision": "ebb2015119c907b064c512bf053e945850b5875f",
+      "datei": "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf",
+      "groesseGb": 0.49,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-qwen25-15b",
+    "titel": "Qwen2.5 Coder 1.5B",
+    "kurzbeschreibung": "1,5B-Coder für schnelle Autocomplete-Vorschläge ohne GPU.",
+    "beschreibung": "Qwen2.5 Coder 1.5B (Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF) als Q4_K_M mit 1,12 GB Gewichten. Auf aktuellen CPUs liefert es brauchbare Vervollständigung; komplexe Aufgaben überfordern es.",
+    "en": {
+      "titel": "Qwen2.5 Coder 1.5B",
+      "kurzbeschreibung": "A 1.5B coder for fast autocomplete suggestions without a GPU.",
+      "beschreibung": "Qwen2.5 Coder 1.5B (Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF) as Q4_K_M with 1.12 GB of weights. On current CPUs it gives usable completion; complex tasks overwhelm it.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (1.12 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 4,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (1,12 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "Qwen/Qwen2.5-Coder-1.5B-Instruct-GGUF",
+      "revision": "f86cb2c1fa58255f8052cc32aeede1b7482d4361",
+      "datei": "qwen2.5-coder-1.5b-instruct-q4_k_m.gguf",
+      "groesseGb": 1.12,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-qwen25-3b",
+    "titel": "Qwen2.5 Coder 3B",
+    "kurzbeschreibung": "3B-Coder als Kompromiss aus Tempo und Qualität auf Laptops.",
+    "beschreibung": "Qwen2.5 Coder 3B (Qwen/Qwen2.5-Coder-3B-Instruct-GGUF) als Q4_K_M mit 2,1 GB Gewichten. Gut für einzelne Dateien, Boilerplate und Tests; für Architekturfragen zu klein.",
+    "en": {
+      "titel": "Qwen2.5 Coder 3B",
+      "kurzbeschreibung": "A 3B coder balancing speed and quality on laptops.",
+      "beschreibung": "Qwen2.5 Coder 3B (Qwen/Qwen2.5-Coder-3B-Instruct-GGUF) as Q4_K_M with 2.1 GB of weights. Good for single files, boilerplate and tests; too small for architecture questions.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (2.1 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 5,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+    "lizenz": "other",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (2,1 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
+      "revision": "f74adce6aa16316c625447af059dbebe4983757c",
+      "datei": "qwen2.5-coder-3b-instruct-q4_k_m.gguf",
+      "groesseGb": 2.1,
+      "lizenz": "other",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-qwen25-7b",
+    "titel": "Qwen2.5 Coder 7B",
+    "kurzbeschreibung": "7B-Coder für Autocomplete, Tests und Refactoring mit 32k-Kontext.",
+    "beschreibung": "Qwen2.5 Coder 7B (Qwen/Qwen2.5-Coder-7B-Instruct-GGUF) als Q4_K_M mit 4,68 GB Gewichten. Der übliche Einstieg für ernsthafte lokale Coding-Assistenten; braucht eine GPU für flüssiges Arbeiten.",
+    "en": {
+      "titel": "Qwen2.5 Coder 7B",
+      "kurzbeschreibung": "A 7B coder for autocomplete, tests and refactoring with a 32k context.",
+      "beschreibung": "Qwen2.5 Coder 7B (Qwen/Qwen2.5-Coder-7B-Instruct-GGUF) as Q4_K_M with 4.68 GB of weights. The usual entry point for serious local coding assistants; needs a GPU to feel fluid.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (4.68 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 7,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (4,68 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
+      "revision": "13fb94bfda8c8cf22497dc57b78f391a9acb426a",
+      "datei": "qwen2.5-coder-7b-instruct-q4_k_m.gguf",
+      "groesseGb": 4.68,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-qwen25-14b",
+    "titel": "Qwen2.5 Coder 14B",
+    "kurzbeschreibung": "14B-Coder für ganze Module und mehrschrittige Änderungen.",
+    "beschreibung": "Qwen2.5 Coder 14B (Qwen/Qwen2.5-Coder-14B-Instruct-GGUF) als Q4_K_M mit 8,99 GB Gewichten. Deutlich sicherer bei längeren Dateien als die 7B-Variante, dafür langsamer und speicherhungriger.",
+    "en": {
+      "titel": "Qwen2.5 Coder 14B",
+      "kurzbeschreibung": "A 14B coder for whole modules and multi-step changes.",
+      "beschreibung": "Qwen2.5 Coder 14B (Qwen/Qwen2.5-Coder-14B-Instruct-GGUF) as Q4_K_M with 8.99 GB of weights. Clearly more reliable on longer files than the 7B variant, but slower and hungrier for memory.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (8.99 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "NVIDIA",
+      "Mac Apple Silicon"
+    ],
+    "ram": 16,
+    "vram": 11,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/Qwen/Qwen2.5-Coder-14B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (8,99 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "Qwen/Qwen2.5-Coder-14B-Instruct-GGUF",
+      "revision": "d0a692ef765eefbf2fabb130b3cb2e8917e3d225",
+      "datei": "qwen2.5-coder-14b-instruct-q4_k_m.gguf",
+      "groesseGb": 8.99,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 14,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-qwen25-32b",
+    "titel": "Qwen2.5 Coder 32B",
+    "kurzbeschreibung": "32B-Coder für anspruchsvolle Aufgaben auf Workstations.",
+    "beschreibung": "Qwen2.5 Coder 32B (Qwen/Qwen2.5-Coder-32B-Instruct-GGUF) als Q4_K_M mit 19,85 GB Gewichten. Sinnvoll, wenn eine starke GPU und viel RAM vorhanden sind; auf Laptops nicht praktikabel.",
+    "en": {
+      "titel": "Qwen2.5 Coder 32B",
+      "kurzbeschreibung": "A 32B coder for demanding tasks on workstations.",
+      "beschreibung": "Qwen2.5 Coder 32B (Qwen/Qwen2.5-Coder-32B-Instruct-GGUF) as Q4_K_M with 19.85 GB of weights. Worth it with a strong GPU and plenty of RAM; not practical on laptops.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (19.85 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "NVIDIA",
+      "Mac Apple Silicon"
+    ],
+    "ram": 32,
+    "vram": 22,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/Qwen/Qwen2.5-Coder-32B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (19,85 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "Qwen/Qwen2.5-Coder-32B-Instruct-GGUF",
+      "revision": "9d3053fce650fe1cdbdb75998c2a87add9d178ef",
+      "datei": "qwen2.5-coder-32b-instruct-q4_k_m.gguf",
+      "groesseGb": 19.85,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 28,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-yi-9b",
+    "titel": "Yi-Coder 9B",
+    "kurzbeschreibung": "9B-Coder mit breiter Sprachabdeckung für gemischte Projekte.",
+    "beschreibung": "Yi-Coder 9B (bartowski/Yi-Coder-9B-Chat-GGUF) als Q4_K_M mit 5,33 GB Gewichten. Gut für Polyglot-Repositories und längere Dateien; braucht eine GPU.",
+    "en": {
+      "titel": "Yi-Coder 9B",
+      "kurzbeschreibung": "A 9B coder with broad language coverage for mixed projects.",
+      "beschreibung": "Yi-Coder 9B (bartowski/Yi-Coder-9B-Chat-GGUF) as Q4_K_M with 5.33 GB of weights. Good for polyglot repositories and longer files; needs a GPU.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (5.33 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 16,
+    "vram": 8,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Yi-Coder-9B-Chat-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (5,33 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "bartowski/Yi-Coder-9B-Chat-GGUF",
+      "revision": "2f28bfc370a5457310f3880202b2ed577e2bcbd8",
+      "datei": "Yi-Coder-9B-Chat-Q4_K_M.gguf",
+      "groesseGb": 5.33,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 9,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-qwen15-7b",
+    "titel": "CodeQwen 1.5 7B",
+    "kurzbeschreibung": "7B-Coder mit langem Kontext für größere Dateien.",
+    "beschreibung": "CodeQwen 1.5 7B (bartowski/CodeQwen1.5-7B-Chat-GGUF) als Q4_K_M mit 4,74 GB Gewichten. Für Repository-Fragen und Code-Erklärungen gedacht; die Lizenz ist projektgebunden, vor Einsatz prüfen.",
+    "en": {
+      "titel": "CodeQwen 1.5 7B",
+      "kurzbeschreibung": "A 7B coder with long context for larger files.",
+      "beschreibung": "CodeQwen 1.5 7B (bartowski/CodeQwen1.5-7B-Chat-GGUF) as Q4_K_M with 4.74 GB of weights. Intended for repository questions and code explanations; the licence is project-specific, check before use.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (4.74 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 7,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/CodeQwen1.5-7B-Chat-GGUF",
+    "lizenz": "other",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (4,74 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "bartowski/CodeQwen1.5-7B-Chat-GGUF",
+      "revision": "1546e4cb85cb9c8b402193f01e3f8bac97398e1e",
+      "datei": "CodeQwen1.5-7B-Chat-Q4_K_M.gguf",
+      "groesseGb": 4.74,
+      "lizenz": "other",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-deepseek-v2-lite",
+    "titel": "DeepSeek Coder V2 Lite",
+    "kurzbeschreibung": "MoE-Coder mit 16B Gesamtparametern, von denen pro Token wenige aktiv sind.",
+    "beschreibung": "DeepSeek Coder V2 Lite (bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF) als Q4_K_M mit 10,36 GB Gewichten. Schneller als ein dichtes Modell gleicher Größe, braucht aber mehr Speicher als die Dateigröße vermuten lässt.",
+    "en": {
+      "titel": "DeepSeek Coder V2 Lite",
+      "kurzbeschreibung": "An MoE coder with 16B total parameters, only a few active per token.",
+      "beschreibung": "DeepSeek Coder V2 Lite (bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF) as Q4_K_M with 10.36 GB of weights. Faster than a dense model of the same size, but needs more memory than the file size suggests.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (10.36 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "NVIDIA",
+      "Mac Apple Silicon"
+    ],
+    "ram": 16,
+    "vram": 13,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF",
+    "lizenz": "other",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (10,36 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "bartowski/DeepSeek-Coder-V2-Lite-Instruct-GGUF",
+      "revision": "8f248fa2072348f77a8bc37754e470de1f61866e",
+      "datei": "DeepSeek-Coder-V2-Lite-Instruct-Q4_K_M.gguf",
+      "groesseGb": 10.36,
+      "lizenz": "other",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 15,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-gemma-2b",
+    "titel": "CodeGemma 2B",
+    "kurzbeschreibung": "2B-Modell für Fill-in-the-Middle und kurze Code-Vervollständigung.",
+    "beschreibung": "CodeGemma 2B (bartowski/codegemma-2b-GGUF) als Q4_K_M mit 1,63 GB Gewichten. Für schnelle Vorschläge im Editor gedacht, nicht als Chat-Assistent.",
+    "en": {
+      "titel": "CodeGemma 2B",
+      "kurzbeschreibung": "A 2B model for fill-in-the-middle and short code completion.",
+      "beschreibung": "CodeGemma 2B (bartowski/codegemma-2b-GGUF) as Q4_K_M with 1.63 GB of weights. Meant for fast suggestions in the editor, not as a chat assistant.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (1.63 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 4,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/codegemma-2b-GGUF",
+    "lizenz": "gemma",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (1,63 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "bartowski/codegemma-2b-GGUF",
+      "revision": "4c371c2e831eebf3de95e32c841c8b38d4d9502e",
+      "datei": "codegemma-2b-Q4_K_M.gguf",
+      "groesseGb": 1.63,
+      "lizenz": "gemma",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-gemma-7b",
+    "titel": "CodeGemma 7B IT",
+    "kurzbeschreibung": "7B-CodeGemma mit Instruct-Tuning für Erklärungen und kleinere Änderungen.",
+    "beschreibung": "CodeGemma 7B IT (bartowski/codegemma-7b-it-GGUF) als Q4_K_M mit 5,33 GB Gewichten. Solide für einzelne Funktionen; bei großen Umbauten schwächer als die Qwen-Coder.",
+    "en": {
+      "titel": "CodeGemma 7B IT",
+      "kurzbeschreibung": "7B CodeGemma with instruction tuning for explanations and smaller changes.",
+      "beschreibung": "CodeGemma 7B IT (bartowski/codegemma-7b-it-GGUF) as Q4_K_M with 5.33 GB of weights. Solid for individual functions; weaker than the Qwen coders on large refactors.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (5.33 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 16,
+    "vram": 8,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/codegemma-7b-it-GGUF",
+    "lizenz": "gemma",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (5,33 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "bartowski/codegemma-7b-it-GGUF",
+      "revision": "3e388f0aa56214f81baa9a7ee9e1da7889118d82",
+      "datei": "codegemma-7b-it-Q4_K_M.gguf",
+      "groesseGb": 5.33,
+      "lizenz": "gemma",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 9,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-codestral-22b",
+    "titel": "Codestral 22B",
+    "kurzbeschreibung": "22B-Coder von Mistral für mehrsprachige Projekte.",
+    "beschreibung": "Codestral 22B (bartowski/Codestral-22B-v0.1-GGUF) als Q4_K_M mit 13,34 GB Gewichten. Stark bei gemischten Sprachen, aber nur mit viel VRAM sinnvoll; Lizenz ist nicht frei für kommerzielle Nutzung.",
+    "en": {
+      "titel": "Codestral 22B",
+      "kurzbeschreibung": "Mistral's 22B coder for multilingual projects.",
+      "beschreibung": "Codestral 22B (bartowski/Codestral-22B-v0.1-GGUF) as Q4_K_M with 13.34 GB of weights. Strong across mixed languages but only sensible with plenty of VRAM; the licence is not free for commercial use.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (13.34 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "NVIDIA",
+      "Mac Apple Silicon"
+    ],
+    "ram": 32,
+    "vram": 16,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Codestral-22B-v0.1-GGUF",
+    "lizenz": "other",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (13,34 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "bartowski/Codestral-22B-v0.1-GGUF",
+      "revision": "0e6abe14d6aeaf2c99d5dc9973205e8e38692d90",
+      "datei": "Codestral-22B-v0.1-Q4_K_M.gguf",
+      "groesseGb": 13.34,
+      "lizenz": "other",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 20,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-wizardcoder-34b",
+    "titel": "WizardCoder Python 34B",
+    "kurzbeschreibung": "34B-Modell, das auf Python-Aufgaben spezialisiert wurde.",
+    "beschreibung": "WizardCoder Python 34B (TheBloke/WizardCoder-Python-34B-V1.0-GGUF) als Q4_K_M mit 20,22 GB Gewichten. Für Data-Science- und Python-Skripte gedacht; braucht eine Workstation-GPU.",
+    "en": {
+      "titel": "WizardCoder Python 34B",
+      "kurzbeschreibung": "A 34B model specialised on Python tasks.",
+      "beschreibung": "WizardCoder Python 34B (TheBloke/WizardCoder-Python-34B-V1.0-GGUF) as Q4_K_M with 20.22 GB of weights. Intended for data-science and Python scripts; needs a workstation GPU.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (20.22 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "NVIDIA",
+      "Mac Apple Silicon"
+    ],
+    "ram": 32,
+    "vram": 23,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/TheBloke/WizardCoder-Python-34B-V1.0-GGUF",
+    "lizenz": "llama2",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (20,22 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "TheBloke/WizardCoder-Python-34B-V1.0-GGUF",
+      "revision": "19e229180b810e370d279a6d751becc664c65138",
+      "datei": "wizardcoder-python-34b-v1.0.Q4_K_M.gguf",
+      "groesseGb": 20.22,
+      "lizenz": "llama2",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 29,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-phind-34b",
+    "titel": "Phind CodeLlama 34B",
+    "kurzbeschreibung": "34B-CodeLlama, auf Programmierfragen nachtrainiert.",
+    "beschreibung": "Phind CodeLlama 34B (TheBloke/Phind-CodeLlama-34B-v2-GGUF) als Q4_K_M mit 20,22 GB Gewichten. Für längere Erklärungen und Debugging gedacht, nicht für Autocomplete.",
+    "en": {
+      "titel": "Phind CodeLlama 34B",
+      "kurzbeschreibung": "A 34B CodeLlama fine-tuned on programming questions.",
+      "beschreibung": "Phind CodeLlama 34B (TheBloke/Phind-CodeLlama-34B-v2-GGUF) as Q4_K_M with 20.22 GB of weights. Meant for longer explanations and debugging, not for autocomplete.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (20.22 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "NVIDIA",
+      "Mac Apple Silicon"
+    ],
+    "ram": 32,
+    "vram": 23,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/TheBloke/Phind-CodeLlama-34B-v2-GGUF",
+    "lizenz": "llama2",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (20,22 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "TheBloke/Phind-CodeLlama-34B-v2-GGUF",
+      "revision": "da37c48be3b0c6cd487fe05259521dc2824f5a5f",
+      "datei": "phind-codellama-34b-v2.Q4_K_M.gguf",
+      "groesseGb": 20.22,
+      "lizenz": "llama2",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 29,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-codellama-7b",
+    "titel": "CodeLlama 7B Instruct",
+    "kurzbeschreibung": "CodeLlama 7B als solide Basis für Python und C++.",
+    "beschreibung": "CodeLlama 7B Instruct (TheBloke/CodeLlama-7B-Instruct-GGUF) als Q4_K_M mit 4,08 GB Gewichten. Älter als die Qwen-Coder, aber gut dokumentiert; für neue Projekte die schwächere Wahl.",
+    "en": {
+      "titel": "CodeLlama 7B Instruct",
+      "kurzbeschreibung": "CodeLlama 7B as a solid base for Python and C++.",
+      "beschreibung": "CodeLlama 7B Instruct (TheBloke/CodeLlama-7B-Instruct-GGUF) as Q4_K_M with 4.08 GB of weights. Older than the Qwen coders but well documented; the weaker choice for new projects.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (4.08 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 7,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/TheBloke/CodeLlama-7B-Instruct-GGUF",
+    "lizenz": "llama2",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (4,08 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "TheBloke/CodeLlama-7B-Instruct-GGUF",
+      "revision": "2f064ee0c6ae3f025ec4e392c6ba5dd049c77969",
+      "datei": "codellama-7b-instruct.Q4_K_M.gguf",
+      "groesseGb": 4.08,
+      "lizenz": "llama2",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-codellama-13b",
+    "titel": "CodeLlama 13B Instruct",
+    "kurzbeschreibung": "13B-CodeLlama für längere Dateien und Erklärungen.",
+    "beschreibung": "CodeLlama 13B Instruct (TheBloke/CodeLlama-13B-Instruct-GGUF) als Q4_K_M mit 7,87 GB Gewichten. Braucht mehr Speicher als die 7B-Variante und liefert dafür ruhigere, längere Antworten.",
+    "en": {
+      "titel": "CodeLlama 13B Instruct",
+      "kurzbeschreibung": "13B CodeLlama for longer files and explanations.",
+      "beschreibung": "CodeLlama 13B Instruct (TheBloke/CodeLlama-13B-Instruct-GGUF) as Q4_K_M with 7.87 GB of weights. Needs more memory than the 7B variant and gives calmer, longer answers in return.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (7.87 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 16,
+    "vram": 10,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/TheBloke/CodeLlama-13B-Instruct-GGUF",
+    "lizenz": "llama2",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (7,87 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "TheBloke/CodeLlama-13B-Instruct-GGUF",
+      "revision": "82f1dd9567b9b20b7e8f8aa9ecf3d2f121e5d415",
+      "datei": "codellama-13b-instruct.Q4_K_M.gguf",
+      "groesseGb": 7.87,
+      "lizenz": "llama2",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 12,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-codellama-34b",
+    "titel": "CodeLlama 34B Instruct",
+    "kurzbeschreibung": "34B-CodeLlama für große Codebasen.",
+    "beschreibung": "CodeLlama 34B Instruct (TheBloke/CodeLlama-34B-Instruct-GGUF) als Q4_K_M mit 20,22 GB Gewichten. Nur mit viel VRAM oder sehr viel RAM sinnvoll; sonst bricht die Geschwindigkeit ein.",
+    "en": {
+      "titel": "CodeLlama 34B Instruct",
+      "kurzbeschreibung": "34B CodeLlama for large codebases.",
+      "beschreibung": "CodeLlama 34B Instruct (TheBloke/CodeLlama-34B-Instruct-GGUF) as Q4_K_M with 20.22 GB of weights. Only sensible with a lot of VRAM or very much RAM; otherwise speed collapses.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (20.22 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "NVIDIA",
+      "Mac Apple Silicon"
+    ],
+    "ram": 32,
+    "vram": 23,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/TheBloke/CodeLlama-34B-Instruct-GGUF",
+    "lizenz": "llama2",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (20,22 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "TheBloke/CodeLlama-34B-Instruct-GGUF",
+      "revision": "7b84402c234acb1c5be542b5ecfc820ea3b74422",
+      "datei": "codellama-34b-instruct.Q4_K_M.gguf",
+      "groesseGb": 20.22,
+      "lizenz": "llama2",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 29,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-starcoder2-15b",
+    "titel": "StarCoder2 15B",
+    "kurzbeschreibung": "15B-Modell, das auf permissiv lizenziertem Code trainiert wurde.",
+    "beschreibung": "StarCoder2 15B (dranger003/starcoder2-15b-GGUF) als Q4_K mit 9,86 GB Gewichten. Gut für Fill-in-the-Middle in vielen Sprachen; braucht eine GPU mit mindestens 12 GB.",
+    "en": {
+      "titel": "StarCoder2 15B",
+      "kurzbeschreibung": "A 15B model trained on permissively licensed code.",
+      "beschreibung": "StarCoder2 15B (dranger003/starcoder2-15b-GGUF) as Q4_K with 9.86 GB of weights. Good for fill-in-the-middle across many languages; needs a GPU with at least 12 GB.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (9.86 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "NVIDIA",
+      "Mac Apple Silicon"
+    ],
+    "ram": 16,
+    "vram": 12,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/dranger003/starcoder2-15b-GGUF",
+    "lizenz": "bigcode-openrail-m",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (9,86 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "dranger003/starcoder2-15b-GGUF",
+      "revision": "652898e2235cd61c5648fefb4e03e66a434f8b4d",
+      "datei": "ggml-starcoder2-15b-q4_k.gguf",
+      "groesseGb": 9.86,
+      "lizenz": "bigcode-openrail-m",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 15,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-granite-8b",
+    "titel": "Granite Code 8B",
+    "kurzbeschreibung": "8B-Code-Modell von IBM für Unternehmens-Repositories.",
+    "beschreibung": "Granite Code 8B (YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF) als Q4_K_M mit 4,88 GB Gewichten. Auf viele Programmiersprachen ausgelegt; Lizenz und Herkunft der Trainingsdaten sind dokumentiert.",
+    "en": {
+      "titel": "Granite Code 8B",
+      "kurzbeschreibung": "IBM's 8B code model for enterprise repositories.",
+      "beschreibung": "Granite Code 8B (YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF) as Q4_K_M with 4.88 GB of weights. Built for many programming languages; licence and training-data provenance are documented.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (4.88 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 7,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (4,88 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF",
+      "revision": "8af5f40b2bbb47531405ba675011389179a09727",
+      "datei": "granite-8b-code-instruct.Q4_K_M.gguf",
+      "groesseGb": 4.88,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-phi35-mini",
+    "titel": "Phi-3.5 Mini (Code)",
+    "kurzbeschreibung": "3,8B-Modell, das auch außerhalb von Code gut erklärt.",
+    "beschreibung": "Phi-3.5 Mini (Code) (bartowski/Phi-3.5-mini-instruct-GGUF) als Q4_K_M mit 2,39 GB Gewichten. Kleiner Allrounder für Erklärungen und kurze Skripte, kein spezialisierter Coder.",
+    "en": {
+      "titel": "Phi-3.5 Mini (Code)",
+      "kurzbeschreibung": "A 3.8B model that also explains well outside of code.",
+      "beschreibung": "Phi-3.5 Mini (Code) (bartowski/Phi-3.5-mini-instruct-GGUF) as Q4_K_M with 2.39 GB of weights. A small all-rounder for explanations and short scripts, not a specialised coder.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (2.39 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 5,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF",
+    "lizenz": "mit",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (2,39 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "bartowski/Phi-3.5-mini-instruct-GGUF",
+      "revision": "6d70da17e749a471ccb62ade694486011a75cda3",
+      "datei": "Phi-3.5-mini-instruct-Q4_K_M.gguf",
+      "groesseGb": 2.39,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 5,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-llama32-3b",
+    "titel": "Llama 3.2 3B (Code)",
+    "kurzbeschreibung": "3B-Instruct-Modell für kurze Code-Fragen und Erklärungen.",
+    "beschreibung": "Llama 3.2 3B (Code) (bartowski/Llama-3.2-3B-Instruct-GGUF) als Q4_K_M mit 2,02 GB Gewichten. Schnell auf Laptops, aber bei Code deutlich schwächer als die Qwen-Coder.",
+    "en": {
+      "titel": "Llama 3.2 3B (Code)",
+      "kurzbeschreibung": "A 3B instruct model for short code questions and explanations.",
+      "beschreibung": "Llama 3.2 3B (Code) (bartowski/Llama-3.2-3B-Instruct-GGUF) as Q4_K_M with 2.02 GB of weights. Fast on laptops, but clearly weaker at code than the Qwen coders.",
+      "anleitung": [
+        "Install llama.cpp via `brew install llama.cpp` or the Docker image ghcr.io/ggml-org/llama.cpp:server.",
+        "Fetch the model from Hugging Face (2.02 GB); the exact address is in the bundle README.",
+        "Start it with `llama-server -m <file> -c 8192 -ngl 99` and add the endpoint as an OpenAI-compatible API in your IDE."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 5,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Llama-3.2-3B-Instruct-GGUF",
+    "lizenz": "llama3.2",
+    "anleitung": [
+      "llama.cpp installieren – per `brew install llama.cpp` oder mit dem Docker-Image ghcr.io/ggml-org/llama.cpp:server.",
+      "Modell von Hugging Face laden (2,02 GB); die genaue Adresse steht in der README des Bundles.",
+      "Mit `llama-server -m <datei> -c 8192 -ngl 99` starten und den Endpunkt als OpenAI-kompatible API in der IDE eintragen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
+      "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
+      "datei": "Llama-3.2-3B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 2.02,
+      "lizenz": "llama3.2",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "code-starcoder2-7b",
+    "titel": "StarCoder2 7B",
+    "kurzbeschreibung": "Offizielles StarCoder2-7B in safetensors für eigene Skripte.",
+    "beschreibung": "StarCoder2 7B (bigcode/starcoder2-7b) als safetensors mit 14,35 GB Gewichten. Für eigene Pipelines mit transformers gedacht; kein GGUF, also kein llama.cpp-Start.",
+    "en": {
+      "titel": "StarCoder2 7B",
+      "kurzbeschreibung": "The official StarCoder2 7B in safetensors for your own scripts.",
+      "beschreibung": "StarCoder2 7B (bigcode/starcoder2-7b) as safetensors with 14.35 GB of weights. Meant for your own transformers pipelines; not GGUF, so no llama.cpp start.",
+      "anleitung": [
+        "Set up Python 3.11 and `pip install transformers torch accelerate`.",
+        "Fetch all shards of bigcode/starcoder2-7b (14.35 GB in total).",
+        "Load with `AutoModelForCausalLM` and `AutoTokenizer`; an example is in the bundle README."
+      ]
+    },
+    "kategorie": "Code",
+    "hardware": [
+      "NVIDIA",
+      "Mac Apple Silicon"
+    ],
+    "ram": 32,
+    "vram": 17,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/bigcode-project/starcoder2",
+    "huggingface": "https://huggingface.co/bigcode/starcoder2-7b",
+    "lizenz": "bigcode-openrail-m",
+    "anleitung": [
+      "Python 3.11 und `pip install transformers torch accelerate` einrichten.",
+      "Alle Shards von bigcode/starcoder2-7b laden (zusammen 14,35 GB).",
+      "Mit `AutoModelForCausalLM` und `AutoTokenizer` laden; ein Beispiel steht in der README des Bundles."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "bigcode/starcoder2-7b",
+      "revision": "bb9afde76d7945da5745592525db122d4d729eb1",
+      "datei": "model-00001-of-00003.safetensors",
+      "groesseGb": 14.35,
+      "lizenz": "bigcode-openrail-m",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": null,
+      "codeLizenz": null,
+      "startfaehig": false,
+      "minSpeicherGb": 21,
+      "geprueftAm": "2026-12-03"
+    }
+  }
+]

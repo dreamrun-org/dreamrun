@@ -1,0 +1,319 @@
+{
+ "stack": "code-qwen25-05b",
+ "repo": "Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+ "revision": "ebb2015119c907b064c512bf053e945850b5875f",
+ "fetchedAt": "2026-12-03T22:00:04.956Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF/tree/ebb2015119c907b064c512bf053e945850b5875f?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "e79ce6a89353fed9e05c6bd0e566fbd82c8d6d5f",
+     "size": 1561,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "6634c8cc3133b3848ec74b9f275acaaa1ea618ab",
+     "size": 11343,
+     "path": "LICENSE"
+    },
+    {
+     "type": "file",
+     "oid": "c7fea9c58073c719c7c49e03c07ad5236fab0ae3",
+     "size": 4992,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "7ac82235e4fd223bd8345a9308a4d92701e5e1e3",
+     "size": 1266425728,
+     "lfs": {
+      "oid": "bb69b303c65113199b19c72f9c75bca449200b6cdf807e0f7d8822f669c02e64",
+      "size": 1266425728,
+      "pointerSize": 135
+     },
+     "xetHash": "dd1132015ba26d5137776955d461a0fd69bddcb0a01ca914e5d93f2ccd0893ee",
+     "path": "qwen2.5-coder-0.5b-instruct-fp16.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "b0b0e0e96a883fb7feefc0d473d7d4e96fcea807",
+     "size": 415182720,
+     "lfs": {
+      "oid": "f9bddf294ef15c80bb64a2cdcf15d5b25caf88fb4f4a12383bc9f7a01a09c2e3",
+      "size": 415182720,
+      "pointerSize": 134
+     },
+     "xetHash": "3a2bf0f55b8d945700931267de6474124d277b70501209782aa70f0d108de905",
+     "path": "qwen2.5-coder-0.5b-instruct-q2_k.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2df35dcb31cf723722479314cd1fce9a60bae09c",
+     "size": 432041856,
+     "lfs": {
+      "oid": "dea21a75164dc20bf27fc983f3ef00cb99afb6f935311e19ef442a84deaa0a96",
+      "size": 432041856,
+      "pointerSize": 134
+     },
+     "xetHash": "353e9dc4c4eee24b9d004905291ab9df63efa9188cd175b0a295ed8ba630cfdc",
+     "path": "qwen2.5-coder-0.5b-instruct-q3_k_m.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "384152d3d59edd3dd80de2d6b57739cf7c526885",
+     "size": 428730240,
+     "lfs": {
+      "oid": "9739055e046d62a937e5b7879012209ef40ebea8a1569a96028de491f3f091d5",
+      "size": 428730240,
+      "pointerSize": 134
+     },
+     "xetHash": "6b5a06a73c5469f042bd57dfeea8e8de89432aad57aba8db629a362b4b4b6bfe",
+     "path": "qwen2.5-coder-0.5b-instruct-q4_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "950ad865ccb1a7a0f30a578037df731752d7e194",
+     "size": 491400064,
+     "lfs": {
+      "oid": "1d9614638d18024d0fbb36575a15f1302a3adf044df10345688ec4f6e1c4ff32",
+      "size": 491400064,
+      "pointerSize": 134
+     },
+     "xetHash": "07d21d704ff37d7c7f38202fb2c382d6d221a8ee652c730ef9ebbe82b567a899",
+     "path": "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8ba21555b689ec3b36319c87aa5d0014c498c106",
+     "size": 490475392,
+     "lfs": {
+      "oid": "42c9adb0206fe51a838c8568e813756cba108238ddc8f3c3bcc61525a53fe2ea",
+      "size": 490475392,
+      "pointerSize": 134
+     },
+     "xetHash": "ad9c5807480fef77fad733556e0715eb2e88235e18a960562e1a637824930840",
+     "path": "qwen2.5-coder-0.5b-instruct-q5_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "12f3c77a7062d62ec59928c5cc67bc05867b20bc",
+     "size": 522186624,
+     "lfs": {
+      "oid": "7f6a0b1670c9fff2cccbf8746dff19bb9c023708c8ca7702e4d49805985ecbac",
+      "size": 522186624,
+      "pointerSize": 134
+     },
+     "xetHash": "783c5bb54af39998a7286585cdc0a314ee6d70daf3b21bb733b9e5e58f1d6b9a",
+     "path": "qwen2.5-coder-0.5b-instruct-q5_k_m.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c5571d3778030eed65d201a6ad4d057a84f738e4",
+     "size": 650379136,
+     "lfs": {
+      "oid": "c2adc7ad8b1733efd153af0f6c0364fd8fffce020a4ddf64fb8846b800c4a4e6",
+      "size": 650379136,
+      "pointerSize": 134
+     },
+     "xetHash": "698bb7006a1f5e1c862150f8a95a8af95b1a08f673dc01fc83b4e40e13978156",
+     "path": "qwen2.5-coder-0.5b-instruct-q6_k.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8d6ea6a9a45aa38362e60facd58a4e251419ef19",
+     "size": 675710848,
+     "lfs": {
+      "oid": "e1a77721fa97d412f121878223eec81fb4ae6f271e18f922d746711f67b344d1",
+      "size": 675710848,
+      "pointerSize": 134
+     },
+     "xetHash": "387af879e05323766f25f590972db5aca2a4c0dcb42c7641ad35a1ea5c9405cb",
+     "path": "qwen2.5-coder-0.5b-instruct-q8_0.gguf"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "672f59ab388822a3f52ea6cf",
+    "id": "Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "gguf",
+     "code",
+     "codeqwen",
+     "chat",
+     "qwen",
+     "qwen-coder",
+     "text-generation",
+     "en",
+     "arxiv:2409.12186",
+     "arxiv:2407.10671",
+     "base_model:Qwen/Qwen2.5-Coder-0.5B-Instruct",
+     "base_model:quantized:Qwen/Qwen2.5-Coder-0.5B-Instruct",
+     "license:apache-2.0",
+     "endpoints_compatible",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 52745,
+    "likes": 36,
+    "modelId": "Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF",
+    "author": "Qwen",
+    "sha": "ebb2015119c907b064c512bf053e945850b5875f",
+    "lastModified": "2024-11-11T13:38:41.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "license": "apache-2.0",
+     "license_link": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF/blob/main/LICENSE",
+     "language": [
+      "en"
+     ],
+     "base_model": [
+      "Qwen/Qwen2.5-Coder-0.5B-Instruct"
+     ],
+     "pipeline_tag": "text-generation",
+     "library_name": "transformers",
+     "tags": [
+      "code",
+      "codeqwen",
+      "chat",
+      "qwen",
+      "qwen-coder"
+     ]
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModel"
+    },
+    "gguf": {
+     "total": 630167424,
+     "architecture": "qwen2",
+     "context_length": 32768,
+     "chat_template": "{%- if tools %}\n    {{- '<|im_start|>system\\n' }}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- messages[0]['content'] }}\n    {%- else %}\n        {{- 'You are Qwen, created by Alibaba Cloud. You are a helpful assistant.' }}\n    {%- endif %}\n    {{- \"\\n\\n# Tools\\n\\nYou may call one or more functions to assist with the user query.\\n\\nYou are provided with function signatures within <tools></tools> XML tags:\\n<tools>\" }}\n    {%- for tool in tools %}\n        {{- \"\\n\" }}\n        {{- tool | tojson }}\n    {%- endfor %}\n    {{- \"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n{%- else %}\n    {%- if messages[0]['role'] == 'system' %}\n        {{- '<|im_start|>system\\n' + messages[0]['content'] + '<|im_end|>\\n' }}\n    {%- else %}\n        {{- '<|im_start|>system\\nYou are Qwen, created by Alibaba Cloud. You are a helpful assistant.<|im_end|>\\n' }}\n    {%- endif %}\n{%- endif %}\n{%- for message in messages %}\n    {%- if (message.role == \"user\") or (message.role == \"system\" and not loop.first) or (message.role == \"assistant\" and not message.tool_calls) %}\n        {{- '<|im_start|>' + message.role + '\\n' + message.content + '<|im_end|>' + '\\n' }}\n    {%- elif message.role == \"assistant\" %}\n        {{- '<|im_start|>' + message.role }}\n        {%- if message.content %}\n            {{- '\\n' + message.content }}\n        {%- endif %}\n        {%- for tool_call in message.tool_calls %}\n            {%- if tool_call.function is defined %}\n                {%- set tool_call = tool_call.function %}\n            {%- endif %}\n            {{- '\\n<tool_call>\\n{\"name\": \"' }}\n            {{- tool_call.name }}\n            {{- '\", \"arguments\": ' }}\n            {{- tool_call.arguments | tojson }}\n            {{- '}\\n</tool_call>' }}\n        {%- endfor %}\n        {{- '<|im_end|>\\n' }}\n    {%- elif message.role == \"tool\" %}\n        {%- if (loop.index0 == 0) or (messages[loop.index0 - 1].role != \"tool\") %}\n            {{- '<|im_start|>user' }}\n        {%- endif %}\n        {{- '\\n<tool_response>\\n' }}\n        {{- message.content }}\n        {{- '\\n</tool_response>' }}\n        {%- if loop.last or (messages[loop.index0 + 1].role != \"tool\") %}\n            {{- '<|im_end|>\\n' }}\n        {%- endif %}\n    {%- endif %}\n{%- endfor %}\n{%- if add_generation_prompt %}\n    {{- '<|im_start|>assistant\\n' }}\n{%- endif %}\n",
+     "bos_token": "<|endoftext|>",
+     "eos_token": "<|im_end|>",
+     "totalFileSize": 1266425728
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "LICENSE"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "qwen2.5-coder-0.5b-instruct-fp16.gguf"
+     },
+     {
+      "rfilename": "qwen2.5-coder-0.5b-instruct-q2_k.gguf"
+     },
+     {
+      "rfilename": "qwen2.5-coder-0.5b-instruct-q3_k_m.gguf"
+     },
+     {
+      "rfilename": "qwen2.5-coder-0.5b-instruct-q4_0.gguf"
+     },
+     {
+      "rfilename": "qwen2.5-coder-0.5b-instruct-q4_k_m.gguf"
+     },
+     {
+      "rfilename": "qwen2.5-coder-0.5b-instruct-q5_0.gguf"
+     },
+     {
+      "rfilename": "qwen2.5-coder-0.5b-instruct-q5_k_m.gguf"
+     },
+     {
+      "rfilename": "qwen2.5-coder-0.5b-instruct-q6_k.gguf"
+     },
+     {
+      "rfilename": "qwen2.5-coder-0.5b-instruct-q8_0.gguf"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "sitammeur/Qwen-Coder-llamacpp",
+     "AIencoder/Axon",
+     "amarbruhman/ollama-server",
+     "mhd-radin/qwen25-coder-api",
+     "aryo100/qwen_api",
+     "KingZarek1/coding-gaent-mobile",
+     "kovinape/qwen-coder-llama-cpp",
+     "Fafnirk/DemoSpace",
+     "Gigascope/workerzet",
+     "bodencrouch/universal-llm-runner"
+    ],
+    "createdAt": "2024-11-09T12:46:35.000Z",
+    "usedStorage": 5372532608
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF/resolve/ebb2015119c907b064c512bf053e945850b5875f/qwen2.5-coder-0.5b-instruct-q4_k_m.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF/blob/ebb2015119c907b064c512bf053e945850b5875f/qwen2.5-coder-0.5b-instruct-q4_k_m.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF/resolve/ebb2015119c907b064c512bf053e945850b5875f/qwen2.5-coder-0.5b-instruct-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 26 metadata entries, no embedded chat template",
+   "evidence": "GGUF v3 · 26 metadata entries · template=none",
+   "evidenceNote": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct-GGUF/blob/ebb2015119c907b064c512bf053e945850b5875f/qwen2.5-coder-0.5b-instruct-q4_k_m.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-0.5B-Instruct",
+   "cached": true,
+   "resolved": {
+    "repo": "Qwen/Qwen2.5-Coder-0.5B-Instruct",
+    "lizenz": "apache-2.0",
+    "link": "https://huggingface.co/Qwen/Qwen2.5-Coder-0.5B-Instruct/blob/ea3f2471cf1b1f0db85067f1ef93848e38e88c25/LICENSE",
+    "sha": "ea3f2471cf1b1f0db85067f1ef93848e38e88c25",
+    "gelesen": true
+   }
+  }
+ }
+}

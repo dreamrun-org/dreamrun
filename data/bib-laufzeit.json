@@ -1,0 +1,402 @@
+[
+  {
+    "name": "llama-cpp",
+    "titel": "llama.cpp",
+    "kurzbeschreibung": "C++-Laufzeit für GGUF-Modelle auf CPU, Metal, CUDA und Vulkan.",
+    "en": {
+      "titel": "llama.cpp",
+      "kurzbeschreibung": "C++ runtime for GGUF models on CPU, Metal, CUDA and Vulkan."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++",
+    "lizenz": "MIT",
+    "repo": "https://github.com/ggml-org/llama.cpp",
+    "docs": "https://github.com/ggml-org/llama.cpp/tree/master/docs",
+    "download": "https://github.com/ggml-org/llama.cpp/releases",
+    "install": "brew install llama.cpp"
+  },
+  {
+    "name": "ollama",
+    "titel": "Ollama",
+    "kurzbeschreibung": "Lokale Modelle per CLI und REST-API verwalten und ausführen.",
+    "en": {
+      "titel": "Ollama",
+      "kurzbeschreibung": "Run and manage local models from a CLI and REST API."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Go",
+    "lizenz": "MIT",
+    "repo": "https://github.com/ollama/ollama",
+    "docs": "https://github.com/ollama/ollama/tree/main/docs",
+    "download": "https://ollama.com/download",
+    "install": "brew install ollama"
+  },
+  {
+    "name": "vllm",
+    "titel": "vLLM",
+    "kurzbeschreibung": "Inference-Server für GPUs mit PagedAttention und OpenAI-kompatibler API.",
+    "en": {
+      "titel": "vLLM",
+      "kurzbeschreibung": "GPU inference server with PagedAttention and an OpenAI-compatible API."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, C++",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/vllm-project/vllm",
+    "docs": "https://docs.vllm.ai",
+    "download": "https://pypi.org/project/vllm/",
+    "install": "pip install vllm"
+  },
+  {
+    "name": "sglang",
+    "titel": "SGLang",
+    "kurzbeschreibung": "Serving-Engine für schnelle Generierung, strukturierte Ausgaben und Batch-Läufe.",
+    "en": {
+      "titel": "SGLang",
+      "kurzbeschreibung": "Serving engine for fast generation, structured outputs and batch workloads."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, Rust",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/sgl-project/sglang",
+    "docs": "https://docs.sglang.ai",
+    "download": "https://pypi.org/project/sglang/",
+    "install": "pip install \"sglang[all]\""
+  },
+  {
+    "name": "tensorrt-llm",
+    "titel": "TensorRT-LLM",
+    "kurzbeschreibung": "NVIDIA-Bibliothek für optimierte LLM-Inference auf Tensor-Core-GPUs.",
+    "en": {
+      "titel": "TensorRT-LLM",
+      "kurzbeschreibung": "NVIDIA library for optimised LLM inference on Tensor Core GPUs."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, C++",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/NVIDIA/TensorRT-LLM",
+    "docs": "https://nvidia.github.io/TensorRT-LLM/",
+    "download": "https://github.com/NVIDIA/TensorRT-LLM/releases",
+    "install": "pip install tensorrt-llm --extra-index-url https://pypi.nvidia.com"
+  },
+  {
+    "name": "mlx",
+    "titel": "MLX",
+    "kurzbeschreibung": "Apple-Framework für Machine-Learning-Berechnungen auf Apple Silicon.",
+    "en": {
+      "titel": "MLX",
+      "kurzbeschreibung": "Apple framework for machine learning computation on Apple Silicon."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Swift, Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/ml-explore/mlx",
+    "docs": "https://ml-explore.github.io/mlx/build/html/index.html",
+    "download": "https://pypi.org/project/mlx/",
+    "install": "pip install mlx"
+  },
+  {
+    "name": "mlx-lm",
+    "titel": "MLX-LM",
+    "kurzbeschreibung": "Sprachmodelle mit MLX auf Apple Silicon laden und ausführen.",
+    "en": {
+      "titel": "MLX-LM",
+      "kurzbeschreibung": "Load and run language models with MLX on Apple Silicon."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/ml-explore/mlx-lm",
+    "docs": "https://github.com/ml-explore/mlx-lm",
+    "download": "https://pypi.org/project/mlx-lm/",
+    "install": "pip install mlx-lm"
+  },
+  {
+    "name": "candle",
+    "titel": "Candle",
+    "kurzbeschreibung": "Rust-Bibliothek für Tensoren und Modelle, inklusive GGUF-Unterstützung.",
+    "en": {
+      "titel": "Candle",
+      "kurzbeschreibung": "Rust library for tensors and models, including GGUF support."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Rust",
+    "lizenz": "MIT / Apache-2.0",
+    "repo": "https://github.com/huggingface/candle",
+    "docs": "https://huggingface.github.io/candle/",
+    "download": "https://github.com/huggingface/candle/releases",
+    "install": "cargo add candle-core"
+  },
+  {
+    "name": "exllamav2",
+    "titel": "ExLlamaV2",
+    "kurzbeschreibung": "Inference für gewichtete Modelle auf GPUs mit eigener Quantisierung.",
+    "en": {
+      "titel": "ExLlamaV2",
+      "kurzbeschreibung": "GPU inference for quantised models with its own quantisation formats."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, CUDA",
+    "lizenz": "MIT",
+    "repo": "https://github.com/turboderp-org/exllamav2",
+    "docs": "https://github.com/turboderp-org/exllamav2",
+    "download": "https://pypi.org/project/exllamav2/",
+    "install": "pip install exllamav2"
+  },
+  {
+    "name": "localai",
+    "titel": "LocalAI",
+    "kurzbeschreibung": "Selbst gehosteter OpenAI-kompatibler Server für Text-, Bild- und Audio-Modelle.",
+    "en": {
+      "titel": "LocalAI",
+      "kurzbeschreibung": "Self-hosted OpenAI-compatible server for text, image and audio models."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Go",
+    "lizenz": "MIT",
+    "repo": "https://github.com/mudler/LocalAI",
+    "docs": "https://localai.io",
+    "download": "https://github.com/mudler/LocalAI/releases",
+    "install": "docker run -p 8080:8080 --name local-ai -ti localai/localai:latest-aio-cpu"
+  },
+  {
+    "name": "text-generation-inference",
+    "titel": "Text Generation Inference",
+    "kurzbeschreibung": "Hugging-Face-Inference-Server für Textmodelle mit kontinuierlichem Batching.",
+    "en": {
+      "titel": "Text Generation Inference",
+      "kurzbeschreibung": "Hugging Face inference server for text models with continuous batching."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, Rust",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/text-generation-inference",
+    "docs": "https://huggingface.co/docs/text-generation-inference",
+    "download": "https://pypi.org/project/text-generation/",
+    "install": "pip install text-generation"
+  },
+  {
+    "name": "mlc-llm",
+    "titel": "MLC LLM",
+    "kurzbeschreibung": "Compiliert Modelle für verschiedene GPUs und Plattformen, inklusive WebGPU.",
+    "en": {
+      "titel": "MLC LLM",
+      "kurzbeschreibung": "Compiles models for several GPUs and platforms, including WebGPU."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, C++",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/mlc-ai/mlc-llm",
+    "docs": "https://llm.mlc.ai/docs/",
+    "download": "https://pypi.org/project/mlc-llm/",
+    "install": "pip install mlc-llm"
+  },
+  {
+    "name": "openvino",
+    "titel": "OpenVINO",
+    "kurzbeschreibung": "Intel-Toolkit zum Optimieren und Ausführen von Modellen auf CPU, GPU und NPU.",
+    "en": {
+      "titel": "OpenVINO",
+      "kurzbeschreibung": "Intel toolkit to optimise and run models on CPU, GPU and NPU."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/openvinotoolkit/openvino",
+    "docs": "https://docs.openvino.ai",
+    "download": "https://pypi.org/project/openvino/",
+    "install": "pip install openvino"
+  },
+  {
+    "name": "ray-serve",
+    "titel": "Ray Serve",
+    "kurzbeschreibung": "Modell-Server auf Ray für mehrere Modelle und mehrere Replicas.",
+    "en": {
+      "titel": "Ray Serve",
+      "kurzbeschreibung": "Model server on Ray for multiple models and multiple replicas."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/ray-project/ray",
+    "docs": "https://docs.ray.io/en/latest/serve/index.html",
+    "download": "https://pypi.org/project/ray/",
+    "install": "pip install \"ray[serve]\""
+  },
+  {
+    "name": "llama-cpp-python",
+    "titel": "llama-cpp-python",
+    "kurzbeschreibung": "Python-Bindings für llama.cpp mit OpenAI-kompatiblem Server.",
+    "en": {
+      "titel": "llama-cpp-python",
+      "kurzbeschreibung": "Python bindings for llama.cpp with an OpenAI-compatible server."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python, C++",
+    "lizenz": "MIT",
+    "repo": "https://github.com/abetlen/llama-cpp-python",
+    "docs": "https://llama-cpp-python.readthedocs.io",
+    "download": "https://pypi.org/project/llama-cpp-python/",
+    "install": "pip install llama-cpp-python"
+  },
+  {
+    "name": "mistral-rs",
+    "titel": "mistral.rs",
+    "kurzbeschreibung": "Rust-Inference-Engine für Text- und Bildmodelle mit mehreren Quantisierungsformaten.",
+    "en": {
+      "titel": "mistral.rs",
+      "kurzbeschreibung": "Rust inference engine for text and vision models with several quantisation formats."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Rust",
+    "lizenz": "MIT",
+    "repo": "https://github.com/EricLBuehler/mistral.rs",
+    "docs": "https://github.com/EricLBuehler/mistral.rs",
+    "download": "https://pypi.org/project/mistralrs/",
+    "install": "pip install mistralrs"
+  },
+  {
+    "name": "ramalama",
+    "titel": "RamaLama",
+    "kurzbeschreibung": "Container-Werkzeug, das Modelle über OCI-Images startet.",
+    "en": {
+      "titel": "RamaLama",
+      "kurzbeschreibung": "Container tool that runs models from OCI images."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/containers/ramalama",
+    "docs": "https://github.com/containers/ramalama/tree/main/docs",
+    "download": "https://pypi.org/project/ramalama/",
+    "install": "pip install ramalama"
+  },
+  {
+    "name": "fastchat",
+    "titel": "FastChat",
+    "kurzbeschreibung": "Serve- und Chat-Stack für offene Modelle mit OpenAI-kompatibler API.",
+    "en": {
+      "titel": "FastChat",
+      "kurzbeschreibung": "Serving and chat stack for open models with an OpenAI-compatible API."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/lm-sys/FastChat",
+    "docs": "https://github.com/lm-sys/FastChat",
+    "download": "https://pypi.org/project/fschat/",
+    "install": "pip install \"fschat[model_worker,webui]\""
+  },
+  {
+    "name": "xinference",
+    "titel": "Xinference",
+    "kurzbeschreibung": "Server für Sprach-, Embedding- und Bildmodelle mit einheitlicher API.",
+    "en": {
+      "titel": "Xinference",
+      "kurzbeschreibung": "Server for language, embedding and image models behind one API."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/xorbitsai/inference",
+    "docs": "https://inference.readthedocs.io",
+    "download": "https://pypi.org/project/xinference/",
+    "install": "pip install \"xinference[all]\""
+  },
+  {
+    "name": "lmdeploy",
+    "titel": "LMDeploy",
+    "kurzbeschreibung": "Toolkit für komprimierte Modelle und schnelle Inference auf GPUs.",
+    "en": {
+      "titel": "LMDeploy",
+      "kurzbeschreibung": "Toolkit for compressed models and fast GPU inference."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/InternLM/lmdeploy",
+    "docs": "https://lmdeploy.readthedocs.io",
+    "download": "https://pypi.org/project/lmdeploy/",
+    "install": "pip install lmdeploy"
+  },
+  {
+    "name": "ctranslate2",
+    "titel": "CTranslate2",
+    "kurzbeschreibung": "C++-Bibliothek für Transformer-Inference, Basis von faster-whisper.",
+    "en": {
+      "titel": "CTranslate2",
+      "kurzbeschreibung": "C++ library for Transformer inference and the engine behind faster-whisper."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Python",
+    "lizenz": "MIT",
+    "repo": "https://github.com/OpenNMT/CTranslate2",
+    "docs": "https://opennmt.net/CTranslate2/",
+    "download": "https://pypi.org/project/ctranslate2/",
+    "install": "pip install ctranslate2"
+  },
+  {
+    "name": "apache-tvm",
+    "titel": "Apache TVM",
+    "kurzbeschreibung": "Compiler-Stack, der Modelle für CPUs, GPUs und Beschleuniger übersetzt.",
+    "en": {
+      "titel": "Apache TVM",
+      "kurzbeschreibung": "Compiler stack that translates models for CPUs, GPUs and accelerators."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/apache/tvm",
+    "docs": "https://tvm.apache.org/docs/",
+    "download": "https://pypi.org/project/apache-tvm/",
+    "install": "pip install apache-tvm"
+  },
+  {
+    "name": "openvino-genai",
+    "titel": "OpenVINO GenAI",
+    "kurzbeschreibung": "Ergänzung zu OpenVINO für generative Pipelines wie Text- und Bildgenerierung.",
+    "en": {
+      "titel": "OpenVINO GenAI",
+      "kurzbeschreibung": "OpenVINO add-on for generative pipelines such as text and image generation."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/openvinotoolkit/openvino.genai",
+    "docs": "https://openvinotoolkit.github.io/openvino.genai/",
+    "download": "https://pypi.org/project/openvino-genai/",
+    "install": "pip install openvino-genai"
+  },
+  {
+    "name": "executorch",
+    "titel": "ExecuTorch",
+    "kurzbeschreibung": "PyTorch-Laufzeit für On-Device-Inference auf Mobilgeräten und Edge-Hardware.",
+    "en": {
+      "titel": "ExecuTorch",
+      "kurzbeschreibung": "PyTorch runtime for on-device inference on mobile and edge hardware."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "C++, Python",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/pytorch/executorch",
+    "docs": "https://docs.pytorch.org/executorch/stable/",
+    "download": "https://pypi.org/project/executorch/",
+    "install": "pip install executorch"
+  },
+  {
+    "name": "jan",
+    "titel": "Jan",
+    "kurzbeschreibung": "Desktop-App, die lokale Modelle über eine Oberfläche und lokale API bereitstellt.",
+    "en": {
+      "titel": "Jan",
+      "kurzbeschreibung": "Desktop app that serves local models through a UI and a local API."
+    },
+    "kategorie": "Laufzeit",
+    "sprache": "TypeScript",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/janhq/jan",
+    "docs": "https://jan.ai/docs",
+    "download": "https://jan.ai/download",
+    "install": "brew install --cask jan"
+  }
+]

@@ -1,0 +1,576 @@
+{
+ "stack": "agent-exaone-35",
+ "repo": "bartowski/EXAONE-3.5-7.8B-Instruct-GGUF",
+ "revision": "d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe",
+ "fetchedAt": "2026-12-03T21:59:49.745Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF/tree/d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "1dde29c8e1a574c690a61c5a9ac8c7ccfd8f46fb",
+     "size": 3549,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "f619bc51b34383681ca5c54180954c5dca732664",
+     "size": 2826328256,
+     "lfs": {
+      "oid": "70b8982b8f4fdbf896c3b8a80811c7952587879349d25d829927a86cf4c433b3",
+      "size": 2826328256,
+      "pointerSize": 135
+     },
+     "xetHash": "3bee1b12bb2215dfc2a6cc44d391ec9f9454556d51f75042ff5dc663a5ee977a",
+     "path": "EXAONE-3.5-7.8B-Instruct-IQ2_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "60d5edd633ea20cb681e1d2d4ce105b467c72755",
+     "size": 2636536000,
+     "lfs": {
+      "oid": "714a0d8c355c58b1ad79182d826a7910925c47594bfeb130e5cb8bdeef53f8b2",
+      "size": 2636536000,
+      "pointerSize": 135
+     },
+     "xetHash": "a8877a309d063d0604ee543ab4aca26194aa3db1d1c793c5deeb836e3e13c59b",
+     "path": "EXAONE-3.5-7.8B-Instruct-IQ2_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "a1c3669306cf6dfa5aad2dc116884e201c65ce2a",
+     "size": 3648805056,
+     "lfs": {
+      "oid": "4b721e6bc703872465317483f9b8c43272849b9943cc2bee07012bfe0d37d461",
+      "size": 3648805056,
+      "pointerSize": 135
+     },
+     "xetHash": "678e256b3e9681bb4d1ef330c2ce9bc35b355e65d5d7a6e362c3e98b1a52e8ac",
+     "path": "EXAONE-3.5-7.8B-Instruct-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "cfc018a4603d7713e0ee95378226dbbe575e6e09",
+     "size": 3382728896,
+     "lfs": {
+      "oid": "7dd39676a5179be70dbc948339c1dad5803e0d9857ad041eab1c1422745e7d6c",
+      "size": 3382728896,
+      "pointerSize": 135
+     },
+     "xetHash": "82a21febc13e0b276710a626905c4c90b5854b96e0317c5ddf580d75617a3fd4",
+     "path": "EXAONE-3.5-7.8B-Instruct-IQ3_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "46931595fcc4ded8366d87e90244a25cb3423786",
+     "size": 4527904960,
+     "lfs": {
+      "oid": "a5768d4556509ec8632c108e46697d005e4d82776e509d162ec46e1066f77b1d",
+      "size": 4527904960,
+      "pointerSize": 135
+     },
+     "xetHash": "f2dde3a90fe71b6c099eb18346d1cc7acaee974d64fd7c8c71bc658ec0107210",
+     "path": "EXAONE-3.5-7.8B-Instruct-IQ4_NL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4feae6cd97bbf5b94d2d96e349294db40450acad",
+     "size": 4300888256,
+     "lfs": {
+      "oid": "8a82c17bdbc6cfdb3492b9beeeed028b8fa60d10d09844b202af385e3fa5ba4a",
+      "size": 4300888256,
+      "pointerSize": 135
+     },
+     "xetHash": "82d73f442f55e08d07c35b93e8c5f2c41960a04a50e26ad980efd3cd23e9839e",
+     "path": "EXAONE-3.5-7.8B-Instruct-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "9efd8e137ed53ecb75366c0468d1dde2203a5e3f",
+     "size": 3053869248,
+     "lfs": {
+      "oid": "fe1b7ffad5a8cf9e88d64e8bee0681711c38ce30745f27f5c321586e2455bd32",
+      "size": 3053869248,
+      "pointerSize": 135
+     },
+     "xetHash": "ffdb66168a2860250c5e72704e65333580c38036c1b9dcb76e9eb1c12da95fc3",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "60c62d9779f3f8289655272bcd81f3650aa65acc",
+     "size": 3463469248,
+     "lfs": {
+      "oid": "9da1109e08bc769a2a98b0e04fa3f3e569efee163d482f375d146a7e94e6baee",
+      "size": 3463469248,
+      "pointerSize": 135
+     },
+     "xetHash": "953a912ac706ed039d90d34775b93dcadfa227d5a7c1d6385d7ed75e6a7a513d",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q2_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0a3f02b82037f91e713dc5ab40cb99f80dbb1820",
+     "size": 4185938112,
+     "lfs": {
+      "oid": "eb1c84837884786b0c398763456a8a2a4f3001b55fb106c2718e5c6b11ceecd4",
+      "size": 4185938112,
+      "pointerSize": 135
+     },
+     "xetHash": "cb4f3890c2bdc4ecd3608e3ec3466ae52b4d36f104a38fa66d6df8c69d4bbd3d",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "89b22ddfcc8430b324ceddc915dd2ecbe66671f4",
+     "size": 3882899648,
+     "lfs": {
+      "oid": "8f20d2ce1a83499e815d7516692ba7714cb84cf7d3f617d6129528eeec04dbbe",
+      "size": 3882899648,
+      "pointerSize": 135
+     },
+     "xetHash": "cece0eb33d4d860cf0ba944ce1f35275edfc6a9cf50a856da4fb5f37df427ef4",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "eaf5499a25a05abb4777d5ae5f945838e7c50906",
+     "size": 3528480960,
+     "lfs": {
+      "oid": "cade3a5cb7b21b4b9b482573d1f81978d075654c92c1a2c526ddc56d13390c7c",
+      "size": 3528480960,
+      "pointerSize": 135
+     },
+     "xetHash": "dc058ab142a7181efc56a7e28afffa73087e41f95238a4b4fd0b698dc653f40a",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0038fbc6c4e2a6f65f0a17fc3667caa56678f18a",
+     "size": 4552939712,
+     "lfs": {
+      "oid": "934893c8e9d90c2b9157f7aef1fe302c4659e2881fd693106769f731fb8b1047",
+      "size": 4552939712,
+      "pointerSize": 135
+     },
+     "xetHash": "a4621b9bbba42cf9c19eda3d2bf4570cb237ec1b37339cd3dd99670cea126cc2",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q3_K_XL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8b66c52720fa04dab4ea56e8b49d8840c067318a",
+     "size": 4525807808,
+     "lfs": {
+      "oid": "da51e4cdfbb684a961fbde7ae1188dd618f513ba838971e1bc41ba32cb353fc1",
+      "size": 4525807808,
+      "pointerSize": 135
+     },
+     "xetHash": "e34bdea494de2bc1ada1d519b9eeca7f3779012847b11b5bda3d5b3cacc6fcc1",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q4_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "971332fa735bac33bed6ecb51d222e9d8fa4b9de",
+     "size": 4511127744,
+     "lfs": {
+      "oid": "0e5aeabd00d583d679cbd50f31a55c09ac61888daa5cbd10e3b2f80b54c09579",
+      "size": 4511127744,
+      "pointerSize": 135
+     },
+     "xetHash": "a66e888c5f9a64e705c007057ad3b18dbea4ad23897357f575b46cdcd2495f16",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q4_0_4_4.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "e07b213ea3f6457f2f2449f3a59238049af13b22",
+     "size": 4511127744,
+     "lfs": {
+      "oid": "6fc96b6071c8115b8a9cee5b41bf08d24b39384a589bbfbbfe21b5a296384cc9",
+      "size": 4511127744,
+      "pointerSize": 135
+     },
+     "xetHash": "fb8df7e2fe5a0144bda9ace3006baddd53b09b77b396fbdf0f667fc8778dd11a",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q4_0_4_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d518d6cf02505907a9ca42c9b41530b82e70082d",
+     "size": 4511127744,
+     "lfs": {
+      "oid": "d59413ffea2b7680c80a621e83f2ec933478103cdc97945d795b04d2ef86f81b",
+      "size": 4511127744,
+      "pointerSize": 135
+     },
+     "xetHash": "226ff8bee7edf5594426f6446be610e7a78e036bb256429d8de3bd6ec999de30",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q4_0_8_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "45895a56ae2d6c6d3600605785f39e2065fab669",
+     "size": 5081946304,
+     "lfs": {
+      "oid": "29eada66a7d6c07f939e4bd18052fee5f9b972c801b9429e3bc4863ed964f001",
+      "size": 5081946304,
+      "pointerSize": 135
+     },
+     "xetHash": "27f74cf90e6c1e598c71fb3601f5c7f4c2781081b6c0881cbd533537f87621bc",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q4_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "87863517458c13d797b2cd741a1a9863c37742cb",
+     "size": 4770650304,
+     "lfs": {
+      "oid": "3224531828df45db7834521a7310cd4bbd9c998168ba64fbee81d9be0c2cdee0",
+      "size": 4770650304,
+      "pointerSize": 135
+     },
+     "xetHash": "2d465ff606e377ab2afdbe10df5562512958a26651ca393f3ee8435c13b2ad94",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d4a1d0dcd0f0c33967b5677784feabdc68db592f",
+     "size": 4542585024,
+     "lfs": {
+      "oid": "ae582b736fe696b0bfa3e9ee5a96b954a903893fe0c6451f809273cc9691a6ec",
+      "size": 4542585024,
+      "pointerSize": 135
+     },
+     "xetHash": "14d8bc654dc347d8d53f5f36ae79579a1b25fe44618aa63c706dc99bc89b8b76",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "72bf0881720ad4bcfbe85d06073e912947823e0c",
+     "size": 5828532416,
+     "lfs": {
+      "oid": "fa7ffdb14dab8d1dabd94bca4fd97da1f63a977f08eeae16e3a56a4917e6fd25",
+      "size": 5828532416,
+      "pointerSize": 135
+     },
+     "xetHash": "3caf8c9f885bd41e22ee91c28fa4826a3969e94f285772d339417a6e5a119964",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q5_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "132661df4385a3f3c594e73139dbcc245360e476",
+     "size": 5569665216,
+     "lfs": {
+      "oid": "b8cdd7205dbd5eacd68f2fd47b4ad34f986104668b3e8a3b9df410febdb8a8e0",
+      "size": 5569665216,
+      "pointerSize": 135
+     },
+     "xetHash": "97b51c1294c493b9361d06481c29adec6fea5599d6c23264748e093e76d58cde",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8f7c1b066f8731a30fc7e79a10ae100eb574bfa2",
+     "size": 5435971776,
+     "lfs": {
+      "oid": "62fa8dd4f4b0ddb2785b1c505de5ee8eb4a4455028774755cd4ee4e0ab508b98",
+      "size": 5435971776,
+      "pointerSize": 135
+     },
+     "xetHash": "516ca3f7c244e3927bc700caf12daf3a20fc0563a57d2165eb845376a1aa315f",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "b8a691c6d42c796346abf6bea9cb666844f6b552",
+     "size": 6418618560,
+     "lfs": {
+      "oid": "77cf909a5015e710303fc2a56ee9a205dc1015ca1ebfc0a8905d4226ea3745dd",
+      "size": 6418618560,
+      "pointerSize": 135
+     },
+     "xetHash": "ebccf3196e1faed6a3e2e6acef17641cd98b0c3af43bd5b8354fcea1b1b3e948",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "89095d97f5410a2eba2d9e8f6e1beb43f638d555",
+     "size": 6621780160,
+     "lfs": {
+      "oid": "875c195c2edcf6d91d9f58c563feb17171e9694576350f849d80a14c181b313c",
+      "size": 6621780160,
+      "pointerSize": 135
+     },
+     "xetHash": "19762be4827d4af0fb71c65ff0d9f9adf13081cae737a9c20d3feda4d782f74a",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q6_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8eaa1e88a2505788d6b40284114d96f34850b9de",
+     "size": 8312084672,
+     "lfs": {
+      "oid": "b50ab9a91dfbe2879553c0b6bd73e703b43e7b79245912414c5b60bb90367f39",
+      "size": 8312084672,
+      "pointerSize": 135
+     },
+     "xetHash": "48412e59af2b565b38202bceaa5217169a282c420a2ef80b12334c20417bcdd1",
+     "path": "EXAONE-3.5-7.8B-Instruct-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c7c5a0a3159edb1be9f154e8fa0973c6a55e1aea",
+     "size": 15641630912,
+     "lfs": {
+      "oid": "dbeda9bf7fe7d0c3ca4bb562438a24d7dd05dd7be70229e4b10c4aa0ba6a7c03",
+      "size": 15641630912,
+      "pointerSize": 136
+     },
+     "xetHash": "52a6a3583802e8abbe654e6610146455de2440c8328bb91b08929a75a00f453d",
+     "path": "EXAONE-3.5-7.8B-Instruct-f16.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "a55af8b384db89e1586a44730bb3080be8a4b760",
+     "size": 31277995936,
+     "lfs": {
+      "oid": "0e3f91a75cac14e35055b423ea3c394e3bdc85494f031b139e522c0bce079c8d",
+      "size": 31277995936,
+      "pointerSize": 136
+     },
+     "xetHash": "5d27023ece3f1150d66b12e65168d9486067a816034d5a707622967c7a682c6d",
+     "path": "EXAONE-3.5-7.8B-Instruct-f32.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f028c9abccb61c3c8fe00eec692461f1a71607c2",
+     "size": 4988170,
+     "lfs": {
+      "oid": "22b14d43097e740f3c0c58ccd62b469d59ab22d40b629b37521d8ceefa53a604",
+      "size": 4988170,
+      "pointerSize": 132
+     },
+     "xetHash": "4f8547e931408b4e9e648c596ff0e0bdd7dea88eda1574e8e7afdd73de460bae",
+     "path": "EXAONE-3.5-7.8B-Instruct.imatrix"
+    },
+    {
+     "type": "file",
+     "oid": "15d3c7798bf3e4e377479b33be3ed3a37cbf3f45",
+     "size": 14944,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "67566b3ab65f9a8b97632549",
+    "id": "bartowski/EXAONE-3.5-7.8B-Instruct-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "gguf",
+     "lg-ai",
+     "exaone",
+     "exaone-3.5",
+     "text-generation",
+     "en",
+     "ko",
+     "base_model:LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",
+     "base_model:quantized:LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",
+     "license:other",
+     "endpoints_compatible",
+     "region:us",
+     "imatrix",
+     "conversational"
+    ],
+    "downloads": 1684,
+    "likes": 16,
+    "modelId": "bartowski/EXAONE-3.5-7.8B-Instruct-GGUF",
+    "author": "bartowski",
+    "sha": "d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe",
+    "lastModified": "2024-12-09T04:36:32.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "quantized_by": "bartowski",
+     "pipeline_tag": "text-generation",
+     "license_link": "LICENSE",
+     "base_model": "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",
+     "language": [
+      "en",
+      "ko"
+     ],
+     "license": "other",
+     "license_name": "exaone",
+     "tags": [
+      "lg-ai",
+      "exaone",
+      "exaone-3.5"
+     ]
+    },
+    "gguf": {
+     "total": 7818448960,
+     "architecture": "exaone",
+     "context_length": 32768,
+     "quantize_imatrix_file": "/models_out/EXAONE-3.5-7.8B-Instruct-GGUF/EXAONE-3.5-7.8B-Instruct.imatrix",
+     "chat_template": "{% for message in messages %}{% if loop.first and message['role'] != 'system' %}{{ '[|system|][|endofturn|]\n' }}{% endif %}{{ '[|' + message['role'] + '|]' + message['content'] }}{% if message['role'] == 'user' %}{{ '\n' }}{% else %}{{ '[|endofturn|]\n' }}{% endif %}{% endfor %}{% if add_generation_prompt %}{{ '[|assistant|]' }}{% endif %}",
+     "bos_token": "[BOS]",
+     "eos_token": "[|endofturn|]",
+     "totalFileSize": 15641630912
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-IQ2_M.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-IQ2_S.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-IQ3_XS.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-IQ4_NL.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q2_K.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q2_K_L.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q3_K_XL.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q4_0.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q4_0_4_4.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q4_0_4_8.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q4_0_8_8.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q4_K_L.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q5_K_L.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q6_K.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q6_K_L.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-Q8_0.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-f16.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct-f32.gguf"
+     },
+     {
+      "rfilename": "EXAONE-3.5-7.8B-Instruct.imatrix"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [],
+    "createdAt": "2024-12-09T03:59:54.000Z",
+    "usedStorage": 161556428842
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF/resolve/d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe/EXAONE-3.5-7.8B-Instruct-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF/blob/d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe/EXAONE-3.5-7.8B-Instruct-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF/resolve/d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe/EXAONE-3.5-7.8B-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 36 metadata entries, chat template checked (339 characters)",
+   "evidence": "GGUF v3 · template=339 chars · suspicious=none",
+   "evidenceNote": "https://huggingface.co/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF/blob/d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe/EXAONE-3.5-7.8B-Instruct-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",
+   "cached": true,
+   "resolved": {
+    "repo": "LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct",
+    "lizenz": "exaone",
+    "link": "https://huggingface.co/LGAI-EXAONE/EXAONE-3.5-7.8B-Instruct/blob/553ea250b9a5317231459279d5847d6cf955b9aa/LICENSE",
+    "sha": "553ea250b9a5317231459279d5847d6cf955b9aa",
+    "gelesen": true
+   }
+  }
+ }
+}

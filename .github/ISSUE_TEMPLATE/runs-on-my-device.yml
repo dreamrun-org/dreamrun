@@ -1,0 +1,66 @@
+name: Runs on my device
+description: Report whether a Dreamrun stack runs on your machine.
+title: "[Run] <stack>"
+labels: ["run-report"]
+body:
+  - type: input
+    id: stack
+    attributes:
+      label: Stack
+      description: The stack slug from the Dreamrun catalog.
+      placeholder: chat-qwen15
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating system
+      placeholder: macOS 15.2 / Windows 11 / Ubuntu 24.04
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Device / chip
+      placeholder: MacBook Pro M3 Pro / RTX 4070 / Ryzen 7 5800X
+    validations:
+      required: true
+  - type: input
+    id: ram
+    attributes:
+      label: RAM
+      placeholder: 18 GB
+    validations:
+      required: true
+  - type: input
+    id: vram
+    attributes:
+      label: VRAM
+      description: Leave empty when running on CPU or unified memory.
+      placeholder: 12 GB
+    validations:
+      required: false
+  - type: dropdown
+    id: result
+    attributes:
+      label: Result
+      options:
+        - runs
+        - runs slowly
+        - does not run
+    validations:
+      required: true
+  - type: input
+    id: tokens
+    attributes:
+      label: Tokens per second
+      placeholder: "18"
+    validations:
+      required: false
+  - type: textarea
+    id: comment
+    attributes:
+      label: Comment
+      description: Anything that helped or got in the way.
+    validations:
+      required: false

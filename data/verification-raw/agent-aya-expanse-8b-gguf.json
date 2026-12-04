@@ -1,0 +1,30 @@
+{
+ "url": "https://huggingface.co/bartowski/aya-expanse-8b-GGUF/resolve/f9d62ed0c58e6f2ae17975df990b1b8a4013b596/aya-expanse-8b-Q4_K_M.gguf",
+ "version": 3,
+ "tensors": 258,
+ "metadataPairs": 37,
+ "complete": false,
+ "metadata": {
+  "general.architecture": "command-r",
+  "general.type": "model",
+  "general.name": "Aya Expanse 8b",
+  "general.basename": "aya-expanse",
+  "general.size_label": "8B",
+  "general.license": "cc-by-nc-4.0",
+  "general.languages": "[23 Einträge]",
+  "command-r.block_count": 32,
+  "command-r.context_length": 8192,
+  "command-r.embedding_length": 4096,
+  "command-r.feed_forward_length": 14336,
+  "command-r.attention.head_count": 32,
+  "command-r.attention.head_count_kv": 8,
+  "command-r.rope.freq_base": 10000,
+  "command-r.attention.layer_norm_epsilon": 0.000009999999747378752,
+  "general.file_type": 15,
+  "command-r.logit_scale": 0.125,
+  "command-r.rope.scaling.type": "none",
+  "tokenizer.ggml.model": "gpt2",
+  "tokenizer.ggml.pre": "command-r"
+ },
+ "chatTemplate": null
+}

@@ -1,0 +1,1377 @@
+[
+  {
+    "name": "audio-whisper-tiny",
+    "titel": "Whisper Tiny",
+    "kurzbeschreibung": "Kleinste Whisper-Stufe: schnelle Transkription auf schwacher Hardware.",
+    "beschreibung": "Whisper Tiny erkennt Sprache in kurzen Aufnahmen und läuft auch ohne Grafikkarte. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/openai/whisper",
+    "huggingface": "https://huggingface.co/openai/whisper-tiny",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell openai/whisper-tiny samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Whisper Tiny",
+      "kurzbeschreibung": "Smallest Whisper tier: fast transcription on weak hardware.",
+      "beschreibung": "Whisper Tiny recognises speech in short recordings and runs without a graphics card. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model openai/whisper-tiny including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "openai/whisper-tiny",
+      "revision": "169d4a4341b33bc18d8881c4b69c2e104e1cc0af",
+      "datei": "model.safetensors",
+      "groesseGb": 0.15,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-whisper-base",
+    "titel": "Whisper Base",
+    "kurzbeschreibung": "Whisper Base: deutlicher Genauer als Tiny, weiterhin ohne GPU nutzbar.",
+    "beschreibung": "Whisper Base ist der Kompromiss aus Tempo und Genauigkeit für Notizen und kurze Interviews. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/openai/whisper",
+    "huggingface": "https://huggingface.co/openai/whisper-base",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell openai/whisper-base samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Whisper Base",
+      "kurzbeschreibung": "Whisper Base: clearly more accurate than Tiny, still usable without a GPU.",
+      "beschreibung": "Whisper Base balances speed and accuracy for notes and short interviews. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model openai/whisper-base including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "openai/whisper-base",
+      "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
+      "datei": "model.safetensors",
+      "groesseGb": 0.29,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-whisper-small",
+    "titel": "Whisper Small",
+    "kurzbeschreibung": "Whisper Small: gute Genauigkeit für Deutsch und Englisch auf dem Laptop.",
+    "beschreibung": "Whisper Small transkribiert längere Gespräche zuverlässig und bleibt dabei auf einem normalen Rechner lauffähig. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/openai/whisper",
+    "huggingface": "https://huggingface.co/openai/whisper-small",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell openai/whisper-small samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Whisper Small",
+      "kurzbeschreibung": "Whisper Small: good accuracy for German and English on a laptop.",
+      "beschreibung": "Whisper Small transcribes longer conversations reliably and still runs on an ordinary computer. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model openai/whisper-small including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "openai/whisper-small",
+      "revision": "973afd24965f72e36ca33b3055d56a652f456b4d",
+      "datei": "model.safetensors",
+      "groesseGb": 0.97,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-whisper-medium",
+    "titel": "Whisper Medium",
+    "kurzbeschreibung": "Whisper Medium: robust bei Akzenten und Hintergrundgeräuschen.",
+    "beschreibung": "Whisper Medium lohnt sich, wenn die Aufnahmen schwierig sind: Dialekt, Musik im Hintergrund, mehrere Sprecher. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 8 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 5,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/openai/whisper",
+    "huggingface": "https://huggingface.co/openai/whisper-medium",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell openai/whisper-medium samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Whisper Medium",
+      "kurzbeschreibung": "Whisper Medium: robust with accents and background noise.",
+      "beschreibung": "Whisper Medium pays off when recordings are difficult: dialect, background music, several speakers. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 8 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model openai/whisper-medium including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "openai/whisper-medium",
+      "revision": "abdf7c39ab9d0397620ccaea8974cc764cd0953e",
+      "datei": "model.safetensors",
+      "groesseGb": 3.06,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 6,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-whisper-large-v3",
+    "titel": "Whisper Large v3",
+    "kurzbeschreibung": "Whisper Large v3: die genaueste offene Whisper-Stufe, braucht viel Speicher.",
+    "beschreibung": "Whisper Large v3 ist für schwierige Transkriptionen gedacht und arbeitet am besten mit Grafikkarte. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 8 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 5,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/openai/whisper",
+    "huggingface": "https://huggingface.co/openai/whisper-large-v3",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell openai/whisper-large-v3 samt Datei pytorch_model.bin von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Whisper Large v3",
+      "kurzbeschreibung": "Whisper Large v3: the most accurate open Whisper tier, needs plenty of memory.",
+      "beschreibung": "Whisper Large v3 targets difficult transcriptions and works best with a graphics card. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 8 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model openai/whisper-large-v3 including pytorch_model.bin from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "openai/whisper-large-v3",
+      "revision": "06f233fe06e710322aca913c1bc4249a0d71fce1",
+      "datei": "pytorch_model.bin",
+      "groesseGb": 3.09,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "pytorch",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 6,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-whisper-large-v3-turbo",
+    "titel": "Whisper Large v3 Turbo",
+    "kurzbeschreibung": "Turbo-Variante von Large v3: deutlich weniger Rechenzeit bei ähnlicher Qualität.",
+    "beschreibung": "Whisper Large v3 Turbo verkürzt die Decoder-Schritte und ist damit die praktischere Wahl für lange Dateien. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/openai/whisper",
+    "huggingface": "https://huggingface.co/openai/whisper-large-v3-turbo",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell openai/whisper-large-v3-turbo samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Whisper Large v3 Turbo",
+      "kurzbeschreibung": "Turbo variant of Large v3: much less compute at similar quality.",
+      "beschreibung": "Whisper Large v3 Turbo shortens the decoder steps and is the more practical choice for long files. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model openai/whisper-large-v3-turbo including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "openai/whisper-large-v3-turbo",
+      "revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
+      "datei": "model.safetensors",
+      "groesseGb": 1.62,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-whisper-tiny-en",
+    "titel": "Whisper Tiny (Englisch)",
+    "kurzbeschreibung": "Nur-Englisch-Modell: kleinste Stufe, spezialisiert auf englische Sprache.",
+    "beschreibung": "Whisper Tiny (Englisch) ist auf englische Aufnahmen trainiert und dort genauer als das mehrsprachige Tiny-Modell. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/openai/whisper",
+    "huggingface": "https://huggingface.co/openai/whisper-tiny.en",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell openai/whisper-tiny.en samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Whisper Tiny (English)",
+      "kurzbeschreibung": "English-only model: smallest tier, specialised for English speech.",
+      "beschreibung": "Whisper Tiny (English) is trained on English speech and is more accurate there than the multilingual Tiny model. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model openai/whisper-tiny.en including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "openai/whisper-tiny.en",
+      "revision": "87c7102498dcde7456f24cfd30239ca606ed9063",
+      "datei": "model.safetensors",
+      "groesseGb": 0.15,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-distil-large-v3",
+    "titel": "Distil-Whisper Large v3",
+    "kurzbeschreibung": "Destilliertes Whisper: nahe an Large v3, aber kleiner und schneller.",
+    "beschreibung": "Distil-Whisper Large v3 übernimmt die Qualität des großen Modells mit weniger Parametern und eignet sich für Stapelverarbeitung. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/distil-whisper",
+    "huggingface": "https://huggingface.co/distil-whisper/distil-large-v3",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell distil-whisper/distil-large-v3 samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Distil-Whisper Large v3",
+      "kurzbeschreibung": "Distilled Whisper: close to Large v3 but smaller and faster.",
+      "beschreibung": "Distil-Whisper Large v3 carries much of the large model’s quality with fewer parameters and suits batch processing. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model distil-whisper/distil-large-v3 including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "distil-whisper/distil-large-v3",
+      "revision": "8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5",
+      "datei": "model.safetensors",
+      "groesseGb": 1.51,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-distil-small-en",
+    "titel": "Distil-Whisper Small (Englisch)",
+    "kurzbeschreibung": "Kleines englisches Whisper als GGML-Datei für whisper.cpp.",
+    "beschreibung": "Distil-Whisper Small liegt hier als GGML-Datei vor und lässt sich mit whisper.cpp ohne Python ausführen. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/whisper.cpp",
+    "huggingface": "https://huggingface.co/distil-whisper/distil-small.en",
+    "lizenz": "mit",
+    "anleitung": [
+      "Docker oder whisper.cpp installieren.",
+      "ggml-distil-small.en.fp32.bin von Hugging Face laden.",
+      "Transkription mit whisper.cpp starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Distil-Whisper Small (English)",
+      "kurzbeschreibung": "Small English Whisper as a GGML file for whisper.cpp.",
+      "beschreibung": "Distil-Whisper Small is provided here as a GGML file and runs with whisper.cpp without Python. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Docker or whisper.cpp.",
+        "Download ggml-distil-small.en.fp32.bin from Hugging Face.",
+        "Start transcription with whisper.cpp."
+      ]
+    },
+    "fakten": {
+      "repo": "distil-whisper/distil-small.en",
+      "revision": "9e4a67ca4569c30be43a3fe7fba1621e504f0093",
+      "datei": "ggml-distil-small.en.fp32.bin",
+      "groesseGb": 0.67,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "ggml",
+      "engine": "whisper.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-faster-whisper-small",
+    "titel": "Faster-Whisper Small",
+    "kurzbeschreibung": "Whisper Small im CTranslate2-Format für schnelle Transkription auf CPU.",
+    "beschreibung": "Faster-Whisper Small nutzt CTranslate2 und ist auf Prozessoren spürbar schneller als die Referenzimplementierung. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/SYSTRAN/faster-whisper",
+    "huggingface": "https://huggingface.co/Systran/faster-whisper-small",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 installieren.",
+      "Paket faster-whisper einrichten und model.bin in einen Modellordner legen.",
+      "Transkription starten; die Befehle stehen im Bundle-README."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Faster-Whisper Small",
+      "kurzbeschreibung": "Whisper Small in CTranslate2 format for fast transcription on CPU.",
+      "beschreibung": "Faster-Whisper Small uses CTranslate2 and is noticeably faster on CPUs than the reference implementation. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11.",
+        "Set up the faster-whisper package and place model.bin in a model folder.",
+        "Start the transcription; the commands are in the bundle README."
+      ]
+    },
+    "fakten": {
+      "repo": "Systran/faster-whisper-small",
+      "revision": "536b0662742c02347bc0e980a01041f333bce120",
+      "datei": "model.bin",
+      "groesseGb": 0.48,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "ctranslate2",
+      "engine": "faster-whisper",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-faster-whisper-medium",
+    "titel": "Faster-Whisper Medium",
+    "kurzbeschreibung": "Whisper Medium als CTranslate2-Modell mit gutem Verhältnis von Tempo und Genauigkeit.",
+    "beschreibung": "Faster-Whisper Medium ist die mittlere Stufe für längere deutschsprachige Aufnahmen. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/SYSTRAN/faster-whisper",
+    "huggingface": "https://huggingface.co/Systran/faster-whisper-medium",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 installieren.",
+      "Paket faster-whisper einrichten und model.bin in einen Modellordner legen.",
+      "Transkription starten; die Befehle stehen im Bundle-README."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Faster-Whisper Medium",
+      "kurzbeschreibung": "Whisper Medium as a CTranslate2 model with a good speed-to-accuracy ratio.",
+      "beschreibung": "Faster-Whisper Medium is the middle tier for longer German recordings. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11.",
+        "Set up the faster-whisper package and place model.bin in a model folder.",
+        "Start the transcription; the commands are in the bundle README."
+      ]
+    },
+    "fakten": {
+      "repo": "Systran/faster-whisper-medium",
+      "revision": "08e178d48790749d25932bbc082711ddcfdfbc4f",
+      "datei": "model.bin",
+      "groesseGb": 1.53,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "ctranslate2",
+      "engine": "faster-whisper",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-faster-whisper-large-v3",
+    "titel": "Faster-Whisper Large v3",
+    "kurzbeschreibung": "Large v3 in CTranslate2: höchste Whisper-Genauigkeit mit reduziertem Speicherbedarf.",
+    "beschreibung": "Faster-Whisper Large v3 kombiniert das große Whisper-Modell mit einem effizienten Laufzeitformat. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 8 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 5,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/SYSTRAN/faster-whisper",
+    "huggingface": "https://huggingface.co/Systran/faster-whisper-large-v3",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 installieren.",
+      "Paket faster-whisper einrichten und model.bin in einen Modellordner legen.",
+      "Transkription starten; die Befehle stehen im Bundle-README."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Faster-Whisper Large v3",
+      "kurzbeschreibung": "Large v3 in CTranslate2: highest Whisper accuracy with reduced memory use.",
+      "beschreibung": "Faster-Whisper Large v3 combines the large Whisper model with an efficient runtime format. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 8 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11.",
+        "Set up the faster-whisper package and place model.bin in a model folder.",
+        "Start the transcription; the commands are in the bundle README."
+      ]
+    },
+    "fakten": {
+      "repo": "Systran/faster-whisper-large-v3",
+      "revision": "edaa852ec7e145841d8ffdb056a99866b5f0a478",
+      "datei": "model.bin",
+      "groesseGb": 3.09,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "ctranslate2",
+      "engine": "faster-whisper",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 6,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-wav2vec2-deutsch",
+    "titel": "Wav2Vec2 Deutsch",
+    "kurzbeschreibung": "Auf Deutsch feinabgestimmtes wav2vec2 für Sprach-zu-Text ohne Sprachmodell.",
+    "beschreibung": "Wav2Vec2 Deutsch ist auf deutsche Sprache feinabgestimmt und liefert Zeichenketten ohne Satzzeichen. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/facebookresearch/fairseq",
+    "huggingface": "https://huggingface.co/facebook/wav2vec2-large-xlsr-53-german",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell facebook/wav2vec2-large-xlsr-53-german samt Datei pytorch_model.bin von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Wav2Vec2 German",
+      "kurzbeschreibung": "German fine-tuned wav2vec2 for speech-to-text without a language model.",
+      "beschreibung": "Wav2Vec2 German is fine-tuned on German speech and returns plain character sequences without punctuation. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model facebook/wav2vec2-large-xlsr-53-german including pytorch_model.bin from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "facebook/wav2vec2-large-xlsr-53-german",
+      "revision": "97e1c5b2b100529bbbd80d32c5b6862116beffab",
+      "datei": "pytorch_model.bin",
+      "groesseGb": 1.26,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "pytorch",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-wav2vec2-englisch",
+    "titel": "Wav2Vec2 Englisch",
+    "kurzbeschreibung": "Englisches wav2vec2 auf LibriSpeech, gut für klare Sprache.",
+    "beschreibung": "Wav2Vec2 Englisch ist auf Lesesprache trainiert und für klare englische Aufnahmen gedacht. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/facebookresearch/fairseq",
+    "huggingface": "https://huggingface.co/facebook/wav2vec2-large-960h",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell facebook/wav2vec2-large-960h samt Datei pytorch_model.bin von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Wav2Vec2 English",
+      "kurzbeschreibung": "English wav2vec2 on LibriSpeech, good for clean speech.",
+      "beschreibung": "Wav2Vec2 English is trained on read speech and intended for clean English recordings. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model facebook/wav2vec2-large-960h including pytorch_model.bin from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "facebook/wav2vec2-large-960h",
+      "revision": "bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab",
+      "datei": "pytorch_model.bin",
+      "groesseGb": 1.26,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "pytorch",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-wav2vec2-base",
+    "titel": "Wav2Vec2 Base",
+    "kurzbeschreibung": "Kompaktes englisches Spracherkennungsmodell für den Einstieg.",
+    "beschreibung": "Wav2Vec2 Base ist klein genug für Experimente auf dem Laptop und zeigt, wie Spracherkennung ohne Cloud aussieht. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/facebookresearch/fairseq",
+    "huggingface": "https://huggingface.co/facebook/wav2vec2-base-960h",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell facebook/wav2vec2-base-960h samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Wav2Vec2 Base",
+      "kurzbeschreibung": "Compact English speech recognition model to get started.",
+      "beschreibung": "Wav2Vec2 Base is small enough for laptop experiments and shows what speech recognition without the cloud looks like. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model facebook/wav2vec2-base-960h including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "facebook/wav2vec2-base-960h",
+      "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
+      "datei": "model.safetensors",
+      "groesseGb": 0.38,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-hubert-englisch",
+    "titel": "HuBERT Englisch",
+    "kurzbeschreibung": "HuBERT für englische Spracherkennung, Alternative zu wav2vec2.",
+    "beschreibung": "HuBERT lernt Sprachmerkmale über verdeckte Einheiten und ist eine zweite Referenz für englische Transkription. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/facebookresearch/fairseq",
+    "huggingface": "https://huggingface.co/facebook/hubert-large-ls960-ft",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell facebook/hubert-large-ls960-ft samt Datei pytorch_model.bin von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "HuBERT English",
+      "kurzbeschreibung": "HuBERT for English speech recognition, an alternative to wav2vec2.",
+      "beschreibung": "HuBERT learns speech features from masked units and is a second reference for English transcription. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model facebook/hubert-large-ls960-ft including pytorch_model.bin from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "facebook/hubert-large-ls960-ft",
+      "revision": "ece5fabbf034c1073acae96d5401b25be96709d8",
+      "datei": "pytorch_model.bin",
+      "groesseGb": 1.26,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "pytorch",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-xtts-v2",
+    "titel": "XTTS v2",
+    "kurzbeschreibung": "Mehrsprachige Stimmklonung aus einer kurzen Referenzaufnahme.",
+    "beschreibung": "XTTS v2 erzeugt Sprache in mehreren Sprachen und kann eine Stimme aus wenigen Sekunden Referenzaudio nachbilden. Die Lizenz erlaubt keine kommerzielle Nutzung. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/coqui-ai/TTS",
+    "huggingface": "https://huggingface.co/coqui/XTTS-v2",
+    "lizenz": "other",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell coqui/XTTS-v2 samt Datei model.pth von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "XTTS v2",
+      "kurzbeschreibung": "Multilingual voice cloning from a short reference recording.",
+      "beschreibung": "XTTS v2 synthesises speech in several languages and can mimic a voice from a few seconds of reference audio. The licence does not allow commercial use. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model coqui/XTTS-v2 including model.pth from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "coqui/XTTS-v2",
+      "revision": "6c2b0d75eae4b7047358e3b6bd9325f857d43f77",
+      "datei": "model.pth",
+      "groesseGb": 1.87,
+      "lizenz": "other",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "pytorch",
+      "engine": "python",
+      "codeLizenz": "MPL-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-mms-deutsch",
+    "titel": "MMS Deutsch",
+    "kurzbeschreibung": "Deutsche Sprachausgabe mit dem kleinen MMS-Modell von Meta.",
+    "beschreibung": "MMS Deutsch ist ein kleines Sprachausgabemodell für Deutsch und läuft auf dem Prozessor. Die Lizenz erlaubt keine kommerzielle Nutzung. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/facebookresearch/fairseq",
+    "huggingface": "https://huggingface.co/facebook/mms-tts-deu",
+    "lizenz": "cc-by-nc-4.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell facebook/mms-tts-deu samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "MMS German",
+      "kurzbeschreibung": "German speech output with Meta’s small MMS model.",
+      "beschreibung": "MMS German is a small German text-to-speech model that runs on the CPU. The licence does not allow commercial use. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model facebook/mms-tts-deu including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "facebook/mms-tts-deu",
+      "revision": "5cbe521869fcf9da4b2b3e85d7810e3005a121dc",
+      "datei": "model.safetensors",
+      "groesseGb": 0.15,
+      "lizenz": "cc-by-nc-4.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-mms-englisch",
+    "titel": "MMS Englisch",
+    "kurzbeschreibung": "Englische Sprachausgabe mit dem kleinen MMS-Modell.",
+    "beschreibung": "MMS Englisch erzeugt englische Sprache ohne Cloud und ohne großen Speicherbedarf. Die Lizenz erlaubt keine kommerzielle Nutzung. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/facebookresearch/fairseq",
+    "huggingface": "https://huggingface.co/facebook/mms-tts-eng",
+    "lizenz": "cc-by-nc-4.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell facebook/mms-tts-eng samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "MMS English",
+      "kurzbeschreibung": "English speech output with the small MMS model.",
+      "beschreibung": "MMS English generates English speech without the cloud and without large memory needs. The licence does not allow commercial use. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model facebook/mms-tts-eng including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "facebook/mms-tts-eng",
+      "revision": "c71de0fe7204c83f1c10820a7d696d0b450048ba",
+      "datei": "model.safetensors",
+      "groesseGb": 0.15,
+      "lizenz": "cc-by-nc-4.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-parler-mini",
+    "titel": "Parler-TTS Mini",
+    "kurzbeschreibung": "Sprachausgabe, die sich per Textbeschreibung steuern lässt.",
+    "beschreibung": "Parler-TTS Mini erzeugt Sprache aus Text und lässt sich über eine Beschreibung von Stimme und Aufnahmequalität beeinflussen. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 8 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 5,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/parler-tts",
+    "huggingface": "https://huggingface.co/parler-tts/parler-tts-mini-v1",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell parler-tts/parler-tts-mini-v1 samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Parler-TTS Mini",
+      "kurzbeschreibung": "Speech output that can be steered with a text description.",
+      "beschreibung": "Parler-TTS Mini generates speech from text and can be steered with a description of voice and recording quality. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 8 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model parler-tts/parler-tts-mini-v1 including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "parler-tts/parler-tts-mini-v1",
+      "revision": "0392b9451a601e528fd863bbb0598431fee810d9",
+      "datei": "model.safetensors",
+      "groesseGb": 3.51,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 6,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-f5-tts",
+    "titel": "F5-TTS",
+    "kurzbeschreibung": "Flow-Matching-TTS mit Stimmklonung aus Referenzaudio.",
+    "beschreibung": "F5-TTS erzeugt Sprache über Flow Matching und übernimmt Stimme und Sprechweise einer Referenzaufnahme. Die Lizenz erlaubt keine kommerzielle Nutzung. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/SWivid/F5-TTS",
+    "huggingface": "https://huggingface.co/SWivid/F5-TTS",
+    "lizenz": "cc-by-nc-4.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell SWivid/F5-TTS samt Datei F5TTS_Base/model_1200000.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "F5-TTS",
+      "kurzbeschreibung": "Flow-matching TTS with voice cloning from reference audio.",
+      "beschreibung": "F5-TTS generates speech with flow matching and adopts the voice and delivery of a reference recording. The licence does not allow commercial use. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model SWivid/F5-TTS including F5TTS_Base/model_1200000.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "SWivid/F5-TTS",
+      "revision": "84e5a410d9cead4de2f847e7c9369a6440bdfaca",
+      "datei": "F5TTS_Base/model_1200000.safetensors",
+      "groesseGb": 1.35,
+      "lizenz": "cc-by-nc-4.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-musicgen-small",
+    "titel": "MusicGen Small",
+    "kurzbeschreibung": "Kurze Musikstücke aus einer Textbeschreibung erzeugen.",
+    "beschreibung": "MusicGen Small erzeugt Instrumentalmusik zu einer Beschreibung und läuft auf Rechnern mit mittlerem Speicher. Die Lizenz erlaubt keine kommerzielle Nutzung. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 8 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 4,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/facebookresearch/audiocraft",
+    "huggingface": "https://huggingface.co/facebook/musicgen-small",
+    "lizenz": "cc-by-nc-4.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell facebook/musicgen-small samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "MusicGen Small",
+      "kurzbeschreibung": "Generate short music clips from a text description.",
+      "beschreibung": "MusicGen Small generates instrumental music from a description and runs on mid-range machines. The licence does not allow commercial use. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 8 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model facebook/musicgen-small including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "facebook/musicgen-small",
+      "revision": "4c8334b02c6ec4e8664a91979669a501ec497792",
+      "datei": "model.safetensors",
+      "groesseGb": 2.36,
+      "lizenz": "cc-by-nc-4.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 5,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-musicgen-medium",
+    "titel": "MusicGen Medium",
+    "kurzbeschreibung": "Größere MusicGen-Stufe für längere und differenziertere Musik.",
+    "beschreibung": "MusicGen Medium erzeugt längere Stücke mit mehr Klangdetails, braucht dafür deutlich mehr Arbeitsspeicher. Die Lizenz erlaubt keine kommerzielle Nutzung. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 16 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 16,
+    "vram": 10,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/facebookresearch/audiocraft",
+    "huggingface": "https://huggingface.co/facebook/musicgen-medium",
+    "lizenz": "cc-by-nc-4.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell facebook/musicgen-medium samt Datei pytorch_model.bin von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "MusicGen Medium",
+      "kurzbeschreibung": "Larger MusicGen tier for longer, more detailed music.",
+      "beschreibung": "MusicGen Medium generates longer pieces with more detail but needs considerably more memory. The licence does not allow commercial use. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 16 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model facebook/musicgen-medium including pytorch_model.bin from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "facebook/musicgen-medium",
+      "revision": "d3bd7b00761b78ad7a8a05145ee31e7832e9916c",
+      "datei": "pytorch_model.bin",
+      "groesseGb": 8.04,
+      "lizenz": "cc-by-nc-4.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "pytorch",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 12,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-stable-audio-open",
+    "titel": "Stable Audio Open",
+    "kurzbeschreibung": "Geräusche und kurze Klipsel aus Text erzeugen, lokal.",
+    "beschreibung": "Stable Audio Open erzeugt Geräusche, Samples und kurze Musik aus einer Beschreibung. Die Gewichte stehen unter der Stability-AI-Community-Lizenz. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 8 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 6,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/Stability-AI/stable-audio-tools",
+    "huggingface": "https://huggingface.co/stabilityai/stable-audio-open-1.0",
+    "lizenz": "other",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell stabilityai/stable-audio-open-1.0 samt Datei model.safetensors von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Stable Audio Open",
+      "kurzbeschreibung": "Generate sounds and short clips from text, locally.",
+      "beschreibung": "Stable Audio Open generates sounds, samples and short music from a description. The weights use the Stability AI Community Licence. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 8 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model stabilityai/stable-audio-open-1.0 including model.safetensors from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "stabilityai/stable-audio-open-1.0",
+      "revision": "f21265c1e2710b3bd2386596943f0007f55f802e",
+      "datei": "model.safetensors",
+      "groesseGb": 4.85,
+      "lizenz": "other",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-vocos",
+    "titel": "Vocos",
+    "kurzbeschreibung": "Schneller Vocoder: Mel-Spektrogramme zurück in Audio verwandeln.",
+    "beschreibung": "Vocos ist ein schlanker Vocoder für Sprachpipelines und arbeitet auf dem Prozessor. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/charactr-platform/vocos",
+    "huggingface": "https://huggingface.co/charactr/vocos-mel-24khz",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell charactr/vocos-mel-24khz samt Datei pytorch_model.bin von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Vocos",
+      "kurzbeschreibung": "Fast vocoder: turn mel spectrograms back into audio.",
+      "beschreibung": "Vocos is a lean vocoder for speech pipelines and runs on the CPU. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model charactr/vocos-mel-24khz including pytorch_model.bin from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "charactr/vocos-mel-24khz",
+      "revision": "0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21",
+      "datei": "pytorch_model.bin",
+      "groesseGb": 0.05,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "pytorch",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "audio-sprecher-erkennung",
+    "titel": "Sprecher-Erkennung",
+    "kurzbeschreibung": "Stimm-Embeddings für Sprechervergleich und -trennung.",
+    "beschreibung": "Das ECAPA-Modell bildet Stimmen als Vektoren ab, mit denen sich Aufnahmen demselben Sprecher zuordnen lassen. Das Bundle enthält Manifest und Anleitung; die Gewichte kommen direkt von Hugging Face. Empfohlen sind 4 GB Arbeitsspeicher.",
+    "kategorie": "Audio",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/speechbrain/speechbrain",
+    "huggingface": "https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und ffmpeg installieren.",
+      "Modell speechbrain/spkrec-ecapa-voxceleb samt Datei embedding_model.ckpt von Hugging Face laden.",
+      "Werkzeug aus dem Manifest einrichten und die Aufgabe starten."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Speaker Recognition",
+      "kurzbeschreibung": "Voice embeddings for comparing and separating speakers.",
+      "beschreibung": "The ECAPA model represents voices as vectors that can assign recordings to the same speaker. The bundle contains the manifest and instructions; the weights come straight from Hugging Face. 4 GB of memory is recommended.",
+      "anleitung": [
+        "Install Python 3.11 and ffmpeg.",
+        "Download model speechbrain/spkrec-ecapa-voxceleb including embedding_model.ckpt from Hugging Face.",
+        "Set up the tool named in the manifest and start the task."
+      ]
+    },
+    "fakten": {
+      "repo": "speechbrain/spkrec-ecapa-voxceleb",
+      "revision": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
+      "datei": "embedding_model.ckpt",
+      "groesseGb": 0.08,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "pytorch",
+      "engine": "python",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  }
+]

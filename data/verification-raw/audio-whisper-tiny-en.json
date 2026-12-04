@@ -1,0 +1,539 @@
+{
+ "stack": "audio-whisper-tiny-en",
+ "repo": "openai/whisper-tiny.en",
+ "revision": "87c7102498dcde7456f24cfd30239ca606ed9063",
+ "fetchedAt": "2026-12-03T21:59:45.250Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/openai/whisper-tiny.en/tree/87c7102498dcde7456f24cfd30239ca606ed9063?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "3476589a58942b0e9ef94ae0efb29355707f95bb",
+     "size": 1438,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "2c16aa1960e7364fb763e2e7f61f617909e9cee0",
+     "size": 14861,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "0b661e7eeafa60f4366f802cc18d99a08574861c",
+     "size": 34604,
+     "path": "added_tokens.json"
+    },
+    {
+     "type": "file",
+     "oid": "31c9f364d610705cd391e465d49df5f8e77fd868",
+     "size": 1937,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "087799edfe70e6a3983b2c23313993410d8cf253",
+     "size": 151047055,
+     "lfs": {
+      "oid": "d0c9b1bfca788c75ea8e557b809b0829341ef835efd9b4ffefbd326b09b7eda2",
+      "size": 151047055,
+      "pointerSize": 134
+     },
+     "xetHash": "efc0c746f0be491b7e79c2add30fccfe1c4b61e63abea63c330779ebdd97887b",
+     "path": "flax_model.msgpack"
+    },
+    {
+     "type": "file",
+     "oid": "974cd4239d99b2a5e21151e9d5023f073bbfc4d6",
+     "size": 1621,
+     "path": "generation_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+     "size": 456318,
+     "path": "merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "1e7baf5bbfa9d1a6d697342c1c1b25fee856d1a7",
+     "size": 151060136,
+     "lfs": {
+      "oid": "db59695928ded6043adaef491a53ef4e12da9611184d77c53baa691a60b958ad",
+      "size": 151060136,
+      "pointerSize": 134
+     },
+     "xetHash": "b8e9d35087625fb0301a2098e6a260f6bd27d5736d7e2d39dd33e6d9a4bf1cc8",
+     "path": "model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0",
+     "size": 52666,
+     "path": "normalizer.json"
+    },
+    {
+     "type": "file",
+     "oid": "c2048dfa9fd94a052e62e908d2c4dfb18534b4d2",
+     "size": 184990,
+     "path": "preprocessor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "55bfdba6491929fe0799f5a7e18d8fbe6f041026",
+     "size": 151093491,
+     "lfs": {
+      "oid": "8548de43c352b2c4f327aacbd8291c893d788a7d6ba0a2ec0ef35c09e51dce8a",
+      "size": 151093491,
+      "pointerSize": 134
+     },
+     "xetHash": "84d414c2771c170533abfdb9fa9813f5656b24c1fcff376d9264ab8c151c5913",
+     "path": "pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "7e6b5b4f006274b7085b597005a9ad73c639eb80",
+     "size": 1830,
+     "path": "special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "f0ba4294d704d6233dff81314002072b000d0191",
+     "size": 151252424,
+     "lfs": {
+      "oid": "5205c7a053754888cd2d7c413fb555b938a6a92aa1057c89b9d7231641cceb69",
+      "size": 151252424,
+      "pointerSize": 134
+     },
+     "xetHash": "53d3ea51a8f0a50f03da7fc592393f1712fa800770ee2a23e57902e4482dc5e1",
+     "path": "tf_model.h5"
+    },
+    {
+     "type": "file",
+     "oid": "b5bd266de2f9b9a68efe13fb48ac6830ca71c0bb",
+     "size": 2405679,
+     "path": "tokenizer.json"
+    },
+    {
+     "type": "file",
+     "oid": "6b53d4f2b480c9267ffc419c7628159d25f3072a",
+     "size": 805,
+     "path": "tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "84ef7fb594b5c0979e48bdeddb60a0adef33df0b",
+     "size": 798156,
+     "path": "vocab.json"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/openai/whisper-tiny.en?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "63314d6d49a956391544c94d",
+    "id": "openai/whisper-tiny.en",
+    "private": false,
+    "pipeline_tag": "automatic-speech-recognition",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "pytorch",
+     "tf",
+     "jax",
+     "safetensors",
+     "whisper",
+     "automatic-speech-recognition",
+     "audio",
+     "hf-asr-leaderboard",
+     "en",
+     "arxiv:2212.04356",
+     "license:apache-2.0",
+     "model-index",
+     "eval-results",
+     "endpoints_compatible",
+     "deploy:azure",
+     "region:us"
+    ],
+    "downloads": 177507,
+    "likes": 125,
+    "modelId": "openai/whisper-tiny.en",
+    "author": "openai",
+    "sha": "87c7102498dcde7456f24cfd30239ca606ed9063",
+    "lastModified": "2024-01-22T17:55:12.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "example_title": "Librispeech sample 1",
+      "src": "https://cdn-media.huggingface.co/speech_samples/sample1.flac"
+     },
+     {
+      "example_title": "Librispeech sample 2",
+      "src": "https://cdn-media.huggingface.co/speech_samples/sample2.flac"
+     }
+    ],
+    "model-index": [
+     {
+      "name": "whisper-tiny.en",
+      "results": [
+       {
+        "task": {
+         "name": "Automatic Speech Recognition",
+         "type": "automatic-speech-recognition"
+        },
+        "dataset": {
+         "name": "LibriSpeech (clean)",
+         "type": "librispeech_asr",
+         "config": "clean",
+         "split": "test",
+         "args": {
+          "language": "en"
+         }
+        },
+        "metrics": [
+         {
+          "name": "Test WER",
+          "type": "wer",
+          "value": 8.4372112320138,
+          "verified": false
+         }
+        ]
+       },
+       {
+        "task": {
+         "name": "Automatic Speech Recognition",
+         "type": "automatic-speech-recognition"
+        },
+        "dataset": {
+         "name": "LibriSpeech (other)",
+         "type": "librispeech_asr",
+         "config": "other",
+         "split": "test",
+         "args": {
+          "language": "en"
+         }
+        },
+        "metrics": [
+         {
+          "name": "Test WER",
+          "type": "wer",
+          "value": 14.857607503498356,
+          "verified": false
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "config": {
+     "architectures": [
+      "WhisperForConditionalGeneration"
+     ],
+     "model_type": "whisper",
+     "tokenizer_config": {
+      "bos_token": {
+       "__type": "AddedToken",
+       "content": "<|endoftext|>",
+       "lstrip": false,
+       "normalized": true,
+       "rstrip": false,
+       "single_word": false
+      },
+      "eos_token": {
+       "__type": "AddedToken",
+       "content": "<|endoftext|>",
+       "lstrip": false,
+       "normalized": true,
+       "rstrip": false,
+       "single_word": false
+      },
+      "unk_token": {
+       "__type": "AddedToken",
+       "content": "<|endoftext|>",
+       "lstrip": false,
+       "normalized": true,
+       "rstrip": false,
+       "single_word": false
+      },
+      "pad_token": null
+     }
+    },
+    "cardData": {
+     "language": [
+      "en"
+     ],
+     "tags": [
+      "audio",
+      "automatic-speech-recognition",
+      "hf-asr-leaderboard"
+     ],
+     "widget": [
+      {
+       "example_title": "Librispeech sample 1",
+       "src": "https://cdn-media.huggingface.co/speech_samples/sample1.flac"
+      },
+      {
+       "example_title": "Librispeech sample 2",
+       "src": "https://cdn-media.huggingface.co/speech_samples/sample2.flac"
+      }
+     ],
+     "model-index": [
+      {
+       "name": "whisper-tiny.en",
+       "results": [
+        {
+         "task": {
+          "name": "Automatic Speech Recognition",
+          "type": "automatic-speech-recognition"
+         },
+         "dataset": {
+          "name": "LibriSpeech (clean)",
+          "type": "librispeech_asr",
+          "config": "clean",
+          "split": "test",
+          "args": {
+           "language": "en"
+          }
+         },
+         "metrics": [
+          {
+           "name": "Test WER",
+           "type": "wer",
+           "value": 8.4372112320138,
+           "verified": false
+          }
+         ]
+        },
+        {
+         "task": {
+          "name": "Automatic Speech Recognition",
+          "type": "automatic-speech-recognition"
+         },
+         "dataset": {
+          "name": "LibriSpeech (other)",
+          "type": "librispeech_asr",
+          "config": "other",
+          "split": "test",
+          "args": {
+           "language": "en"
+          }
+         },
+         "metrics": [
+          {
+           "name": "Test WER",
+           "type": "wer",
+           "value": 14.857607503498356,
+           "verified": false
+          }
+         ]
+        }
+       ]
+      }
+     ],
+     "pipeline_tag": "automatic-speech-recognition",
+     "license": "apache-2.0"
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModelForSpeechSeq2Seq",
+     "pipeline_tag": "automatic-speech-recognition",
+     "processor": "AutoProcessor"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "added_tokens.json"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "flax_model.msgpack"
+     },
+     {
+      "rfilename": "generation_config.json"
+     },
+     {
+      "rfilename": "merges.txt"
+     },
+     {
+      "rfilename": "model.safetensors"
+     },
+     {
+      "rfilename": "normalizer.json"
+     },
+     {
+      "rfilename": "preprocessor_config.json"
+     },
+     {
+      "rfilename": "pytorch_model.bin"
+     },
+     {
+      "rfilename": "special_tokens_map.json"
+     },
+     {
+      "rfilename": "tf_model.h5"
+     },
+     {
+      "rfilename": "tokenizer.json"
+     },
+     {
+      "rfilename": "tokenizer_config.json"
+     },
+     {
+      "rfilename": "vocab.json"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "sanchit-gandhi/whisper-jax-spaces",
+     "lmz/candle-whisper",
+     "gobeldan/insanely-fast-whisper-webui",
+     "nvidia/audio-flamingo-2",
+     "microsoft/paza-bench",
+     "TencentARC/ImageConductor",
+     "speechbox/whisper-restore-punctuation",
+     "Edge0/GPA_DEMO",
+     "mfielding92/insanely-fast-whisper-webui-zero",
+     "innev/whisper-Base",
+     "ja-818/speech_and_text_emotion_recognition",
+     "shenyunhang/VITA-Audio",
+     "Steveeeeeeen/ASR-comparaison",
+     "mozilla-ai/speech-to-text-alignment",
+     "ghrua/repo-app",
+     "snyamson/audio_to_text_transcription",
+     "zanemotiwala/audio-to-text",
+     "DataDiva88/AutomatedProblemSolver_Final_Assignment",
+     "Steveeeeeeen/smallest-s2s",
+     "PushkarA07/Cover-Gen-audio2image",
+     "akshayballal/search_in_audio",
+     "robinwitch/SynTalker",
+     "Alesmikes/speech_and_text_emotion_recognition",
+     "radames/candle-whisper",
+     "XS5217/text-classification",
+     "xmadai/1bit_llama3_instruct_xmad_chatbot",
+     "xmadai/1bit_llama3_instruct_xmad_qa_batch",
+     "siddhartharyaai/MyPod_10",
+     "Ericboi229-gmx-co-uk/insanely-fast-whisper-webui",
+     "tusker123/accent_classifier",
+     "frimelle/RepeatAfterMe",
+     "shikhasrivastava0574/Mental-health_wellness-chatbot",
+     "build-small-hackathon/TheGrandTribunal",
+     "peteralexandercharles/whisper-restore-punctuation",
+     "KevlarVK/content_summarizer",
+     "Marioseq/openai-whisper-tiny.en",
+     "Rimi98/Relax-Teacher",
+     "YsnHdn/pfe_site",
+     "justus-tobias/ASR_Model_Comparison",
+     "siddhartharyaai/MyPod_Generator_6",
+     "siddhartharyaai/MyPod_9",
+     "Jwrockon/ArtemisAIWhisper",
+     "tudeplom/vits-tts",
+     "Nabeelbhat/Audio_Transcribe_App",
+     "SumantBobade/Audio_Transcription_and_Note_Making",
+     "Kiwo123/Speach2text_meeting_summarizer",
+     "chaitanyababu5803/voice2",
+     "SmilyAI-Nova/Low-latency-cpu-voice-chat",
+     "BeyondJawad/StudyMateAI",
+     "Kungumapriyaa/Civil-Project",
+     "Observer04/gaia-agent-submission",
+     "tiwarishwet1/SAHAI-Wellness-App",
+     "Ankana-15/CynoJokes",
+     "Keshav101/pronunciation-scorer",
+     "hugging-apps/gesturelsm",
+     "awacke1/ASR-openai-whisper-tiny.en",
+     "dimafatality/openai-whisper-tiny.en",
+     "PushkarA07/Cover-Gen-text2img",
+     "Mikael1995/openai-whisper-tiny.en",
+     "Mikky/openai-whisper-tiny.en",
+     "deadpool007/openai-whisper-tiny.en",
+     "kevinbednarek/openai-whisper-tiny.en",
+     "dperales/ITACA_Insurance_Core_v4",
+     "danielperales/ITACA_Insurace_NLP_v2",
+     "ericckfeng/whisper-Base-Clone",
+     "Cathaltwo/speechtotext",
+     "mzarco/openai-whisper-tiny.en",
+     "Htaneja/openai-whisper-tiny.en",
+     "Rakib/Bangla_ASR_Demo",
+     "franjay/openai-whisper-tiny.en",
+     "Teapack1/ASR_streaming",
+     "Padmavathi01/speech_to_text",
+     "zivzhao/insanely-fast-whisper-webui",
+     "harsh13333/TubeChat",
+     "eming/trans_voice_space",
+     "dllagas/testLLM",
+     "gosha2602/insanely-fast-whisper-webui",
+     "NelsonYT5753/FastWhisper",
+     "bhavanishankarpullela/CoSTA",
+     "justus-tobias/VoiceBot",
+     "ThreadAbort/insanely-fast-whisper-webui",
+     "Afrinetwork/stts",
+     "NeuraFusionAI/WhisperFast",
+     "Afrinetwork/stts1",
+     "raygiles3/Flask_Chat",
+     "raygiles3/speech_analyzer",
+     "ectofr/my-bert-model",
+     "Aston-xMAD/1bit_llama3_instruct_xmad_chatbot",
+     "Edmond98/stts",
+     "Satyam-Singh/S2T",
+     "Yanci/whisper-jax-test",
+     "Edmond98/stts1",
+     "alexanderander30/isanfredo",
+     "bistecglobal/whisper-resume",
+     "ziogianni/ABCNews_feed",
+     "yashnd/Transcript",
+     "aryankeesara/audiosummarymodel",
+     "leezhuuu/GLM-4-Voice",
+     "Okidok/GradioAudio",
+     "raghadsaeed018/speech_analyzer"
+    ],
+    "createdAt": "2022-09-26T06:57:49.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 37760256
+     },
+     "total": 37760256
+    },
+    "usedStorage": 906641368
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/openai/whisper-tiny.en/resolve/87c7102498dcde7456f24cfd30239ca606ed9063/model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/openai/whisper-tiny.en/blob/87c7102498dcde7456f24cfd30239ca606ed9063/model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/openai/whisper-tiny.en/resolve/87c7102498dcde7456f24cfd30239ca606ed9063/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

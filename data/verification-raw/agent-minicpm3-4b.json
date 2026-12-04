@@ -1,0 +1,161 @@
+{
+ "stack": "agent-minicpm3-4b",
+ "repo": "openbmb/MiniCPM3-4B-GGUF",
+ "revision": "816dc79b35f92827e0d2d87aacea3567e49661a8",
+ "fetchedAt": "2026-12-03T21:59:54.487Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/openbmb/MiniCPM3-4B-GGUF/tree/816dc79b35f92827e0d2d87aacea3567e49661a8?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "f15b49c2e62c6e52121f7b498c0b245512d97955",
+     "size": 1562,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "4bc34afbca2bb72b86e8ca4ead3c12576d23f490",
+     "size": 313,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "b6711a32365a0e4685f8e673265e47ed924f1924",
+     "size": 8150241344,
+     "lfs": {
+      "oid": "99f7fa5ed6425459c943d05af5c035cceb403c7ee25dc9113181fc38d19099db",
+      "size": 8150241344,
+      "pointerSize": 135
+     },
+     "xetHash": "94661df104e08516422912217663f85c253542367288a9414a7026448c12b806",
+     "path": "minicpm3-4b-fp16.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "65b8d04ebd916e0eccbdd888db18e6f91041e9d6",
+     "size": 2469791584,
+     "lfs": {
+      "oid": "64913247e927414ecf47fd3e9ea8e3f0c9acae293f583dfa7e24b8872e20fa4c",
+      "size": 2469791584,
+      "pointerSize": 135
+     },
+     "xetHash": "38ba78880c760363ccb50c8e3d3851ccfdbc5dcbb54560d6e032fe76ee051a83",
+     "path": "minicpm3-4b-q4_k_m.gguf"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/openbmb/MiniCPM3-4B-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "66eac182e36f5f181b99dbc4",
+    "id": "openbmb/MiniCPM3-4B-GGUF",
+    "private": false,
+    "tags": [
+     "gguf",
+     "en",
+     "zh",
+     "base_model:openbmb/MiniCPM3-4B",
+     "base_model:quantized:openbmb/MiniCPM3-4B",
+     "endpoints_compatible",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 1779,
+    "likes": 10,
+    "modelId": "openbmb/MiniCPM3-4B-GGUF",
+    "author": "openbmb",
+    "sha": "816dc79b35f92827e0d2d87aacea3567e49661a8",
+    "lastModified": "2024-09-18T14:10:41.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "language": [
+      "en",
+      "zh"
+     ],
+     "base_model": [
+      "openbmb/MiniCPM3-4B"
+     ]
+    },
+    "gguf": {
+     "total": 4073876000,
+     "architecture": "minicpm3",
+     "context_length": 32768,
+     "chat_template": "{% for message in messages %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+     "bos_token": "<s>",
+     "eos_token": "<|im_end|>",
+     "totalFileSize": 8150241344
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "minicpm3-4b-fp16.gguf"
+     },
+     {
+      "rfilename": "minicpm3-4b-q4_k_m.gguf"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "build-small-hackathon/townlet",
+     "build-small-hackathon/pocket-confidant",
+     "build-small-hackathon/scrubdata",
+     "Budlee/townlet"
+    ],
+    "createdAt": "2024-09-18T12:03:14.000Z",
+    "usedStorage": 10620032928
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/openbmb/MiniCPM3-4B-GGUF/resolve/816dc79b35f92827e0d2d87aacea3567e49661a8/minicpm3-4b-q4_k_m.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/openbmb/MiniCPM3-4B-GGUF/blob/816dc79b35f92827e0d2d87aacea3567e49661a8/minicpm3-4b-q4_k_m.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/openbmb/MiniCPM3-4B-GGUF/resolve/816dc79b35f92827e0d2d87aacea3567e49661a8/minicpm3-4b-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 31 metadata entries, chat template checked (196 characters)",
+   "evidence": "GGUF v3 · template=196 chars · suspicious=none",
+   "evidenceNote": "https://huggingface.co/openbmb/MiniCPM3-4B-GGUF/blob/816dc79b35f92827e0d2d87aacea3567e49661a8/minicpm3-4b-q4_k_m.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/openbmb/MiniCPM3-4B",
+   "cached": true,
+   "resolved": {
+    "repo": "openbmb/MiniCPM3-4B",
+    "lizenz": "apache-2.0",
+    "link": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha": "d6b14ddaefdb11c624dd75c3c779549bc90b08cb",
+    "gelesen": true
+   }
+  }
+ }
+}

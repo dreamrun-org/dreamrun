@@ -1,0 +1,273 @@
+{
+ "stack": "doc-donut",
+ "repo": "naver-clova-ix/donut-base",
+ "revision": "a959cf33c20e09215873e338299c900f57047c61",
+ "fetchedAt": "2026-12-03T22:00:12.437Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/naver-clova-ix/donut-base/tree/a959cf33c20e09215873e338299c900f57047c61?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "755356a054893aa3dbdb5ae3fec6a00637e6e3ae",
+     "size": 1344,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "e43b0f988953ae3a84b00331d0ccf5f7d51cb3cf",
+     "size": 10,
+     "path": ".gitignore"
+    },
+    {
+     "type": "file",
+     "oid": "bd9a30e3ec98d1c30f9993e21bf19c027399e2e2",
+     "size": 2197,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "5325925cdbee9be52a9068071e3c0273df399b3b",
+     "size": 71,
+     "path": "added_tokens.json"
+    },
+    {
+     "type": "file",
+     "oid": "c874ae903ef8f31852e3e326167318e882f023e2",
+     "size": 4742,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "62f8c700fe86e69fb3637fc29f8143468b9ea307",
+     "size": 362,
+     "path": "preprocessor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d93be0c0ee9bd53df90c2cfeb3bafeb22b903b78",
+     "size": 809168699,
+     "lfs": {
+      "oid": "749f6e487d0cdbd7362d8b6a909174b93506d8631da0d15a6108bb6512ad5f48",
+      "size": 809168699,
+      "pointerSize": 134
+     },
+     "xetHash": "7eb3d1ffb52f44f2d45c5b8fc18bd0fc026c5a48a944757cb958ac11110f74cc",
+     "path": "pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "95de5ce10bc8d04fe34a4b16525d76a9c3087c8d",
+     "size": 1296245,
+     "lfs": {
+      "oid": "cb9e3dce4c326195d08fc3dd0f7e2eee1da8595c847bf4c1a9c78b7a82d47e2d",
+      "size": 1296245,
+      "pointerSize": 132
+     },
+     "xetHash": "5412e38182dd04220c7e557016b088f97adafe32fb2d7fb32ebc06f3ef0f45a9",
+     "path": "sentencepiece.bpe.model"
+    },
+    {
+     "type": "file",
+     "oid": "62d07d7325c9a9b5eca71dd7feff75996a7822cc",
+     "size": 355,
+     "path": "special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "d4fdd792b870bf2a228327c8be7f34593c1bcd21",
+     "size": 4011031,
+     "path": "tokenizer.json"
+    },
+    {
+     "type": "file",
+     "oid": "68b83df603bc3b18aceebfed5ef4b72b2245bc42",
+     "size": 518,
+     "path": "tokenizer_config.json"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/naver-clova-ix/donut-base?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "62d6b65d67d25fd8948709de",
+    "id": "naver-clova-ix/donut-base",
+    "private": false,
+    "pipeline_tag": "image-to-text",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "pytorch",
+     "vision-encoder-decoder",
+     "image-text-to-text",
+     "donut",
+     "image-to-text",
+     "vision",
+     "arxiv:2111.15664",
+     "license:mit",
+     "endpoints_compatible",
+     "region:us"
+    ],
+    "downloads": 32053,
+    "likes": 260,
+    "modelId": "naver-clova-ix/donut-base",
+    "author": "naver-clova-ix",
+    "sha": "a959cf33c20e09215873e338299c900f57047c61",
+    "lastModified": "2022-08-13T08:27:12.000Z",
+    "gated": false,
+    "disabled": false,
+    "mask_token": "<mask>",
+    "model-index": null,
+    "config": {
+     "architectures": [
+      "VisionEncoderDecoderModel"
+     ],
+     "model_type": "vision-encoder-decoder",
+     "tokenizer_config": {
+      "bos_token": "<s>",
+      "cls_token": "<s>",
+      "eos_token": "</s>",
+      "mask_token": {
+       "__type": "AddedToken",
+       "content": "<mask>",
+       "lstrip": true,
+       "normalized": true,
+       "rstrip": false,
+       "single_word": false
+      },
+      "pad_token": "<pad>",
+      "sep_token": "</s>",
+      "unk_token": "<unk>"
+     }
+    },
+    "cardData": {
+     "license": "mit",
+     "tags": [
+      "donut",
+      "image-to-text",
+      "vision"
+     ]
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModelForMultimodalLM",
+     "pipeline_tag": "image-text-to-text",
+     "processor": "AutoTokenizer"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": ".gitignore"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "added_tokens.json"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "preprocessor_config.json"
+     },
+     {
+      "rfilename": "pytorch_model.bin"
+     },
+     {
+      "rfilename": "sentencepiece.bpe.model"
+     },
+     {
+      "rfilename": "special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer.json"
+     },
+     {
+      "rfilename": "tokenizer_config.json"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "to-be/invoice_document_headers_extraction_with_donut-OLD",
+     "Shak33l-UiRev/Ui-Rev-Doc-Model",
+     "opendatalab/UniMERNet-Demo",
+     "nikhilba/donut-ocr",
+     "jobtimc/donut-booking-gradio",
+     "wufan/unimer_demo",
+     "canaxx/donut-mrz",
+     "rodholguin/extractor-boletas-peru",
+     "Awarebeyond/receipt-donut-space",
+     "hswu/naver-clova-ix-donut-base",
+     "liampronan/naver-clova-ix-donut-base",
+     "DimaKoshman/MakingGraphsAccessible",
+     "v2run/data-analysis-ml",
+     "enjoysun/naver-clova-ix-donut-base",
+     "adbcode/donut-mrz",
+     "ITNovaML/sparrow-ml-itn",
+     "joemaatouk/sparrow-API",
+     "woodserino/petrockapi",
+     "Krrish4757/sparrow-ml",
+     "snek2byte/naver-clova-ix-donut-base",
+     "pearl1488/sparrow-ml",
+     "DSatishchandra/Vector_Text",
+     "ridahaha/ml",
+     "babeard1/recipe-digitizer",
+     "greene6517/Finetuned_donut_sroie",
+     "JohnTitor22/Unimernet_gradio",
+     "mantasviaz/donut-api",
+     "GiammaT/ocr-book-cover-parser",
+     "marcosremar2/mineru2",
+     "bhanu11sharma/rx-data-extractor",
+     "agusumriadi/smc-insight-bot",
+     "noumanjavaid/Ui-Rev-Doc-Model",
+     "Speedofmastery/orynxml-agents",
+     "kebson/donut-item-desc-extractor",
+     "vizan/ocr",
+     "Akumahebi/BE_demo",
+     "dnjswl/SafeEat-Korea",
+     "hskim-solv/bidmate-docagent",
+     "jo8780/ai-certificate",
+     "egozjulian/attest-ai-labs",
+     "to-be/invoice_document_headers_extraction_with_donut",
+     "medot26/ktp-ocr-demo"
+    ],
+    "createdAt": "2022-07-19T13:49:17.000Z",
+    "usedStorage": 14865929213
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/naver-clova-ix/donut-base/resolve/a959cf33c20e09215873e338299c900f57047c61/pytorch_model.bin",
+   "magic": "zip",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own picklescan: no dangerous globals in data.pkl inside the archive",
+    "evidence": "picklescan 1.0.4 · infected=0 · dangerous=0 · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/naver-clova-ix/donut-base/blob/a959cf33c20e09215873e338299c900f57047c61/pytorch_model.bin · data.pkl extracted via HTTP ranges",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "tool=picklescan 1.0.4\nmagic=zip\nfile=https://huggingface.co/naver-clova-ix/donut-base/resolve/a959cf33c20e09215873e338299c900f57047c61/pytorch_model.bin\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nDangerous globals: 0\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

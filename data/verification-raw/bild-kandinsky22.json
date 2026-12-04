@@ -1,0 +1,329 @@
+{
+ "stack": "bild-kandinsky22",
+ "repo": "kandinsky-community/kandinsky-2-2-decoder",
+ "revision": "9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3",
+ "fetchedAt": "2026-12-03T21:59:36.333Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/kandinsky-community/kandinsky-2-2-decoder/tree/9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "c86198cec21a46a9de1458689c6a2906906a8eca",
+     "size": 0,
+     "path": "movq"
+    },
+    {
+     "type": "directory",
+     "oid": "87898211890b449d20bf641de48e4f594c385c7e",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "32912c9f5bd06289593457f4ab541ba9268c5e65",
+     "size": 0,
+     "path": "unet"
+    },
+    {
+     "type": "file",
+     "oid": "c7d9f3332a950355d5a77d85000f05e6f45435ea",
+     "size": 1477,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "aa3cfb9d7e3ee1b42f027da07882f9f05f6799aa",
+     "size": 7343,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "5a972264977cf22a7fa8f94f652524452cb8d5cc",
+     "size": 250,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "f528255544b543c93e62dac5c8213529065d857c",
+     "size": 660,
+     "path": "movq/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "bea1563fad2cbc73a552de1f5d7be7484954a1a6",
+     "size": 271492131,
+     "lfs": {
+      "oid": "772e09739d742ddee6807add2d3c2fd2a32db53896b5d07a92c729d8c879ce59",
+      "size": 271492131,
+      "pointerSize": 134
+     },
+     "xetHash": "b4fa56d5b18dedeaf3e2b5291a28f807d8716d7299b5501bffe7d2d12713c4d6",
+     "path": "movq/diffusion_pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "b608bf891dbfe62d4418b04a833cd97984803a31",
+     "size": 271380364,
+     "lfs": {
+      "oid": "43a5860fea195a7116f2471396c5cc9535fade9b63c4857d8a192ffd924b7002",
+      "size": 271380364,
+      "pointerSize": 134
+     },
+     "xetHash": "45dce1b374a50442879bc49558d144e9e364489f2eed2be732c8b978db74c979",
+     "path": "movq/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "2d2c52ae4435424684e5543fc47097e0da597538",
+     "size": 317,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "c92ea50d8133ab738d896c8a7bc332745e7f2d60",
+     "size": 1665,
+     "path": "unet/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "764501f0d602bd7053a004b3fbad6e5cd115a2f5",
+     "size": 5012502249,
+     "lfs": {
+      "oid": "939ba7f0768b3414c82f148a0ae16b1ac63154c987cb7f017b5ac4648f3ed09a",
+      "size": 5012502249,
+      "pointerSize": 135
+     },
+     "xetHash": "e9432a71d3b39ca46cbb10a4e50a786b295743a51f0ee6d80c23105ebe778e8d",
+     "path": "unet/diffusion_pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "3f542003ac5de9c08fcbde4933e718ff86a73cd8",
+     "size": 5012309584,
+     "lfs": {
+      "oid": "3cc2f07442b9de0f18fb3f22247790872c094c4acc9dbe68552f96fd2e5c1ea1",
+      "size": 5012309584,
+      "pointerSize": 135
+     },
+     "xetHash": "81286ff768435864be94c04ab21771c8b41d63cd805f34aed37c5ddf92aa314a",
+     "path": "unet/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/kandinsky-community/kandinsky-2-2-decoder?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "64830a4f04f67f5f60621a32",
+    "id": "kandinsky-community/kandinsky-2-2-decoder",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "text-to-image",
+     "kandinsky",
+     "license:apache-2.0",
+     "diffusers:KandinskyV22Pipeline",
+     "region:us"
+    ],
+    "downloads": 1669,
+    "likes": 75,
+    "modelId": "kandinsky-community/kandinsky-2-2-decoder",
+    "author": "kandinsky-community",
+    "sha": "9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3",
+    "lastModified": "2023-10-09T11:32:52.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "KandinskyV22Pipeline"
+     }
+    },
+    "cardData": {
+     "license": "apache-2.0",
+     "prior": [
+      "kandinsky-community/kandinsky-2-2-prior"
+     ],
+     "tags": [
+      "text-to-image",
+      "kandinsky"
+     ],
+     "inference": false
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "movq/config.json"
+     },
+     {
+      "rfilename": "movq/diffusion_pytorch_model.bin"
+     },
+     {
+      "rfilename": "movq/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "unet/config.json"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.bin"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "6chan/Cobra",
+     "TencentARC/ColorFlow",
+     "jeasinema/UltraEdit-SD3",
+     "prs-eth/rollingdepth",
+     "pOpsPaper/pOps-space",
+     "OpenGenAI/parti-prompts-leaderboard",
+     "OpenGenAI/open-parti-prompts",
+     "rynmurdock/generative_recsys",
+     "hysts/Kandinsky-2-2",
+     "LTT/DiMeR",
+     "ECLIPSE-Community/ECLIPSE-Kandinsky-v2.2",
+     "ECLIPSE-Community/lambda-eclipse-personalized-t2i",
+     "theSure/Omnieraser",
+     "multimodalart/Cosmos-Predict2-2B",
+     "JoPmt/Img2Img_KskyV22_Interp_Guided",
+     "LTT/Kiss3DGen",
+     "fffiloni/Cobra",
+     "JunhaoZhuang/Cobra",
+     "xAbdoAT/kandinsky-community-kandinsky-2-2-decoder",
+     "educrpg/text2image2image",
+     "APGASU/RefEdit-SD3",
+     "buxiangzhiren/GeoRemover",
+     "Speedofmastery/orynxml-backend",
+     "FlowChef/RefEdit-SD3",
+     "Iralion/Generation_images",
+     "surabhic/ai-medical-poster-generator",
+     "jt5d/kandinsky-community-kandinsky-2-2-decoder",
+     "Edwardmonteirobr/kandinsky-community-kandinsky-2-2-decoder",
+     "lovelife94/kandinsky-community-kandinsky-2-2-decoder",
+     "abdeldroider/kandinsky-community-kandinsky-2-2-decoder",
+     "diffusers/benchmark-pt2.1",
+     "patrickvonplaten/parti-prompts-leaderboard",
+     "abdelrhman-mahmoud/demo",
+     "abdelrhman-mahmoud/demo_app",
+     "JoPmt/Txt2Img_KndsyV22_Cmbnd",
+     "sharma-kanishka/bg-changer",
+     "tranduy2610/test",
+     "svjack/ColorFlow",
+     "ev01ve/img.manip",
+     "ElliDimo/Arisfaces2",
+     "anonymous-upload-neurips-2025/PinPoint",
+     "awaisdero123/Image-to-image-awais",
+     "eftal/Cosmos-Predict2-2BASD",
+     "Speedofmastery/or",
+     "ballatraore/Text_to_Image",
+     "abdoulayee/Text_to_image",
+     "Dougaya/GENERATION_IMAGE",
+     "thierno3765/Text_to_image",
+     "Djouma224/image_generate",
+     "abdsaldia/Texte_to_image",
+     "amed-beko/Prediction_Image_Son_En_Genaral",
+     "AlphaSinthian/sinthian_prediction_text_to_image",
+     "Le-futur224/text_to_image",
+     "doumbouyasekou/image_generation",
+     "sy-savane/GenererUneImage",
+     "Hamsy/TEXT_TO_IMAGE",
+     "diallo62-gs/gs_gernation_images",
+     "Sandouno2003/Text_to_Image",
+     "oumarodd/TextImage",
+     "moustaphasidibe/text_to_image",
+     "Adracamara94/Generateur_une_Images_a_partir_de_Texte",
+     "greykingreys/generator_images",
+     "habajojo/text_image_model",
+     "Aissatou-0303-barry/texte_image",
+     "seawolf2357/eawolf2357-git",
+     "rectmedia/Qwen-Qwen-Image-Dock",
+     "DDM310/huii",
+     "Speedofmastery/yyhh",
+     "Speedofmastery/uhhjj",
+     "Speedofmastery/hhhhh",
+     "Speedofmastery/yyuujhu",
+     "Speedofmastery/yyuu-complete-ai",
+     "Speedofmastery/orynxml",
+     "Speedofmastery/orynxml-complete",
+     "Speedofmastery/orynxml-ai",
+     "RainZ156/ai-character-avatar",
+     "Sivamoorthi/avis_ai",
+     "Sivamoorthi/avis-ai",
+     "Shvabluk/image-generator",
+     "Sivamoorthi/avis",
+     "CHAITron/Cobra",
+     "Nilco991/Cobra",
+     "iosca/Omnieraser",
+     "David0326/Cobra",
+     "Henley2035/HenAi",
+     "Bruce76218/Cobra",
+     "sfpaul/Omnieraser",
+     "joashsam/henaiv2",
+     "klin20/Cobra_demo",
+     "facehuggingjay/ColorFlow",
+     "Vishnu-bot/silver-ornaments-agent",
+     "antoineDelacote/Texte_to_image",
+     "multimodalart/generative_recsys_test",
+     "freebg/cobra",
+     "imnotamr/advanced-text-to-image-generation"
+    ],
+    "createdAt": "2023-06-09T11:17:35.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 1253057288
+     },
+     "total": 1253057288
+    },
+    "usedStorage": 10567684328
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/kandinsky-community/kandinsky-2-2-decoder/resolve/9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3/unet/diffusion_pytorch_model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/kandinsky-community/kandinsky-2-2-decoder/blob/9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3/unet/diffusion_pytorch_model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/kandinsky-community/kandinsky-2-2-decoder/resolve/9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

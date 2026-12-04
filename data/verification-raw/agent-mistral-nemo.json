@@ -1,0 +1,560 @@
+{
+ "stack": "agent-mistral-nemo",
+ "repo": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+ "revision": "a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908",
+ "fetchedAt": "2026-12-03T21:59:54.673Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/Mistral-Nemo-Instruct-2407-GGUF/tree/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "4cf96376ea3b3e58b445f019566495e6aea900b3",
+     "size": 3456,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "54fd7145aaad73a89516e16075aa54ef1de4659d",
+     "size": 4435027072,
+     "lfs": {
+      "oid": "72194914c723b1126f104d62b73c6da6adb4e47686bf2dfafa5def42dcbb41e9",
+      "size": 4435027072,
+      "pointerSize": 135
+     },
+     "xetHash": "91df98624bd92a13589e7cdaa82b2b4bd31fd5383c68da193e2d67b8f53b5b97",
+     "path": "Mistral-Nemo-Instruct-2407-IQ2_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0f518f76befe797039f18ca0981c2d1227549eb1",
+     "size": 5722236032,
+     "lfs": {
+      "oid": "b695c69b285c17a602bb614b30c22e96100a9046681f4a773e231228ebc67a96",
+      "size": 5722236032,
+      "pointerSize": 135
+     },
+     "xetHash": "5d1a11e81b24d2d3ba8976f1ff67bcad27330bde571be6e14348226d6add76cc",
+     "path": "Mistral-Nemo-Instruct-2407-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0b2c8ee119f4e25f764de55a1110e1ef22210bf1",
+     "size": 5306492032,
+     "lfs": {
+      "oid": "d68db0c60a66623392422b134eade128b77458581d9dc845f06a5c7b7144193a",
+      "size": 5306492032,
+      "pointerSize": 135
+     },
+     "xetHash": "f75ce673f8ae62f1e079879234193488afc2982b9370bf71495cb4a94c54b125",
+     "path": "Mistral-Nemo-Instruct-2407-IQ3_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "dd0d4f523fa93da2bfe73d84465d92ed5d84ad39",
+     "size": 6742713472,
+     "lfs": {
+      "oid": "4635276546fba351d9567641e55dc35ab9bce7fdc04a6f513ebb522326d3f41d",
+      "size": 6742713472,
+      "pointerSize": 135
+     },
+     "xetHash": "c5cb709ca07da22c0522d21c9811a297d243bb5311b1d67f326d72e33a300c4c",
+     "path": "Mistral-Nemo-Instruct-2407-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "1ec86d75e6d7cd46990df0ed2597e2e043084663",
+     "size": 4791051392,
+     "lfs": {
+      "oid": "5a1a7b2df7e21d6a3e41a1d99f7c2e69892adf061d99e6b9353e920cf3f5acbb",
+      "size": 4791051392,
+      "pointerSize": 135
+     },
+     "xetHash": "c37ad409ceb36053a7c705b631842823342f7c5fc5a00988d7b95a95f5544db1",
+     "path": "Mistral-Nemo-Instruct-2407-Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c15f6d0c5622f590bee0ef9644607d7060e76444",
+     "size": 5446411392,
+     "lfs": {
+      "oid": "fafcdd92d1e5854b4564ab30c348ac9b227e7fad5a9516338f7f971ea2b93de2",
+      "size": 5446411392,
+      "pointerSize": 135
+     },
+     "xetHash": "00be13824e07dc9ad0ec842f13b47874712fb748d18aad9e2f8d80b901c6fc37",
+     "path": "Mistral-Nemo-Instruct-2407-Q2_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "ab7a7381a3213c7308200dbe860083ceeb976b86",
+     "size": 6561506432,
+     "lfs": {
+      "oid": "f9844586fc2809a6018bf6086753f655ce3528b38354d4b019eef5121938fd7c",
+      "size": 6561506432,
+      "pointerSize": 135
+     },
+     "xetHash": "f7be90db1429c6cea0b5ea78ff7bc58b26e20e82b8514e24691c73a20c9c4993",
+     "path": "Mistral-Nemo-Instruct-2407-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "e6a45c9621c1f4c788fda7568528d95671b7c071",
+     "size": 6083093632,
+     "lfs": {
+      "oid": "42a78c7db9dc76c049c985eca8b3a0a7c218607e226e132168728a53f5104cc9",
+      "size": 6083093632,
+      "pointerSize": 135
+     },
+     "xetHash": "878285c64e8062a049f5a02f1b9179f127c52f369a7d764e50b2ff47bcc40e10",
+     "path": "Mistral-Nemo-Instruct-2407-Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "03d80c5a1e6f601afcea304d1787b6383de66a5e",
+     "size": 5534229632,
+     "lfs": {
+      "oid": "feb33ad62929e746dd1ac857a76cad9ae8093e1a675c5edd17d3e7533840bbd4",
+      "size": 5534229632,
+      "pointerSize": 135
+     },
+     "xetHash": "f689f89c339e8a398572e6b95a7c4389ceb0dad4ba587a9f885e3eb7b0edcfb2",
+     "path": "Mistral-Nemo-Instruct-2407-Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f6edbe2491fd8adb18081b9becd05ae1c798e857",
+     "size": 7148708992,
+     "lfs": {
+      "oid": "768a20da7b0f99af2d5e09e0e63f667616a817d905012b78282b299289cd47d6",
+      "size": 7148708992,
+      "pointerSize": 135
+     },
+     "xetHash": "6bb09020225c97534bae01d7ec4e484a0fcc7e2e1075fcc0fe7ca0bc93986bc6",
+     "path": "Mistral-Nemo-Instruct-2407-Q3_K_XL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "6b96d6ea4dd22b0d93e2c71df70b46ad5ae42d9c",
+     "size": 7094641792,
+     "lfs": {
+      "oid": "cc7a72b30db1d9eac3ed7cab1f69d408621a01e12b4dc29a1c54639a74311017",
+      "size": 7094641792,
+      "pointerSize": 135
+     },
+     "xetHash": "b476916fe367e48095015fd6a9389eaa6eab2f564598ddfdb4d29a75b6191f72",
+     "path": "Mistral-Nemo-Instruct-2407-Q4_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "90c5ce657513e535e0ad72ef8d57386c4967824b",
+     "size": 7071704192,
+     "lfs": {
+      "oid": "594f996e64ca85803a391e506dde49d0f3cba16aea15880c2851052ebb090223",
+      "size": 7071704192,
+      "pointerSize": 135
+     },
+     "xetHash": "1edfd6bfe6cfe744858ae2358089de00836586d56de18f8bb21e03cb01533f20",
+     "path": "Mistral-Nemo-Instruct-2407-Q4_0_4_4.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "31fe13f069845cc20f2a1df59d00e9e1d96ce303",
+     "size": 7071704192,
+     "lfs": {
+      "oid": "035bda8d0fdd52cdf991ff8d34f3515f51849044f76fcfdb4da98f90bfb9092d",
+      "size": 7071704192,
+      "pointerSize": 135
+     },
+     "xetHash": "4e9596a4efb40aa20f178f8e9bbfe6bfd1cb2922bf48aabb7e133e3b0880057d",
+     "path": "Mistral-Nemo-Instruct-2407-Q4_0_4_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "06c9bb7df81990d470d9d45e0d6c5f468f4cf335",
+     "size": 7071704192,
+     "lfs": {
+      "oid": "7d4ca1fa31e8cdff20eb130565b897430427e8002631aaaeb2d420331ee0a5b2",
+      "size": 7071704192,
+      "pointerSize": 135
+     },
+     "xetHash": "53f9e28e3fb1dc4d43f852befe047410b894c3eb552ff47179de83a33b025a1f",
+     "path": "Mistral-Nemo-Instruct-2407-Q4_0_8_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "3eba987760b623ddae6c1e48c45829fe767448c0",
+     "size": 7975281792,
+     "lfs": {
+      "oid": "43e1d001f51830b2191d39c401fd266e1f0b875176069f8fd0cd6be4792dda5f",
+      "size": 7975281792,
+      "pointerSize": 135
+     },
+     "xetHash": "5588efb8a0912ec8000344c42f1caca078f6949a246378453bbef3e0337de0b8",
+     "path": "Mistral-Nemo-Instruct-2407-Q4_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "992f38b69cdba8fe241451d8be3220d94555f4f9",
+     "size": 7477208192,
+     "lfs": {
+      "oid": "7c1a10d202d8788dbe5628dc962254d10654c853cae6aaeca0618f05490d4a46",
+      "size": 7477208192,
+      "pointerSize": 135
+     },
+     "xetHash": "d0e60d50effe9d7a7ac9d0646872f0a040107a9f2789c89e77591f11991105e7",
+     "path": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "9c88d8dffc71bf3440a137a7212b27247857f914",
+     "size": 7120200832,
+     "lfs": {
+      "oid": "458c1775659eeb08647014ae91446c3646db098654e3054790f4ef3f354385c8",
+      "size": 7120200832,
+      "pointerSize": 135
+     },
+     "xetHash": "ee8ac8f8f972c4a2feb1b78d71773d5a99b26c2a62fa87791d8d43a1aed71157",
+     "path": "Mistral-Nemo-Instruct-2407-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "e6dd798588b1ef55812d247faeaba76ff48149aa",
+     "size": 9141822592,
+     "lfs": {
+      "oid": "2e0ccbeabb69988d93abc2e421589f6f8b10f56449c5e4fadc348a10eb652bd9",
+      "size": 9141822592,
+      "pointerSize": 135
+     },
+     "xetHash": "d4f85506c01c4f7ffd5100abc7c7213b512e00dfa89bf98631ad5fc3058295fb",
+     "path": "Mistral-Nemo-Instruct-2407-Q5_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "69d09725df77ead61aa182c327066cce3af2a170",
+     "size": 8727635072,
+     "lfs": {
+      "oid": "f2118506b57d31403cba021b476ceb95600cc278fbc2feeaaf884b6e64fa6ee5",
+      "size": 8727635072,
+      "pointerSize": 135
+     },
+     "xetHash": "71e727b5f2705a32ad2cf663d631c8268b2be7d0b3631a8ebcf2c3650035018e",
+     "path": "Mistral-Nemo-Instruct-2407-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7a0800e4c3663951d9eaa92c56c7f13a8e77ddfd",
+     "size": 8518739072,
+     "lfs": {
+      "oid": "4637aba0d49de640521d5072c639e18238856f2a51ecb0cb3cbba086ffcf1f91",
+      "size": 8518739072,
+      "pointerSize": 135
+     },
+     "xetHash": "37ab3ffa31e6886b9a96719c7a85ad94365dac79fdb11fa9509829022062466d",
+     "path": "Mistral-Nemo-Instruct-2407-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "22a0934894629ba2ce77443da20110aefe24214a",
+     "size": 10056213632,
+     "lfs": {
+      "oid": "da9ac0c204363b96dcfdfdf9fedea0d6dd0a923dee0e22bf589994e118482482",
+      "size": 10056213632,
+      "pointerSize": 136
+     },
+     "xetHash": "d3f51dd6d8b39027790ddad00b1adb46f6615bbdd778646579cab152a0d1fa8b",
+     "path": "Mistral-Nemo-Instruct-2407-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "86deaf08c2138035a0a3ca423553664c772ca8dd",
+     "size": 10381272192,
+     "lfs": {
+      "oid": "54dfc2a56db2cd63f1dca3645a7fe67743c1ccc80e0d21753d2d2854058dc4e6",
+      "size": 10381272192,
+      "pointerSize": 136
+     },
+     "xetHash": "a8b771b13d47bc13ec9f3180e59101faaa22446d21f562bc390a9aa59a45817d",
+     "path": "Mistral-Nemo-Instruct-2407-Q6_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "38c8de1bf4e0eeba7e75f8dc211c8ea4852e4861",
+     "size": 13022372992,
+     "lfs": {
+      "oid": "7985eab9b84d7d514253a53f372095d51f941f84a62cadaa0ccf6e1b3fbef494",
+      "size": 13022372992,
+      "pointerSize": 136
+     },
+     "xetHash": "156fea140371280f806189fc0175fb841cabb24746db295fbd172e2a69cc7092",
+     "path": "Mistral-Nemo-Instruct-2407-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4d68f3706dc61f2753b9f6b24c997ce800fa68e8",
+     "size": 24504279872,
+     "lfs": {
+      "oid": "816cde814bb83890089d08fbcf8e7268a622cd859e530fcee12442565cc7a964",
+      "size": 24504279872,
+      "pointerSize": 136
+     },
+     "xetHash": "a18239e882216b1044f9bf1db5ded87b9e53b0e1e6c48a85f2cded6ede948c61",
+     "path": "Mistral-Nemo-Instruct-2407-f16.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "a64f008507970bb1ce88e18cb01d1b36efebf91a",
+     "size": 48999012032,
+     "lfs": {
+      "oid": "95cd4c88a408cf0b4ce9c6132ee43324f4462056f38ada8da606e7bf824d1e06",
+      "size": 48999012032,
+      "pointerSize": 136
+     },
+     "xetHash": "4b2dd89e6b7cab4c665b3aada2a6ef7a26e9524cdd0510d80c94dd43e9942b75",
+     "path": "Mistral-Nemo-Instruct-2407-f32.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "411e1d0fd4b1bb20fceb3753e5349c669d1fee58",
+     "size": 7054418,
+     "lfs": {
+      "oid": "e4a024a3550a134fa76de0b4f55296f79f35719b00c71fbe1416f8c2df7328ef",
+      "size": 7054418,
+      "pointerSize": 132
+     },
+     "xetHash": "1e66494a5d844bb7046099b6e73c651a8b319498fe35eeba37da747e91d1610e",
+     "path": "Mistral-Nemo-Instruct-2407.imatrix"
+    },
+    {
+     "type": "file",
+     "oid": "b8b3c5647e519be454ecfef693726ce26ba0bf72",
+     "size": 10843,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/Mistral-Nemo-Instruct-2407-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "669932464ab3500b30940ff5",
+    "id": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "gguf",
+     "text-generation",
+     "en",
+     "fr",
+     "de",
+     "es",
+     "it",
+     "pt",
+     "ru",
+     "zh",
+     "ja",
+     "base_model:mistralai/Mistral-Nemo-Instruct-2407",
+     "base_model:quantized:mistralai/Mistral-Nemo-Instruct-2407",
+     "license:apache-2.0",
+     "endpoints_compatible",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 40869,
+    "likes": 141,
+    "modelId": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+    "author": "bartowski",
+    "sha": "a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908",
+    "lastModified": "2024-11-05T00:16:41.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "base_model": "mistralai/Mistral-Nemo-Instruct-2407",
+     "language": [
+      "en",
+      "fr",
+      "de",
+      "es",
+      "it",
+      "pt",
+      "ru",
+      "zh",
+      "ja"
+     ],
+     "license": "apache-2.0",
+     "pipeline_tag": "text-generation",
+     "quantized_by": "bartowski",
+     "extra_gated_description": "If you want to learn more about how we process your personal data, please read our <a href=\"https://mistral.ai/terms/\">Privacy Policy</a>."
+    },
+    "gguf": {
+     "total": 12247782400,
+     "architecture": "llama",
+     "context_length": 1024000,
+     "chat_template": "{%- if messages[0][\"role\"] == \"system\" %}\n    {%- set system_message = messages[0][\"content\"] %}\n    {%- set loop_messages = messages[1:] %}\n{%- else %}\n    {%- set loop_messages = messages %}\n{%- endif %}\n{%- if not tools is defined %}\n    {%- set tools = none %}\n{%- endif %}\n{%- set user_messages = loop_messages | selectattr(\"role\", \"equalto\", \"user\") | list %}\n\n{#- This block checks for alternating user/assistant messages, skipping tool calling messages #}\n{%- set ns = namespace() %}\n{%- set ns.index = 0 %}\n{%- for message in loop_messages %}\n    {%- if not (message.role == \"tool\" or message.role == \"tool_results\" or (message.tool_calls is defined and message.tool_calls is not none)) %}\n        {%- if (message[\"role\"] == \"user\") != (ns.index % 2 == 0) %}\n            {{- raise_exception(\"After the optional system message, conversation roles must alternate user/assistant/user/assistant/...\") }}\n        {%- endif %}\n        {%- set ns.index = ns.index + 1 %}\n    {%- endif %}\n{%- endfor %}\n\n{{- bos_token }}\n{%- for message in loop_messages %}\n    {%- if message[\"role\"] == \"user\" %}\n        {%- if tools is not none and (message == user_messages[-1]) %}\n            {{- \"[AVAILABLE_TOOLS][\" }}\n            {%- for tool in tools %}\n                {%- set tool = tool.function %}\n                {{- '{\"type\": \"function\", \"function\": {' }}\n                {%- for key, val in tool.items() if key != \"return\" %}\n                    {%- if val is string %}\n                        {{- '\"' + key + '\": \"' + val + '\"' }}\n                    {%- else %}\n                        {{- '\"' + key + '\": ' + val|tojson }}\n                    {%- endif %}\n                    {%- if not loop.last %}\n                        {{- \", \" }}\n                    {%- endif %}\n                {%- endfor %}\n                {{- \"}}\" }}\n                {%- if not loop.last %}\n                    {{- \", \" }}\n                {%- else %}\n                    {{- \"]\" }}\n                {%- endif %}\n            {%- endfor %}\n            {{- \"[/AVAILABLE_TOOLS]\" }}\n            {%- endif %}\n        {%- if loop.last and system_message is defined %}\n            {{- \"[INST]\" + system_message + \"\\n\\n\" + message[\"content\"] + \"[/INST]\" }}\n        {%- else %}\n            {{- \"[INST]\" + message[\"content\"] + \"[/INST]\" }}\n        {%- endif %}\n    {%- elif (message.tool_calls is defined and message.tool_calls is not none) %}\n        {{- \"[TOOL_CALLS][\" }}\n        {%- for tool_call in message.tool_calls %}\n            {%- set out = tool_call.function|tojson %}\n            {{- out[:-1] }}\n            {%- if not tool_call.id is defined or tool_call.id|length != 9 %}\n                {{- raise_exception(\"Tool call IDs should be alphanumeric strings with length 9!\") }}\n            {%- endif %}\n            {{- ', \"id\": \"' + tool_call.id + '\"}' }}\n            {%- if not loop.last %}\n                {{- \", \" }}\n            {%- else %}\n                {{- \"]\" + eos_token }}\n            {%- endif %}\n        {%- endfor %}\n    {%- elif message[\"role\"] == \"assistant\" %}\n        {{- message[\"content\"] + eos_token}}\n    {%- elif message[\"role\"] == \"tool_results\" or message[\"role\"] == \"tool\" %}\n        {%- if message.content is defined and message.content.content is defined %}\n            {%- set content = message.content.content %}\n        {%- else %}\n            {%- set content = message.content %}\n        {%- endif %}\n        {{- '[TOOL_RESULTS]{\"content\": ' + content|string + \", \" }}\n        {%- if not message.tool_call_id is defined or message.tool_call_id|length != 9 %}\n            {{- raise_exception(\"Tool call IDs should be alphanumeric strings with length 9!\") }}\n        {%- endif %}\n        {{- '\"call_id\": \"' + message.tool_call_id + '\"}[/TOOL_RESULTS]' }}\n    {%- else %}\n        {{- raise_exception(\"Only user and assistant roles are supported, with the exception of an initial optional system message!\") }}\n    {%- endif %}\n{%- endfor %}\n",
+     "bos_token": "<s>",
+     "eos_token": "</s>",
+     "totalFileSize": 24504279872
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-IQ2_M.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-IQ3_XS.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q2_K.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q2_K_L.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q3_K_XL.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q4_0.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q4_0_4_4.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q4_0_4_8.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q4_0_8_8.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q4_K_L.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q5_K_L.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q6_K.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q6_K_L.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-Q8_0.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-f16.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407-f32.gguf"
+     },
+     {
+      "rfilename": "Mistral-Nemo-Instruct-2407.imatrix"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "Steven10429/apply_lora_and_quantize",
+     "educatedlucifer12/whisper-ai",
+     "gba16326553/TestYE2",
+     "gufett0/Odi",
+     "eaglesarezzo/Odi",
+     "YZ-TAN/flask-llama",
+     "KBaba7/llama.cpp",
+     "rakhbb/votepurchase-crash",
+     "kines9661/whisper-ai",
+     "Kris1225/KRIS"
+    ],
+    "createdAt": "2024-07-18T15:18:30.000Z",
+    "usedStorage": 442127253782
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/resolve/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/blob/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/resolve/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 44 metadata entries, no embedded chat template",
+   "evidence": "GGUF v3 · 44 metadata entries · template=none",
+   "evidenceNote": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF/blob/a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908/Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/mistralai/Mistral-Nemo-Instruct-2407",
+   "cached": true,
+   "resolved": {
+    "repo": "mistralai/Mistral-Nemo-Instruct-2407",
+    "lizenz": "apache-2.0",
+    "link": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha": "04d8a90549d23fc6bd7f642064003592df51e9b3",
+    "gelesen": true
+   }
+  }
+ }
+}

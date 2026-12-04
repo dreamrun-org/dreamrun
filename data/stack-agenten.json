@@ -1,0 +1,1161 @@
+[
+  {
+    "name": "agent-qwen25-7b",
+    "titel": "Qwen 2.5 7B Agent",
+    "kurzbeschreibung": "Allrounder für Agenten mit verlässlichen Funktionsaufrufen.",
+    "beschreibung": "Qwen2.5-7B-Instruct ist auf Anweisungen und Funktionsaufrufe trainiert und passt auf viele Rechner. Das Bundle liefert das GGUF-Modell für llama.cpp und startet eine OpenAI-kompatible API, an die Agenten-Frameworks ihre Anfragen schicken. Die Tool-Aufrufe selbst setzt der Client um.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Docker installieren und rund 5 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Qwen 2.5 7B agent",
+      "kurzbeschreibung": "All-rounder for agents with reliable function calls.",
+      "beschreibung": "Qwen2.5-7B-Instruct is trained for instructions and function calls and fits many machines. The bundle ships the GGUF model for llama.cpp and starts an OpenAI-compatible API that agent frameworks can call. The client executes the tool calls themselves.",
+      "anleitung": [
+        "Install Docker and plan around 5 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "Qwen/Qwen2.5-7B-Instruct-GGUF",
+      "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
+      "datei": "qwen2.5-7b-instruct-q4_k_m-00001-of-00002.gguf",
+      "groesseGb": 4.36,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-qwen25-14b",
+    "titel": "Qwen 2.5 14B Agent",
+    "kurzbeschreibung": "Größerer Bruder für mehrstufige Aufgabenketten.",
+    "beschreibung": "Qwen2.5-14B-Instruct bringt mehr Kontextverständnis für längere Aufgabenketten mit. Das Modell ist in fünf GGUF-Teile aufgeteilt; llama.cpp lädt sie als eine Datei. Für Agenten mit vielen Zwischenschritten gedacht, braucht aber deutlich mehr Speicher als die 7B-Variante.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 16,
+    "vram": 11,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/Qwen/Qwen2.5-14B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Docker installieren und rund 9 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Qwen 2.5 14B agent",
+      "kurzbeschreibung": "The bigger sibling for multi-step task chains.",
+      "beschreibung": "Qwen2.5-14B-Instruct brings more context understanding for longer task chains. The model is split into five GGUF parts that llama.cpp loads as one file. Intended for agents with many intermediate steps, it needs noticeably more memory than the 7B variant.",
+      "anleitung": [
+        "Install Docker and plan around 9 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "Qwen/Qwen2.5-14B-Instruct-GGUF",
+      "revision": "b466e1f8c07172155743e8e1307507d8a4f91fbd",
+      "datei": "qwen2.5-14b-instruct-q4_k_m-00001-of-00003.gguf",
+      "groesseGb": 8.37,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 13,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-hermes-3-8b",
+    "titel": "Hermes 3 8B",
+    "kurzbeschreibung": "Llama-3.1-Finetune mit starkem Fokus auf Rollen und Tool-Nutzung.",
+    "beschreibung": "Hermes 3 basiert auf Llama 3.1 8B und ist auf mehrstufige Dialoge, Rollen und Werkzeugnutzung abgestimmt. Das GGUF-Repo enthält die Q4_K_M-Datei für llama.cpp. Die Lizenz ist die Llama-3-Lizenz, nicht MIT.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/NousResearch/Hermes-3-Llama-3.1-8B-GGUF",
+    "lizenz": "llama3",
+    "anleitung": [
+      "Docker installieren und rund 5 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Hermes 3 8B",
+      "kurzbeschreibung": "A Llama 3.1 fine-tune focused on roles and tool use.",
+      "beschreibung": "Hermes 3 builds on Llama 3.1 8B and is tuned for multi-turn dialogue, roles and tool use. The GGUF repo contains the Q4_K_M file for llama.cpp. Its licence is the Llama 3 licence, not MIT.",
+      "anleitung": [
+        "Install Docker and plan around 5 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "NousResearch/Hermes-3-Llama-3.1-8B-GGUF",
+      "revision": "307a5dfb59aa38d88b6cfd32f44b8ad7c1da9fb8",
+      "datei": "Hermes-3-Llama-3.1-8B.Q4_K_M.gguf",
+      "groesseGb": 4.58,
+      "lizenz": "llama3",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-llama31-8b",
+    "titel": "Llama 3.1 8B Instruct",
+    "kurzbeschreibung": "Meta-Referenzmodell mit sauberem Tool-Calling-Format.",
+    "beschreibung": "Llama 3.1 8B Instruct definiert ein eigenes Format für Funktionsaufrufe, das viele Clients bereits kennen. Das Bundle nutzt die GGUF-Fassung von bartowski, weil das Original-Repo bei Hugging Face gated ist. Lizenz: Llama 3.1 Community License.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+    "lizenz": "llama3.1",
+    "anleitung": [
+      "Docker installieren und rund 5 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Llama 3.1 8B Instruct",
+      "kurzbeschreibung": "Meta reference model with a clean tool-calling format.",
+      "beschreibung": "Llama 3.1 8B Instruct defines its own function-calling format that many clients already support. The bundle uses bartowski’s GGUF build because the original repo is gated on Hugging Face. Licence: Llama 3.1 Community License.",
+      "anleitung": [
+        "Install Docker and plan around 5 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
+      "revision": "bf5b95e96dac0462e2a09145ec66cae9a3f12067",
+      "datei": "Meta-Llama-3.1-8B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 4.58,
+      "lizenz": "llama3.1",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-mistral-nemo",
+    "titel": "Mistral Nemo 12B",
+    "kurzbeschreibung": "12B-Modell mit langem Kontext für Agenten mit viel Kontext.",
+    "beschreibung": "Mistral Nemo Instruct 2407 ist ein 12B-Modell mit langem Kontextfenster und Apache-2.0-Lizenz. Es eignet sich für Agenten, die längere Verläufe und Werkzeugausgaben mitschleppen. Die Q4_K_M-Datei ist rund 7 GB groß.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 16,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Docker installieren und rund 7 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Mistral Nemo 12B",
+      "kurzbeschreibung": "A 12B model with long context for context-heavy agents.",
+      "beschreibung": "Mistral Nemo Instruct 2407 is a 12B model with a long context window under Apache-2.0. It suits agents that carry longer histories and tool output. The Q4_K_M file is around 7 GB.",
+      "anleitung": [
+        "Install Docker and plan around 7 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Mistral-Nemo-Instruct-2407-GGUF",
+      "revision": "a2dd64a0a76ea1bdb2bb6ab6fa5496b003c7c908",
+      "datei": "Mistral-Nemo-Instruct-2407-Q4_K_M.gguf",
+      "groesseGb": 6.96,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 11,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-mistral-small-24b",
+    "titel": "Mistral Small 24B",
+    "kurzbeschreibung": "24B-Instruct-Modell für anspruchsvollere Planung.",
+    "beschreibung": "Mistral Small 24B Instruct 2501 ist auf Anweisungen, Coding und Funktionsaufrufe ausgelegt. Mit rund 14 GB in Q4_K_M richtet es sich an Rechner mit viel RAM oder 16 GB VRAM. Lizenz: Apache-2.0.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 32,
+    "vram": 16,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Mistral-Small-24B-Instruct-2501-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Docker installieren und rund 14 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Mistral Small 24B",
+      "kurzbeschreibung": "A 24B instruct model for more demanding planning.",
+      "beschreibung": "Mistral Small 24B Instruct 2501 targets instructions, coding and function calling. At around 14 GB in Q4_K_M it is aimed at machines with plenty of RAM or 16 GB VRAM. Licence: Apache-2.0.",
+      "anleitung": [
+        "Install Docker and plan around 14 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Mistral-Small-24B-Instruct-2501-GGUF",
+      "revision": "62a613c92d5a5f73bba6d348b51433b232c4640c",
+      "datei": "Mistral-Small-24B-Instruct-2501-Q4_K_M.gguf",
+      "groesseGb": 13.35,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 20,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-command-r7b",
+    "titel": "Command R7B",
+    "kurzbeschreibung": "Kompaktes RAG- und Tool-Modell von Cohere.",
+    "beschreibung": "Command R7B ist auf Retrieval, Zitate und Werkzeugnutzung ausgelegt und mit 7B Parametern verhältnismäßig klein. Die Lizenz CC-BY-NC-4.0 erlaubt keine kommerzielle Nutzung. Das Bundle enthält die Q4_K_M-Datei für llama.cpp.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/c4ai-command-r7b-12-2024-GGUF",
+    "lizenz": "cc-by-nc-4.0",
+    "anleitung": [
+      "Docker installieren und rund 5 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Command R7B",
+      "kurzbeschreibung": "Cohere’s compact RAG and tool model.",
+      "beschreibung": "Command R7B targets retrieval, citations and tool use at a modest 7B parameters. Its CC-BY-NC-4.0 licence does not allow commercial use. The bundle contains the Q4_K_M file for llama.cpp.",
+      "anleitung": [
+        "Install Docker and plan around 5 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/c4ai-command-r7b-12-2024-GGUF",
+      "revision": "bfc7a934c45cb839d84c8ca01d87f1cfa51aaa3f",
+      "datei": "c4ai-command-r7b-12-2024-Q4_K_M.gguf",
+      "groesseGb": 4.71,
+      "lizenz": "cc-by-nc-4.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-granite-31-8b",
+    "titel": "Granite 3.1 8B",
+    "kurzbeschreibung": "IBM-Modell mit klaren Werkzeug- und Zitatformaten.",
+    "beschreibung": "Granite 3.1 8B Instruct von IBM ist auf Unternehmensaufgaben, Werkzeugaufrufe und Zitate trainiert. Apache-2.0 und ein offenes GGUF-Repo machen es zu einer unkomplizierten Wahl für lokale Agenten. Die Datei ist rund 4,7 GB groß.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/granite-3.1-8b-instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Docker installieren und rund 5 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Granite 3.1 8B",
+      "kurzbeschreibung": "IBM model with explicit tool and citation formats.",
+      "beschreibung": "IBM’s Granite 3.1 8B Instruct is trained for enterprise tasks, tool calls and citations. Apache-2.0 and an open GGUF repo make it a straightforward choice for local agents. The file is about 4.7 GB.",
+      "anleitung": [
+        "Install Docker and plan around 5 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/granite-3.1-8b-instruct-GGUF",
+      "revision": "7a0f633d54069de889707a76353bc28b70361d9f",
+      "datei": "granite-3.1-8b-instruct-Q4_K_M.gguf",
+      "groesseGb": 4.6,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-phi-4",
+    "titel": "Phi-4 14B",
+    "kurzbeschreibung": "Kompaktes 14B-Modell mit Fokus auf Schlussfolgern.",
+    "beschreibung": "Phi-4 ist ein 14B-Modell von Microsoft, das stark auf Schlussfolgern und Mathematik ausgerichtet ist. Für Agenten interessant, wenn Zwischenschritte knapp und präzise sein sollen. Lizenz: MIT, Datei rund 8,6 GB.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 16,
+    "vram": 11,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/phi-4-GGUF",
+    "lizenz": "mit",
+    "anleitung": [
+      "Docker installieren und rund 9 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Phi-4 14B",
+      "kurzbeschreibung": "A compact 14B model focused on reasoning.",
+      "beschreibung": "Phi-4 is Microsoft’s 14B model with a strong focus on reasoning and mathematics. It is interesting for agents that need short, precise intermediate steps. Licence: MIT, file around 8.6 GB.",
+      "anleitung": [
+        "Install Docker and plan around 9 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/phi-4-GGUF",
+      "revision": "19cd65f97c2f1712a81c506611d3f9c94b16a1e1",
+      "datei": "phi-4-Q4_K_M.gguf",
+      "groesseGb": 8.43,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 13,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-glm4-9b",
+    "titel": "GLM-4 9B Chat",
+    "kurzbeschreibung": "Mehrsprachiges Chat-Modell mit Werkzeugnutzung.",
+    "beschreibung": "GLM-4-9B-Chat von Zhipu versteht Chinesisch und Englisch gut und unterstützt Werkzeugaufrufe. Das GGUF-Repo liefert die Q4_K_M-Datei für llama.cpp. Es gilt die GLM-4-Modelllizenz, nicht eine OSI-Lizenz.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 16,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/glm-4-9b-chat-GGUF",
+    "lizenz": "glm-4",
+    "anleitung": [
+      "Docker installieren und rund 6 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "GLM-4 9B Chat",
+      "kurzbeschreibung": "Multilingual chat model with tool use.",
+      "beschreibung": "Zhipu’s GLM-4-9B-Chat handles Chinese and English well and supports tool calls. The GGUF repo provides the Q4_K_M file for llama.cpp. The GLM-4 model licence applies, not an OSI licence.",
+      "anleitung": [
+        "Install Docker and plan around 6 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/glm-4-9b-chat-GGUF",
+      "revision": "74a33eafa149550a60bff0fdafcdd34caa6df9f0",
+      "datei": "glm-4-9b-chat-Q4_K_M.gguf",
+      "groesseGb": 5.82,
+      "lizenz": "glm-4",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 9,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-nemotron-mini-4b",
+    "titel": "Nemotron Mini 4B",
+    "kurzbeschreibung": "Kleines NVIDIA-Modell für einfache Werkzeugaufrufe.",
+    "beschreibung": "Nemotron-Mini-4B-Instruct ist ein kleines, auf Anweisungen und Werkzeugnutzung abgestimmtes Modell von NVIDIA. Mit rund 2,6 GB läuft es auch auf schwächeren Rechnern. Es gilt die NVIDIA Open Model License.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Nemotron-Mini-4B-Instruct-GGUF",
+    "lizenz": "nvidia-open-model-license",
+    "anleitung": [
+      "Docker installieren und rund 3 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Nemotron Mini 4B",
+      "kurzbeschreibung": "Small NVIDIA model for simple tool calls.",
+      "beschreibung": "Nemotron-Mini-4B-Instruct is a small NVIDIA model tuned for instructions and tool use. At around 2.6 GB it also runs on weaker machines. The NVIDIA Open Model License applies.",
+      "anleitung": [
+        "Install Docker and plan around 3 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Nemotron-Mini-4B-Instruct-GGUF",
+      "revision": "fb49cde090c86092d89905bea2ffc41c23c2615e",
+      "datei": "Nemotron-Mini-4B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 2.51,
+      "lizenz": "nvidia-open-model-license",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 5,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-deepseek-r1-8b",
+    "titel": "DeepSeek R1 Distill 8B",
+    "kurzbeschreibung": "Destillat mit sichtbaren Denkschritten.",
+    "beschreibung": "DeepSeek-R1-Distill-Llama-8B zeigt Zwischenschritte im Text und eignet sich für Aufgaben, bei denen der Weg zählt. Die Lizenz ist MIT, die Datei rund 4,7 GB. Für Agenten heißt das: mehr Kontextverbrauch durch Denkschritte.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF",
+    "lizenz": "mit",
+    "anleitung": [
+      "Docker installieren und rund 5 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "DeepSeek R1 Distill 8B",
+      "kurzbeschreibung": "A distilled model with visible reasoning steps.",
+      "beschreibung": "DeepSeek-R1-Distill-Llama-8B writes out intermediate steps and suits tasks where the path matters. The licence is MIT, the file around 4.7 GB. For agents this means more context spent on reasoning.",
+      "anleitung": [
+        "Install Docker and plan around 5 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF",
+      "revision": "935d400c2ed1a29cc2a1045df25ec7998fb4dfe4",
+      "datei": "DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf",
+      "groesseGb": 4.58,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-falcon3-10b",
+    "titel": "Falcon 3 10B",
+    "kurzbeschreibung": "10B-Modell aus den VAE mit offener Lizenz.",
+    "beschreibung": "Falcon3-10B-Instruct kommt von TII und deckt Chat, Coding und Werkzeugnutzung ab. Das GGUF-Repo liefert die Q4_K_M-Datei mit rund 6 GB. Es gilt die Falcon LLM License.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 16,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Falcon3-10B-Instruct-GGUF",
+    "lizenz": "falcon-llm-license",
+    "anleitung": [
+      "Docker installieren und rund 6 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Falcon 3 10B",
+      "kurzbeschreibung": "A 10B model from the UAE with an open licence.",
+      "beschreibung": "Falcon3-10B-Instruct comes from TII and covers chat, coding and tool use. The GGUF repo provides the Q4_K_M file at around 6 GB. The Falcon LLM License applies.",
+      "anleitung": [
+        "Install Docker and plan around 6 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Falcon3-10B-Instruct-GGUF",
+      "revision": "a826d55e0af24842680260d23f7221b6138c342a",
+      "datei": "Falcon3-10B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 5.86,
+      "lizenz": "falcon-llm-license",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 9,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-olmo2-7b",
+    "titel": "OLMo 2 7B",
+    "kurzbeschreibung": "Offenes Modell von Ai2 mit nachvollziehbaren Trainingsdaten.",
+    "beschreibung": "OLMo 2 7B Instruct von Allen AI ist vollständig offen dokumentiert, inklusive Trainingsdaten. Apache-2.0 und rund 4,3 GB machen es zu einer transparenten Basis für Agenten-Experimente.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/OLMo-2-1124-7B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Docker installieren und rund 5 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "OLMo 2 7B",
+      "kurzbeschreibung": "Ai2’s open model with traceable training data.",
+      "beschreibung": "Allen AI’s OLMo 2 7B Instruct is fully documented, including its training data. Apache-2.0 and around 4.3 GB make it a transparent base for agent experiments.",
+      "anleitung": [
+        "Install Docker and plan around 5 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/OLMo-2-1124-7B-Instruct-GGUF",
+      "revision": "01a56cca7da47f11851889af56ec36a9e75ceac8",
+      "datei": "OLMo-2-1124-7B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 4.16,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-exaone-35",
+    "titel": "EXAONE 3.5 7.8B",
+    "kurzbeschreibung": "LG-Modell mit Fokus auf mehrsprachige Anweisungen.",
+    "beschreibung": "EXAONE 3.5 7.8B Instruct von LG AI Research ist auf mehrsprachige Anweisungen und lange Dialoge ausgelegt. Die Q4_K_M-Datei ist rund 4,6 GB groß. Es gilt die EXAONE-Modelllizenz.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF",
+    "lizenz": "exaone",
+    "anleitung": [
+      "Docker installieren und rund 5 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "EXAONE 3.5 7.8B",
+      "kurzbeschreibung": "LG model focused on multilingual instructions.",
+      "beschreibung": "LG AI Research’s EXAONE 3.5 7.8B Instruct targets multilingual instructions and long dialogues. The Q4_K_M file is around 4.6 GB. The EXAONE model licence applies.",
+      "anleitung": [
+        "Install Docker and plan around 5 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/EXAONE-3.5-7.8B-Instruct-GGUF",
+      "revision": "d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe",
+      "datei": "EXAONE-3.5-7.8B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 4.44,
+      "lizenz": "exaone",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-aya-expanse-8b",
+    "titel": "Aya Expanse 8B",
+    "kurzbeschreibung": "Mehrsprachiges Modell für Agenten jenseits des Englischen.",
+    "beschreibung": "Aya Expanse 8B von Cohere for AI ist auf 23 Sprachen trainiert und für mehrsprachige Assistenten gedacht. Die Lizenz CC-BY-NC-4.0 schließt kommerzielle Nutzung aus. Die Q4_K_M-Datei ist rund 4,8 GB groß.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/aya-expanse-8b-GGUF",
+    "lizenz": "cc-by-nc-4.0",
+    "anleitung": [
+      "Docker installieren und rund 5 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Aya Expanse 8B",
+      "kurzbeschreibung": "Multilingual model for agents beyond English.",
+      "beschreibung": "Cohere for AI’s Aya Expanse 8B is trained on 23 languages and aimed at multilingual assistants. The CC-BY-NC-4.0 licence excludes commercial use. The Q4_K_M file is around 4.8 GB.",
+      "anleitung": [
+        "Install Docker and plan around 5 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/aya-expanse-8b-GGUF",
+      "revision": "f9d62ed0c58e6f2ae17975df990b1b8a4013b596",
+      "datei": "aya-expanse-8b-Q4_K_M.gguf",
+      "groesseGb": 4.71,
+      "lizenz": "cc-by-nc-4.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-qwen25-32b",
+    "titel": "Qwen 2.5 32B Agent",
+    "kurzbeschreibung": "Großes Modell für komplexe Werkzeugketten.",
+    "beschreibung": "Qwen2.5-32B-Instruct ist die größte Variante der 2.5-Reihe mit offenen Gewichten. In Q4_K_M sind es fünf Teile mit zusammen rund 19 GB; damit sind 32 GB RAM oder mehr sinnvoll. Für Agenten mit vielen Werkzeugen und langen Verläufen.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 32,
+    "vram": 21,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/Qwen/Qwen2.5-32B-Instruct-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Docker installieren und rund 19 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Qwen 2.5 32B agent",
+      "kurzbeschreibung": "Large model for complex tool chains.",
+      "beschreibung": "Qwen2.5-32B-Instruct is the largest open-weight variant of the 2.5 line. In Q4_K_M it is five parts totalling around 19 GB, so 32 GB RAM or more makes sense. For agents with many tools and long histories.",
+      "anleitung": [
+        "Install Docker and plan around 19 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "Qwen/Qwen2.5-32B-Instruct-GGUF",
+      "revision": "a15e3cc10f8bbb2c0af6f8f1f34a32e3b060c09d",
+      "datei": "qwen2.5-32b-instruct-q4_k_m-00001-of-00005.gguf",
+      "groesseGb": 18.49,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 26,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-gemma2-27b",
+    "titel": "Gemma 2 27B IT",
+    "kurzbeschreibung": "Googles 27B-Modell für anspruchsvolle Dialoge.",
+    "beschreibung": "Gemma 2 27B IT ist ein offenes Google-Modell mit starken Dialogfähigkeiten. Die Q4_K_M-Datei ist rund 16 GB groß und braucht entsprechend viel Speicher. Es gilt die Gemma-Lizenz von Google.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 32,
+    "vram": 18,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/gemma-2-27b-it-GGUF",
+    "lizenz": "gemma",
+    "anleitung": [
+      "Docker installieren und rund 16 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Gemma 2 27B IT",
+      "kurzbeschreibung": "Google’s 27B model for demanding dialogue.",
+      "beschreibung": "Gemma 2 27B IT is an open Google model with strong dialogue skills. The Q4_K_M file is around 16 GB and needs correspondingly much memory. Google’s Gemma licence applies.",
+      "anleitung": [
+        "Install Docker and plan around 16 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/gemma-2-27b-it-GGUF",
+      "revision": "a8874ad70a9d2ce99d6d41c25920b11bb330aecd",
+      "datei": "gemma-2-27b-it-Q4_K_M.gguf",
+      "groesseGb": 15.5,
+      "lizenz": "gemma",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 22,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-llama33-70b",
+    "titel": "Llama 3.3 70B",
+    "kurzbeschreibung": "Das große Meta-Modell für maximale Qualität.",
+    "beschreibung": "Llama 3.3 70B Instruct erreicht in vielen Aufgaben die Qualität deutlich größerer Modelle. In Q4_K_M sind es rund 40 GB, sinnvoll erst ab 64 GB RAM oder mehreren GPUs. Lizenz: Llama 3.3 Community License.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 64,
+    "vram": 42,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/bartowski/Llama-3.3-70B-Instruct-GGUF",
+    "lizenz": "llama3.3",
+    "anleitung": [
+      "Docker installieren und rund 40 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Llama 3.3 70B",
+      "kurzbeschreibung": "Meta’s large model for maximum quality.",
+      "beschreibung": "Llama 3.3 70B Instruct reaches the quality of much larger models on many tasks. In Q4_K_M it is around 40 GB, sensible only from 64 GB RAM or with multiple GPUs. Licence: Llama 3.3 Community License.",
+      "anleitung": [
+        "Install Docker and plan around 40 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "bartowski/Llama-3.3-70B-Instruct-GGUF",
+      "revision": "b6c5c9f176f3279204034e1d16d393105e95cb88",
+      "datei": "Llama-3.3-70B-Instruct-Q4_K_M.gguf",
+      "groesseGb": 39.6,
+      "lizenz": "llama3.3",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 55,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-qwen25-3b",
+    "titel": "Qwen 2.5 3B Agent",
+    "kurzbeschreibung": "Kleiner Agent-Baustein für Rechner mit wenig RAM.",
+    "beschreibung": "Qwen2.5-3B-Instruct ist die kleinste Variante, die noch zuverlässig Anweisungen befolgt. Mit rund 2 GB läuft sie auch auf Einsteiger-Hardware. Achtung: Für dieses Modell gilt die Qwen Research License, nicht Apache-2.0.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF",
+    "lizenz": "qwen-research",
+    "anleitung": [
+      "Docker installieren und rund 2 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Qwen 2.5 3B agent",
+      "kurzbeschreibung": "A small agent building block for low-memory machines.",
+      "beschreibung": "Qwen2.5-3B-Instruct is the smallest variant that still follows instructions reliably. At around 2 GB it runs on entry-level hardware too. Note: this model uses the Qwen Research License, not Apache-2.0.",
+      "anleitung": [
+        "Install Docker and plan around 2 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "Qwen/Qwen2.5-3B-Instruct-GGUF",
+      "revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
+      "datei": "qwen2.5-3b-instruct-q4_k_m.gguf",
+      "groesseGb": 1.96,
+      "lizenz": "qwen-research",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-mixtral-8x7b",
+    "titel": "Mixtral 8x7B",
+    "kurzbeschreibung": "Mixture-of-Experts-Modell mit 47B Gesamtparametern.",
+    "beschreibung": "Mixtral 8x7B Instruct aktiviert pro Token nur zwei von acht Experten, braucht aber Speicher für alle. Die Q4_K_M-Datei ist rund 25 GB groß. Lizenz: Apache-2.0.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 64,
+    "vram": 27,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/TheBloke/Mixtral-8x7B-Instruct-v0.1-GGUF",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Docker installieren und rund 25 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Mixtral 8x7B",
+      "kurzbeschreibung": "Mixture-of-experts model with 47B total parameters.",
+      "beschreibung": "Mixtral 8x7B Instruct activates only two of eight experts per token but needs memory for all of them. The Q4_K_M file is around 25 GB. Licence: Apache-2.0.",
+      "anleitung": [
+        "Install Docker and plan around 25 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "TheBloke/Mixtral-8x7B-Instruct-v0.1-GGUF",
+      "revision": "fa1d3835c5d45a3a74c0b68805fcdc133dba2b6a",
+      "datei": "mixtral-8x7b-instruct-v0.1.Q4_K_M.gguf",
+      "groesseGb": 24.63,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 35,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "agent-minicpm3-4b",
+    "titel": "MiniCPM3 4B",
+    "kurzbeschreibung": "Kompaktes Modell mit Funktionsaufrufen für kleine Geräte.",
+    "beschreibung": "MiniCPM3-4B von OpenBMB ist auf Funktionsaufrufe und mehrsprachige Dialoge ausgelegt und mit 4B Parametern klein. Die Q4_K_M-Datei ist rund 2,4 GB groß. Es gilt die MiniCPM Model License.",
+    "kategorie": "Agenten",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 8,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/ggml-org/llama.cpp",
+    "huggingface": "https://huggingface.co/openbmb/MiniCPM3-4B-GGUF",
+    "lizenz": "minicpm-model-license",
+    "anleitung": [
+      "Docker installieren und rund 3 GB freien Speicher einplanen.",
+      "Modell nach README laden und llama.cpp auf Port 8081 starten (OpenAI-kompatible API).",
+      "Agent oder Client mit http://127.0.0.1:8081/v1 verbinden; Tool-Aufrufe setzt der Client um."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "MiniCPM3 4B",
+      "kurzbeschreibung": "Compact model with function calling for small devices.",
+      "beschreibung": "OpenBMB’s MiniCPM3-4B targets function calling and multilingual dialogue at 4B parameters. The Q4_K_M file is around 2.4 GB. The MiniCPM Model License applies.",
+      "anleitung": [
+        "Install Docker and plan around 3 GB of free disk.",
+        "Fetch the model as described in the README and start llama.cpp on port 8081 (OpenAI-compatible API).",
+        "Point your agent or client at http://127.0.0.1:8081/v1; the client executes the tool calls."
+      ]
+    },
+    "fakten": {
+      "repo": "openbmb/MiniCPM3-4B-GGUF",
+      "revision": "816dc79b35f92827e0d2d87aacea3567e49661a8",
+      "datei": "minicpm3-4b-q4_k_m.gguf",
+      "groesseGb": 2.3,
+      "lizenz": "minicpm-model-license",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "Q4_K_M",
+      "format": "gguf",
+      "engine": "llama.cpp",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 5,
+      "geprueftAm": "2026-12-03"
+    }
+  }
+]

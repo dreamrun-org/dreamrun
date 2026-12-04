@@ -1,0 +1,515 @@
+{
+ "stack": "agent-deepseek-r1-8b",
+ "repo": "bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF",
+ "revision": "935d400c2ed1a29cc2a1045df25ec7998fb4dfe4",
+ "fetchedAt": "2026-12-03T21:59:49.536Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF/tree/935d400c2ed1a29cc2a1045df25ec7998fb4dfe4?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "a1f81920f41f51f03ce62796133da58bd3a3798d",
+     "size": 3423,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "30b0c79fade25936babce08d112fc8f491d4a9a0",
+     "size": 2948283232,
+     "lfs": {
+      "oid": "412416e0ab66254cb08ff5724e74e4ebc00ec311be0d4c51475e2ca95fe4e1ca",
+      "size": 2948283232,
+      "pointerSize": 135
+     },
+     "xetHash": "28afca4c37ccca17721221af5d6e16ea06eccefaaba7e9d2da24885028878a2a",
+     "path": "DeepSeek-R1-Distill-Llama-8B-IQ2_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d3a675d3b63b0098c383a15a17074891668aa444",
+     "size": 3784825696,
+     "lfs": {
+      "oid": "ba209188ab5db248d7033ab33b5f1044b48a1bc9886b85d5485304b1ca148f54",
+      "size": 3784825696,
+      "pointerSize": 135
+     },
+     "xetHash": "ab76e476de78ef71ed2b5b25eab503b5171dba56717efd655c8fa0bc19b8802f",
+     "path": "DeepSeek-R1-Distill-Llama-8B-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "44ebc94adf3a22082007aa411ee486d5626bb099",
+     "size": 3518749536,
+     "lfs": {
+      "oid": "8b42e58abdc61ee61143e6ac41604ca4a78b9bc223045f56d3f8956c35145f81",
+      "size": 3518749536,
+      "pointerSize": 135
+     },
+     "xetHash": "2f264f61f84a9fb23d788e2d5494e4e4879a380e780b98655501e4e4eb808b62",
+     "path": "DeepSeek-R1-Distill-Llama-8B-IQ3_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0a1e909fa97cfccd4c36d1bbee5f6531904f10bb",
+     "size": 4677991264,
+     "lfs": {
+      "oid": "8b25ad73b47fabb8689f9a6f57f707c792964aa8e1ce43fb7881efab22339b44",
+      "size": 4677991264,
+      "pointerSize": 135
+     },
+     "xetHash": "40b0ede26dbc08a180a0df0dfc10b873631663edd7e1f3edf5f084a9c9761a2b",
+     "path": "DeepSeek-R1-Distill-Llama-8B-IQ4_NL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0f484c5b7c9824dbc48d8ae44ed65cce78c77a3b",
+     "size": 4447664992,
+     "lfs": {
+      "oid": "a076a5f7e48a054067d420c32740e1e63b425e1318a9a4eba89024906d67adcd",
+      "size": 4447664992,
+      "pointerSize": 135
+     },
+     "xetHash": "96f26c3b8a57f3974b001c5856e5596e39d6a8d037db6185198b074e305b8b3c",
+     "path": "DeepSeek-R1-Distill-Llama-8B-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "bed12155738d4150550b8c03964e949e4744e570",
+     "size": 3179133792,
+     "lfs": {
+      "oid": "3a7e3487797b3b72bfb5506cddb510311c5f6070e1697499010b821edcc9bba5",
+      "size": 3179133792,
+      "pointerSize": 135
+     },
+     "xetHash": "2451f584379d960ba1e84fbb03418b65a7012bd84e95d898b3257f09e6f58eb1",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2bd0d26cce8b5210c1eac8221482b0578d769253",
+     "size": 3692157792,
+     "lfs": {
+      "oid": "0365f315c479670b71a1a4b03abe3bffa55afbec043e146488b1d9fba1c1cbea",
+      "size": 3692157792,
+      "pointerSize": 135
+     },
+     "xetHash": "960e704f27940c7cb24ae975b987fb9b0e6a8ab80fc2c682214ca3aa73071547",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q2_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "bda2584113289513d482ee10f3c0e9cd5e58e56e",
+     "size": 4321958752,
+     "lfs": {
+      "oid": "d14b69b5c7be9b1485384f012f489fcacd2f3c52001ebe4d1ecf0fe0bcf51843",
+      "size": 4321958752,
+      "pointerSize": 135
+     },
+     "xetHash": "5f00de0a0b3779663777d650b318923ce2dc0a556e504a8546efd01d2d44191e",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "1a39f62c42162e7a58b799a50a992f63612b45a5",
+     "size": 4018920288,
+     "lfs": {
+      "oid": "482c86c5ba38ce5cd19128cea057538aedad14fc4e5e1ffb9b112965b81a598b",
+      "size": 4018920288,
+      "pointerSize": 135
+     },
+     "xetHash": "50e4a2aec5ced23eddd09d43bcdb571c0a5a85cef109e41f81400c796a56766f",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "eeae4b0bf65b201c73606a752763881495ace3c9",
+     "size": 3664501600,
+     "lfs": {
+      "oid": "edf43a1fbf6dd76d243d60a7b0335ec80b379885024db56ef71dca78e562f7ff",
+      "size": 3664501600,
+      "pointerSize": 135
+     },
+     "xetHash": "a600c7d1ee86f896816520ec32e6d03f28bcf9b6bcf8c53ce5a3887093b45f30",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2be6b584eec12a9d3c96c723a020792e711d2889",
+     "size": 4781628256,
+     "lfs": {
+      "oid": "40d880cc330d58bc8d6cf0cbafafbd1b1f783ecf2730479ffdc7de95f07e7906",
+      "size": 4781628256,
+      "pointerSize": 135
+     },
+     "xetHash": "249505835e087ed18ec70d725550b634a57f3bc69e186437273340f746131139",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q3_K_XL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "fb1381e3b3e81fb96cffa3141df229bf5dac0a9b",
+     "size": 4675894112,
+     "lfs": {
+      "oid": "0eb93e436ac8beec18aceb958c120d282cb2cf5451b23185e7be268fe9d375cc",
+      "size": 4675894112,
+      "pointerSize": 135
+     },
+     "xetHash": "61d32c7c001ef976e6843a6e9753ceaf398f66c17fb9d0c0cc23ff8135608922",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q4_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "45629b84ab5f124096dda57abd93dfacf945adb2",
+     "size": 5130255200,
+     "lfs": {
+      "oid": "d673d118541cabe72ce17deff6a0d34fcd97ec25ff9a8997575f2cb28395da43",
+      "size": 5130255200,
+      "pointerSize": 135
+     },
+     "xetHash": "455033c603d66c733964d954648936b88aaa84d8ecf854e3454419416fd2bfa7",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q4_1.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "ba66bd13a45b3702adbf14ca712a275461658a5d",
+     "size": 5310634848,
+     "lfs": {
+      "oid": "75bfee2fb42bb1a53d2056380140b26edf320ef2eada7d6d412fa6ac530b90dc",
+      "size": 5310634848,
+      "pointerSize": 135
+     },
+     "xetHash": "58c58fe4bda907210aadc117405255c34f9f760258249c02668c675c73b71761",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q4_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7b1ef03702174eb1b8e341237490d7a701130bfe",
+     "size": 4920736608,
+     "lfs": {
+      "oid": "87bcba20b4846d8dadf753d3ff48f9285d131fc95e3e0e7e934d4f20bc896f5d",
+      "size": 4920736608,
+      "pointerSize": 135
+     },
+     "xetHash": "c0d0fb9ffe810282d5de63ac583ad8e30d3c34ed557c7cb3c48addae372a9a81",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "ada4140a1189d8f574906bad7b18ed24de6b7d8f",
+     "size": 4692671328,
+     "lfs": {
+      "oid": "89cfcce9b4d2855f0e6dfa8c6c14e664e7a45739e1a9eb1bc6265ebee41406a8",
+      "size": 4692671328,
+      "pointerSize": 135
+     },
+     "xetHash": "05d78fd2713551de4d0f5d1509693692112908e9c089c6e8333e3dee8b065960",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c74c608f8a1ed6fc63ea502cab75dcf6a3780a7d",
+     "size": 6057220960,
+     "lfs": {
+      "oid": "f224b08e2acaca8104bc4e1e5c259360a9c307bfe1235f3e2965c356606c6c42",
+      "size": 6057220960,
+      "pointerSize": 135
+     },
+     "xetHash": "eef19c365db9b1bec6417c8199257f22faa55aee6386fb1e60cce2788f882751",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q5_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0ec0145f8cd93902f910669c733ce54dfc807fb4",
+     "size": 5732989792,
+     "lfs": {
+      "oid": "645ceebaea72fddbc8941a9e1377e2b19f90513e53e7237d95d0b6069cb8add0",
+      "size": 5732989792,
+      "pointerSize": 135
+     },
+     "xetHash": "15be93c9688adf002d3259d7600e105f8aae5361438fdc220b497b816203067a",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "46e05269ebd187487d2a2b8162e5ed9bf361ebff",
+     "size": 5599296352,
+     "lfs": {
+      "oid": "a2c223f7422d88fbcea40df7942961f741244062b46928ff2c2b59fba753569c",
+      "size": 5599296352,
+      "pointerSize": 135
+     },
+     "xetHash": "3d9467268a7ac5addba370cfb322ba7c82b40f6d5d5e7017338f046c818513a6",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "df6d926b282daeaf483bb8e72e98d2c570e3d9ab",
+     "size": 6596008800,
+     "lfs": {
+      "oid": "41bafde272416bb491448328dd4cf6d1bea03859eb2d3b90e846eb26e7b9f8d0",
+      "size": 6596008800,
+      "pointerSize": 135
+     },
+     "xetHash": "8bef7373d2dd37b10c9ddad9e50e70355b306002b46096c9794172309d5ad29f",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "14f87a4ae0c3ab2d8abc679507ded419a9a9b9cc",
+     "size": 6850468704,
+     "lfs": {
+      "oid": "0e1fd1646250667de1aabb5bd952d8a5d5e32461dbabfd927c36729a4753d541",
+      "size": 6850468704,
+      "pointerSize": 135
+     },
+     "xetHash": "618024c9ba5d9414bc9af1d47c73a680e813e8882d0ff4c0c6f0427b9147f0a8",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q6_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "411d28a6f626ca87f26b9db8f2b1670a9e9325cf",
+     "size": 8540773216,
+     "lfs": {
+      "oid": "f22cd382e5829e82ad034887aa58fbadb929546191828a6a16a444a83089080e",
+      "size": 8540773216,
+      "pointerSize": 135
+     },
+     "xetHash": "6a099aae6633b5278383cac67eea8161982f3245c701005d3593b77f7eeb2650",
+     "path": "DeepSeek-R1-Distill-Llama-8B-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "e87595ede85703d23b469568fe477f98c683f94c",
+     "size": 16068893536,
+     "lfs": {
+      "oid": "72b213c02ca41f2ca0933fb42f5872da74f291deeb43147f1bcd12ec06aa6185",
+      "size": 16068893536,
+      "pointerSize": 136
+     },
+     "xetHash": "4117a5e55b2764be0c3dc6f5e80bddbb589cfa19dbe9d9578b5a95eb154c698c",
+     "path": "DeepSeek-R1-Distill-Llama-8B-f16.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "197b6fe57ffa7a735f22b3c46068c3e7214c309d",
+     "size": 32128883264,
+     "lfs": {
+      "oid": "658978fc583fa6da4194bf9bd596bdc782aab527a6eae572c432a69751139982",
+      "size": 32128883264,
+      "pointerSize": 136
+     },
+     "xetHash": "68e415bf530cb3c0c70a0b1383007ed63e6c1db0e3741e50337d04426bc35735",
+     "path": "DeepSeek-R1-Distill-Llama-8B-f32.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "fd50ac2a9ce8e2c40cd61744c845ba5717e8bfc0",
+     "size": 4988170,
+     "lfs": {
+      "oid": "36a19b9ae01773cab755c5443c9b91a02f8b21eb6c2ab803673fc9f7842d9e48",
+      "size": 4988170,
+      "pointerSize": 132
+     },
+     "xetHash": "a59cb1ae0a699cf46d3ee91387c92eb2b7fdaa9c07d2394aa074df08007ad7e2",
+     "path": "DeepSeek-R1-Distill-Llama-8B.imatrix"
+    },
+    {
+     "type": "file",
+     "oid": "61b6f65e83f1c4eec1cc6da7551383a400a4c570",
+     "size": 14190,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "678e6343cc06f797146d6ab5",
+    "id": "bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "gguf",
+     "text-generation",
+     "base_model:deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+     "base_model:quantized:deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+     "endpoints_compatible",
+     "region:us",
+     "imatrix",
+     "conversational"
+    ],
+    "downloads": 27925,
+    "likes": 53,
+    "modelId": "bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF",
+    "author": "bartowski",
+    "sha": "935d400c2ed1a29cc2a1045df25ec7998fb4dfe4",
+    "lastModified": "2025-01-22T15:19:31.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "quantized_by": "bartowski",
+     "pipeline_tag": "text-generation",
+     "base_model": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B"
+    },
+    "gguf": {
+     "total": 8030261312,
+     "architecture": "llama",
+     "context_length": 131072,
+     "quantize_imatrix_file": "/models_out/DeepSeek-R1-Distill-Llama-8B-GGUF/DeepSeek-R1-Distill-Llama-8B.imatrix",
+     "chat_template": "{% if not add_generation_prompt is defined %}{% set add_generation_prompt = false %}{% endif %}{% set ns = namespace(is_first=false, is_tool=false, is_output_first=true, system_prompt='') %}{%- for message in messages %}{%- if message['role'] == 'system' %}{% set ns.system_prompt = message['content'] %}{%- endif %}{%- endfor %}{{bos_token}}{{ns.system_prompt}}{%- for message in messages %}{%- if message['role'] == 'user' %}{%- set ns.is_tool = false -%}{{'<｜User｜>' + message['content']}}{%- endif %}{%- if message['role'] == 'assistant' and message['content'] is none %}{%- set ns.is_tool = false -%}{%- for tool in message['tool_calls']%}{%- if not ns.is_first %}{{'<｜Assistant｜><｜tool▁calls▁begin｜><｜tool▁call▁begin｜>' + tool['type'] + '<｜tool▁sep｜>' + tool['function']['name'] + '\\n' + '```json' + '\\n' + tool['function']['arguments'] + '\\n' + '```' + '<｜tool▁call▁end｜>'}}{%- set ns.is_first = true -%}{%- else %}{{'\\n' + '<｜tool▁call▁begin｜>' + tool['type'] + '<｜tool▁sep｜>' + tool['function']['name'] + '\\n' + '```json' + '\\n' + tool['function']['arguments'] + '\\n' + '```' + '<｜tool▁call▁end｜>'}}{{'<｜tool▁calls▁end｜><｜end▁of▁sentence｜>'}}{%- endif %}{%- endfor %}{%- endif %}{%- if message['role'] == 'assistant' and message['content'] is not none %}{%- if ns.is_tool %}{{'<｜tool▁outputs▁end｜>' + message['content'] + '<｜end▁of▁sentence｜>'}}{%- set ns.is_tool = false -%}{%- else %}{% set content = message['content'] %}{% if '</think>' in content %}{% set content = content.split('</think>')[-1] %}{% endif %}{{'<｜Assistant｜>' + content + '<｜end▁of▁sentence｜>'}}{%- endif %}{%- endif %}{%- if message['role'] == 'tool' %}{%- set ns.is_tool = true -%}{%- if ns.is_output_first %}{{'<｜tool▁outputs▁begin｜><｜tool▁output▁begin｜>' + message['content'] + '<｜tool▁output▁end｜>'}}{%- set ns.is_output_first = false %}{%- else %}{{'\\n<｜tool▁output▁begin｜>' + message['content'] + '<｜tool▁output▁end｜>'}}{%- endif %}{%- endif %}{%- endfor -%}{% if ns.is_tool %}{{'<｜tool▁outputs▁end｜>'}}{% endif %}{% if add_generation_prompt and not ns.is_tool %}{{'<｜Assistant｜>'}}{% endif %}",
+     "bos_token": "<｜begin▁of▁sentence｜>",
+     "eos_token": "<｜end▁of▁sentence｜>",
+     "totalFileSize": 16068893536
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-IQ2_M.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-IQ3_XS.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-IQ4_NL.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q2_K.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q2_K_L.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q3_K_XL.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q4_0.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q4_1.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q4_K_L.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q5_K_L.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q6_K.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q6_K_L.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-Q8_0.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-f16.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B-f32.gguf"
+     },
+     {
+      "rfilename": "DeepSeek-R1-Distill-Llama-8B.imatrix"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "Nishant51/code-yug"
+    ],
+    "createdAt": "2025-01-20T14:52:51.000Z",
+    "usedStorage": 155345530090
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF/resolve/935d400c2ed1a29cc2a1045df25ec7998fb4dfe4/DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF/blob/935d400c2ed1a29cc2a1045df25ec7998fb4dfe4/DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF/resolve/935d400c2ed1a29cc2a1045df25ec7998fb4dfe4/DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 32 metadata entries, no embedded chat template",
+   "evidence": "GGUF v3 · 32 metadata entries · template=none",
+   "evidenceNote": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Llama-8B-GGUF/blob/935d400c2ed1a29cc2a1045df25ec7998fb4dfe4/DeepSeek-R1-Distill-Llama-8B-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+   "cached": true,
+   "resolved": {
+    "repo": "deepseek-ai/DeepSeek-R1-Distill-Llama-8B",
+    "lizenz": "mit",
+    "link": "https://huggingface.co/deepseek-ai/DeepSeek-R1-Distill-Llama-8B/blob/6a6f4aa4197940add57724a7707d069478df56b1/LICENSE",
+    "sha": "6a6f4aa4197940add57724a7707d069478df56b1",
+    "gelesen": true
+   }
+  }
+ }
+}

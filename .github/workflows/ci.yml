@@ -1,0 +1,66 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ci-${{ github.workflow }}-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Types, build, manifests and translations
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - name: Check out the repository
+        uses: actions/checkout@v4
+
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: "24"
+
+      - name: Set up Bun
+        uses: oven-sh/setup-bun@v2
+
+      - name: Install dependencies
+        run: |
+          if command -v bun >/dev/null 2>&1; then
+            bun install --frozen-lockfile
+          else
+            # bun.lock is the lockfile in this repository; there is no package-lock.json,
+            # so npm ci cannot be used as a fallback.
+            npm install --no-audit --no-fund
+          fi
+
+      - name: Type check
+        run: ./node_modules/.bin/tsc --noEmit
+
+      - name: Build the site
+        run: bun run build
+
+      - name: Lint shell scripts
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y shellcheck
+          shellcheck -S warning public/downloads/*/start.sh
+
+      - name: Lint YAML manifests
+        run: |
+          python3 -m pip install --user yamllint
+          ~/.local/bin/yamllint -d '{extends: default, rules: {line-length: disable, comments: disable, document-start: disable}}' public/downloads/*/dream.yaml
+
+      - name: Check translations
+        run: node scripts/check-i18n.mjs
+
+      - name: Validate manifests against the JSON schema
+        run: node scripts/validate-manifests.mjs
+
+      - name: Check manifest formatting
+        run: node scripts/format-manifests.mjs --check

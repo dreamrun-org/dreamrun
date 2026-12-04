@@ -1,0 +1,186 @@
+{
+  "github": [
+    {
+      "name": "open-webui",
+      "titel": "Open WebUI",
+      "pfad": "open-webui/open-webui",
+      "beschreibung": "Selbst gehostete Chat-Oberfläche für lokale Modelle über Ollama und OpenAI-kompatible APIs.",
+      "en": "Self-hosted chat interface for local models via Ollama and OpenAI-compatible APIs.",
+      "url": "https://github.com/open-webui/open-webui"
+    },
+    {
+      "name": "dify",
+      "titel": "Dify",
+      "pfad": "langgenius/dify",
+      "beschreibung": "Plattform für LLM-Anwendungen mit Workflows, RAG-Pipelines und Agenten.",
+      "en": "Platform for LLM applications with workflows, RAG pipelines and agents.",
+      "url": "https://github.com/langgenius/dify"
+    },
+    {
+      "name": "unsloth",
+      "titel": "Unsloth",
+      "pfad": "unslothai/unsloth",
+      "beschreibung": "Fine-Tuning offener Modelle mit deutlich weniger VRAM und kürzeren Trainingsläufen.",
+      "en": "Fine-tuning open models with much less VRAM and shorter training runs.",
+      "url": "https://github.com/unslothai/unsloth"
+    },
+    {
+      "name": "llama-factory",
+      "titel": "LLaMA-Factory",
+      "pfad": "hiyouga/LLaMA-Factory",
+      "beschreibung": "Web-Oberfläche und CLI, um viele offene Modelle einheitlich zu trainieren.",
+      "en": "Web UI and CLI to train many open models through one workflow.",
+      "url": "https://github.com/hiyouga/LLaMA-Factory"
+    },
+    {
+      "name": "stable-diffusion-webui",
+      "titel": "Stable Diffusion WebUI",
+      "pfad": "AUTOMATIC1111/stable-diffusion-webui",
+      "beschreibung": "Browser-Oberfläche für Bildmodelle mit Erweiterungen und eigenem Modellordner.",
+      "en": "Browser interface for image models with extensions and a local model folder.",
+      "url": "https://github.com/AUTOMATIC1111/stable-diffusion-webui"
+    },
+    {
+      "name": "text-generation-webui",
+      "titel": "text-generation-webui",
+      "pfad": "oobabooga/text-generation-webui",
+      "beschreibung": "Lokale Oberfläche für Textmodelle mit mehreren Backends wie llama.cpp, ExLlama und Transformers.",
+      "en": "Local interface for text models with several backends such as llama.cpp, ExLlama and Transformers.",
+      "url": "https://github.com/oobabooga/text-generation-webui"
+    },
+    {
+      "name": "localai",
+      "titel": "LocalAI",
+      "pfad": "mudler/LocalAI",
+      "beschreibung": "OpenAI-kompatible API für lokale Modelle, auch auf Hardware ohne GPU.",
+      "en": "OpenAI-compatible API for local models, including hardware without a GPU.",
+      "url": "https://github.com/mudler/LocalAI"
+    },
+    {
+      "name": "sglang",
+      "titel": "SGLang",
+      "pfad": "sgl-project/sglang",
+      "beschreibung": "Serving-Engine für schnelle Generierung und strukturierte Ausgaben.",
+      "en": "Serving engine for fast generation and structured outputs.",
+      "url": "https://github.com/sgl-project/sglang"
+    },
+    {
+      "name": "faster-whisper",
+      "titel": "faster-whisper",
+      "pfad": "SYSTRAN/faster-whisper",
+      "beschreibung": "Whisper-Transkription auf CTranslate2, schneller als die Referenzimplementierung.",
+      "en": "Whisper transcription on CTranslate2, faster than the reference implementation.",
+      "url": "https://github.com/SYSTRAN/faster-whisper"
+    }
+  ],
+  "huggingface": [
+    {
+      "name": "llama-3.1-8b-instruct",
+      "titel": "Llama 3.1 8B Instruct",
+      "pfad": "meta-llama/Llama-3.1-8B-Instruct",
+      "art": "Modell",
+      "beschreibung": "Offenes Instruct-Modell von Meta, häufige Basis für lokale Chat-Stacks.",
+      "en": "Open instruct model from Meta, a common base for local chat stacks.",
+      "url": "https://huggingface.co/meta-llama/Llama-3.1-8B-Instruct"
+    },
+    {
+      "name": "qwen2.5-7b-instruct",
+      "titel": "Qwen2.5 7B Instruct",
+      "pfad": "Qwen/Qwen2.5-7B-Instruct",
+      "art": "Modell",
+      "beschreibung": "Mehrsprachiges 7B-Instruct-Modell mit starken Werten bei Code und Mathematik.",
+      "en": "Multilingual 7B instruct model with strong coding and maths results.",
+      "url": "https://huggingface.co/Qwen/Qwen2.5-7B-Instruct"
+    },
+    {
+      "name": "deepseek-r1",
+      "titel": "DeepSeek-R1",
+      "pfad": "deepseek-ai/DeepSeek-R1",
+      "art": "Modell",
+      "beschreibung": "Reasoning-Modell mit offenen Gewichten und veröffentlichten Destillaten.",
+      "en": "Reasoning model with open weights and published distilled variants.",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-R1"
+    },
+    {
+      "name": "mistral-7b-instruct",
+      "titel": "Mistral 7B Instruct v0.3",
+      "pfad": "mistralai/Mistral-7B-Instruct-v0.3",
+      "art": "Modell",
+      "beschreibung": "Kompaktes Instruct-Modell, das auf Einsteiger-Hardware läuft.",
+      "en": "Compact instruct model that runs on entry-level hardware.",
+      "url": "https://huggingface.co/mistralai/Mistral-7B-Instruct-v0.3"
+    },
+    {
+      "name": "gemma-2-9b-it",
+      "titel": "Gemma 2 9B IT",
+      "pfad": "google/gemma-2-9b-it",
+      "art": "Modell",
+      "beschreibung": "Offenes Google-Modell mit 9B Parametern für lokale Stacks.",
+      "en": "Open Google model with 9B parameters for local stacks.",
+      "url": "https://huggingface.co/google/gemma-2-9b-it"
+    },
+    {
+      "name": "flux-1-dev",
+      "titel": "FLUX.1 dev",
+      "pfad": "black-forest-labs/FLUX.1-dev",
+      "art": "Modell",
+      "beschreibung": "Bildmodell mit hoher Prompt-Treue, Lizenz nur für nicht-kommerzielle Nutzung.",
+      "en": "Image model with strong prompt adherence, licensed for non-commercial use only.",
+      "url": "https://huggingface.co/black-forest-labs/FLUX.1-dev"
+    },
+    {
+      "name": "stable-diffusion-xl",
+      "titel": "Stable Diffusion XL Base 1.0",
+      "pfad": "stabilityai/stable-diffusion-xl-base-1.0",
+      "art": "Modell",
+      "beschreibung": "SDXL-Basis für Bildgenerierung mit breitem Tooling.",
+      "en": "SDXL base for image generation with broad tooling support.",
+      "url": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0"
+    },
+    {
+      "name": "whisper-large-v3",
+      "titel": "Whisper large-v3",
+      "pfad": "openai/whisper-large-v3",
+      "art": "Modell",
+      "beschreibung": "Mehrsprachige Spracherkennung, Referenz für Transkription.",
+      "en": "Multilingual speech recognition, the reference for transcription.",
+      "url": "https://huggingface.co/openai/whisper-large-v3"
+    },
+    {
+      "name": "bge-m3",
+      "titel": "BGE-M3",
+      "pfad": "BAAI/bge-m3",
+      "art": "Modell",
+      "beschreibung": "Embedding-Modell für mehrsprachige Suche und RAG.",
+      "en": "Embedding model for multilingual search and RAG.",
+      "url": "https://huggingface.co/BAAI/bge-m3"
+    },
+    {
+      "name": "all-minilm-l6-v2",
+      "titel": "all-MiniLM-L6-v2",
+      "pfad": "sentence-transformers/all-MiniLM-L6-v2",
+      "art": "Modell",
+      "beschreibung": "Kleines Embedding-Modell, Standard für schnelle semantische Suche.",
+      "en": "Small embedding model, a default for fast semantic search.",
+      "url": "https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2"
+    },
+    {
+      "name": "fineweb",
+      "titel": "FineWeb",
+      "pfad": "HuggingFaceFW/fineweb",
+      "art": "Datensatz",
+      "beschreibung": "Großer Web-Crawl-Datensatz für das Training von Sprachmodellen.",
+      "en": "Large web crawl dataset for training language models.",
+      "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb"
+    },
+    {
+      "name": "alpaca",
+      "titel": "Alpaca",
+      "pfad": "tatsu-lab/alpaca",
+      "art": "Datensatz",
+      "beschreibung": "Instruktions-Datensatz, oft für erste Fine-Tuning-Versuche genutzt.",
+      "en": "Instruction dataset, often used for a first fine-tuning run.",
+      "url": "https://huggingface.co/datasets/tatsu-lab/alpaca"
+    }
+  ]
+}

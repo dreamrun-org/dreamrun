@@ -1,0 +1,521 @@
+{
+ "stack": "chat-olmo2-7b",
+ "repo": "bartowski/OLMo-2-1124-7B-Instruct-GGUF",
+ "revision": "01a56cca7da47f11851889af56ec36a9e75ceac8",
+ "fetchedAt": "2026-12-03T21:59:28.869Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/OLMo-2-1124-7B-Instruct-GGUF/tree/01a56cca7da47f11851889af56ec36a9e75ceac8?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "a27eaf37155aa47bd539d0b3646deac317744dcb",
+     "size": 3309,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "1e56406140b11b099ad20f741e9b3995dfc17d95",
+     "size": 2676399680,
+     "lfs": {
+      "oid": "bf587e7e70a7552d4be42c6585f8766042e6e8f7e00ca660ea109f66cff7729e",
+      "size": 2676399680,
+      "pointerSize": 135
+     },
+     "xetHash": "ba09284150282353209b6a99b9fd9b2f1293fa3dc3da2facf27e0c6ea29049a4",
+     "path": "OLMo-2-1124-7B-Instruct-IQ2_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "27c40312407e2b9969518afc9ecc95e62ea98505",
+     "size": 3468697152,
+     "lfs": {
+      "oid": "c662fbea7b8a88129d3249be6decaf52ed7b2b7e9b5c0db86a61959c3be962a7",
+      "size": 3468697152,
+      "pointerSize": 135
+     },
+     "xetHash": "90c46dbbfdc603751158e454ac39616f3869f42ee2d87781da64e2a91e7a5cc4",
+     "path": "OLMo-2-1124-7B-Instruct-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "831ef6393dfa4cd5c61c4e21e4b095726d00a5ae",
+     "size": 3150356032,
+     "lfs": {
+      "oid": "76de5f3f869424ce35d9bc937a0da253b2e7e0fee9452a5914c1be4361e63524",
+      "size": 3150356032,
+      "pointerSize": 135
+     },
+     "xetHash": "23bdfa30cc1c2e1c250c22a0383682254b82305bc60495a2434c5c09ff7a83be",
+     "path": "OLMo-2-1124-7B-Instruct-IQ3_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "80f8cbe664cc0e9b85c51ca4d081c9f692c73c82",
+     "size": 4001603136,
+     "lfs": {
+      "oid": "0749eb1d936d9470a62f8a514f98e1a7b56f980909d0de7600624d66d58a3d36",
+      "size": 4001603136,
+      "pointerSize": 135
+     },
+     "xetHash": "6f34356e69e1785ddf6743f721d877a02a1e168703bfceb544a0fe2977b9e7fe",
+     "path": "OLMo-2-1124-7B-Instruct-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7bc341d59a31feb5960670806903a8f522bb638d",
+     "size": 2858262080,
+     "lfs": {
+      "oid": "46650c2d439036a139e3717937482292a2a8ace91cc58f4d780d60a1b07a2592",
+      "size": 2858262080,
+      "pointerSize": 135
+     },
+     "xetHash": "a9fe73a8ed4a84b7cb20a36fae4306994781d57067d089511dd0af38e85fded2",
+     "path": "OLMo-2-1124-7B-Instruct-Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "ec98d0781ba570ebf9da989141be58192f85cde1",
+     "size": 3259670080,
+     "lfs": {
+      "oid": "4a45396b603a54ce47a2505d664377622046dd6029659e1be1b779c9e71acebd",
+      "size": 3259670080,
+      "pointerSize": 135
+     },
+     "xetHash": "66dd2803fb29da2c0298cb2b412611dd21c029fb929fe468018ee315bc72b635",
+     "path": "OLMo-2-1124-7B-Instruct-Q2_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d41bab460251c546104449d86e9a34832c52018c",
+     "size": 3950943808,
+     "lfs": {
+      "oid": "f554826a2ef3b13f53864acb9d8a1ec9d536cb0d809156dae3d67556847f1809",
+      "size": 3950943808,
+      "pointerSize": 135
+     },
+     "xetHash": "4cd68fc8c3e51fe8816608d34c28efb22d8bb93ce13a71a0db0e6b824289ad62",
+     "path": "OLMo-2-1124-7B-Instruct-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4ff0a6d073a2bdffd492561d9631468f21f0988b",
+     "size": 3651837504,
+     "lfs": {
+      "oid": "8be11292e60ffab039bb67a792129c8aaef3236c8ea5eca2cc503dd92f6e1c63",
+      "size": 3651837504,
+      "pointerSize": 135
+     },
+     "xetHash": "0ca2ba60fb942c391ab65c9f14c1caf9cddf1c6d8bafe01f002cc8ef4accbd7d",
+     "path": "OLMo-2-1124-7B-Instruct-Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "1c72faf2d6f468bca5d5b6ad3db5e7dadceaae19",
+     "size": 3302137408,
+     "lfs": {
+      "oid": "ec472a7d69a98394f61b8894cd120b3f97b48f8d20e93d1164cfbb3f9c39fe10",
+      "size": 3302137408,
+      "pointerSize": 135
+     },
+     "xetHash": "472ef04375cc14d6e6ddbdaf097280c61a4e2102460b21c9565b1e114e9fe3fe",
+     "path": "OLMo-2-1124-7B-Instruct-Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "137d1f3b04763f3ef09d8f2cac9f1f9931248502",
+     "size": 4310605376,
+     "lfs": {
+      "oid": "1f436b267242c2068e883fe7f998a9a7bc13908295e7292dd340067e26ac2f6f",
+      "size": 4310605376,
+      "pointerSize": 135
+     },
+     "xetHash": "feb77532839823cea29e785cba5ec5100d3ba2500f30f51841da8cd7b29bc02c",
+     "path": "OLMo-2-1124-7B-Instruct-Q3_K_XL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "32dffb6174d931c254a19c2bde3e56aa514afbe9",
+     "size": 4228095552,
+     "lfs": {
+      "oid": "e1bf3eadb7e45db8e6ddc4209216ab648c06e6cb763cf4eb7b2235ae53dd1b3d",
+      "size": 4228095552,
+      "pointerSize": 135
+     },
+     "xetHash": "ee9fe091e0af1597b83d51f0de5f649d81659e920387a9739f1f215c9413dea3",
+     "path": "OLMo-2-1124-7B-Instruct-Q4_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "fb811375436f7c1367a3413aa0bcaaa33df89570",
+     "size": 4216823360,
+     "lfs": {
+      "oid": "a75f407eab22d3afc1bcdba3a9e95c00bab36cb51b9d556e157c20405b975227",
+      "size": 4216823360,
+      "pointerSize": 135
+     },
+     "xetHash": "8319eb43979a2832b3e5d2b291d861e8f10116034f6bb81872bee1ea4cc73002",
+     "path": "OLMo-2-1124-7B-Instruct-Q4_0_4_4.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "844b73b7602e38f6022ffae087ec45dde986d55a",
+     "size": 4216823360,
+     "lfs": {
+      "oid": "2087aa5526f9012ee4cf72918102b7501e3005b84a41c8c87753c6f5dd75cc3c",
+      "size": 4216823360,
+      "pointerSize": 135
+     },
+     "xetHash": "cfd422a4d5861ad52d76df17815cd2618629a8fb37fe251ad6483ae6728bd3c0",
+     "path": "OLMo-2-1124-7B-Instruct-Q4_0_4_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "1e2c284739902dfe7800c3fad499bc69e27ba5ae",
+     "size": 4216823360,
+     "lfs": {
+      "oid": "a6b7471fe3322f6bcd55af2863abdf977fff7ec29f309f62990e83b054f925c4",
+      "size": 4216823360,
+      "pointerSize": 135
+     },
+     "xetHash": "bae4027acdf33ebde441e26870d5ad5e39b1224b8a22667a53da5cab52f539f0",
+     "path": "OLMo-2-1124-7B-Instruct-Q4_0_8_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0493e5af9c285fc1f278a88f75cd1c20059d1d92",
+     "size": 4777090624,
+     "lfs": {
+      "oid": "354c31688e7c7f723985aa71c34007fafc7aee5fcd267997e03462c81f385eb3",
+      "size": 4777090624,
+      "pointerSize": 135
+     },
+     "xetHash": "dd2c63335c419ba95ad1ee0835e3582c9d14e345fc2a3ef6a2b8368107c7d4d2",
+     "path": "OLMo-2-1124-7B-Instruct-Q4_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "35fe24be8f73da0ad08fe7332a6aead09bb6647e",
+     "size": 4472020544,
+     "lfs": {
+      "oid": "88790198b8ab4f251b5b462756adc0265b3f6b9d9d87708d847645d9568bf168",
+      "size": 4472020544,
+      "pointerSize": 135
+     },
+     "xetHash": "d144a193b6847e2e32227fa81451b9b6da96f108c72a1cc32f4efab4f2d4ffea",
+     "path": "OLMo-2-1124-7B-Instruct-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0b34849901f3aa0bacae69c4de366655adbb3d7b",
+     "size": 4247756352,
+     "lfs": {
+      "oid": "7c95242d329f7818259414cd34a73dc9d8524a7b97f09d58618c05cc064a129a",
+      "size": 4247756352,
+      "pointerSize": 135
+     },
+     "xetHash": "d2bc450b910a818ca32e897a6701047da5fb097cc0f98d2163cbac6a76cd9ee9",
+     "path": "OLMo-2-1124-7B-Instruct-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "982ca32a422cd919f0fd95c97706cbfca26354d5",
+     "size": 5462859328,
+     "lfs": {
+      "oid": "30be102f3f6425480dccd2b331125cc52f0e4009d2ff8b8518d37069a318461c",
+      "size": 5462859328,
+      "pointerSize": 135
+     },
+     "xetHash": "d1a23c6896a482e4e54ad3a344045b1fb51d12fe0c12aa577db572a33f2df0ad",
+     "path": "OLMo-2-1124-7B-Instruct-Q5_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "004037f9819cb1a9f4ea37f311915b7c82a35fc0",
+     "size": 5209169472,
+     "lfs": {
+      "oid": "7de87c1074a8a0a37700a39409ae962021dd59142403040718b5efb59437036d",
+      "size": 5209169472,
+      "pointerSize": 135
+     },
+     "xetHash": "96f59c17d0eff717305c11044887a122510f37dfa6633a35a11f4e848f2fe2aa",
+     "path": "OLMo-2-1124-7B-Instruct-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c867e3ffafaca6d34bdaa01669bd7a1a2b096806",
+     "size": 5077704256,
+     "lfs": {
+      "oid": "28ab1bfc4338dcf0ca85ddd11ec0a020ea71c564f40494122bf02439208b7e11",
+      "size": 5077704256,
+      "pointerSize": 135
+     },
+     "xetHash": "28cc2037da4e61af9354d639d9ab90dd093e6896f124a2872d7ecae6a12d306c",
+     "path": "OLMo-2-1124-7B-Instruct-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f42931f7b5603a939c1a9c535bb654ba5dbb6b8f",
+     "size": 5992390208,
+     "lfs": {
+      "oid": "82ad9a40e3c4f1d7322b8b383c24eaf8d61c9162ca84bc0f364848fbb11f014d",
+      "size": 5992390208,
+      "pointerSize": 135
+     },
+     "xetHash": "3b7557b43c6378c407ebd6f23579bb56c119a320cc1292d7b209e5b411827273",
+     "path": "OLMo-2-1124-7B-Instruct-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "115edac2d775b63bf95c43a1aa1c948e465f43e1",
+     "size": 6191488576,
+     "lfs": {
+      "oid": "be0d4e47af55b69308f95c64419141957e6eaa2cdd8e3704adbb4b4489db6f4f",
+      "size": 6191488576,
+      "pointerSize": 135
+     },
+     "xetHash": "b2006ffcc7130ce52fcea18e80e8dfa52ed1cee86ba9b8d97438a6b7032f2fee",
+     "path": "OLMo-2-1124-7B-Instruct-Q6_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "ef69eb7e5efa52f47a31bb2626579e2ea91cdac4",
+     "size": 7759896128,
+     "lfs": {
+      "oid": "8f0c8a9b40e89884adc725ac1dc1fe5dde98d6a4fff46ead4a0968faef9c8c69",
+      "size": 7759896128,
+      "pointerSize": 135
+     },
+     "xetHash": "6fcd06a72ba08740f8e19258ebdbe5d936df95fe377b37be9e9ea0f519a4c9c2",
+     "path": "OLMo-2-1124-7B-Instruct-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4be9da4fbae187ba8f2e0416d715302af882ed61",
+     "size": 14601854240,
+     "lfs": {
+      "oid": "5b9af8da0a6e2238937b90479a6b7dbb3731b92c941e4d22e536c7d08f58e56c",
+      "size": 14601854240,
+      "pointerSize": 136
+     },
+     "xetHash": "89089e1d0794114052f9963770ce9f9fc50b4d2a60632a281485d63fcf10b614",
+     "path": "OLMo-2-1124-7B-Instruct-f16.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2bfac3cc1676961e54a8fd703a16c45fb0856640",
+     "size": 4562186,
+     "lfs": {
+      "oid": "54c026b8fb794a24bc1c57c1b1134ff6be5bcbf0c31062aab7b411a8a906ff9b",
+      "size": 4562186,
+      "pointerSize": 132
+     },
+     "xetHash": "c722595b28feaa627668309b46cee0d35d7d4a7128a40f2c11238d5c12e9afb4",
+     "path": "OLMo-2-1124-7B-Instruct.imatrix"
+    },
+    {
+     "type": "file",
+     "oid": "fb1b41f315f3ea161bca425cb2f643f73121d653",
+     "size": 13665,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/OLMo-2-1124-7B-Instruct-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "674635f7237830d2ae3801c0",
+    "id": "bartowski/OLMo-2-1124-7B-Instruct-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "gguf",
+     "text-generation",
+     "en",
+     "dataset:allenai/RLVR-GSM",
+     "base_model:allenai/OLMo-2-1124-7B-Instruct",
+     "base_model:quantized:allenai/OLMo-2-1124-7B-Instruct",
+     "license:apache-2.0",
+     "endpoints_compatible",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 3346,
+    "likes": 12,
+    "modelId": "bartowski/OLMo-2-1124-7B-Instruct-GGUF",
+    "author": "bartowski",
+    "sha": "01a56cca7da47f11851889af56ec36a9e75ceac8",
+    "lastModified": "2024-11-27T12:42:17.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "quantized_by": "bartowski",
+     "pipeline_tag": "text-generation",
+     "datasets": [
+      "allenai/RLVR-GSM"
+     ],
+     "base_model": "allenai/OLMo-2-1124-7B-Instruct",
+     "license": "apache-2.0",
+     "language": [
+      "en"
+     ]
+    },
+    "gguf": {
+     "total": 7298617344,
+     "architecture": "olmo2",
+     "context_length": 4096,
+     "chat_template": "{{ bos_token }}{% for message in messages %}{% if message['role'] == 'system' %}{{ '<|system|>\n' + message['content'] + '\n' }}{% elif message['role'] == 'user' %}{{ '<|user|>\n' + message['content'] + '\n' }}{% elif message['role'] == 'assistant' %}{% if not loop.last %}{{ '<|assistant|>\n'  + message['content'] + eos_token + '\n' }}{% else %}{{ '<|assistant|>\n'  + message['content'] + eos_token }}{% endif %}{% endif %}{% if loop.last and add_generation_prompt %}{{ '<|assistant|>\n' }}{% endif %}{% endfor %}",
+     "bos_token": "<|endoftext|>",
+     "eos_token": "<|endoftext|>",
+     "totalFileSize": 14601854240
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-IQ2_M.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-IQ3_XS.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q2_K.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q2_K_L.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q3_K_XL.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q4_0.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q4_0_4_4.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q4_0_4_8.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q4_0_8_8.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q4_K_L.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q5_K_L.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q6_K.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q6_K_L.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-Q8_0.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct-f16.gguf"
+     },
+     {
+      "rfilename": "OLMo-2-1124-7B-Instruct.imatrix"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [],
+    "createdAt": "2024-11-26T20:56:23.000Z",
+    "usedStorage": 230611739604
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/OLMo-2-1124-7B-Instruct-GGUF/resolve/01a56cca7da47f11851889af56ec36a9e75ceac8/OLMo-2-1124-7B-Instruct-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/OLMo-2-1124-7B-Instruct-GGUF/blob/01a56cca7da47f11851889af56ec36a9e75ceac8/OLMo-2-1124-7B-Instruct-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/OLMo-2-1124-7B-Instruct-GGUF/resolve/01a56cca7da47f11851889af56ec36a9e75ceac8/OLMo-2-1124-7B-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 42 metadata entries, chat template checked (508 characters)",
+   "evidence": "GGUF v3 · template=508 chars · suspicious=none",
+   "evidenceNote": "https://huggingface.co/bartowski/OLMo-2-1124-7B-Instruct-GGUF/blob/01a56cca7da47f11851889af56ec36a9e75ceac8/OLMo-2-1124-7B-Instruct-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/allenai/OLMo-2-1124-7B-Instruct",
+   "cached": true,
+   "resolved": {
+    "repo": "allenai/OLMo-2-1124-7B-Instruct",
+    "lizenz": "apache-2.0",
+    "link": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha": "470b1fba1ae01581f270116362ee4aa1b97f4c84",
+    "gelesen": true
+   }
+  }
+ }
+}

@@ -1,0 +1,7 @@
+picklescan 1.0.4
+file=https://huggingface.co/facebook/wav2vec2-large-960h/resolve/bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab/pytorch_model.bin
+
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Dangerous globals: 0

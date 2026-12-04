@@ -1,0 +1,735 @@
+{
+ "stack": "bild-kolors",
+ "repo": "Kwai-Kolors/Kolors",
+ "revision": "59e638b67119d3b8e74c3f4905c6572deb4dbfbc",
+ "fetchedAt": "2026-12-03T22:00:38.862Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/Kwai-Kolors/Kolors/tree/59e638b67119d3b8e74c3f4905c6572deb4dbfbc?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "5cf1ea9b43d3e986e87bb1aa0c79289c52deca7c",
+     "size": 0,
+     "path": "imgs"
+    },
+    {
+     "type": "directory",
+     "oid": "99ae7b5751366db380460cd783aa0eed3d550a1a",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "b1b36ee23788c15cb68da195ca638f78d1f02e79",
+     "size": 0,
+     "path": "text_encoder"
+    },
+    {
+     "type": "directory",
+     "oid": "5122522d1c5cf69f21bef93e5286876dc1cfa1d8",
+     "size": 0,
+     "path": "text_encoder/__pycache__"
+    },
+    {
+     "type": "directory",
+     "oid": "93e8f1bc32eda4a2cd460c99a6209b84193a1817",
+     "size": 0,
+     "path": "tokenizer"
+    },
+    {
+     "type": "directory",
+     "oid": "24467015f8306c665d7ed815fabee2f215a3692f",
+     "size": 0,
+     "path": "unet"
+    },
+    {
+     "type": "directory",
+     "oid": "389f5baa5f604e50c9ff09eb506b71acc114a91c",
+     "size": 0,
+     "path": "vae"
+    },
+    {
+     "type": "file",
+     "oid": "f70ac55583e92b95822cecabb20762ed2fac1a09",
+     "size": 1691,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "3914aeeb55beb397ade5e876e22ba965a0f37faf",
+     "size": 14920,
+     "path": "MODEL_LICENSE"
+    },
+    {
+     "type": "file",
+     "oid": "5d8fe9316756f5be9188ce65fb5734b230000acc",
+     "size": 4803,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "488daac2de1611f05606666a007f2bb81ceda05d",
+     "size": 4031889,
+     "lfs": {
+      "oid": "e170c5133e89f08bd4709233df59f85e06f18194b41487346841a2df1cff98b5",
+      "size": 4031889,
+      "pointerSize": 132
+     },
+     "xetHash": "3ef84038b6fa75eea0ecf36238eeb9a5af15286799968809877c566055789fcd",
+     "path": "imgs/head_final3.png"
+    },
+    {
+     "type": "file",
+     "oid": "d473050985693036d4be16253f0d12418b3c3378",
+     "size": 427,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "4cb73ebda6cfb0a97a2eefd289ef0bd27d8f712e",
+     "size": 606,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "9169bf651e3242156977cc9863c8887532e3a6db",
+     "size": 2384,
+     "path": "text_encoder/__pycache__/configuration_chatglm.cpython-311.pyc"
+    },
+    {
+     "type": "file",
+     "oid": "cfdeddddde3f3c8cb957d901478d46868e7636c9",
+     "size": 1668,
+     "path": "text_encoder/__pycache__/configuration_chatglm.cpython-37.pyc"
+    },
+    {
+     "type": "file",
+     "oid": "e0dcdbfb8145e3b75a5ee2fa434db52ffbc311f4",
+     "size": 1680,
+     "path": "text_encoder/__pycache__/configuration_chatglm.cpython-38.pyc"
+    },
+    {
+     "type": "file",
+     "oid": "2c2c847ef1324c9b41a6cb6edd6ff07e5bda626d",
+     "size": 1684,
+     "path": "text_encoder/__pycache__/configuration_chatglm.cpython-39.pyc"
+    },
+    {
+     "type": "file",
+     "oid": "3bdf2cfc71c432d71d59db72a62f9e6158b581d8",
+     "size": 33616,
+     "path": "text_encoder/__pycache__/modeling_chatglm.cpython-38.pyc"
+    },
+    {
+     "type": "file",
+     "oid": "fe9572d848f6490519d4cde79541d7bbe5560d1e",
+     "size": 33554,
+     "path": "text_encoder/__pycache__/modeling_chatglm.cpython-39.pyc"
+    },
+    {
+     "type": "file",
+     "oid": "e30c8f94249012494167fc3eacb8c4e1322e9021",
+     "size": 11573,
+     "path": "text_encoder/__pycache__/tokenization_chatglm.cpython-38.pyc"
+    },
+    {
+     "type": "file",
+     "oid": "96ffe56e136a2cc2947f127bf12b39d6ee4d4e4d",
+     "size": 11558,
+     "path": "text_encoder/__pycache__/tokenization_chatglm.cpython-39.pyc"
+    },
+    {
+     "type": "file",
+     "oid": "c6e19300822b25ae0a07125bbc171c6581dbeda4",
+     "size": 1323,
+     "path": "text_encoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "35600185f5a26951081de0f3a41a913eaf06af99",
+     "size": 2332,
+     "path": "text_encoder/configuration_chatglm.py"
+    },
+    {
+     "type": "file",
+     "oid": "0cfb314510cf6c8a91e58ecf9e6c9ac0e8a0dfdd",
+     "size": 55722,
+     "path": "text_encoder/modeling_chatglm.py"
+    },
+    {
+     "type": "file",
+     "oid": "90a427d842506a4955155d874844a5e8ec29619a",
+     "size": 1827781090,
+     "lfs": {
+      "oid": "b6a6388dae55b598efe76c704e7f017bd84e6f6213466b7686a8f8326f78ab05",
+      "size": 1827781090,
+      "pointerSize": 135
+     },
+     "xetHash": "c62c7ea854a828bd999e251d19b57239a89dd2db22e471e624ec582c2c937c48",
+     "path": "text_encoder/pytorch_model-00001-of-00007.bin"
+    },
+    {
+     "type": "file",
+     "oid": "6cca603fbe634819fed3009ba69402762c309168",
+     "size": 1968299480,
+     "lfs": {
+      "oid": "2f96bef324acb5c3fe06b7a80f84272fe064d0327cbf14eddfae7af0d665a6ac",
+      "size": 1968299480,
+      "pointerSize": 135
+     },
+     "xetHash": "61cc051f4b31c090931520578ac64e86f82aae02beb69c96b1d35d8a9792802e",
+     "path": "text_encoder/pytorch_model-00002-of-00007.bin"
+    },
+    {
+     "type": "file",
+     "oid": "4807ba5f48960612b94314dc3d1e06df9560239c",
+     "size": 1927415036,
+     "lfs": {
+      "oid": "2400101255213250d9df716f778b7d2325f2fa4a8acaedee788338fceee5b27e",
+      "size": 1927415036,
+      "pointerSize": 135
+     },
+     "xetHash": "0348aa8d6214777360d91b2bdbffea149bd04936d66dea88a14c8c2a8c2987b0",
+     "path": "text_encoder/pytorch_model-00003-of-00007.bin"
+    },
+    {
+     "type": "file",
+     "oid": "f05f7dee1dbd4a9d1cc73b41fd7bafaa171b561d",
+     "size": 1815225998,
+     "lfs": {
+      "oid": "472567c1b0e448a19171fbb5b3dab5670426d0a5dfdfd2c3a87a60bb1f96037d",
+      "size": 1815225998,
+      "pointerSize": 135
+     },
+     "xetHash": "44739a87cda17ce1318bf3a8e43d7171f6642389e70aa4de908483a900f336f7",
+     "path": "text_encoder/pytorch_model-00004-of-00007.bin"
+    },
+    {
+     "type": "file",
+     "oid": "3e4f6c5d526964e9a75992b6282c64e531212c0c",
+     "size": 1968299544,
+     "lfs": {
+      "oid": "ef2aea78fa386168958e5ba42ecf09cbb567ed3e77ce2be990d556b84081e2b9",
+      "size": 1968299544,
+      "pointerSize": 135
+     },
+     "xetHash": "3d23e785adfea621ce3b75952f43757b3db9bdd2561a1f296d9a7c62324a9ce0",
+     "path": "text_encoder/pytorch_model-00005-of-00007.bin"
+    },
+    {
+     "type": "file",
+     "oid": "102625779c555b20925bd12788dc42b786bc0e3f",
+     "size": 1927415036,
+     "lfs": {
+      "oid": "35191adf21a1ab632c2b175fcbb6c27601150026cb1ed5d602938d825954526f",
+      "size": 1927415036,
+      "pointerSize": 135
+     },
+     "xetHash": "7a32cd360c5c0ba8d3805f3172d75edaf9dd8d80150b9dc05873cbdae74d8fac",
+     "path": "text_encoder/pytorch_model-00006-of-00007.bin"
+    },
+    {
+     "type": "file",
+     "oid": "f91f62bb11671396665327128a773664ee68a2bb",
+     "size": 1052808542,
+     "lfs": {
+      "oid": "b7cdaa9b8ed183284905c49d19bf42360037fdf2f95acb3093039d3c3a459261",
+      "size": 1052808542,
+      "pointerSize": 135
+     },
+     "xetHash": "93669fffe35084c09bb01bb2f90f4be46a4117254c26bb91cf7e52cee7c826a2",
+     "path": "text_encoder/pytorch_model-00007-of-00007.bin"
+    },
+    {
+     "type": "file",
+     "oid": "cd6a94a411934e8cc04e271f169a68754d14733d",
+     "size": 20437,
+     "path": "text_encoder/pytorch_model.bin.index.json"
+    },
+    {
+     "type": "file",
+     "oid": "cb95bfe82b203ff6a2aa962326d2c7a438d6a52f",
+     "size": 14692,
+     "path": "text_encoder/quantization.py"
+    },
+    {
+     "type": "file",
+     "oid": "50e44b05e4b3e54d2f1c3f0cab8247ea53a7d4e5",
+     "size": 12223,
+     "path": "text_encoder/tokenization_chatglm.py"
+    },
+    {
+     "type": "file",
+     "oid": "8a8007697b7cc3d3868dcffbbebf8c1f2bd690ba",
+     "size": 1018370,
+     "lfs": {
+      "oid": "e7dc4c393423b76e4373e5157ddc34803a0189ba96b21ddbb40269d31468a6f2",
+      "size": 1018370,
+      "pointerSize": 132
+     },
+     "xetHash": "2d298e57b6acbc61ddd46b042c2a2c03b42becb9a074e65f7c12bf482ae12af9",
+     "path": "text_encoder/tokenizer.model"
+    },
+    {
+     "type": "file",
+     "oid": "f6f13c88707490cebd8023da86e8bf7a56fa21e3",
+     "size": 249,
+     "path": "text_encoder/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "8a8007697b7cc3d3868dcffbbebf8c1f2bd690ba",
+     "size": 1018370,
+     "lfs": {
+      "oid": "e7dc4c393423b76e4373e5157ddc34803a0189ba96b21ddbb40269d31468a6f2",
+      "size": 1018370,
+      "pointerSize": 132
+     },
+     "xetHash": "2d298e57b6acbc61ddd46b042c2a2c03b42becb9a074e65f7c12bf482ae12af9",
+     "path": "text_encoder/vocab.txt"
+    },
+    {
+     "type": "file",
+     "oid": "50e44b05e4b3e54d2f1c3f0cab8247ea53a7d4e5",
+     "size": 12223,
+     "path": "tokenizer/tokenization_chatglm.py"
+    },
+    {
+     "type": "file",
+     "oid": "8a8007697b7cc3d3868dcffbbebf8c1f2bd690ba",
+     "size": 1018370,
+     "lfs": {
+      "oid": "e7dc4c393423b76e4373e5157ddc34803a0189ba96b21ddbb40269d31468a6f2",
+      "size": 1018370,
+      "pointerSize": 132
+     },
+     "xetHash": "2d298e57b6acbc61ddd46b042c2a2c03b42becb9a074e65f7c12bf482ae12af9",
+     "path": "tokenizer/tokenizer.model"
+    },
+    {
+     "type": "file",
+     "oid": "f6f13c88707490cebd8023da86e8bf7a56fa21e3",
+     "size": 249,
+     "path": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "8a8007697b7cc3d3868dcffbbebf8c1f2bd690ba",
+     "size": 1018370,
+     "lfs": {
+      "oid": "e7dc4c393423b76e4373e5157ddc34803a0189ba96b21ddbb40269d31468a6f2",
+      "size": 1018370,
+      "pointerSize": 132
+     },
+     "xetHash": "2d298e57b6acbc61ddd46b042c2a2c03b42becb9a074e65f7c12bf482ae12af9",
+     "path": "tokenizer/vocab.txt"
+    },
+    {
+     "type": "file",
+     "oid": "52ab049bc6d1490ead84272eb3736822e1d02d63",
+     "size": 1785,
+     "path": "unet/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "ff74ec29b2162331bf3576b7fb1eb2b5b58d8a47",
+     "size": 5159140240,
+     "lfs": {
+      "oid": "425ff1dcbe3a70ac13d3afdd69bd4e3176b0c3260722527c80b210f11d2d966c",
+      "size": 5159140240,
+      "pointerSize": 135
+     },
+     "xetHash": "1dd9e7b6dd4d3b1508c2305b26f85ff97bc68bf291a789bec82e419f267d7f57",
+     "path": "unet/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "5f84627c32e8e99fdda9cd474a7fd3eb95b3db96",
+     "size": 10318058576,
+     "lfs": {
+      "oid": "31b49ec528d5e409f25073b6ab42aabf8e483e1690a73d258e812a2e6527fb4f",
+      "size": 10318058576,
+      "pointerSize": 136
+     },
+     "xetHash": "604f232704336e6959db51f17ef0cb8c40559a2d26765ba7df3280be707cc331",
+     "path": "unet/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "6e9694046afd2a944dd17a2390b98773cacf2f7c",
+     "size": 611,
+     "path": "vae/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "713297a2a5b7be24dc58acbbf06b7977217037d3",
+     "size": 334712113,
+     "lfs": {
+      "oid": "48b7606461b0646c5a578e686e2fddbb54ae789823ab82ca07f4b898261f6383",
+      "size": 334712113,
+      "pointerSize": 134
+     },
+     "xetHash": "c86c48f121cca51dc2dcc939acb33b23a0bb74296897149a301e8eb68bb75e65",
+     "path": "vae/diffusion_pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "fd931b3b872af3f1328a51e06dc90ee949d747cb",
+     "size": 167405651,
+     "lfs": {
+      "oid": "2ce744db8ec41697eaecabe3508566aa76e53d71f79e595b0d0f56c9f07405ce",
+      "size": 167405651,
+      "pointerSize": 134
+     },
+     "xetHash": "edc87a7961da7c927c5d1d8eee1912b9f818623b03e267348273fdffe7d31e50",
+     "path": "vae/diffusion_pytorch_model.fp16.bin"
+    },
+    {
+     "type": "file",
+     "oid": "d490d01ec5a179303986f73b7ef0675f014cf016",
+     "size": 167335342,
+     "lfs": {
+      "oid": "bcb60880a46b63dea58e9bc591abe15f8350bde47b405f9c38f4be70c6161e68",
+      "size": 167335342,
+      "pointerSize": 134
+     },
+     "xetHash": "faa5af0e5720155f44f012cf740fe4c8d25411c297f6ae202448ce0a1e541876",
+     "path": "vae/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "1818a529a16a31e664a0107d944fc3c0b91a4855",
+     "size": 334643268,
+     "lfs": {
+      "oid": "1598f3d24932bcfe6634e8b618ea1e30ab1d57f5aad13a6d2de446d2199f2341",
+      "size": 334643268,
+      "pointerSize": 134
+     },
+     "xetHash": "2ca0423e580fabcdab0ef6c9d8b5579ff461c4ff520a262f5ef1164d714a72a7",
+     "path": "vae/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/Kwai-Kolors/Kolors?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "665ff713b75fa1b1a73df8ca",
+    "id": "Kwai-Kolors/Kolors",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "text-to-image",
+     "stable-diffusion",
+     "kolors",
+     "zh",
+     "en",
+     "license:apache-2.0",
+     "endpoints_compatible",
+     "diffusers:StableDiffusionXLPipeline",
+     "region:us"
+    ],
+    "downloads": 812,
+    "likes": 865,
+    "modelId": "Kwai-Kolors/Kolors",
+    "author": "Kwai-Kolors",
+    "sha": "59e638b67119d3b8e74c3f4905c6572deb4dbfbc",
+    "lastModified": "2024-07-12T09:26:09.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "StableDiffusionXLPipeline"
+     }
+    },
+    "cardData": {
+     "license": "apache-2.0",
+     "language": [
+      "zh",
+      "en"
+     ],
+     "tags": [
+      "text-to-image",
+      "stable-diffusion",
+      "kolors"
+     ]
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "MODEL_LICENSE"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "imgs/head_final3.png"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "text_encoder/__pycache__/configuration_chatglm.cpython-311.pyc"
+     },
+     {
+      "rfilename": "text_encoder/__pycache__/configuration_chatglm.cpython-37.pyc"
+     },
+     {
+      "rfilename": "text_encoder/__pycache__/configuration_chatglm.cpython-38.pyc"
+     },
+     {
+      "rfilename": "text_encoder/__pycache__/configuration_chatglm.cpython-39.pyc"
+     },
+     {
+      "rfilename": "text_encoder/__pycache__/modeling_chatglm.cpython-38.pyc"
+     },
+     {
+      "rfilename": "text_encoder/__pycache__/modeling_chatglm.cpython-39.pyc"
+     },
+     {
+      "rfilename": "text_encoder/__pycache__/tokenization_chatglm.cpython-38.pyc"
+     },
+     {
+      "rfilename": "text_encoder/__pycache__/tokenization_chatglm.cpython-39.pyc"
+     },
+     {
+      "rfilename": "text_encoder/config.json"
+     },
+     {
+      "rfilename": "text_encoder/configuration_chatglm.py"
+     },
+     {
+      "rfilename": "text_encoder/modeling_chatglm.py"
+     },
+     {
+      "rfilename": "text_encoder/pytorch_model-00001-of-00007.bin"
+     },
+     {
+      "rfilename": "text_encoder/pytorch_model-00002-of-00007.bin"
+     },
+     {
+      "rfilename": "text_encoder/pytorch_model-00003-of-00007.bin"
+     },
+     {
+      "rfilename": "text_encoder/pytorch_model-00004-of-00007.bin"
+     },
+     {
+      "rfilename": "text_encoder/pytorch_model-00005-of-00007.bin"
+     },
+     {
+      "rfilename": "text_encoder/pytorch_model-00006-of-00007.bin"
+     },
+     {
+      "rfilename": "text_encoder/pytorch_model-00007-of-00007.bin"
+     },
+     {
+      "rfilename": "text_encoder/pytorch_model.bin.index.json"
+     },
+     {
+      "rfilename": "text_encoder/quantization.py"
+     },
+     {
+      "rfilename": "text_encoder/tokenization_chatglm.py"
+     },
+     {
+      "rfilename": "text_encoder/tokenizer.model"
+     },
+     {
+      "rfilename": "text_encoder/tokenizer_config.json"
+     },
+     {
+      "rfilename": "text_encoder/vocab.txt"
+     },
+     {
+      "rfilename": "tokenizer/tokenization_chatglm.py"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer.model"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer/vocab.txt"
+     },
+     {
+      "rfilename": "unet/config.json"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "vae/config.json"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.bin"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.fp16.bin"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "gokaygokay/Kolors",
+     "TIGER-Lab/GenAI-Arena",
+     "gokaygokay/KolorsPlusPlus",
+     "multimodalart/Kolors-IPAdapter",
+     "ginigen/Fashion-Pose-Control",
+     "Kwai-Kolors/Kolors-FaceID",
+     "Kwai-Kolors/Kolors",
+     "HorizonRobotics/EmbodiedGen-Image-to-3D",
+     "Kwai-Kolors/Kolors-Controlnet_and_IPA",
+     "haodongli/DVD",
+     "Kwai-Kolors/Kolors-Controlnet",
+     "alexnasa/ReCamMaster-ZEROGPU",
+     "fffiloni/Stand-In",
+     "jbilcke-hf/OmniAvatar",
+     "HorizonRobotics/EmbodiedGen-Text-to-3D",
+     "modelscope/DiffSynth-Painter",
+     "HorizonRobotics/EmbodiedGen-Texture-Gen",
+     "hugging-apps/t3-video-4k",
+     "rahul7star/PusaV1",
+     "nazdridoy/inferoxy-hub",
+     "jbilcke-hf/ReCamMaster",
+     "Kunbyte/Lumen",
+     "pundhirdevvrat/KLINGIMG",
+     "haowu11/Kolors-Controlnet-Pose-Tryon",
+     "MakiAi/Kolors-IPAdapter",
+     "kevinwang676/Diffutoon",
+     "nuwandaa/Kolors-IPAdapter",
+     "hugging-apps/lip-forcing",
+     "UltraMarkoRJ/ImageToPrompt",
+     "fffiloni/Relit-LIVE-ZeroGPU-demo",
+     "stdKonjac/sparkle-video-background-replacement-2605",
+     "moistdio/stable-diffusion-webui-forge",
+     "ghelihui/Kwai-Kolors-Kolors",
+     "pratyanj/Kwai-Kolors-Kolors",
+     "Resuulsari/Kolors-FaceID",
+     "ProPerNounpYK/draw",
+     "KaiShin1885/drawing",
+     "caoyc/Kwai-Kolors-Kolors",
+     "0xjasonic/Kwai-Kolors-Kolors",
+     "Faqihdzakwan22/Kwai-Kolors-Kolors",
+     "silencexl/Kwai-Kolors-Kolors",
+     "Goman24431188/Kwai-Kolors-Kolors",
+     "jaiafavisuals/Kwai-Kolors-Kolors",
+     "Vaibhav1490/Kwai-Kolors-Kolors",
+     "locapi/Kwai-Kolors-Kolors",
+     "SUHHHH/Kolors",
+     "aliceblue11/Kolors111",
+     "sergeziehi/Kwai-Kolors-Kolors",
+     "TheWeirdo69/Kwai-Kolors-Kolors",
+     "TheWeirdo69/Kwai-Kolors-Kolorsyes",
+     "Boobalan003/Kwai-Kolors-Kolors",
+     "sureshimprint/Kwai-Kolors-Kolors",
+     "anusreepi/Kolors",
+     "Rebecasarai/try-on",
+     "haliul/Kwai-Kolors-Kolors",
+     "fantaxy/ipkol",
+     "Sunghokim/diverse01",
+     "xinglilu/rekol",
+     "ucaslx/Kolors-IP-Adapter-Plus",
+     "ElonYul/Kwai-Kolors-Kolors",
+     "Charles1106/demo-app",
+     "TateHuang/Kwai-Kolors-Kolors",
+     "gstar1/Kwai-Kolors-Kolors",
+     "CasanovaFrankenstein/Kwai-Kolors-Kolors",
+     "svjack/Kolors-Controlnet_and_IPA",
+     "Krishna79939/desc-img-1",
+     "Krishna79939/img-text-1",
+     "savan2001/Kwai-Kolors-Kolors",
+     "onlyear/Stable_Diffusion_Forge",
+     "hongliveje/Kolors-FaceID",
+     "NilEneb/stable-diffusion-webui-forge",
+     "nastybastrd/Kwai-Kolors-Kolors",
+     "saddamdarwish/Kwai-Kolors-Kolors",
+     "ositamiles/Fashion-Pose-Control",
+     "caeltoor/stable-diffusion-webui-forge",
+     "13ze/Kwai-Kolors-Kolors",
+     "Putin1234/AIProject1",
+     "lochn/Kwai-Kolors-Kolors",
+     "MadhavManoj/ImageMaker",
+     "Putin1234/TexttoImagesAssi",
+     "economy56/Kwai-Kolors-Kolors",
+     "chb2025/imagen",
+     "itvalavs/Kwai-Kolors-Kolors",
+     "DigiP-AI/Kwai-Kolors-Kolors",
+     "SunjinSunjin/webui",
+     "Putin1234/Kwai-Kolors-Kolors",
+     "Putin1234/AIProject6",
+     "wedyanessam/Real_Time_Interactive_Avatar_v2",
+     "seongug/Kwai-Kolors-Kolors",
+     "Wopke/Flippie_SD",
+     "Jsdndn/Kwai-Kolors-Kolors",
+     "animaloos/kolors-t2i",
+     "Fergusmacleod/Stand-In",
+     "Carlosxxxxxx/Stand-In",
+     "legacymiles/halocine-demoz",
+     "Yzz04/demo",
+     "masir123/videoai-studio",
+     "Cabbagewwc/crypto-analysis",
+     "AbuNadirMir/OmniAvatar",
+     "Kyryll/OmniAvatar"
+    ],
+    "createdAt": "2024-06-05T05:26:43.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 2579458820
+     },
+     "total": 2579458820
+    },
+    "usedStorage": 62041008151
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/Kwai-Kolors/Kolors/resolve/59e638b67119d3b8e74c3f4905c6572deb4dbfbc/unet/diffusion_pytorch_model.fp16.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/Kwai-Kolors/Kolors/blob/59e638b67119d3b8e74c3f4905c6572deb4dbfbc/unet/diffusion_pytorch_model.fp16.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/Kwai-Kolors/Kolors/resolve/59e638b67119d3b8e74c3f4905c6572deb4dbfbc/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

@@ -1,0 +1,514 @@
+{
+ "stack": "chat-smollm2-360m",
+ "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
+ "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+ "fetchedAt": "2026-12-03T21:59:31.247Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/SmolLM2-360M-Instruct-GGUF/tree/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "da15791011a436afe8020dd3c9493abcd540513c",
+     "size": 3190,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "53de802fc828eaa1790c58f532bc8ee42ace092f",
+     "size": 10039,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "38774996c129a0acb40c21e47e613ab60de25c10",
+     "size": 224894880,
+     "lfs": {
+      "oid": "57b0fb0c959cd67dc9d69fcf7aedc722685bede2d544aac4cf606e1d35f32749",
+      "size": 224894880,
+      "pointerSize": 134
+     },
+     "xetHash": "87a4b318fe67879ea8945a3e5ccd6a993862f642511b52427207eb8314dfb4f9",
+     "path": "SmolLM2-360M-Instruct-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "58470d2cc3ec4a0e82f4299b59e6c66e29807169",
+     "size": 218674080,
+     "lfs": {
+      "oid": "c8182ac657e26aa2d7d2ab93fad4f38c7c28c5436e9c69cfdf8dbe1a902ef2c0",
+      "size": 218674080,
+      "pointerSize": 134
+     },
+     "xetHash": "9b004243f55d88cf4572122ada2a7e8553f39260a38f638e61300ffc6103747f",
+     "path": "SmolLM2-360M-Instruct-IQ3_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "21936676bf0df4cd1219a586aea35b9a7e88bab3",
+     "size": 226661280,
+     "lfs": {
+      "oid": "33bf63c32304b217f8bcc5b47dcb1d325b356e21282e42c758eee25c0dd83bf5",
+      "size": 226661280,
+      "pointerSize": 134
+     },
+     "xetHash": "4bff359cd49f888359280684812c2233320c09050668c398fad7e724b2a9b934",
+     "path": "SmolLM2-360M-Instruct-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c55ba6175c5c178e7d376caafd1f493dd7a0f75f",
+     "size": 218674080,
+     "lfs": {
+      "oid": "72a422519a359d679c987246d42c65009a3d4dbf9546fdea4120e758b427af02",
+      "size": 218674080,
+      "pointerSize": 134
+     },
+     "xetHash": "a5de4912c0531245105d513c24f566287271017becb8057070330813c6f0eaaf",
+     "path": "SmolLM2-360M-Instruct-Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c55ba6175c5c178e7d376caafd1f493dd7a0f75f",
+     "size": 218674080,
+     "lfs": {
+      "oid": "72a422519a359d679c987246d42c65009a3d4dbf9546fdea4120e758b427af02",
+      "size": 218674080,
+      "pointerSize": 134
+     },
+     "xetHash": "a5de4912c0531245105d513c24f566287271017becb8057070330813c6f0eaaf",
+     "path": "SmolLM2-360M-Instruct-Q2_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c026360989142f2d716215cdabb663b72192b7c4",
+     "size": 246322080,
+     "lfs": {
+      "oid": "e9bcc690917be096286b441412a8d4cc53cd31ee0693785724bfea74115b6bdd",
+      "size": 246322080,
+      "pointerSize": 134
+     },
+     "xetHash": "0000f43c617fc86cdf09df0e94044d782e7f7a971bd39784c1920797bcb76045",
+     "path": "SmolLM2-360M-Instruct-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "3c907baf90d55c5e3f3b784369c2c50e8fe1a7a4",
+     "size": 234686880,
+     "lfs": {
+      "oid": "39683fe57014873905cf7fa25a5beecf36d355b900a0270eb049fd560c85cf63",
+      "size": 234686880,
+      "pointerSize": 134
+     },
+     "xetHash": "9f5a1fb28a793aed28f1757358165d7c78bd29ca7c051ee48e680811a4820132",
+     "path": "SmolLM2-360M-Instruct-Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "6bcd5228f50bb8e69e6ddb295776edcb0ca0a035",
+     "size": 218674080,
+     "lfs": {
+      "oid": "1f9887d42aba8663229628833f363ffa6d45d1c77c81640ef05700c0c54f85de",
+      "size": 218674080,
+      "pointerSize": 134
+     },
+     "xetHash": "ca8b579e06306e6617744bc7a8031992ebd6db17ba501169479c7327be83aba3",
+     "path": "SmolLM2-360M-Instruct-Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c026360989142f2d716215cdabb663b72192b7c4",
+     "size": 246322080,
+     "lfs": {
+      "oid": "e9bcc690917be096286b441412a8d4cc53cd31ee0693785724bfea74115b6bdd",
+      "size": 246322080,
+      "pointerSize": 134
+     },
+     "xetHash": "0000f43c617fc86cdf09df0e94044d782e7f7a971bd39784c1920797bcb76045",
+     "path": "SmolLM2-360M-Instruct-Q3_K_XL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8aa7bc2760a7de1cb47501502a715c950b642fc3",
+     "size": 229733280,
+     "lfs": {
+      "oid": "c3608933eb6e5763b87f769bda40c204dc158333668c7af214644fe39da58627",
+      "size": 229733280,
+      "pointerSize": 134
+     },
+     "xetHash": "1d0851f17a3c6ccecc6ac5f2a756aadab8d6089658e9f855eabf1f5fed915980",
+     "path": "SmolLM2-360M-Instruct-Q4_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "ebf4c2175959dcbcf0cd52fa003a1529369471b2",
+     "size": 229118880,
+     "lfs": {
+      "oid": "464b071b587c8c76676bcfd8581486e8abc72e6f4d09c0ce09a8e93129eba300",
+      "size": 229118880,
+      "pointerSize": 134
+     },
+     "xetHash": "d677880894830a0a08dc302b122b6267717e3090d764f7e72fcf6cae184c199b",
+     "path": "SmolLM2-360M-Instruct-Q4_0_4_4.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "619d161a595c6ef0f8cecd7719ee93a2e4a6073c",
+     "size": 229118880,
+     "lfs": {
+      "oid": "69940f366b0c6b8bd095dabc3638b3815f7323ea9ac18da72f81d356e223f1fb",
+      "size": 229118880,
+      "pointerSize": 134
+     },
+     "xetHash": "809d1e479e89204d9d0aad5b59e1308fb77dbf71bf04338faad8cb51ae585806",
+     "path": "SmolLM2-360M-Instruct-Q4_0_4_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "21c51396effc704b10f79e65c5e6a04edf340005",
+     "size": 229118880,
+     "lfs": {
+      "oid": "feefe557a337107598091215592f4cab1fdbeb3128be4b5bb9b91d4d06f0a3af",
+      "size": 229118880,
+      "pointerSize": 134
+     },
+     "xetHash": "c12aacf1c4a685bcc43c4a781aa21379c197cb6072fae3176458003951015881",
+     "path": "SmolLM2-360M-Instruct-Q4_0_8_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8a5714b7af3ce45e72a46d47840ce0b80c567f88",
+     "size": 270590880,
+     "lfs": {
+      "oid": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+      "size": 270590880,
+      "pointerSize": 134
+     },
+     "xetHash": "4788feabb1627cd4245b2bb0014c01f672a1c54b4d674d8fa3267ce0fd663acb",
+     "path": "SmolLM2-360M-Instruct-Q4_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8a5714b7af3ce45e72a46d47840ce0b80c567f88",
+     "size": 270590880,
+     "lfs": {
+      "oid": "2fa3f013dcdd7b99f9b237717fa0b12d75bbb89984cc1274be1471a465bac9c2",
+      "size": 270590880,
+      "pointerSize": 134
+     },
+     "xetHash": "4788feabb1627cd4245b2bb0014c01f672a1c54b4d674d8fa3267ce0fd663acb",
+     "path": "SmolLM2-360M-Instruct-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d166b72bb7d13360248af1e50ac446160cc467f7",
+     "size": 259915680,
+     "lfs": {
+      "oid": "bfdd17e9dc31731f266957f9a030d0dd2e0d39709e926b10c7c75f823a640a55",
+      "size": 259915680,
+      "pointerSize": 134
+     },
+     "xetHash": "430bb0dfd0557fd38cd6a4d6cf129a7498568a7b4aa09a08d0c0d2581c854382",
+     "path": "SmolLM2-360M-Instruct-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "03b0ae6977056b3c2b8ac66ea78290c0a3a1e8d9",
+     "size": 289944480,
+     "lfs": {
+      "oid": "5fa72b081370dbfc015f0be3fe71aa2ae78b620fd5c1d1f484fb976bab7dae73",
+      "size": 289944480,
+      "pointerSize": 134
+     },
+     "xetHash": "be06ef194d817dc1bba8ceebe845684d21a3c70e175d203a0f2301c2622a6fd3",
+     "path": "SmolLM2-360M-Instruct-Q5_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "03b0ae6977056b3c2b8ac66ea78290c0a3a1e8d9",
+     "size": 289944480,
+     "lfs": {
+      "oid": "5fa72b081370dbfc015f0be3fe71aa2ae78b620fd5c1d1f484fb976bab7dae73",
+      "size": 289944480,
+      "pointerSize": 134
+     },
+     "xetHash": "be06ef194d817dc1bba8ceebe845684d21a3c70e175d203a0f2301c2622a6fd3",
+     "path": "SmolLM2-360M-Instruct-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "791f46c746ed34f58280dbbedf559a9985eeb413",
+     "size": 283186080,
+     "lfs": {
+      "oid": "b3579097cb19c2f297eeb5dd52b0976b4102f8c7f29dd4a8c78bf791a047265c",
+      "size": 283186080,
+      "pointerSize": 134
+     },
+     "xetHash": "f8805acc45a0e7cb0a5ff90cee9a49422783d4f3aa4223733ecdfa8dd562a4b3",
+     "path": "SmolLM2-360M-Instruct-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "aa6e5f888b1e9b8d3c0c9dd7c466d91a5114f2ef",
+     "size": 367358880,
+     "lfs": {
+      "oid": "4191cf8af5fa2c6db9324468b5d995db499dde6b162a56e29586fe6ba5e8715c",
+      "size": 367358880,
+      "pointerSize": 134
+     },
+     "xetHash": "1094e078e750abca37d7f57d3aa919188f26543da98db661e16729f5905da21b",
+     "path": "SmolLM2-360M-Instruct-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "aa6e5f888b1e9b8d3c0c9dd7c466d91a5114f2ef",
+     "size": 367358880,
+     "lfs": {
+      "oid": "4191cf8af5fa2c6db9324468b5d995db499dde6b162a56e29586fe6ba5e8715c",
+      "size": 367358880,
+      "pointerSize": 134
+     },
+     "xetHash": "1094e078e750abca37d7f57d3aa919188f26543da98db661e16729f5905da21b",
+     "path": "SmolLM2-360M-Instruct-Q6_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "5df4a3f578abfb1b68c1a29d0318cbbfdbe73156",
+     "size": 386405280,
+     "lfs": {
+      "oid": "c004ac34cce45e03e4452bca472535bc371fcb0d07ae560bba2c57ce4a284b7b",
+      "size": 386405280,
+      "pointerSize": 134
+     },
+     "xetHash": "4e61bab136b09c90e9d6ab841cb03fce366a77cf89cb1434d5173059963ed501",
+     "path": "SmolLM2-360M-Instruct-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "319d7e9103a7214d2c20e7e149040900aad0a6fb",
+     "size": 725553792,
+     "lfs": {
+      "oid": "7d23be4097d67c5c43c3df62ebc19609a25f483c7d0b77d3989e1d94e36ccab6",
+      "size": 725553792,
+      "pointerSize": 134
+     },
+     "xetHash": "81d429c70aa5d45776e01c22ce09dc9f783a7110f06a8ffb0cd979f6fa6dcf64",
+     "path": "SmolLM2-360M-Instruct-f16.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "bfcddbd559b5f82230b88ffaa386eb5d8fbff435",
+     "size": 1072394,
+     "lfs": {
+      "oid": "e2700f55c796c3ffc1da63fb9cadd2cdccd431d0c4e2355be245401eee662f43",
+      "size": 1072394,
+      "pointerSize": 132
+     },
+     "xetHash": "292d8614ca55731e36ee786ded9491cec5c5567f14790cc9e87746bd5dc2a2b6",
+     "path": "SmolLM2-360M-Instruct.imatrix"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/SmolLM2-360M-Instruct-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "6723d99606e35dc64407f693",
+    "id": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "gguf",
+     "text-generation",
+     "en",
+     "base_model:HuggingFaceTB/SmolLM2-360M-Instruct",
+     "base_model:quantized:HuggingFaceTB/SmolLM2-360M-Instruct",
+     "license:apache-2.0",
+     "endpoints_compatible",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 29138,
+    "likes": 7,
+    "modelId": "bartowski/SmolLM2-360M-Instruct-GGUF",
+    "author": "bartowski",
+    "sha": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
+    "lastModified": "2024-10-31T19:38:27.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "base_model": "HuggingFaceTB/SmolLM2-360M-Instruct",
+     "language": [
+      "en"
+     ],
+     "license": "apache-2.0",
+     "pipeline_tag": "text-generation",
+     "quantized_by": "bartowski"
+    },
+    "gguf": {
+     "total": 361821120,
+     "architecture": "llama",
+     "context_length": 8192,
+     "chat_template": "{% for message in messages %}{% if loop.first and messages[0]['role'] != 'system' %}{{ '<|im_start|>system\nYou are a helpful AI assistant named SmolLM, trained by Hugging Face<|im_end|>\n' }}{% endif %}{{'<|im_start|>' + message['role'] + '\n' + message['content'] + '<|im_end|>' + '\n'}}{% endfor %}{% if add_generation_prompt %}{{ '<|im_start|>assistant\n' }}{% endif %}",
+     "bos_token": "<|im_start|>",
+     "eos_token": "<|im_end|>",
+     "totalFileSize": 725553792
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-IQ3_XS.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q2_K.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q2_K_L.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q3_K_XL.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q4_0.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q4_0_4_4.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q4_0_4_8.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q4_0_8_8.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q4_K_L.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q5_K_L.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q6_K.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q6_K_L.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-Q8_0.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct-f16.gguf"
+     },
+     {
+      "rfilename": "SmolLM2-360M-Instruct.imatrix"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "forkjoin-ai/glossolalia",
+     "alessandroptsn/fastllmapi",
+     "sudharsanan-susan/aisheets",
+     "eleeter/chatbot",
+     "theutkarshjaiswal/openclaw-api",
+     "forkjoin-ai/metacog",
+     "forkjoin-ai/five-bules",
+     "forkjoin-ai/aether",
+     "mannuiit/Levi",
+     "Ojuoluwa/Dc-Prof",
+     "Chimaroke1/Dc-Prof"
+    ],
+    "createdAt": "2024-10-31T19:25:10.000Z",
+    "usedStorage": 5089704746
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/resolve/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/blob/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/resolve/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 37 metadata entries, chat template checked (368 characters)",
+   "evidence": "GGUF v3 · template=368 chars · suspicious=none",
+   "evidenceNote": "https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/blob/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-360M-Instruct",
+   "cached": true,
+   "resolved": {
+    "repo": "HuggingFaceTB/SmolLM2-360M-Instruct",
+    "lizenz": "apache-2.0",
+    "link": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha": "a10cc1512eabd3dde888204e902eca88bddb4951",
+    "gelesen": true
+   }
+  }
+ }
+}

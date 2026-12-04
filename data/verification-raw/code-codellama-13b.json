@@ -1,0 +1,362 @@
+{
+ "stack": "code-codellama-13b",
+ "repo": "TheBloke/CodeLlama-13B-Instruct-GGUF",
+ "revision": "82f1dd9567b9b20b7e8f8aa9ecf3d2f121e5d415",
+ "fetchedAt": "2026-12-03T21:59:59.521Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/TheBloke/CodeLlama-13B-Instruct-GGUF/tree/82f1dd9567b9b20b7e8f8aa9ecf3d2f121e5d415?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "a1709c9299f72669711120858c014f8466c517df",
+     "size": 2361,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "51089e27e6764fb9f72c06a0f3710699fb6c9448",
+     "size": 7020,
+     "path": "LICENSE.txt"
+    },
+    {
+     "type": "file",
+     "oid": "d03b5b952a843c5ee4b3c64b05c474b1c4ee14df",
+     "size": 112,
+     "path": "Notice"
+    },
+    {
+     "type": "file",
+     "oid": "814d17d4861c0764662282310ef0bb0479f7e4f9",
+     "size": 23267,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "abbcc199b2d1e4feb5d7e40c0bd67e1b0ce29e97",
+     "size": 4766,
+     "path": "USE_POLICY.md"
+    },
+    {
+     "type": "file",
+     "oid": "209a482453e47af2aa245f13e9bef7e7620bc962",
+     "size": 5429442816,
+     "lfs": {
+      "oid": "93224011d01cce6b6bf13c1c3d7a90d0a3561b7ffc330b5e83eaf0c3f6a00acf",
+      "size": 5429442816,
+      "pointerSize": 135
+     },
+     "xetHash": "23667b201e8ca4b76c0d507ad6020f0e685d72efe0e9aa9f730950fd16751196",
+     "path": "codellama-13b-instruct.Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "637a1db102fab24939de8a24e1f17ea69ae1ba4c",
+     "size": 6929662336,
+     "lfs": {
+      "oid": "5c820eb6dcb010b0886a87690a8388c9014106179767536fa26d7095c3f216b4",
+      "size": 6929662336,
+      "pointerSize": 135
+     },
+     "xetHash": "77ebc7caad97417a30bf3d0bcde498ddff696d3bfe5483f1624e99c11b4bcb3b",
+     "path": "codellama-13b-instruct.Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "283342b68202bdbdbdd968e99d307c416a8ae173",
+     "size": 6337872256,
+     "lfs": {
+      "oid": "68357eb6af266639528c632483d86db554b1f3346dc9d2afc67702a1623b1a99",
+      "size": 6337872256,
+      "pointerSize": 135
+     },
+     "xetHash": "59e9794d039aded6ae7148a844ec7b5a470bad8517db62e6a99dfe8d073a6141",
+     "path": "codellama-13b-instruct.Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "cc4d1bc21fb4ad5a023c968b6e733c0786f39011",
+     "size": 5659083136,
+     "lfs": {
+      "oid": "c71f87db67bb60f947c7c386bb4eb1936d50a0ca62f4bd4f7175805f2f2b8dee",
+      "size": 5659083136,
+      "pointerSize": 135
+     },
+     "xetHash": "f3e6316710f025c00f709f56f065cde6aba6ddd8c32b4506c3a4b8cb700641a4",
+     "path": "codellama-13b-instruct.Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0ff2220c2f52fda66f94f2d730e5060bf0530f69",
+     "size": 7365948416,
+     "lfs": {
+      "oid": "693021fa3a170a348b0a6104ab7d3a8c523331826a944dc0371fecd922df89dd",
+      "size": 7365948416,
+      "pointerSize": 135
+     },
+     "xetHash": "2d08092f9baea9ede6e1bca2c906c97c3fba5e9dde813403434604aecd54390a",
+     "path": "codellama-13b-instruct.Q4_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "36bf0e7a899c658fe4eb4aa7ea17e7e12a0e34fb",
+     "size": 7866070016,
+     "lfs": {
+      "oid": "48cc5600c5e35b1226208a53b1871f50efb15764232babaef23e2264c285d7d9",
+      "size": 7866070016,
+      "pointerSize": 135
+     },
+     "xetHash": "96710242fe237adc49cfb01dd0c3a9a523db5299667d636f1af45f1b93d51906",
+     "path": "codellama-13b-instruct.Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "696bf6ca4044465567c22e13f3fc1d07238092f4",
+     "size": 7414445056,
+     "lfs": {
+      "oid": "f87177cd220475a80ec940880a50dccbf49541b8e5ca17f9cc609285956ba1c0",
+      "size": 7414445056,
+      "pointerSize": 135
+     },
+     "xetHash": "9f28b6cdf056c1b2d9788f82440dfc53e4e8094396d9029965b3f5b31e2047fb",
+     "path": "codellama-13b-instruct.Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "ca69f04e50d16c926e559fdafb83fb3011c064a7",
+     "size": 8972409856,
+     "lfs": {
+      "oid": "b87e7de764cba99e99a76c4202c04d437cd351e5161a9a501c88b2cfbc8bb3fa",
+      "size": 8972409856,
+      "pointerSize": 135
+     },
+     "xetHash": "558111e5616da4dfa4375753bd86a4c9d3bbd5f61842c90598bff7b03337762b",
+     "path": "codellama-13b-instruct.Q5_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "12a599b7701421b1b4678053a3a5a76ecc371eef",
+     "size": 9230048256,
+     "lfs": {
+      "oid": "4a2d7aff1a5aea3efa727274fca39f5c8fbea9f4925813feb788190f9fd084bc",
+      "size": 9230048256,
+      "pointerSize": 135
+     },
+     "xetHash": "f85f3c98c1327ff6dab3bcc77cdcaa90cc07a4d0b511421f0fb948027af4e2f0",
+     "path": "codellama-13b-instruct.Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d4ce3692423a58da3788166cb90a5e42aad9d735",
+     "size": 8972409856,
+     "lfs": {
+      "oid": "479efb2ae658a2183b09cd20852bd61b4725c1227ffd4e52544ae2d996e98a1c",
+      "size": 8972409856,
+      "pointerSize": 135
+     },
+     "xetHash": "3e86e7e5ba01a431019534ebfe8f286ee332fd5c17219402d0f582c77179b02e",
+     "path": "codellama-13b-instruct.Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7a9810d4ce65db353feaa00c830b353091a05c08",
+     "size": 10679275136,
+     "lfs": {
+      "oid": "11ef0211f2f6a486d8d64e5419b2dbb7e34f23693f19a0e29902bfb91e5b934e",
+      "size": 10679275136,
+      "pointerSize": 136
+     },
+     "xetHash": "e18e4b34d0acbd8099261344bd2a26a0d70e7d37877969e5965a4f2b9c8d4923",
+     "path": "codellama-13b-instruct.Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "fce2a36687d37cc71967d1404c3f1ba656d5004f",
+     "size": 13831494016,
+     "lfs": {
+      "oid": "97c5a3aaae76ccbc69800cd2fd73ba6a94cd14a7d26d6be1d3c38163f449bdd6",
+      "size": 13831494016,
+      "pointerSize": 136
+     },
+     "xetHash": "a9de87ce3cf5e8f9e154ec6756de083b1f1a72808f604f2094f79ae278798c62",
+     "path": "codellama-13b-instruct.Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "a4ba21b7cb475b3ebf33292c8eda7067b98f92a4",
+     "size": 29,
+     "path": "config.json"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/TheBloke/CodeLlama-13B-Instruct-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "64e7bc1129a548f66a1ddb15",
+    "id": "TheBloke/CodeLlama-13B-Instruct-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "gguf",
+     "llama",
+     "llama-2",
+     "text-generation",
+     "code",
+     "arxiv:2308.12950",
+     "base_model:codellama/CodeLlama-13b-Instruct-hf",
+     "base_model:quantized:codellama/CodeLlama-13b-Instruct-hf",
+     "license:llama2",
+     "region:us"
+    ],
+    "downloads": 6318,
+    "likes": 133,
+    "modelId": "TheBloke/CodeLlama-13B-Instruct-GGUF",
+    "author": "TheBloke",
+    "sha": "82f1dd9567b9b20b7e8f8aa9ecf3d2f121e5d415",
+    "lastModified": "2023-09-27T12:46:04.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "model_type": "llama"
+    },
+    "cardData": {
+     "language": [
+      "code"
+     ],
+     "license": "llama2",
+     "tags": [
+      "llama-2"
+     ],
+     "model_name": "CodeLlama 13B Instruct",
+     "base_model": "codellama/CodeLlama-13b-Instruct-hf",
+     "inference": false,
+     "model_creator": "Meta",
+     "model_type": "llama",
+     "pipeline_tag": "text-generation",
+     "prompt_template": "[INST] Write code to solve the following coding problem that obeys the constraints and passes the example test cases. Please wrap your code answer using ```:\n{prompt}\n[/INST]\n",
+     "quantized_by": "TheBloke"
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModel"
+    },
+    "gguf": {
+     "total": 13016028160,
+     "architecture": "llama",
+     "context_length": 16384,
+     "bos_token": "<s>",
+     "eos_token": "</s>",
+     "totalFileSize": 5429442816
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "LICENSE.txt"
+     },
+     {
+      "rfilename": "Notice"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "USE_POLICY.md"
+     },
+     {
+      "rfilename": "codellama-13b-instruct.Q2_K.gguf"
+     },
+     {
+      "rfilename": "codellama-13b-instruct.Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "codellama-13b-instruct.Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "codellama-13b-instruct.Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "codellama-13b-instruct.Q4_0.gguf"
+     },
+     {
+      "rfilename": "codellama-13b-instruct.Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "codellama-13b-instruct.Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "codellama-13b-instruct.Q5_0.gguf"
+     },
+     {
+      "rfilename": "codellama-13b-instruct.Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "codellama-13b-instruct.Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "codellama-13b-instruct.Q6_K.gguf"
+     },
+     {
+      "rfilename": "codellama-13b-instruct.Q8_0.gguf"
+     },
+     {
+      "rfilename": "config.json"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "mikeee/codellama-13b-instruct-gguf",
+     "Kush1/LLAMA-2-13-B"
+    ],
+    "createdAt": "2023-08-24T20:22:41.000Z",
+    "usedStorage": 182797844672
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/TheBloke/CodeLlama-13B-Instruct-GGUF/resolve/82f1dd9567b9b20b7e8f8aa9ecf3d2f121e5d415/codellama-13b-instruct.Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/TheBloke/CodeLlama-13B-Instruct-GGUF/blob/82f1dd9567b9b20b7e8f8aa9ecf3d2f121e5d415/codellama-13b-instruct.Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/TheBloke/CodeLlama-13B-Instruct-GGUF/resolve/82f1dd9567b9b20b7e8f8aa9ecf3d2f121e5d415/codellama-13b-instruct.Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v2: 20 metadata entries, no embedded chat template",
+   "evidence": "GGUF v2 · 20 metadata entries · template=none",
+   "evidenceNote": "https://huggingface.co/TheBloke/CodeLlama-13B-Instruct-GGUF/blob/82f1dd9567b9b20b7e8f8aa9ecf3d2f121e5d415/codellama-13b-instruct.Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/codellama/CodeLlama-13b-Instruct-hf",
+   "cached": true,
+   "resolved": {
+    "repo": "codellama/CodeLlama-13b-Instruct-hf",
+    "lizenz": "llama2",
+    "link": "https://huggingface.co/codellama/CodeLlama-13b-Instruct-hf/blob/745795438019e47e4dad1347a0093e11deee4c68/LICENSE",
+    "sha": "745795438019e47e4dad1347a0093e11deee4c68",
+    "gelesen": true
+   }
+  }
+ }
+}

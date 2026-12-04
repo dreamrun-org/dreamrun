@@ -1,0 +1,555 @@
+{
+ "stack": "chat-phi35-mini",
+ "repo": "bartowski/Phi-3.5-mini-instruct-GGUF",
+ "revision": "6d70da17e749a471ccb62ade694486011a75cda3",
+ "fetchedAt": "2026-12-03T21:59:29.522Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/Phi-3.5-mini-instruct-GGUF/tree/6d70da17e749a471ccb62ade694486011a75cda3?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "9bcce5b9d43ac564ecb8a21c468fca9adbccef75",
+     "size": 3259,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "6a78ba5d280a0debebba334edebf9c7b84a97eb1",
+     "size": 1316395296,
+     "lfs": {
+      "oid": "23ea25b8d81a180f3bdbdf68d813015005cdaf84149f2f774dac353127457494",
+      "size": 1316395296,
+      "pointerSize": 135
+     },
+     "xetHash": "9fe4f05f387e864cdad42dcd19fe0b2586656a27bf8780c7fa4f35555a667bfd",
+     "path": "Phi-3.5-mini-instruct-IQ2_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "38e2313534dc6594f2bc87229ae44ee3618fbc22",
+     "size": 1855600416,
+     "lfs": {
+      "oid": "3aa8ae9d864f658a4628393063a5ec10b04d4f38b77f38d0c770048feaff2647",
+      "size": 1855600416,
+      "pointerSize": 135
+     },
+     "xetHash": "91459911197676d53e7c1d1dc217a20222d6ec915712f9492fa2d5ab84dbc83f",
+     "path": "Phi-3.5-mini-instruct-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "30fabf75089c435b00df0706b3709203515f8494",
+     "size": 1625175840,
+     "lfs": {
+      "oid": "c25cbfebd314aab71c5946a6db5a9d1bc2209f04206cf402a7ff38f33e4fade8",
+      "size": 1625175840,
+      "pointerSize": 135
+     },
+     "xetHash": "3eec8960cb77dd49a831ee9a51fd122d2df2af1fd53282418990ab41978934d4",
+     "path": "Phi-3.5-mini-instruct-IQ3_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4493aac0eaf34490da432f7af1f22090b6a1794e",
+     "size": 2059853088,
+     "lfs": {
+      "oid": "bc4e2d58ea331ffded51fc237874306df2a711209ab0ec91dd57b49dfdb6e36a",
+      "size": 2059853088,
+      "pointerSize": 135
+     },
+     "xetHash": "a32e4f7a6f7ea37792a2f22a17d3c995cfc088114c8ef05aa9925e1402ffa377",
+     "path": "Phi-3.5-mini-instruct-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "bcd93e1a8dda9d64b55fba0634ac0d7496692d2e",
+     "size": 1416204576,
+     "lfs": {
+      "oid": "7425cb5fec0d2673151c95d1418f5e11bdf102edd0d8b22986d17210adb05bbd",
+      "size": 1416204576,
+      "pointerSize": 135
+     },
+     "xetHash": "1a3d5730866c5bc2d6341d730507a24dfbf6b7d021e8588968739487953e77ce",
+     "path": "Phi-3.5-mini-instruct-Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "6a836ef350d6ee4754bf7f2573e15e8435f8bd94",
+     "size": 1512396576,
+     "lfs": {
+      "oid": "f52713ed786f122f33ee58abdb309a17156d7f629dfe0f9b7e3929549c0ca8fa",
+      "size": 1512396576,
+      "pointerSize": 135
+     },
+     "xetHash": "256a2aa8e17d016c594b7a3ed9ecff99a702c3bac4a7eb3a794de50d59350e42",
+     "path": "Phi-3.5-mini-instruct-Q2_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "6cdeebe6d07386ed71dbc437883eb98dfb350c15",
+     "size": 2087597856,
+     "lfs": {
+      "oid": "d0ecfe4c3c51c661599907989b4c7435c7fdc870052e4390dbdbde8346662c06",
+      "size": 2087597856,
+      "pointerSize": 135
+     },
+     "xetHash": "cfcbd45e1828ba5c355a3e8dd1aea33e9f6ab66621bb37544b96919f2ae915f4",
+     "path": "Phi-3.5-mini-instruct-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "dc6a8880b88b773d78fedb5b79fa338fb3e05a2b",
+     "size": 1955477280,
+     "lfs": {
+      "oid": "5e005a663fc15ee51c9aea089fbd63a557458b020ee799e369d17da273a8b855",
+      "size": 1955477280,
+      "pointerSize": 135
+     },
+     "xetHash": "e388d15d29809a2b4cb347ee3e64f28d79c9023e91fdd467c205255e12017df4",
+     "path": "Phi-3.5-mini-instruct-Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "fe8624c9c19b5e593aebbed527664ae5195193b9",
+     "size": 1681798944,
+     "lfs": {
+      "oid": "1ee4bb9d932bd5d369ef332865b99121c77142b192867aa7414919781cb8f329",
+      "size": 1681798944,
+      "pointerSize": 135
+     },
+     "xetHash": "fd7b5d2cb7a8000d135e27abc2a3a34153c2566c16f2734d2c9c618c293ec924",
+     "path": "Phi-3.5-mini-instruct-Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "227e85c7679418f5df39ba55ea844a45575714e5",
+     "size": 2173785888,
+     "lfs": {
+      "oid": "8118b4cc536580efb08dafe17b154ca3686f5bb991716fcdf8f34468513447d0",
+      "size": 2173785888,
+      "pointerSize": 135
+     },
+     "xetHash": "196ad778efc8f93ee1cd92600e7b176c7a7b1894b08efe41e215a8f87a67bc3d",
+     "path": "Phi-3.5-mini-instruct-Q3_K_XL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "b6a8bb06c1e2ddceaf775244fafc9d50309009f7",
+     "size": 2182468896,
+     "lfs": {
+      "oid": "6e0a4c93fe5db9408348cd2cbd15eee6f448efe6f91255a208c2d28701259b1d",
+      "size": 2182468896,
+      "pointerSize": 135
+     },
+     "xetHash": "92b771c22c78792c2df9921f876842dd9f2833170df4c9f8006c11b26703d5b4",
+     "path": "Phi-3.5-mini-instruct-Q4_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "cda15f994e9ef46bf5920b877ddeec6d8ec1917e",
+     "size": 2176177440,
+     "lfs": {
+      "oid": "d732ee9149ed3127969a0ebef76c458eca838bc11a40a63aea10a58780470746",
+      "size": 2176177440,
+      "pointerSize": 135
+     },
+     "xetHash": "0be19b9e16d5f5db53dceb39a7d31b95368ebe9ae8f64c86eeb297bcfc7a38c6",
+     "path": "Phi-3.5-mini-instruct-Q4_0_4_4.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2f404737ba2d90b4a15b81f36efffea0d1bcdcd5",
+     "size": 2176177440,
+     "lfs": {
+      "oid": "87dd6ca63d7c117e19fd19e922ffd6e65d20d345eb560561f60d3b6d4faa43fa",
+      "size": 2176177440,
+      "pointerSize": 135
+     },
+     "xetHash": "03f1e3f1df8b8c354c9bbad38bc49bd83971449bf2f8bc413856002aa4aad4d3",
+     "path": "Phi-3.5-mini-instruct-Q4_0_4_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "9c4d1e7a528b3d1a4326117ccbf1136635f6331e",
+     "size": 2176177440,
+     "lfs": {
+      "oid": "be10da6304176ccffaf610b4b61b624d00ec9fc05fa5b2d626c840ea358b1e51",
+      "size": 2176177440,
+      "pointerSize": 135
+     },
+     "xetHash": "ef7c26b38bbba9072873a46aa76b01375e04ec82d96ffa1afd6d01fd8f4052b9",
+     "path": "Phi-3.5-mini-instruct-Q4_0_8_8.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "516f42c1fec6eb291ee33ba9ed387b6004098e5d",
+     "size": 2466338592,
+     "lfs": {
+      "oid": "316dcbd8effc308aa239b22966644179b826693b313275a310d015ab98f3acba",
+      "size": 2466338592,
+      "pointerSize": 135
+     },
+     "xetHash": "46331220027fc3240f022be71e5ae14a6d20dbfa012a3b054cccf565258d5e6e",
+     "path": "Phi-3.5-mini-instruct-Q4_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "a2ff8fdc621326b7bdccc0c8c36e3b178cdca336",
+     "size": 2393232672,
+     "lfs": {
+      "oid": "e4165e3a71af97f1b4820da61079826d8752a2088e313af0c7d346796c38eff5",
+      "size": 2393232672,
+      "pointerSize": 135
+     },
+     "xetHash": "216e0385d8d2da14827e44b4482f0d2885e041d99bb1103c60092eedd2da1284",
+     "path": "Phi-3.5-mini-instruct-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "784c89c2db9aabe1992adb4946484a43cb7392f0",
+     "size": 2188760352,
+     "lfs": {
+      "oid": "989feec38dd6101911668209050d2b11111288d6bea3b2a695b7e09433c740ed",
+      "size": 2188760352,
+      "pointerSize": 135
+     },
+     "xetHash": "3bbd3c1c4a97930548e8ebc0f5aee3a3ad8ce03e962a771e00c11164a0eb9e91",
+     "path": "Phi-3.5-mini-instruct-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "dff2f9282290746bd27f67ea9de9ea6fa52fddc5",
+     "size": 2876069664,
+     "lfs": {
+      "oid": "df76b3117fac9fbcce3456b386d0250cbfded9f2e6878207250124d1966e9192",
+      "size": 2876069664,
+      "pointerSize": 135
+     },
+     "xetHash": "78478a749457e4a8e32f55193f63a5ccf2e61da1ac4705a3f4fb60bc2bf9db9d",
+     "path": "Phi-3.5-mini-instruct-Q5_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4b468bb571ac3e1834e3eba08c2ca0c8b3bfb839",
+     "size": 2815276320,
+     "lfs": {
+      "oid": "3fb19cc624c455ed4b513ce5d698585e4ccdbaeb151138bdac25eec82b2c20dc",
+      "size": 2815276320,
+      "pointerSize": 135
+     },
+     "xetHash": "ccad420b134d3b338dfc41f30219f5225b3d4e6af281795e8d80e2a1435eb4fa",
+     "path": "Phi-3.5-mini-instruct-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f52844071334c08eede98238078c22b71aed866e",
+     "size": 2641474848,
+     "lfs": {
+      "oid": "0433ac4dadbd717c3735d9e19526e517204d76fcc841398ce4127a1d8aad343e",
+      "size": 2641474848,
+      "pointerSize": 135
+     },
+     "xetHash": "928a3bce2c1f34e1368bddb8dbf16a2583477b617ee938f0d002021f73a212be",
+     "path": "Phi-3.5-mini-instruct-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "1e83fa2d14749bd6c31aa93754542765c81b0ba3",
+     "size": 3135853344,
+     "lfs": {
+      "oid": "cc4f0d756eb82447035314dbd247809a564189c20583e1d6fb926f9b6e1eb890",
+      "size": 3135853344,
+      "pointerSize": 135
+     },
+     "xetHash": "61c81afe9f5fbe8409e034d7d5225b74d90557a1e9a54793e93e004c02b001f6",
+     "path": "Phi-3.5-mini-instruct-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "af1123da830e6ec48daea483ac28562cf818a142",
+     "size": 3183564576,
+     "lfs": {
+      "oid": "508ef355bc0fd945266276bb1b8eb7abbc3928f48d6a96cbc868a81600723604",
+      "size": 3183564576,
+      "pointerSize": 135
+     },
+     "xetHash": "8026638a8b4967d35f2ff4edf3cb9e6694c9351e85e88d6940342350a78d3688",
+     "path": "Phi-3.5-mini-instruct-Q6_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d71021f748858ab85d1e7b81022922686b5bd2b6",
+     "size": 4061222688,
+     "lfs": {
+      "oid": "76fbf02f6fe92af57dbd818409bc8a0240026f1f3609bb405c3be94c973fb823",
+      "size": 4061222688,
+      "pointerSize": 135
+     },
+     "xetHash": "4cd997513a56d53fd354e1f218400c4f3093d00313a84531e78ff58005efb74e",
+     "path": "Phi-3.5-mini-instruct-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "271f874618a81649b6fa8ec7df79019a252fdbd4",
+     "size": 15285057024,
+     "lfs": {
+      "oid": "cb1b41ad243c37be329d6accb7a9a857e2c7c883d60a78aa80e718695444ce39",
+      "size": 15285057024,
+      "pointerSize": 136
+     },
+     "xetHash": "1dc3ac4ebcf37afcb6f26c67d547f9c2760d2baab82290fa593bca80cc1749aa",
+     "path": "Phi-3.5-mini-instruct-f32.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "8de856a8ef873d266698a66038d7246b19d35f76",
+     "size": 2232616,
+     "lfs": {
+      "oid": "464ed2ed108a8d59225253766d93a6160059fdf45c3b32ce5b1be1c1b9ce99f9",
+      "size": 2232616,
+      "pointerSize": 132
+     },
+     "xetHash": "8e30e13cea209879f48eba8c3a9d2ca558d195fb22bad1310c5e46be8f856796",
+     "path": "Phi-3.5-mini-instruct.imatrix"
+    },
+    {
+     "type": "file",
+     "oid": "e399a05f5e4665a548177c85ceb5e8555a4afafa",
+     "size": 10589,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/Phi-3.5-mini-instruct-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "66c4f4e7f77e8e56f3806368",
+    "id": "bartowski/Phi-3.5-mini-instruct-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "gguf",
+     "nlp",
+     "code",
+     "text-generation",
+     "multilingual",
+     "base_model:microsoft/Phi-3.5-mini-instruct",
+     "base_model:quantized:microsoft/Phi-3.5-mini-instruct",
+     "license:mit",
+     "endpoints_compatible",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 50074,
+    "likes": 98,
+    "modelId": "bartowski/Phi-3.5-mini-instruct-GGUF",
+    "author": "bartowski",
+    "sha": "6d70da17e749a471ccb62ade694486011a75cda3",
+    "lastModified": "2024-09-15T07:35:15.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "messages": [
+       {
+        "role": "user",
+        "content": "Can you provide ways to eat combinations of bananas and dragonfruits?"
+       }
+      ]
+     }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "base_model": "microsoft/Phi-3.5-mini-instruct",
+     "language": [
+      "multilingual"
+     ],
+     "library_name": "transformers",
+     "license": "mit",
+     "license_link": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct/resolve/main/LICENSE",
+     "pipeline_tag": "text-generation",
+     "tags": [
+      "nlp",
+      "code"
+     ],
+     "quantized_by": "bartowski",
+     "widget": [
+      {
+       "messages": [
+        {
+         "role": "user",
+         "content": "Can you provide ways to eat combinations of bananas and dragonfruits?"
+        }
+       ]
+      }
+     ]
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModel"
+    },
+    "gguf": {
+     "total": 3821079648,
+     "architecture": "phi3",
+     "context_length": 131072,
+     "chat_template": "{% for message in messages %}{% if message['role'] == 'system' and message['content'] %}{{'<|system|>\n' + message['content'] + '<|end|>\n'}}{% elif message['role'] == 'user' %}{{'<|user|>\n' + message['content'] + '<|end|>\n'}}{% elif message['role'] == 'assistant' %}{{'<|assistant|>\n' + message['content'] + '<|end|>\n'}}{% endif %}{% endfor %}{% if add_generation_prompt %}{{ '<|assistant|>\n' }}{% else %}{{ eos_token }}{% endif %}",
+     "bos_token": "<s>",
+     "eos_token": "<|endoftext|>",
+     "totalFileSize": 15285057024
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-IQ2_M.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-IQ3_XS.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q2_K.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q2_K_L.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q3_K_XL.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q4_0.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q4_0_4_4.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q4_0_4_8.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q4_0_8_8.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q4_K_L.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q5_K_L.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q6_K.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q6_K_L.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-Q8_0.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct-f32.gguf"
+     },
+     {
+      "rfilename": "Phi-3.5-mini-instruct.imatrix"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "expandme-tech/SmallZOO-GGUFee-Llama",
+     "Steven10429/apply_lora_and_quantize",
+     "educatedlucifer12/whisper-ai",
+     "ProfessorCEO/Kora-AI",
+     "YZ-TAN/flask-llama",
+     "KBaba7/llama.cpp",
+     "viskav/Summarizer",
+     "Gas-tn/SUgesto",
+     "TIIUSD/lucky",
+     "kines9661/whisper-ai",
+     "albertoo85/Modeldeep",
+     "benzenma123/ai-script-locally",
+     "Nomos42/nomos-cpu-gemma4",
+     "SIMPLIFAIOCR/lightweight-llm",
+     "AjinkyaPagare/Phi-3.5-mini-instruct",
+     "irreva/irreva-llm",
+     "toolss180/gini-fast",
+     "Rik0411/medproqa"
+    ],
+    "createdAt": "2024-08-20T19:56:23.000Z",
+    "usedStorage": 67446602288
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/resolve/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/blob/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/resolve/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 40 metadata entries, chat template checked (430 characters)",
+   "evidence": "GGUF v3 · template=430 chars · suspicious=none",
+   "evidenceNote": "https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/blob/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/microsoft/Phi-3.5-mini-instruct",
+   "cached": true,
+   "resolved": {
+    "repo": "microsoft/Phi-3.5-mini-instruct",
+    "lizenz": "mit",
+    "link": "https://huggingface.co/microsoft/Phi-3.5-mini-instruct/blob/2fe192450127e6a83f7441aef6e3ca586c338b77/LICENSE",
+    "sha": "2fe192450127e6a83f7441aef6e3ca586c338b77",
+    "gelesen": true
+   }
+  }
+ }
+}

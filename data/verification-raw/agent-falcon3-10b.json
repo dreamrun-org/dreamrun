@@ -1,0 +1,807 @@
+{
+ "stack": "agent-falcon3-10b",
+ "repo": "bartowski/Falcon3-10B-Instruct-GGUF",
+ "revision": "a826d55e0af24842680260d23f7221b6138c342a",
+ "fetchedAt": "2026-12-03T21:59:50.844Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/Falcon3-10B-Instruct-GGUF/tree/a826d55e0af24842680260d23f7221b6138c342a?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "f1ebb474a01853f6f520145e1a2f05f000eebeac",
+     "size": 3156,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "17bf39e880e7070cbb22604554a87c1dbdfaba6f",
+     "size": 3592345280,
+     "lfs": {
+      "oid": "6bfdb96d85d285fba5cce92e19d5a169fe5007c89402213c326a7bed14a7a98a",
+      "size": 3592345280,
+      "pointerSize": 135
+     },
+     "xetHash": "4537477dbb7ce3ebc6dfdea451cf10d45e6c2a2926a1005261238caf6368f4ad",
+     "path": "Falcon3-10B-Instruct-IQ2_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d6c4b4682e2feb0c05332cae7a5f5f3041cd0d82",
+     "size": 4704986816,
+     "lfs": {
+      "oid": "de23fb3ab383d7cfc9cdae7b5e56515a9a3ba39da165d8532d4c656640caf981",
+      "size": 4704986816,
+      "pointerSize": 135
+     },
+     "xetHash": "506761fd165bf6432de9e236f2fc773ca49a17256ed888ab6db42bf4a340cb97",
+     "path": "Falcon3-10B-Instruct-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "35b35690d52fdfc54e59d47d91f3d9b513b10b8a",
+     "size": 4368479936,
+     "lfs": {
+      "oid": "233ddddf817da2d2ecbf8938c842466c8a26bddd03539f23bf265219d684eda5",
+      "size": 4368479936,
+      "pointerSize": 135
+     },
+     "xetHash": "c5f8664a5c7eff0f88cd4946590663591238769b2b87be6809370268350bf471",
+     "path": "Falcon3-10B-Instruct-IQ3_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7dd4a85dc0d0a4d95366d576addc202666aabfab",
+     "size": 5906347712,
+     "lfs": {
+      "oid": "fa5c378fc72ef712351c57d398bd73406ca7d195640859e759b7029e6428dff4",
+      "size": 5906347712,
+      "pointerSize": 135
+     },
+     "xetHash": "620a7dd5a6c85916381eff2910e0b1634bd241cd6f61a05283813fd6f671a51f",
+     "path": "Falcon3-10B-Instruct-IQ4_NL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "6bbca8ff0891d8699deec97d2bc0ba333ba2a6c1",
+     "size": 5596886720,
+     "lfs": {
+      "oid": "674c4a1abd4f2ba4735fbcf8758d9d261a03c852a8fcb77ee0b173b4ba249470",
+      "size": 5596886720,
+      "pointerSize": 135
+     },
+     "xetHash": "56f1e5ed32a1b05716e5ad688bda482dc1429bddd9cefd2ec6d874d64ddf13f6",
+     "path": "Falcon3-10B-Instruct-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "777ed0867c3f1eaca063d514ae862fd0517b9e00",
+     "size": 3924047552,
+     "lfs": {
+      "oid": "c1a557301c2033b0cc382cd0378427339145570b3167696cd5aad1ea3f88598a",
+      "size": 3924047552,
+      "pointerSize": 135
+     },
+     "xetHash": "605037525d2548866c98bb1350bc30275eda8bd1a68eb4077007b896b265eb45",
+     "path": "Falcon3-10B-Instruct-Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "5ae4b3fc9bb62d372cf5f3c6fb248b9e7d99f30d",
+     "size": 4317263552,
+     "lfs": {
+      "oid": "7de3aee551f7d29e7a5bcd215858a410ac4ce9143e923a89a907219469cd75c2",
+      "size": 4317263552,
+      "pointerSize": 135
+     },
+     "xetHash": "712799b2847ce8ec8211a585c5432636e06fa63543cd619a8d4ac89354543bd3",
+     "path": "Falcon3-10B-Instruct-Q2_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c0e446464ec885b0911762fe7ad4fb710ed647a4",
+     "size": 5450806976,
+     "lfs": {
+      "oid": "d98144e6c0029150b9380432fc5fcf4ac7645c48f5a410778e85f6e269554c00",
+      "size": 5450806976,
+      "pointerSize": 135
+     },
+     "xetHash": "4c14e118845bcc8ee326486a3a7a35a69335b370592277e3f75cb2e845a25a39",
+     "path": "Falcon3-10B-Instruct-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "64feaaeab8ac2c44c41eaad8386d9ab8346c1a11",
+     "size": 5052479168,
+     "lfs": {
+      "oid": "9cd54148a18fed7218248f1b061da28eb17b6c211a4dd104eefadaab78163df5",
+      "size": 5052479168,
+      "pointerSize": 135
+     },
+     "xetHash": "a031b37cb02e22130b889885c4cbef9d275831b016e562bcc0415708bb289f77",
+     "path": "Falcon3-10B-Instruct-Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "54f36d1dfb047989a0b8bdc79e35ce4889daa043",
+     "size": 4591138496,
+     "lfs": {
+      "oid": "c2415a25684c23ab46f1487921c2283e6df240a4b24665d8a17f563139702081",
+      "size": 4591138496,
+      "pointerSize": 135
+     },
+     "xetHash": "557f96d6a82e9360c7bdec90a5fe443741d65ca0d704ef5d89ec5fcc98985e90",
+     "path": "Falcon3-10B-Instruct-Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "742bb3447f9db4ca475a0593b1782914440ae9a1",
+     "size": 5803128512,
+     "lfs": {
+      "oid": "39a4b5c7eade80af8d5995accd7264b8da8fe77d0857e466a49a1ec2e8039b72",
+      "size": 5803128512,
+      "pointerSize": 135
+     },
+     "xetHash": "20c2de5669120bcb066b0988e9a5fcdb2868f0980016061ef9434f3e081a98d6",
+     "path": "Falcon3-10B-Instruct-Q3_K_XL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "994c9f608aa44b43e67377f3efd0dbc56c84efe0",
+     "size": 5928466112,
+     "lfs": {
+      "oid": "3fc9b922fa977d4c9a668259392b85d3debc9c0090c8ab69c7fd75e48c74c1aa",
+      "size": 5928466112,
+      "pointerSize": 135
+     },
+     "xetHash": "dd2c06451d382115ea193fab077fd4e441cc5815a643f4e952dd820db9dc87ee",
+     "path": "Falcon3-10B-Instruct-Q4_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "b07ed02011a772feccd963a82c5235c5cbdbff1a",
+     "size": 6586365632,
+     "lfs": {
+      "oid": "5bba0ab10458d9157ab2cce73cb5b80472d51c3abb30a8c30ce8c96f0f6cbac8",
+      "size": 6586365632,
+      "pointerSize": 135
+     },
+     "xetHash": "99e0621777946206faf8f47cfb26bf9f0bded5e13ef10531944f0d836de0c776",
+     "path": "Falcon3-10B-Instruct-Q4_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "01f5e3a4a18fa08131b95fa494ae2d5f7c6c33db",
+     "size": 6287521472,
+     "lfs": {
+      "oid": "0a33327bd71e1788a8e9f17889824a17a65efd3f96a4b2a5e2bc6ff2f39b8241",
+      "size": 6287521472,
+      "pointerSize": 135
+     },
+     "xetHash": "8ad8561829f0917ac3511072a12c5ac4e6505e7a6e3df4aa532e8e8b737758c2",
+     "path": "Falcon3-10B-Instruct-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "972e22df04cb0cf0e64564f004828372f2020cbb",
+     "size": 5952157376,
+     "lfs": {
+      "oid": "0ee5cd9a6ca5229a1128efca439eb5a819de60494716701d2e8cf1f1fc4204d7",
+      "size": 5952157376,
+      "pointerSize": 135
+     },
+     "xetHash": "3f9edcbfbfbe6bc4204ccb1efb5afba3891539b6a4cc09f48789097b0cb9f839",
+     "path": "Falcon3-10B-Instruct-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "859f28ead0559b9c71635ef348a1029c6e746bee",
+     "size": 7589066432,
+     "lfs": {
+      "oid": "6a08593991072df35c06985421e35958a622756a239beaa47eabb97425c2ca4e",
+      "size": 7589066432,
+      "pointerSize": 135
+     },
+     "xetHash": "76f2ac8c713182ae30efa99c030bc702dd40e6dccfb45355564f8f4a2aca5536",
+     "path": "Falcon3-10B-Instruct-Q5_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "39b689da1d384d3a03bc2a9c54c877b47d86826f",
+     "size": 7340553920,
+     "lfs": {
+      "oid": "b517e3bb0c5cea162dc78d3ec6faf3050070b831dc62fc043185ee1a13d25b87",
+      "size": 7340553920,
+      "pointerSize": 135
+     },
+     "xetHash": "7c6a51e8cc87b47c98c9310f1b1c53b5607545d6ebfca35110ab7a1e75306f3e",
+     "path": "Falcon3-10B-Instruct-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "5303220fb9901910f8eb1436f8ccf93c4aa8a6a0",
+     "size": 7144191680,
+     "lfs": {
+      "oid": "dc746e634a575d4408963c058518f76a919f8ff53e849eb932541cfd252bed43",
+      "size": 7144191680,
+      "pointerSize": 135
+     },
+     "xetHash": "c6d7d4993dbde918148f061e9b191e7e19b4a23e6210ae24f3dd6d6d6875b0e5",
+     "path": "Falcon3-10B-Instruct-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "5abb56359a894bbaf111f0227968dae61040b0f9",
+     "size": 8459400896,
+     "lfs": {
+      "oid": "18238ce1f254925d523a5dc4a1368325cd281b6921058e888218177344abdb9a",
+      "size": 8459400896,
+      "pointerSize": 135
+     },
+     "xetHash": "88b63b34c62ba793df4da099280cb8e639ba50263b697d1f171f4c09f903a4a8",
+     "path": "Falcon3-10B-Instruct-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "dde8c222e75e95724437c5ac4b90a8b51d79852d",
+     "size": 8654436032,
+     "lfs": {
+      "oid": "a02adea7b8006cc89d1e9f5a7987267a1c051db1ddacae82d11a5ca17e29396c",
+      "size": 8654436032,
+      "pointerSize": 135
+     },
+     "xetHash": "2767b144a73a55600ca5b3c8b6adf133a9687126acebabbe5230cb5ef45fe9ce",
+     "path": "Falcon3-10B-Instruct-Q6_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "48dee56422d27f93c11a883fbfb302d861df4ca9",
+     "size": 10955241152,
+     "lfs": {
+      "oid": "e3f8f52d40f6e7fac068f7e99ce0ab3fe87fad927b13ef4bec14c1c2a451b363",
+      "size": 10955241152,
+      "pointerSize": 136
+     },
+     "xetHash": "5019b36491843482e094e0eb01f9ad67e164b44410cb7c408d3dad0ff3e28371",
+     "path": "Falcon3-10B-Instruct-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c70b9dc40cf4580c28fc01f17cc80d5b5c5c908e",
+     "size": 20616557984,
+     "lfs": {
+      "oid": "68f5dfc8589711205d954f2d281324c793fb6c8bd4ecf37711b89be1cdc4377d",
+      "size": 20616557984,
+      "pointerSize": 136
+     },
+     "xetHash": "2dc9d7b8edda8e83a8e06ca5933557bd8a8c4819b66ffd279b21d7fce2d5a4fd",
+     "path": "Falcon3-10B-Instruct-f16.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "7e421fb260d874def98ab8b36cb5a21f65330651",
+     "size": 6644818,
+     "lfs": {
+      "oid": "edcc3047e032777ac26b4d4de5dee85e67f2731a99e658f7f015931a7ac1c0c0",
+      "size": 6644818,
+      "pointerSize": 132
+     },
+     "xetHash": "cbba0fba192c4c931fcfe75bbcc82ea803b83253953a3b04e4c4e2905f380c06",
+     "path": "Falcon3-10B-Instruct.imatrix"
+    },
+    {
+     "type": "file",
+     "oid": "e7baca73bc851a28be92e5af9eff18a4b3a8336d",
+     "size": 15843,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/Falcon3-10B-Instruct-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "6761bf8026fd6f7f085d5d25",
+    "id": "bartowski/Falcon3-10B-Instruct-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "gguf",
+     "falcon3",
+     "text-generation",
+     "base_model:tiiuae/Falcon3-10B-Instruct",
+     "base_model:quantized:tiiuae/Falcon3-10B-Instruct",
+     "license:other",
+     "model-index",
+     "endpoints_compatible",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 2771,
+    "likes": 3,
+    "modelId": "bartowski/Falcon3-10B-Instruct-GGUF",
+    "author": "bartowski",
+    "sha": "a826d55e0af24842680260d23f7221b6138c342a",
+    "lastModified": "2024-12-23T04:26:29.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": [
+     {
+      "name": "Falcon3-10B-Instruct",
+      "results": [
+       {
+        "task": {
+         "type": "text-generation",
+         "name": "Text Generation"
+        },
+        "dataset": {
+         "name": "IFEval (0-Shot)",
+         "type": "HuggingFaceH4/ifeval",
+         "args": {
+          "num_few_shot": 0
+         }
+        },
+        "metrics": [
+         {
+          "type": "inst_level_strict_acc and prompt_level_strict_acc",
+          "value": 78.17,
+          "name": "strict accuracy",
+          "verified": false
+         }
+        ],
+        "source": {
+         "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard?query=tiiuae/Falcon3-10B-Instruct",
+         "name": "Open LLM Leaderboard"
+        }
+       },
+       {
+        "task": {
+         "type": "text-generation",
+         "name": "Text Generation"
+        },
+        "dataset": {
+         "name": "BBH (3-Shot)",
+         "type": "BBH",
+         "args": {
+          "num_few_shot": 3
+         }
+        },
+        "metrics": [
+         {
+          "type": "acc_norm",
+          "value": 44.82,
+          "name": "normalized accuracy",
+          "verified": false
+         }
+        ],
+        "source": {
+         "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard?query=tiiuae/Falcon3-10B-Instruct",
+         "name": "Open LLM Leaderboard"
+        }
+       },
+       {
+        "task": {
+         "type": "text-generation",
+         "name": "Text Generation"
+        },
+        "dataset": {
+         "name": "MATH Lvl 5 (4-Shot)",
+         "type": "hendrycks/competition_math",
+         "args": {
+          "num_few_shot": 4
+         }
+        },
+        "metrics": [
+         {
+          "type": "exact_match",
+          "value": 25.91,
+          "name": "exact match",
+          "verified": false
+         }
+        ],
+        "source": {
+         "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard?query=tiiuae/Falcon3-10B-Instruct",
+         "name": "Open LLM Leaderboard"
+        }
+       },
+       {
+        "task": {
+         "type": "text-generation",
+         "name": "Text Generation"
+        },
+        "dataset": {
+         "name": "GPQA (0-shot)",
+         "type": "Idavidrein/gpqa",
+         "args": {
+          "num_few_shot": 0
+         }
+        },
+        "metrics": [
+         {
+          "type": "acc_norm",
+          "value": 10.51,
+          "name": "acc_norm",
+          "verified": false
+         }
+        ],
+        "source": {
+         "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard?query=tiiuae/Falcon3-10B-Instruct",
+         "name": "Open LLM Leaderboard"
+        }
+       },
+       {
+        "task": {
+         "type": "text-generation",
+         "name": "Text Generation"
+        },
+        "dataset": {
+         "name": "MuSR (0-shot)",
+         "type": "TAUR-Lab/MuSR",
+         "args": {
+          "num_few_shot": 0
+         }
+        },
+        "metrics": [
+         {
+          "type": "acc_norm",
+          "value": 13.61,
+          "name": "acc_norm",
+          "verified": false
+         }
+        ],
+        "source": {
+         "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard?query=tiiuae/Falcon3-10B-Instruct",
+         "name": "Open LLM Leaderboard"
+        }
+       },
+       {
+        "task": {
+         "type": "text-generation",
+         "name": "Text Generation"
+        },
+        "dataset": {
+         "name": "MMLU-PRO (5-shot)",
+         "type": "TIGER-Lab/MMLU-Pro",
+         "config": "main",
+         "split": "test",
+         "args": {
+          "num_few_shot": 5
+         }
+        },
+        "metrics": [
+         {
+          "type": "acc",
+          "value": 38.1,
+          "name": "accuracy",
+          "verified": false
+         }
+        ],
+        "source": {
+         "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard?query=tiiuae/Falcon3-10B-Instruct",
+         "name": "Open LLM Leaderboard"
+        }
+       }
+      ]
+     }
+    ],
+    "config": {},
+    "cardData": {
+     "quantized_by": "bartowski",
+     "pipeline_tag": "text-generation",
+     "license_name": "falcon-llm-license",
+     "tags": [
+      "falcon3"
+     ],
+     "license_link": "https://falconllm.tii.ae/falcon-terms-and-conditions.html",
+     "license": "other",
+     "base_model": "tiiuae/Falcon3-10B-Instruct",
+     "model-index": [
+      {
+       "name": "Falcon3-10B-Instruct",
+       "results": [
+        {
+         "task": {
+          "type": "text-generation",
+          "name": "Text Generation"
+         },
+         "dataset": {
+          "name": "IFEval (0-Shot)",
+          "type": "HuggingFaceH4/ifeval",
+          "args": {
+           "num_few_shot": 0
+          }
+         },
+         "metrics": [
+          {
+           "type": "inst_level_strict_acc and prompt_level_strict_acc",
+           "value": 78.17,
+           "name": "strict accuracy",
+           "verified": false
+          }
+         ],
+         "source": {
+          "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard?query=tiiuae/Falcon3-10B-Instruct",
+          "name": "Open LLM Leaderboard"
+         }
+        },
+        {
+         "task": {
+          "type": "text-generation",
+          "name": "Text Generation"
+         },
+         "dataset": {
+          "name": "BBH (3-Shot)",
+          "type": "BBH",
+          "args": {
+           "num_few_shot": 3
+          }
+         },
+         "metrics": [
+          {
+           "type": "acc_norm",
+           "value": 44.82,
+           "name": "normalized accuracy",
+           "verified": false
+          }
+         ],
+         "source": {
+          "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard?query=tiiuae/Falcon3-10B-Instruct",
+          "name": "Open LLM Leaderboard"
+         }
+        },
+        {
+         "task": {
+          "type": "text-generation",
+          "name": "Text Generation"
+         },
+         "dataset": {
+          "name": "MATH Lvl 5 (4-Shot)",
+          "type": "hendrycks/competition_math",
+          "args": {
+           "num_few_shot": 4
+          }
+         },
+         "metrics": [
+          {
+           "type": "exact_match",
+           "value": 25.91,
+           "name": "exact match",
+           "verified": false
+          }
+         ],
+         "source": {
+          "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard?query=tiiuae/Falcon3-10B-Instruct",
+          "name": "Open LLM Leaderboard"
+         }
+        },
+        {
+         "task": {
+          "type": "text-generation",
+          "name": "Text Generation"
+         },
+         "dataset": {
+          "name": "GPQA (0-shot)",
+          "type": "Idavidrein/gpqa",
+          "args": {
+           "num_few_shot": 0
+          }
+         },
+         "metrics": [
+          {
+           "type": "acc_norm",
+           "value": 10.51,
+           "name": "acc_norm",
+           "verified": false
+          }
+         ],
+         "source": {
+          "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard?query=tiiuae/Falcon3-10B-Instruct",
+          "name": "Open LLM Leaderboard"
+         }
+        },
+        {
+         "task": {
+          "type": "text-generation",
+          "name": "Text Generation"
+         },
+         "dataset": {
+          "name": "MuSR (0-shot)",
+          "type": "TAUR-Lab/MuSR",
+          "args": {
+           "num_few_shot": 0
+          }
+         },
+         "metrics": [
+          {
+           "type": "acc_norm",
+           "value": 13.61,
+           "name": "acc_norm",
+           "verified": false
+          }
+         ],
+         "source": {
+          "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard?query=tiiuae/Falcon3-10B-Instruct",
+          "name": "Open LLM Leaderboard"
+         }
+        },
+        {
+         "task": {
+          "type": "text-generation",
+          "name": "Text Generation"
+         },
+         "dataset": {
+          "name": "MMLU-PRO (5-shot)",
+          "type": "TIGER-Lab/MMLU-Pro",
+          "config": "main",
+          "split": "test",
+          "args": {
+           "num_few_shot": 5
+          }
+         },
+         "metrics": [
+          {
+           "type": "acc",
+           "value": 38.1,
+           "name": "accuracy",
+           "verified": false
+          }
+         ],
+         "source": {
+          "url": "https://huggingface.co/spaces/open-llm-leaderboard/open_llm_leaderboard?query=tiiuae/Falcon3-10B-Instruct",
+          "name": "Open LLM Leaderboard"
+         }
+        }
+       ]
+      }
+     ]
+    },
+    "gguf": {
+     "total": 10305653760,
+     "architecture": "llama",
+     "context_length": 32768,
+     "chat_template": "{% if tools %}{% for message in messages %}{% if message['role'] == 'system' %}{{ '<|system|>\n' + message['content'] + '\nYou are an expert in composing functions. You are given a question and a set of possible functions. \nBased on the question, you will need to make one or more function/tool calls to achieve the purpose. \nIf none of the functions can be used, point it out and refuse to answer. \nIf the given question lacks the parameters required by the function, also point it out.\n\n You have access to the following tools:\n<tools>'  + tools|tojson + '</tools>\n\nThe output MUST strictly adhere to the following format, and NO other text MUST be included.\nThe example format is as follows. Please make sure the parameter type is correct. If no function call is needed, please make the tool calls an empty list [].\n<tool_call>[\n{\"name\": \"function_name1\", \"arguments\": {\"argument1\": \"value1\", \"argument2\": \"value2\"}},\n... (more tool calls as required)\n]</tool_call>' }}{% elif message['role'] == 'user' %}{{ '<|user|>\n' + message['content'] + '\n' }}{% elif message['role'] == 'assistant' %}{% if not loop.last %}{{ '<|assistant|>\n' + message['content'] + eos_token + '\n' }}{% else %}{{ '<|assistant|>\n' + message['content'] + eos_token }}{% endif %}{% endif %}{% if loop.last and add_generation_prompt %}{{ '<|assistant|>\n' }}{% endif %}{% endfor %}{% else %}{% for message in messages %}{% if message['role'] == 'system' %}{{ '<|system|>\n' + message['content'] + '\n' }}{% elif message['role'] == 'user' %}{{ '<|user|>\n' + message['content'] + '\n' }}{% elif message['role'] == 'assistant' %}{% if not loop.last %}{{ '<|assistant|>\n' + message['content'] + eos_token + '\n' }}{% else %}{{ '<|assistant|>\n' + message['content'] + eos_token }}{% endif %}{% endif %}{% if loop.last and add_generation_prompt %}{{ '<|assistant|>\n' }}{% endif %}{% endfor %}{% endif %}",
+     "bos_token": "<|endoftext|>",
+     "eos_token": "<|endoftext|>",
+     "totalFileSize": 20616557984
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-IQ2_M.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-IQ3_XS.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-IQ4_NL.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q2_K.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q2_K_L.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q3_K_XL.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q4_0.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q4_K_L.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q5_K_L.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q6_K.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q6_K_L.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-Q8_0.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct-f16.gguf"
+     },
+     {
+      "rfilename": "Falcon3-10B-Instruct.imatrix"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [],
+    "createdAt": "2024-12-17T18:14:24.000Z",
+    "usedStorage": 338884364932
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/Falcon3-10B-Instruct-GGUF/resolve/a826d55e0af24842680260d23f7221b6138c342a/Falcon3-10B-Instruct-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/Falcon3-10B-Instruct-GGUF/blob/a826d55e0af24842680260d23f7221b6138c342a/Falcon3-10B-Instruct-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Falcon3-10B-Instruct-GGUF/resolve/a826d55e0af24842680260d23f7221b6138c342a/Falcon3-10B-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 42 metadata entries, no embedded chat template",
+   "evidence": "GGUF v3 · 42 metadata entries · template=none",
+   "evidenceNote": "https://huggingface.co/bartowski/Falcon3-10B-Instruct-GGUF/blob/a826d55e0af24842680260d23f7221b6138c342a/Falcon3-10B-Instruct-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/tiiuae/Falcon3-10B-Instruct",
+   "cached": true,
+   "resolved": {
+    "repo": "tiiuae/Falcon3-10B-Instruct",
+    "lizenz": "falcon-llm-license",
+    "link": "https://falconllm.tii.ae/falcon-terms-and-conditions.html",
+    "sha": "8799bc6aec0152757221dc6b272d824642db6202",
+    "gelesen": true
+   }
+  }
+ }
+}

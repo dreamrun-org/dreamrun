@@ -1,0 +1,30 @@
+{
+ "url": "https://huggingface.co/dranger003/starcoder2-15b-GGUF/resolve/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf",
+ "version": 3,
+ "tensors": 644,
+ "metadataPairs": 20,
+ "complete": true,
+ "metadata": {
+  "general.architecture": "starcoder2",
+  "general.name": "starcoder2-15b",
+  "starcoder2.block_count": 40,
+  "starcoder2.context_length": 16384,
+  "starcoder2.embedding_length": 6144,
+  "starcoder2.feed_forward_length": 24576,
+  "starcoder2.attention.head_count": 48,
+  "starcoder2.attention.head_count_kv": 4,
+  "starcoder2.rope.freq_base": 100000,
+  "starcoder2.attention.layer_norm_rms_epsilon": 0.000009999999747378752,
+  "starcoder2.attention.layer_norm_epsilon": 0.000009999999747378752,
+  "general.file_type": 15,
+  "tokenizer.ggml.model": "gpt2",
+  "tokenizer.ggml.tokens": "[49152 Einträge]",
+  "tokenizer.ggml.token_type": "[49152 Einträge]",
+  "tokenizer.ggml.merges": "[48872 Einträge]",
+  "tokenizer.ggml.bos_token_id": 0,
+  "tokenizer.ggml.eos_token_id": 0,
+  "tokenizer.ggml.unknown_token_id": 0,
+  "general.quantization_version": 2
+ },
+ "chatTemplate": null
+}

@@ -1,0 +1,439 @@
+{
+ "stack": "code-granite-8b",
+ "repo": "YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF",
+ "revision": "8af5f40b2bbb47531405ba675011389179a09727",
+ "fetchedAt": "2026-12-03T22:00:04.239Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF/tree/8af5f40b2bbb47531405ba675011389179a09727?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "7a30ad54d1bfbd7f5f201cccdf5651e8607cf0f4",
+     "size": 1592,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "5f13a262ad1d2e682dd0d8bf019527e894ec23a2",
+     "size": 2908,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "8c96a99c86af3bbcaee4ffeb46d1aa5b6e5e86a0",
+     "size": 4882857088,
+     "lfs": {
+      "oid": "27ec5fcf243132bdc4dba0d4d88c448a41c0f68c88ba7b66ebe733bbdcca80d6",
+      "size": 4882857088,
+      "pointerSize": 135
+     },
+     "xetHash": "c2110e13605d143b7f1ae0804a7f100b75e3d61be69a961fe0e7196664236148",
+     "path": "granite-8b-code-instruct.Q4_K_M.gguf"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "66394b672cc4d5d25f813a94",
+    "id": "YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "gguf",
+     "code",
+     "llama-cpp",
+     "gguf-my-repo",
+     "text-generation",
+     "dataset:bigcode/commitpackft",
+     "dataset:TIGER-Lab/MathInstruct",
+     "dataset:meta-math/MetaMathQA",
+     "dataset:glaiveai/glaive-code-assistant-v3",
+     "dataset:glaive-function-calling-v2",
+     "dataset:bugdaryan/sql-create-context-instruction",
+     "dataset:garage-bAInd/Open-Platypus",
+     "dataset:nvidia/HelpSteer",
+     "base_model:ibm-granite/granite-8b-code-base-4k",
+     "base_model:quantized:ibm-granite/granite-8b-code-base-4k",
+     "license:apache-2.0",
+     "model-index",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 51,
+    "likes": 6,
+    "modelId": "YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF",
+    "author": "YorkieOH10",
+    "sha": "8af5f40b2bbb47531405ba675011389179a09727",
+    "lastModified": "2024-05-06T21:28:19.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": [
+     {
+      "name": "granite-8b-code-instruct",
+      "results": [
+       {
+        "task": {
+         "type": "text-generation"
+        },
+        "dataset": {
+         "name": "HumanEvalSynthesis(Python)",
+         "type": "bigcode/humanevalpack"
+        },
+        "metrics": [
+         {
+          "type": "pass@1",
+          "value": 57.9,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 52.4,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 58.5,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 43.3,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 48.2,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 37.2,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 53,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 42.7,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 52.4,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 36.6,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 43.9,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 16.5,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 39.6,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 40.9,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 48.2,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 41.5,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 39,
+          "name": "pass@1",
+          "verified": false
+         },
+         {
+          "type": "pass@1",
+          "value": 32.9,
+          "name": "pass@1",
+          "verified": false
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "config": {},
+    "cardData": {
+     "license": "apache-2.0",
+     "library_name": "transformers",
+     "tags": [
+      "code",
+      "llama-cpp",
+      "gguf-my-repo"
+     ],
+     "base_model": "ibm-granite/granite-8b-code-base",
+     "datasets": [
+      "bigcode/commitpackft",
+      "TIGER-Lab/MathInstruct",
+      "meta-math/MetaMathQA",
+      "glaiveai/glaive-code-assistant-v3",
+      "glaive-function-calling-v2",
+      "bugdaryan/sql-create-context-instruction",
+      "garage-bAInd/Open-Platypus",
+      "nvidia/HelpSteer"
+     ],
+     "metrics": [
+      "code_eval"
+     ],
+     "pipeline_tag": "text-generation",
+     "inference": false,
+     "model-index": [
+      {
+       "name": "granite-8b-code-instruct",
+       "results": [
+        {
+         "task": {
+          "type": "text-generation"
+         },
+         "dataset": {
+          "name": "HumanEvalSynthesis(Python)",
+          "type": "bigcode/humanevalpack"
+         },
+         "metrics": [
+          {
+           "type": "pass@1",
+           "value": 57.9,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 52.4,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 58.5,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 43.3,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 48.2,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 37.2,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 53,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 42.7,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 52.4,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 36.6,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 43.9,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 16.5,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 39.6,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 40.9,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 48.2,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 41.5,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 39,
+           "name": "pass@1",
+           "verified": false
+          },
+          {
+           "type": "pass@1",
+           "value": 32.9,
+           "name": "pass@1",
+           "verified": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModel"
+    },
+    "gguf": {
+     "total": 8054910976,
+     "architecture": "llama",
+     "context_length": 4096,
+     "chat_template": "{% for message in messages %}\n{% if message['role'] == 'user' %}\n{{ 'Question:\n' + message['content'] + '\n\n' }}{% elif message['role'] == 'system' %}\n{{ 'System:\n' + message['content'] + '\n\n' }}{% elif message['role'] == 'assistant' %}{{ 'Answer:\n'  + message['content'] + '\n\n' }}{% endif %}\n{% if loop.last and add_generation_prompt %}\n{{ 'Answer:\n' }}{% endif %}{% endfor %}",
+     "bos_token": "<|endoftext|>",
+     "eos_token": "<|endoftext|>",
+     "totalFileSize": 4882857088
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "granite-8b-code-instruct.Q4_K_M.gguf"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [],
+    "createdAt": "2024-05-06T21:28:07.000Z",
+    "usedStorage": 4882857088
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF/resolve/8af5f40b2bbb47531405ba675011389179a09727/granite-8b-code-instruct.Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF/blob/8af5f40b2bbb47531405ba675011389179a09727/granite-8b-code-instruct.Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF/resolve/8af5f40b2bbb47531405ba675011389179a09727/granite-8b-code-instruct.Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 24 metadata entries, chat template checked (376 characters)",
+   "evidence": "GGUF v3 · template=376 chars · suspicious=none",
+   "evidenceNote": "https://huggingface.co/YorkieOH10/granite-8b-code-instruct-Q4_K_M-GGUF/blob/8af5f40b2bbb47531405ba675011389179a09727/granite-8b-code-instruct.Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/ibm-granite/granite-8b-code-base",
+   "cached": true,
+   "resolved": {
+    "repo": "ibm-granite/granite-8b-code-base",
+    "lizenz": "apache-2.0",
+    "link": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha": "d21e874b592aebc1a355d203e932d9055574b685",
+    "gelesen": true
+   }
+  }
+ }
+}

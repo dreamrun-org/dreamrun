@@ -1,0 +1,1280 @@
+[
+  {
+    "name": "bild-sd15",
+    "titel": "SD 1.5",
+    "kurzbeschreibung": "Der Klassiker unter den offenen Bildmodellen: 512 Pixel und die breiteste Werkzeugauswahl.",
+    "beschreibung": "Stable Diffusion 1.5 als EMA-Checkpoint in einer Datei. Erzeugt 512-Pixel-Bilder und ist die Basis vieler Fine-Tunes. Das Bundle enthält Manifest und Anleitung für eine Python-Umgebung mit diffusers, der Checkpoint lässt sich auch in ComfyUI laden.",
+    "en": {
+      "titel": "SD 1.5",
+      "kurzbeschreibung": "The classic open image model: 512 pixels and the widest tooling support.",
+      "beschreibung": "Stable Diffusion 1.5 as a single-file EMA checkpoint. Produces 512px images and is the base of many fine-tunes. The bundle contains the manifest and instructions for a Python environment with diffusers; the checkpoint also loads in ComfyUI.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Fetch v1-5-pruned-emaonly.safetensors and open it with from_single_file.",
+        "Start at 512 × 512 pixels with around 25 steps."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 7,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5",
+    "lizenz": "creativeml-openrail-m",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Den Checkpoint v1-5-pruned-emaonly.safetensors laden und mit from_single_file öffnen.",
+      "Mit 512 × 512 Pixeln und rund 25 Schritten starten."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+      "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
+      "datei": "v1-5-pruned-emaonly.safetensors",
+      "groesseGb": 4.27,
+      "lizenz": "creativeml-openrail-m",
+      "gated": false,
+      "parameterB": 0.86,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-openjourney",
+    "titel": "OpenJourney",
+    "kurzbeschreibung": "SD-1.5-Fine-Tune im Stil von Midjourney, 512 Pixel.",
+    "beschreibung": "OpenJourney ist ein auf Stable Diffusion 1.5 aufbauendes Modell, das auf einen malerischen Midjourney-Look trainiert wurde. Es arbeitet mit 512 Pixeln und lässt sich wie ein normaler SD-1.5-Checkpoint laden.",
+    "en": {
+      "titel": "OpenJourney",
+      "kurzbeschreibung": "An SD 1.5 fine-tune with a Midjourney-like look, 512 pixels.",
+      "beschreibung": "OpenJourney builds on Stable Diffusion 1.5 and was trained towards a painterly Midjourney look. It works at 512 pixels and loads like a regular SD 1.5 checkpoint.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load mdjrny-v4.safetensors as a single-file checkpoint.",
+        "Add style words to the prompt and work at 512 × 512 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 5,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/prompthero/openjourney",
+    "lizenz": "creativeml-openrail-m",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "mdjrny-v4.safetensors als Einzeldatei-Checkpoint laden.",
+      "Prompt mit Stilbegriffen ergänzen und mit 512 × 512 Pixeln arbeiten."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "prompthero/openjourney",
+      "revision": "f4572661b028c732b2b97c8fbdc32fa5db3afe03",
+      "datei": "mdjrny-v4.safetensors",
+      "groesseGb": 2.14,
+      "lizenz": "creativeml-openrail-m",
+      "gated": false,
+      "parameterB": 0.13,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-openjourney-v4",
+    "titel": "OpenJourney v4",
+    "kurzbeschreibung": "Vierte OpenJourney-Fassung im diffusers-Format mit getrennten Komponenten.",
+    "beschreibung": "OpenJourney v4 liegt als diffusers-Pipeline mit eigener UNet, Textencoder und VAE vor. Das Bundle verweist auf die UNet-Gewichte; die übrigen Komponenten kommen aus demselben Repository. Ausgabe bei 512 Pixeln.",
+    "en": {
+      "titel": "OpenJourney v4",
+      "kurzbeschreibung": "The fourth OpenJourney release in diffusers format with separate components.",
+      "beschreibung": "OpenJourney v4 ships as a diffusers pipeline with its own UNet, text encoder and VAE. The bundle points at the UNet weights; the other components come from the same repository. Output at 512 pixels.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the pipeline from the repository; the UNet file is named in the manifest.",
+        "Start at 512 × 512 pixels with a style prompt."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 6,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/prompthero/openjourney-v4",
+    "lizenz": "creativeml-openrail-m",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Pipeline aus dem Repository laden, die UNet-Gewichte sind im Manifest benannt.",
+      "Mit 512 × 512 Pixeln und einem Stil-Prompt starten."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "prompthero/openjourney-v4",
+      "revision": "b195ed2d503f3eb29637050a886d77bd81d35f0e",
+      "datei": "unet/diffusion_pytorch_model.safetensors",
+      "groesseGb": 3.44,
+      "lizenz": "creativeml-openrail-m",
+      "gated": false,
+      "parameterB": 0.86,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 6,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-ghibli",
+    "titel": "Ghibli Diffusion",
+    "kurzbeschreibung": "SD-1.5-Fine-Tune für den Zeichenfilm-Look mit weichen Farben.",
+    "beschreibung": "Ghibli Diffusion ist ein auf Stable Diffusion 1.5 trainiertes Modell für einen handgezeichneten Zeichenfilm-Stil. Es arbeitet bei 512 Pixeln; das Bundle nennt die UNet-Gewichte, Textencoder und VAE stammen aus demselben Repository.",
+    "en": {
+      "titel": "Ghibli Diffusion",
+      "kurzbeschreibung": "An SD 1.5 fine-tune for a hand-drawn animation look with soft colours.",
+      "beschreibung": "Ghibli Diffusion is trained on Stable Diffusion 1.5 for a hand-drawn animation style. It works at 512 pixels; the bundle names the UNet weights, while text encoder and VAE come from the same repository.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the UNet weights from the repository and pair them with the other components.",
+        "Use the ghible trigger in the prompt at 512 × 512 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 6,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/nitrosocke/Ghibli-Diffusion",
+    "lizenz": "creativeml-openrail-m",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "UNet-Gewichte aus dem Repository laden und mit den übrigen Komponenten verbinden.",
+      "Prompt mit dem Auslöser ghible und 512 × 512 Pixeln verwenden."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "nitrosocke/Ghibli-Diffusion",
+      "revision": "7600fd7538c9030fb60fa7bca17bf048c86466b3",
+      "datei": "unet/diffusion_pytorch_model.safetensors",
+      "groesseGb": 3.44,
+      "lizenz": "creativeml-openrail-m",
+      "gated": false,
+      "parameterB": 0.86,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 6,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-meinamix",
+    "titel": "MeinaMix",
+    "kurzbeschreibung": "Anime-Checkpoint auf SD-1.5-Basis mit eingebautem VAE.",
+    "beschreibung": "MeinaMix ist ein Zusammenschluss mehrerer Anime-Modelle auf Basis von Stable Diffusion 1.5. Die Fassung V9 bringt den VAE bereits mit und erzeugt 512-Pixel-Bilder. Der Dateiname enthält Leerzeichen, deshalb steht er im Manifest in Anführungszeichen.",
+    "en": {
+      "titel": "MeinaMix",
+      "kurzbeschreibung": "An anime checkpoint based on SD 1.5 with the VAE baked in.",
+      "beschreibung": "MeinaMix merges several anime models on a Stable Diffusion 1.5 base. Version V9 ships with the VAE included and produces 512px images. The file name contains spaces, so the manifest quotes it.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Open the single-file checkpoint with from_single_file; the VAE is included.",
+        "Use an anime prompt at 512 × 512 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 7,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/Meina/MeinaMix",
+    "lizenz": "creativeml-openrail-m",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Einzeldatei-Checkpoint mit from_single_file öffnen; der VAE ist enthalten.",
+      "Anime-Prompt bei 512 × 512 Pixeln verwenden."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "Meina/MeinaMix",
+      "revision": "ff1db1369784ead73c86d91c7d2b2d66fc5e7361",
+      "datei": "Meina V9 - baked VAE.safetensors",
+      "groesseGb": 4.03,
+      "lizenz": "creativeml-openrail-m",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-dreamshaper8",
+    "titel": "DreamShaper 8",
+    "kurzbeschreibung": "Vielseitiger SD-1.5-Fine-Tune für Illustration und Fotografie.",
+    "beschreibung": "DreamShaper 8 basiert auf Stable Diffusion 1.5 und deckt Illustration, Konzeptkunst und fotonahe Motive ab. Das Bundle nutzt die UNet-Gewichte in fp16; die übrigen Komponenten liegen im selben Repository. Ausgabe bei 512 Pixeln.",
+    "en": {
+      "titel": "DreamShaper 8",
+      "kurzbeschreibung": "A versatile SD 1.5 fine-tune for illustration and photography.",
+      "beschreibung": "DreamShaper 8 builds on Stable Diffusion 1.5 and covers illustration, concept art and photo-like subjects. The bundle uses the fp16 UNet weights; the other components live in the same repository. Output at 512 pixels.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the fp16 UNet and combine it with the text encoder and VAE from the repository.",
+        "Work at 512 × 512 pixels with around 25 steps."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 4,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/Lykon/dreamshaper-8",
+    "lizenz": "creativeml-openrail-m",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "fp16-UNet laden und mit Textencoder und VAE aus dem Repository kombinieren.",
+      "Mit 512 × 512 Pixeln und rund 25 Schritten arbeiten."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "Lykon/dreamshaper-8",
+      "revision": "a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917",
+      "datei": "unet/diffusion_pytorch_model.fp16.safetensors",
+      "groesseGb": 1.72,
+      "lizenz": "creativeml-openrail-m",
+      "gated": false,
+      "parameterB": 0.86,
+      "quantisierung": "fp16",
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-realistic-vision",
+    "titel": "Realistic Vision 5.1",
+    "kurzbeschreibung": "SD-1.5-Modell für fotonahe Porträts und Szenen.",
+    "beschreibung": "Realistic Vision 5.1 ist auf fotorealistische Motive ausgerichtet und basiert auf Stable Diffusion 1.5. Die Variante noVAE enthält keinen VAE, der separat geladen werden muss. Ausgabe bei 512 Pixeln.",
+    "en": {
+      "titel": "Realistic Vision 5.1",
+      "kurzbeschreibung": "An SD 1.5 model for photo-like portraits and scenes.",
+      "beschreibung": "Realistic Vision 5.1 targets photorealistic subjects and is based on Stable Diffusion 1.5. The noVAE variant does not include a VAE, which has to be loaded separately. Output at 512 pixels.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the checkpoint and add a matching VAE, because the noVAE variant has none.",
+        "Start at 512 × 512 pixels with photo-like prompts."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 7,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/SG161222/Realistic_Vision_V5.1_noVAE",
+    "lizenz": "creativeml-openrail-m",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Checkpoint laden und einen passenden VAE ergänzen, da die noVAE-Variante keinen enthält.",
+      "Mit 512 × 512 Pixeln und fotonahen Prompts starten."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "SG161222/Realistic_Vision_V5.1_noVAE",
+      "revision": "1e9f017a7b1eaefb63a1900ea6c5953d2739fd21",
+      "datei": "Realistic_Vision_V5.1.safetensors",
+      "groesseGb": 4.27,
+      "lizenz": "creativeml-openrail-m",
+      "gated": false,
+      "parameterB": 0.86,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-realvis-xl",
+    "titel": "RealVisXL V4",
+    "kurzbeschreibung": "Fotoreales SDXL-Modell für 1024 Pixel.",
+    "beschreibung": "RealVisXL V4.0 ist ein auf SDXL aufbauendes Modell für fotorealistische Bilder bei 1024 Pixeln. Das Bundle verwendet die fp16-UNet; Textencoder und VAE stammen aus demselben Repository.",
+    "en": {
+      "titel": "RealVisXL V4",
+      "kurzbeschreibung": "A photoreal SDXL model for 1024 pixels.",
+      "beschreibung": "RealVisXL V4.0 builds on SDXL for photorealistic images at 1024 pixels. The bundle uses the fp16 UNet; text encoders and VAE come from the same repository.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the fp16 UNet and add the SDXL components from the repository.",
+        "Generate at 1024 × 1024 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 8,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/SG161222/RealVisXL_V4.0",
+    "lizenz": "openrail++",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "fp16-UNet laden und die SDXL-Komponenten aus dem Repository ergänzen.",
+      "Bei 1024 × 1024 Pixeln generieren."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "SG161222/RealVisXL_V4.0",
+      "revision": "26dfe44930964cd70d0a817b6d1cc945c130e38d",
+      "datei": "unet/diffusion_pytorch_model.fp16.safetensors",
+      "groesseGb": 5.14,
+      "lizenz": "openrail++",
+      "gated": false,
+      "parameterB": 2.57,
+      "quantisierung": "fp16",
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-dreamshaper-xl",
+    "titel": "DreamShaper XL",
+    "kurzbeschreibung": "SDXL-Fine-Tune für Illustration und Fantasy bei 1024 Pixeln.",
+    "beschreibung": "DreamShaper XL 1.0 ist ein SDXL-Fine-Tune für Illustration, Fantasy und fotonahe Motive. Das Bundle verweist auf die fp16-UNet; die SDXL-Komponenten liegen im selben Repository. Ausgabe bei 1024 Pixeln.",
+    "en": {
+      "titel": "DreamShaper XL",
+      "kurzbeschreibung": "An SDXL fine-tune for illustration and fantasy at 1024 pixels.",
+      "beschreibung": "DreamShaper XL 1.0 is an SDXL fine-tune for illustration, fantasy and photo-like subjects. The bundle points at the fp16 UNet; the SDXL components live in the same repository. Output at 1024 pixels.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the fp16 UNet and pair it with the SDXL components.",
+        "Work at 1024 × 1024 pixels with around 30 steps."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 8,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/Lykon/dreamshaper-xl-1-0",
+    "lizenz": "openrail++",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "fp16-UNet laden und mit den SDXL-Komponenten verbinden.",
+      "Mit 1024 × 1024 Pixeln und rund 30 Schritten arbeiten."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "Lykon/dreamshaper-xl-1-0",
+      "revision": "41e6644752a8c9aa63930e6043c4fd83c7708420",
+      "datei": "unet/diffusion_pytorch_model.fp16.safetensors",
+      "groesseGb": 5.14,
+      "lizenz": "openrail++",
+      "gated": false,
+      "parameterB": 2.57,
+      "quantisierung": "fp16",
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-sdxl-turbo",
+    "titel": "SDXL Turbo",
+    "kurzbeschreibung": "Destilliertes SDXL für ein bis vier Schritte bei 512 Pixeln.",
+    "beschreibung": "SDXL Turbo ist eine destillierte Fassung von SDXL, die mit einem bis vier Schritten auskommt. Trainiert wurde sie auf 512 Pixeln; die Lizenz ist die nicht-kommerzielle Stability-AI-Community-Lizenz.",
+    "en": {
+      "titel": "SDXL Turbo",
+      "kurzbeschreibung": "Distilled SDXL for one to four steps at 512 pixels.",
+      "beschreibung": "SDXL Turbo is a distilled SDXL variant that needs one to four steps. It was trained at 512 pixels; the licence is the non-commercial Stability AI community licence.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the turbo pipeline with the fp16 checkpoint (set guidance_scale to 0).",
+        "Generate with one to four steps at 512 × 512 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 16,
+    "vram": 9,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/stabilityai/sdxl-turbo",
+    "lizenz": "sai-nc-community",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Turbo-Pipeline mit dem fp16-Checkpoint laden (guidance_scale auf 0 setzen).",
+      "Mit einem bis vier Schritten bei 512 × 512 Pixeln generieren."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "stabilityai/sdxl-turbo",
+      "revision": "71153311d3dbb46851df1931d3ca6e939de83304",
+      "datei": "sd_xl_turbo_1.0_fp16.safetensors",
+      "groesseGb": 6.94,
+      "lizenz": "sai-nc-community",
+      "gated": false,
+      "parameterB": 2.57,
+      "quantisierung": "fp16",
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 11,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-sdxl-lightning",
+    "titel": "SDXL Lightning",
+    "kurzbeschreibung": "SDXL-Destillat, das mit vier Schritten brauchbare Bilder liefert.",
+    "beschreibung": "SDXL Lightning destilliert SDXL auf wenige Schritte; die Fassung 4step ist ein guter Kompromiss aus Tempo und Qualität. Das Modell arbeitet bei 1024 Pixeln und nutzt die SDXL-Komponenten.",
+    "en": {
+      "titel": "SDXL Lightning",
+      "kurzbeschreibung": "An SDXL distillate that produces usable images in four steps.",
+      "beschreibung": "SDXL Lightning distils SDXL down to few steps; the 4step release balances speed and quality. It works at 1024 pixels and uses the SDXL components.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the 4step checkpoint and add the SDXL components.",
+        "Generate with four steps at 1024 × 1024 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 16,
+    "vram": 9,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/ByteDance/SDXL-Lightning",
+    "lizenz": "openrail++",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "4step-Checkpoint laden und die SDXL-Komponenten ergänzen.",
+      "Mit vier Schritten bei 1024 × 1024 Pixeln generieren."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "ByteDance/SDXL-Lightning",
+      "revision": "c9a24f48e1c025556787b0c58dd67a091ece2e44",
+      "datei": "sdxl_lightning_4step.safetensors",
+      "groesseGb": 6.94,
+      "lizenz": "openrail++",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 11,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-playground25",
+    "titel": "Playground v2.5",
+    "kurzbeschreibung": "Auf Ästhetik trainiertes SDXL-Modell für 1024 Pixel.",
+    "beschreibung": "Playground v2.5 ist ein eigenständig trainiertes Modell auf SDXL-Basis, das auf ästhetische Bildwirkung ausgerichtet ist. Es erzeugt 1024-Pixel-Bilder und steht unter der Playground-Community-Lizenz.",
+    "en": {
+      "titel": "Playground v2.5",
+      "kurzbeschreibung": "An SDXL-based model trained for aesthetics at 1024 pixels.",
+      "beschreibung": "Playground v2.5 is separately trained on an SDXL base and tuned for aesthetic results. It produces 1024px images and ships under the Playground community licence.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the fp16 checkpoint; the pipeline is part of the repository.",
+        "Generate at 1024 × 1024 pixels with around 30 steps."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 16,
+    "vram": 9,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/playgroundai/playground-v2.5-1024px-aesthetic",
+    "lizenz": "playground-v2dot5-community",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "fp16-Checkpoint laden; die Pipeline ist im Repository enthalten.",
+      "Bei 1024 × 1024 Pixeln mit rund 30 Schritten generieren."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "playgroundai/playground-v2.5-1024px-aesthetic",
+      "revision": "1e032f13f2fe6db2dc49947dbdbd196e753de573",
+      "datei": "playground-v2.5-1024px-aesthetic.fp16.safetensors",
+      "groesseGb": 6.94,
+      "lizenz": "playground-v2dot5-community",
+      "gated": false,
+      "parameterB": 2.57,
+      "quantisierung": "fp16",
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 11,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-pixart-sigma",
+    "titel": "PixArt-Sigma",
+    "kurzbeschreibung": "Transformer-Modell (DiT) für 1024 Pixel und höhere Auflösungen.",
+    "beschreibung": "PixArt-Sigma ist ein Diffusion-Transformer, der statt einer UNet ein Transformer-Backbone nutzt und mit T5-Textencoder arbeitet. Das Bundle nennt die Transformer-Gewichte; Textencoder und VAE kommen aus demselben Repository.",
+    "en": {
+      "titel": "PixArt-Sigma",
+      "kurzbeschreibung": "A diffusion transformer (DiT) for 1024 pixels and above.",
+      "beschreibung": "PixArt-Sigma uses a transformer backbone instead of a UNet and works with a T5 text encoder. The bundle names the transformer weights; text encoder and VAE come from the same repository.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the transformer weights and the T5 text encoder from the repository.",
+        "Start at 1024 × 1024 pixels; higher resolutions are possible."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 5,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
+    "lizenz": "openrail++",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Transformer-Gewichte und T5-Textencoder aus dem Repository laden.",
+      "Mit 1024 × 1024 Pixeln starten; höhere Auflösungen sind möglich."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
+      "revision": "e102b3591cc82e97071b8b4cb90d834d0c487207",
+      "datei": "transformer/diffusion_pytorch_model.safetensors",
+      "groesseGb": 2.45,
+      "lizenz": "openrail++",
+      "gated": false,
+      "parameterB": 0.62,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 5,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-kolors",
+    "titel": "Kolors",
+    "kurzbeschreibung": "SDXL-ähnliches Modell mit zweisprachigem Textencoder für 1024 Pixel.",
+    "beschreibung": "Kolors von Kwai nutzt eine SDXL-ähnliche Architektur mit einem eigenen, zweisprachigen Textencoder und versteht Prompts auf Chinesisch und Englisch. Das Bundle nennt die fp16-UNet; die übrigen Komponenten liegen im Repository.",
+    "en": {
+      "titel": "Kolors",
+      "kurzbeschreibung": "An SDXL-like model with a bilingual text encoder for 1024 pixels.",
+      "beschreibung": "Kwai Kolors uses an SDXL-like architecture with its own bilingual text encoder and understands Chinese and English prompts. The bundle names the fp16 UNet; the other components are in the repository.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the fp16 UNet and the ChatGLM text encoder from the repository.",
+        "Work at 1024 × 1024 pixels with an English or Chinese prompt."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 8,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/Kwai-Kolors/Kolors",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "UNet in fp16 sowie den ChatGLM-Textencoder aus dem Repository laden.",
+      "Bei 1024 × 1024 Pixeln mit englischem oder chinesischem Prompt arbeiten."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "Kwai-Kolors/Kolors",
+      "revision": "59e638b67119d3b8e74c3f4905c6572deb4dbfbc",
+      "datei": "unet/diffusion_pytorch_model.fp16.safetensors",
+      "groesseGb": 5.16,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 2.58,
+      "quantisierung": "fp16",
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-hunyuandit",
+    "titel": "HunyuanDiT",
+    "kurzbeschreibung": "Zweisprachiges Diffusion-Transformer-Modell von Tencent für 1024 Pixel.",
+    "beschreibung": "HunyuanDiT ist ein Diffusion-Transformer von Tencent mit zweisprachigem Textverständnis (Chinesisch und Englisch). Das Bundle verweist auf das erste Teilgewicht des DialogGen-Textencoders; alle weiteren Dateien liegen im selben Repository.",
+    "en": {
+      "titel": "HunyuanDiT",
+      "kurzbeschreibung": "A bilingual diffusion transformer from Tencent for 1024 pixels.",
+      "beschreibung": "HunyuanDiT is a diffusion transformer from Tencent with bilingual text understanding (Chinese and English). The bundle points at the first shard of the DialogGen text encoder; all further files are in the same repository.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load all shards from the repository, not just the file named in the manifest.",
+        "Work at 1024 × 1024 pixels with a German or English prompt."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 7,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/Tencent-Hunyuan/HunyuanDiT",
+    "lizenz": "tencent-hunyuan-community",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Alle Teilgewichte des Repositories vollständig laden, nicht nur die im Manifest genannte Datei.",
+      "Bei 1024 × 1024 Pixeln mit deutschem oder englischem Prompt arbeiten."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "Tencent-Hunyuan/HunyuanDiT",
+      "revision": "b47a590cac7a3e1a973036700e45b3fe457e2239",
+      "datei": "dialoggen/model-00001-of-00004.safetensors",
+      "groesseGb": 4.95,
+      "lizenz": "tencent-hunyuan-community",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-lumina-next",
+    "titel": "Lumina-Next",
+    "kurzbeschreibung": "Transformer-Modell mit kompaktem Aufbau für 1024 Pixel.",
+    "beschreibung": "Lumina-Next ist ein Diffusion-Transformer, der mit einem einzelnen konsolidierten Gewichtssatz auskommt. Das Modell erzeugt 1024-Pixel-Bilder und steht unter Apache-2.0.",
+    "en": {
+      "titel": "Lumina-Next",
+      "kurzbeschreibung": "A compact transformer model for 1024 pixels.",
+      "beschreibung": "Lumina-Next is a diffusion transformer that ships as a single consolidated weight file. It produces 1024px images and is licensed Apache-2.0.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the consolidated weights and the matching text encoder.",
+        "Generate at 1024 × 1024 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 16,
+    "vram": 9,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/Alpha-VLLM/Lumina-Next-SFT",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Konsolidierte Gewichte und den zugehörigen Textencoder laden.",
+      "Bei 1024 × 1024 Pixeln generieren."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "Alpha-VLLM/Lumina-Next-SFT",
+      "revision": "eef10fd8f1ece376c511f2600d68e0e8fcff1d2c",
+      "datei": "consolidated.00-of-01.safetensors",
+      "groesseGb": 6.51,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 10,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-wuerstchen",
+    "titel": "Würstchen",
+    "kurzbeschreibung": "Dreistufiges Modell, das einen großen Teil der Rechenarbeit in einen kleinen latenten Raum verlegt.",
+    "beschreibung": "Würstchen arbeitet in drei Stufen: ein Textencoder, ein Stage-C-Modell im stark komprimierten latenten Raum und ein Decoder für das fertige Bild. Dadurch braucht das Modell weniger Rechenzeit als vergleichbare 1024-Pixel-Modelle. Das Bundle nennt die Decoder-Gewichte.",
+    "en": {
+      "titel": "Würstchen",
+      "kurzbeschreibung": "A three-stage model that moves much of the work into a small latent space.",
+      "beschreibung": "Würstchen works in three stages: a text encoder, a Stage C model in a strongly compressed latent space and a decoder for the final image. That makes it cheaper to run than comparable 1024px models. The bundle names the decoder weights.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load all three stages: text encoder, Stage C and decoder.",
+        "Generate at 1024 × 1024 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 7,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/warp-ai/wuerstchen",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Alle drei Stufen laden: Textencoder, Stage C und Decoder.",
+      "Bei 1024 × 1024 Pixeln generieren."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "warp-ai/wuerstchen",
+      "revision": "c3da41406ddd4d9c48c49aa93981a82354351b83",
+      "datei": "decoder/diffusion_pytorch_model.safetensors",
+      "groesseGb": 4.23,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 7,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-kandinsky3",
+    "titel": "Kandinsky 3",
+    "kurzbeschreibung": "Zweisprachiges 1024-Pixel-Modell aus der Kandinsky-Reihe.",
+    "beschreibung": "Kandinsky 3 erzeugt 1024-Pixel-Bilder und versteht Prompts auf Russisch und Englisch. Das Bundle verweist auf die fp16-UNet; Textencoder und VAE liegen im selben Repository.",
+    "en": {
+      "titel": "Kandinsky 3",
+      "kurzbeschreibung": "A bilingual 1024px model from the Kandinsky series.",
+      "beschreibung": "Kandinsky 3 produces 1024px images and understands Russian and English prompts. The bundle points at the fp16 UNet; text encoders and VAE live in the same repository.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the fp16 UNet and the text encoders from the repository.",
+        "Generate at 1024 × 1024 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 16,
+    "vram": 9,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/kandinsky-community/kandinsky-3",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "UNet in fp16 sowie die Textencoder aus dem Repository laden.",
+      "Bei 1024 × 1024 Pixeln generieren."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "kandinsky-community/kandinsky-3",
+      "revision": "bf79e6c219da8a94abb50235fdc4567eb8fb4632",
+      "datei": "unet/diffusion_pytorch_model.fp16.safetensors",
+      "groesseGb": 6.12,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "fp16",
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 10,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-kandinsky22",
+    "titel": "Kandinsky 2.2",
+    "kurzbeschreibung": "Decoder der Kandinsky-2.2-Reihe für 768 Pixel.",
+    "beschreibung": "Kandinsky 2.2 kombiniert einen Bild-Prior mit einem Diffusion-Decoder und erzeugt 768-Pixel-Bilder. Dieses Bundle enthält die Decoder-Gewichte; für einen vollständigen Lauf werden zusätzlich der Prior und die Textencoder aus der Kandinsky-2.2-Reihe benötigt.",
+    "en": {
+      "titel": "Kandinsky 2.2",
+      "kurzbeschreibung": "The Kandinsky 2.2 decoder for 768 pixels.",
+      "beschreibung": "Kandinsky 2.2 combines an image prior with a diffusion decoder and produces 768px images. This bundle contains the decoder weights; a full run also needs the prior and text encoders from the Kandinsky 2.2 series.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load decoder, prior and text encoders from the Kandinsky 2.2 series.",
+        "Generate at 768 × 768 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 8,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/kandinsky-community/kandinsky-2-2-decoder",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Decoder, Prior und Textencoder der Kandinsky-2.2-Reihe laden.",
+      "Bei 768 × 768 Pixeln generieren."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "kandinsky-community/kandinsky-2-2-decoder",
+      "revision": "9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3",
+      "datei": "unet/diffusion_pytorch_model.safetensors",
+      "groesseGb": 5.02,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 1.26,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-ssd1b",
+    "titel": "SSD-1B",
+    "kurzbeschreibung": "Destillierte SDXL-Variante mit rund einer Milliarde Parametern.",
+    "beschreibung": "SSD-1B ist aus SDXL destilliert und deutlich kleiner als das Ausgangsmodell, bleibt aber bei 1024 Pixeln. Das Bundle verweist auf die UNet-Gewichte; die SDXL-Komponenten liegen im selben Repository.",
+    "en": {
+      "titel": "SSD-1B",
+      "kurzbeschreibung": "A distilled SDXL variant with about one billion parameters.",
+      "beschreibung": "SSD-1B is distilled from SDXL and considerably smaller than the base model while staying at 1024 pixels. The bundle points at the UNet weights; the SDXL components live in the same repository.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the UNet and pair it with the SDXL components from the repository.",
+        "Generate at 1024 × 1024 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 16,
+    "vram": 8,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/segmind/SSD-1B",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "UNet laden und mit den SDXL-Komponenten aus dem Repository verbinden.",
+      "Bei 1024 × 1024 Pixeln generieren."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "segmind/SSD-1B",
+      "revision": "60987f37e94cd59c36b1cba832b9f97b57395a10",
+      "datei": "unet/diffusion_pytorch_model.safetensors",
+      "groesseGb": 5.33,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 1.34,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 9,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-opendalle",
+    "titel": "OpenDalle 1.1",
+    "kurzbeschreibung": "SDXL-Fine-Tune für 1024 Pixel unter nicht-kommerzieller Lizenz.",
+    "beschreibung": "OpenDalle 1.1 ist ein SDXL-Fine-Tune für 1024-Pixel-Bilder. Die Lizenz CC BY-NC-ND 4.0 erlaubt keine kommerzielle Nutzung und keine Bearbeitung. Das Bundle nennt die fp16-UNet; die übrigen Komponenten liegen im Repository.",
+    "en": {
+      "titel": "OpenDalle 1.1",
+      "kurzbeschreibung": "An SDXL fine-tune for 1024 pixels under a non-commercial licence.",
+      "beschreibung": "OpenDalle 1.1 is an SDXL fine-tune for 1024px images. The CC BY-NC-ND 4.0 licence forbids commercial use and derivatives. The bundle names the fp16 UNet; the other components are in the repository.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the fp16 UNet and add the SDXL components.",
+        "Generate at 1024 × 1024 pixels; check the licence before use."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 8,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/dataautogpt3/OpenDalleV1.1",
+    "lizenz": "cc-by-nc-nd-4.0",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "fp16-UNet laden und die SDXL-Komponenten ergänzen.",
+      "Bei 1024 × 1024 Pixeln generieren; Lizenz vor Nutzung prüfen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "dataautogpt3/OpenDalleV1.1",
+      "revision": "0156da6857f31bece76ff5a847fe51bce0f81e0a",
+      "datei": "unet/diffusion_pytorch_model.fp16.safetensors",
+      "groesseGb": 5.14,
+      "lizenz": "cc-by-nc-nd-4.0",
+      "gated": false,
+      "parameterB": 2.57,
+      "quantisierung": "fp16",
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-stable-cascade",
+    "titel": "Stable Cascade",
+    "kurzbeschreibung": "Dreistufiges Modell mit sehr kleiner latenter Auflösung für 1024 Pixel.",
+    "beschreibung": "Stable Cascade arbeitet in drei Stufen und hält die latente Auflösung sehr klein, wodurch das Training und die Inferenz günstiger werden. Das Bundle verweist auf Stage C; Stage A, Stage B und der Textencoder liegen im selben Repository.",
+    "en": {
+      "titel": "Stable Cascade",
+      "kurzbeschreibung": "A three-stage model with a very small latent resolution for 1024 pixels.",
+      "beschreibung": "Stable Cascade works in three stages and keeps the latent resolution very small, which makes training and inference cheaper. The bundle points at Stage C; Stage A, Stage B and the text encoder live in the same repository.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load Stage A, Stage B, Stage C and the text encoder in full.",
+        "Generate at 1024 × 1024 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 32,
+    "vram": 18,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/stabilityai/stable-cascade",
+    "lizenz": "stable-cascade-nc-community",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Stage A, Stage B, Stage C und den Textencoder vollständig laden.",
+      "Bei 1024 × 1024 Pixeln generieren."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "stabilityai/stable-cascade",
+      "revision": "a89f66d459ae653e3b4d4f992a7c3789d0dc4d16",
+      "datei": "stage_c.safetensors",
+      "groesseGb": 14.36,
+      "lizenz": "stable-cascade-nc-community",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 21,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-cogview3",
+    "titel": "CogView3-Plus",
+    "kurzbeschreibung": "Diffusion-Transformer aus der CogView-Reihe für 1024 Pixel.",
+    "beschreibung": "CogView3-Plus-3B ist ein Diffusion-Transformer mit rund drei Milliarden Parametern und zweisprachigem Textverständnis. Das Bundle verweist auf das erste Transformer-Teilgewicht; alle weiteren Dateien liegen im Repository.",
+    "en": {
+      "titel": "CogView3-Plus",
+      "kurzbeschreibung": "A diffusion transformer from the CogView series for 1024 pixels.",
+      "beschreibung": "CogView3-Plus-3B is a diffusion transformer with about three billion parameters and bilingual text understanding. The bundle points at the first transformer shard; all further files are in the repository.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load both transformer shards and the text encoder.",
+        "Work at 1024 × 1024 pixels with an English or Chinese prompt."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 7,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/THUDM/CogView3-Plus-3B",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Beide Transformer-Teile und den Textencoder laden.",
+      "Bei 1024 × 1024 Pixeln mit englischem oder chinesischem Prompt arbeiten."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "THUDM/CogView3-Plus-3B",
+      "revision": "5d70e40732ac0efac98524c51a7fa9c82707f1e5",
+      "datei": "transformer/diffusion_pytorch_model-00001-of-00002.safetensors",
+      "groesseGb": 5,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 2.85,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 8,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-animagine-xl",
+    "titel": "Animagine XL 3.1",
+    "kurzbeschreibung": "SDXL-Modell für Anime-Illustrationen bei 1024 Pixeln.",
+    "beschreibung": "Animagine XL 3.1 ist ein auf SDXL trainiertes Anime-Modell mit eigener Prompt-Struktur für Charaktere und Stile. Es erzeugt 1024-Pixel-Bilder und liegt als Einzeldatei-Checkpoint vor.",
+    "en": {
+      "titel": "Animagine XL 3.1",
+      "kurzbeschreibung": "An SDXL model for anime illustrations at 1024 pixels.",
+      "beschreibung": "Animagine XL 3.1 is an anime model trained on SDXL with its own prompt structure for characters and styles. It produces 1024px images and ships as a single-file checkpoint.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the single-file checkpoint with from_single_file.",
+        "Build the prompt along the model structure and generate at 1024 × 1024 pixels."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 16,
+    "vram": 9,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/cagliostrolab/animagine-xl-3.1",
+    "lizenz": "openrail++",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Einzeldatei-Checkpoint mit from_single_file laden.",
+      "Prompt nach der Modellstruktur aufbauen und bei 1024 × 1024 Pixeln generieren."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "cagliostrolab/animagine-xl-3.1",
+      "revision": "483f0c322568ed13697ed01dd0be07204746d12b",
+      "datei": "animagine-xl-3.1.safetensors",
+      "groesseGb": 6.94,
+      "lizenz": "openrail++",
+      "gated": false,
+      "parameterB": 2.57,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 11,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "bild-sdxl-refiner",
+    "titel": "SDXL Refiner",
+    "kurzbeschreibung": "Zweite Stufe für SDXL: verfeinert ein Basisbild bei 1024 Pixeln.",
+    "beschreibung": "Der SDXL Refiner ist die zweite Stufe der SDXL-Pipeline: Er übernimmt ein Bild der Basis und verfeinert Details. Allein erzeugt er keine vollständigen Bilder, sondern ergänzt die SDXL-Basis. Lizenz openrail++.",
+    "en": {
+      "titel": "SDXL Refiner",
+      "kurzbeschreibung": "The second SDXL stage: refines a base image at 1024 pixels.",
+      "beschreibung": "The SDXL Refiner is the second stage of the SDXL pipeline: it takes a base image and refines details. On its own it does not create complete images; it complements the SDXL base. Licence openrail++.",
+      "anleitung": [
+        "Install Python 3.11, PyTorch and diffusers.",
+        "Load the refiner together with the SDXL base in one pipeline.",
+        "Generate the base at 1024 pixels and let the refiner refine it."
+      ]
+    },
+    "kategorie": "Bild",
+    "hardware": [
+      "NVIDIA"
+    ],
+    "ram": 16,
+    "vram": 9,
+    "schwierigkeit": "Fortgeschritten",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/huggingface/diffusers",
+    "huggingface": "https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0",
+    "lizenz": "openrail++",
+    "anleitung": [
+      "Python 3.11, PyTorch und diffusers installieren.",
+      "Refiner zusammen mit der SDXL-Basis in einer Pipeline laden.",
+      "Die Basis bei 1024 Pixeln erzeugen und vom Refiner nachbearbeiten lassen."
+    ],
+    "rueckmeldungen": [],
+    "fakten": {
+      "repo": "stabilityai/stable-diffusion-xl-refiner-1.0",
+      "revision": "5d4cfe854c9a9a87939ff3653551c2b3c99a4356",
+      "datei": "sd_xl_refiner_1.0.safetensors",
+      "groesseGb": 6.08,
+      "lizenz": "openrail++",
+      "gated": false,
+      "parameterB": 2.26,
+      "quantisierung": null,
+      "format": "safetensors",
+      "engine": "diffusers",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 10,
+      "geprueftAm": "2026-12-03"
+    }
+  }
+]

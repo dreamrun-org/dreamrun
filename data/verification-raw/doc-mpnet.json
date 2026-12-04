@@ -1,0 +1,644 @@
+{
+ "stack": "doc-mpnet",
+ "repo": "sentence-transformers/all-mpnet-base-v2",
+ "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+ "fetchedAt": "2026-12-03T22:00:13.015Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/sentence-transformers/all-mpnet-base-v2/tree/e8c3b32edf5434bc2275fc9bab85f82640a19130?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "e6a7a0359da25aeed49641e4ce3db6b09f19a3c3",
+     "size": 0,
+     "path": "1_Pooling"
+    },
+    {
+     "type": "directory",
+     "oid": "c770d4a5a93a0854dcca20ee1ddccd49dfc8b1b5",
+     "size": 0,
+     "path": "onnx"
+    },
+    {
+     "type": "directory",
+     "oid": "299bbff1bc0c1264a19f5e0c3677f396cebeb59f",
+     "size": 0,
+     "path": "openvino"
+    },
+    {
+     "type": "file",
+     "oid": "2bf99854609538f90af03c921c41a0cbde670b2f",
+     "size": 1229,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "4e09f293dfe90bba49f87cfe7996271f07be2666",
+     "size": 190,
+     "path": "1_Pooling/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "1452a960a1189347d079efa950d3c87d5706c0d6",
+     "size": 11612,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "b9fd4298819da011007a6a4ceb728c860914fc88",
+     "size": 571,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "fd1b291129c607e5d49799f87cb219b27f98acdf",
+     "size": 116,
+     "path": "config_sentence_transformers.json"
+    },
+    {
+     "type": "file",
+     "oid": "2e85f0eac205cf444bdf97ede4935603ca6a0416",
+     "size": 39265,
+     "path": "data_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "8a4d902ecd2fe30af6f3ccb0d37b7e280992d8ad",
+     "size": 437971872,
+     "lfs": {
+      "oid": "78c0197b6159d92658e319bc1d72e4c73a9a03dd03815e70e555c5ef05615658",
+      "size": 437971872,
+      "pointerSize": 134
+     },
+     "xetHash": "86aa07ab23737b0c4ed67e76a42b0112f51910d87fba18c55683b45006289d07",
+     "path": "model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "952a9b81c0bfd99800fabf352f69c7ccd46c5e43",
+     "size": 349,
+     "path": "modules.json"
+    },
+    {
+     "type": "file",
+     "oid": "f2c572c400f18dfce7d6dd28788b47c8b6fc8d33",
+     "size": 435826548,
+     "lfs": {
+      "oid": "74187b16d9c946fea252e120cfd7a12c5779d8b8b86838a2e4c56573c47941bd",
+      "size": 435826548,
+      "pointerSize": 134
+     },
+     "xetHash": "9ac15de10ba6c91638a1784010673e5762bf9c07118b8999381e4501ae9b7815",
+     "path": "onnx/model.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "5c8850a2679393189f75be4113fa653791d27cfd",
+     "size": 435730180,
+     "lfs": {
+      "oid": "5c0b47004076ab40bf15a2c52b98a53e985ebb84faaeeb6d2551768f96e384b0",
+      "size": 435730180,
+      "pointerSize": 134
+     },
+     "xetHash": "0be85776155bc945ff83957369f1985cc1d641a0e87f07e64e300f0959c5b3e8",
+     "path": "onnx/model_O1.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "148b23cd035aa6b6aad9f15e9e71879323f1b8a8",
+     "size": 435666661,
+     "lfs": {
+      "oid": "14d01256f5f3d2245b15b596173bca4367c9405fde5700dd7fb4e110708c1793",
+      "size": 435666661,
+      "pointerSize": 134
+     },
+     "xetHash": "e855ebfba767df1dfabd5e1995cd831bbf9e674d4ff13458270d1787d05680f7",
+     "path": "onnx/model_O2.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "cb220e8df4b826b7fef4d6dcdd709456964bf4aa",
+     "size": 435666516,
+     "lfs": {
+      "oid": "dd55510706038d0817b7d41bf2078f01472e4865190584ad624e8ab79bbcb310",
+      "size": 435666516,
+      "pointerSize": 134
+     },
+     "xetHash": "f9989b32e8aaaeedeee7f09d75192e0224ce542f6fa931e0d36404e8278a6e86",
+     "path": "onnx/model_O3.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "37e2d7943e64361ddc7131075fe16cb708b46372",
+     "size": 217894954,
+     "lfs": {
+      "oid": "cab2a54139fc4fd5b8e2a23cb5729ee28dc44cfde685ad3356d533653e635310",
+      "size": 217894954,
+      "pointerSize": 134
+     },
+     "xetHash": "a30ab9f6f3e1376e709cc7bfd3e151b2b7b16b995f4291df7342cd8a88e8d652",
+     "path": "onnx/model_O4.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "78a22a50d1ed39d96186de6dd8ac0c2cff7c5131",
+     "size": 110124379,
+     "lfs": {
+      "oid": "c392a9c545c7d4438a16fed8287a76a576b27eaf029c1c23bbf78a7a666d197f",
+      "size": 110124379,
+      "pointerSize": 134
+     },
+     "xetHash": "8aba2ab59ad7c5d61495e1820f594e9ef4960a7029725fa7a52efff907f88106",
+     "path": "onnx/model_qint8_arm64.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "78a22a50d1ed39d96186de6dd8ac0c2cff7c5131",
+     "size": 110124379,
+     "lfs": {
+      "oid": "c392a9c545c7d4438a16fed8287a76a576b27eaf029c1c23bbf78a7a666d197f",
+      "size": 110124379,
+      "pointerSize": 134
+     },
+     "xetHash": "8aba2ab59ad7c5d61495e1820f594e9ef4960a7029725fa7a52efff907f88106",
+     "path": "onnx/model_qint8_avx512.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "78a22a50d1ed39d96186de6dd8ac0c2cff7c5131",
+     "size": 110124379,
+     "lfs": {
+      "oid": "c392a9c545c7d4438a16fed8287a76a576b27eaf029c1c23bbf78a7a666d197f",
+      "size": 110124379,
+      "pointerSize": 134
+     },
+     "xetHash": "8aba2ab59ad7c5d61495e1820f594e9ef4960a7029725fa7a52efff907f88106",
+     "path": "onnx/model_qint8_avx512_vnni.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "38be8d1e74075429c6ade2f16bd74a59a328895e",
+     "size": 110207323,
+     "lfs": {
+      "oid": "aa5c27172d77bbd1cbae3628cbac4b26d7c12adabff25d2d4285d0f29159b237",
+      "size": 110207323,
+      "pointerSize": 134
+     },
+     "xetHash": "c5d55fa088e57241eb9e3211e6f3f9f6565e320255910d5fe98f29813602b30e",
+     "path": "onnx/model_quint8_avx2.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "6dbc2ce15f36a06ab7d9870dca7f031cc2261408",
+     "size": 435583684,
+     "lfs": {
+      "oid": "5c3279d833888eaab745e24b652126c5a71375af185ac21aa47e112e2468dec0",
+      "size": 435583684,
+      "pointerSize": 134
+     },
+     "xetHash": "3ba5c93a0f5b01606543167c303bbec78ab68a59f29803ec415beca1b2c14cdf",
+     "path": "openvino/openvino_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "ee7a352b38786bc47c75ea02bc17d0317ecd1a21",
+     "size": 432773,
+     "path": "openvino/openvino_model.xml"
+    },
+    {
+     "type": "file",
+     "oid": "2e8a02f7325f31f0ade43ee1ec36ac70391b2cfa",
+     "size": 109974792,
+     "lfs": {
+      "oid": "fde0c650018f5e244f793316b666aaf4758d4e19072f430e59eb2bcc414895ce",
+      "size": 109974792,
+      "pointerSize": 134
+     },
+     "xetHash": "8a75c606172f0bc2411726b59fd75f799df4e0994ac00407d50062eea1fa5b33",
+     "path": "openvino/openvino_model_qint8_quantized.bin"
+    },
+    {
+     "type": "file",
+     "oid": "da85b306e7dd0ab41bff24c857cced1bba95f101",
+     "size": 741875,
+     "path": "openvino/openvino_model_qint8_quantized.xml"
+    },
+    {
+     "type": "file",
+     "oid": "30f684bec488ea3bf1b2c7816f997243b6e86434",
+     "size": 438011953,
+     "lfs": {
+      "oid": "a8fd120b1a0032e70ff3d4b8ab8e46a6d01c2cb08ffe7c007a021c1788928146",
+      "size": 438011953,
+      "pointerSize": 134
+     },
+     "xetHash": "0ab2a3b88dc0d2c888ed5d7f6a6db1238084a98c662263267ced0eacba5b18cf",
+     "path": "pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "4eb670bb4e7f34e9031acec2b86d39e5c921198e",
+     "size": 53,
+     "path": "sentence_bert_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "378d4fa393d5eaccf69c437a20f1cda6ac65c14d",
+     "size": 239,
+     "path": "special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "7c8e194053bc80e27e19bb2125469e4f289ab2b3",
+     "size": 466021,
+     "path": "tokenizer.json"
+    },
+    {
+     "type": "file",
+     "oid": "20ae1276042f43d1c80f4f7b7f084a8704592c1d",
+     "size": 363,
+     "path": "tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "4ac8dde434b7e7919dff242b49154d1af9d1b620",
+     "size": 13123,
+     "path": "train_script.py"
+    },
+    {
+     "type": "file",
+     "oid": "1c51ab79a2298a340952d3e6012042a9c84bbe4d",
+     "size": 231536,
+     "path": "vocab.txt"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/sentence-transformers/all-mpnet-base-v2?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "621ffdc136468d709f180297",
+    "id": "sentence-transformers/all-mpnet-base-v2",
+    "private": false,
+    "pipeline_tag": "sentence-similarity",
+    "library_name": "sentence-transformers",
+    "tags": [
+     "sentence-transformers",
+     "pytorch",
+     "onnx",
+     "safetensors",
+     "openvino",
+     "mpnet",
+     "fill-mask",
+     "feature-extraction",
+     "sentence-similarity",
+     "transformers",
+     "text-embeddings-inference",
+     "en",
+     "dataset:s2orc",
+     "dataset:flax-sentence-embeddings/stackexchange_xml",
+     "dataset:ms_marco",
+     "dataset:gooaq",
+     "dataset:yahoo_answers_topics",
+     "dataset:code_search_net",
+     "dataset:search_qa",
+     "dataset:eli5",
+     "dataset:snli",
+     "dataset:multi_nli",
+     "dataset:wikihow",
+     "dataset:natural_questions",
+     "dataset:trivia_qa",
+     "dataset:embedding-data/sentence-compression",
+     "dataset:embedding-data/flickr30k-captions",
+     "dataset:embedding-data/altlex",
+     "dataset:embedding-data/simple-wiki",
+     "dataset:embedding-data/QQP",
+     "dataset:embedding-data/SPECTER",
+     "dataset:embedding-data/PAQ_pairs",
+     "dataset:embedding-data/WikiAnswers",
+     "arxiv:1904.06472",
+     "arxiv:2102.07033",
+     "arxiv:2104.08727",
+     "arxiv:1704.05179",
+     "arxiv:1810.09305",
+     "license:apache-2.0",
+     "eval-results",
+     "endpoints_compatible",
+     "deploy:azure",
+     "region:us"
+    ],
+    "downloads": 17654256,
+    "likes": 1322,
+    "modelId": "sentence-transformers/all-mpnet-base-v2",
+    "author": "sentence-transformers",
+    "sha": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+    "lastModified": "2025-08-19T10:14:25.000Z",
+    "gated": false,
+    "disabled": false,
+    "mask_token": "<mask>",
+    "widgetData": [
+     {
+      "source_sentence": "That is a happy person",
+      "sentences": [
+       "That is a happy dog",
+       "That is a very happy person",
+       "Today is a sunny day"
+      ]
+     }
+    ],
+    "model-index": null,
+    "config": {
+     "architectures": [
+      "MPNetForMaskedLM"
+     ],
+     "model_type": "mpnet",
+     "tokenizer_config": {
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "unk_token": "[UNK]",
+      "sep_token": "</s>",
+      "pad_token": "<pad>",
+      "cls_token": "<s>",
+      "mask_token": "<mask>"
+     }
+    },
+    "cardData": {
+     "language": "en",
+     "license": "apache-2.0",
+     "library_name": "sentence-transformers",
+     "tags": [
+      "sentence-transformers",
+      "feature-extraction",
+      "sentence-similarity",
+      "transformers",
+      "text-embeddings-inference"
+     ],
+     "datasets": [
+      "s2orc",
+      "flax-sentence-embeddings/stackexchange_xml",
+      "ms_marco",
+      "gooaq",
+      "yahoo_answers_topics",
+      "code_search_net",
+      "search_qa",
+      "eli5",
+      "snli",
+      "multi_nli",
+      "wikihow",
+      "natural_questions",
+      "trivia_qa",
+      "embedding-data/sentence-compression",
+      "embedding-data/flickr30k-captions",
+      "embedding-data/altlex",
+      "embedding-data/simple-wiki",
+      "embedding-data/QQP",
+      "embedding-data/SPECTER",
+      "embedding-data/PAQ_pairs",
+      "embedding-data/WikiAnswers"
+     ],
+     "pipeline_tag": "sentence-similarity"
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModelForMaskedLM",
+     "pipeline_tag": "fill-mask",
+     "processor": "AutoTokenizer"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "1_Pooling/config.json"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "config_sentence_transformers.json"
+     },
+     {
+      "rfilename": "data_config.json"
+     },
+     {
+      "rfilename": "model.safetensors"
+     },
+     {
+      "rfilename": "modules.json"
+     },
+     {
+      "rfilename": "onnx/model.onnx"
+     },
+     {
+      "rfilename": "onnx/model_O1.onnx"
+     },
+     {
+      "rfilename": "onnx/model_O2.onnx"
+     },
+     {
+      "rfilename": "onnx/model_O3.onnx"
+     },
+     {
+      "rfilename": "onnx/model_O4.onnx"
+     },
+     {
+      "rfilename": "onnx/model_qint8_arm64.onnx"
+     },
+     {
+      "rfilename": "onnx/model_qint8_avx512.onnx"
+     },
+     {
+      "rfilename": "onnx/model_qint8_avx512_vnni.onnx"
+     },
+     {
+      "rfilename": "onnx/model_quint8_avx2.onnx"
+     },
+     {
+      "rfilename": "openvino/openvino_model.bin"
+     },
+     {
+      "rfilename": "openvino/openvino_model.xml"
+     },
+     {
+      "rfilename": "openvino/openvino_model_qint8_quantized.bin"
+     },
+     {
+      "rfilename": "openvino/openvino_model_qint8_quantized.xml"
+     },
+     {
+      "rfilename": "pytorch_model.bin"
+     },
+     {
+      "rfilename": "sentence_bert_config.json"
+     },
+     {
+      "rfilename": "special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer.json"
+     },
+     {
+      "rfilename": "tokenizer_config.json"
+     },
+     {
+      "rfilename": "train_script.py"
+     },
+     {
+      "rfilename": "vocab.txt"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": [
+      {
+       "path": ".gitattributes",
+       "level": "error"
+      }
+     ]
+    },
+    "spaces": [
+     "MTEB-BR/leaderboard",
+     "cfahlgren1/pixel-search",
+     "embedl/hfviewer",
+     "uv-scripts/run-on-jobs",
+     "sentence-transformers/embeddings-semantic-search",
+     "huggingface/data-measurements-tool",
+     "nickmuchi/semantic-search-with-retrieve-and-rerank",
+     "nickmuchi/Earnings-Call-Analysis-Whisperer",
+     "garage-lab/MCP_HTML2JSON",
+     "fisherman611/gaia-agent",
+     "hakari-bench/leaderboard",
+     "galilai-group/prh_demo",
+     "Zenne/chatbot_for_files_langchain",
+     "Gradio-Blocks/pubmed-abstract-retriever",
+     "antonovmaxim/text-generation-webui-space",
+     "emanforhelp/model-pulse",
+     "Agents-MCP-Hackathon/MCP_Server_Web2JSON",
+     "cropinailab/aksara",
+     "luis112/text-generation-webui",
+     "nickmuchi/Netflix-Semantic-Search-Whisperer",
+     "pritamdeka/health-article-keyphrase-generator",
+     "EuroPython2022/clickbaitonator",
+     "nickmuchi/fintweet-GPT-Search",
+     "firefighter/TransDis-CreativityAutoAssessment",
+     "MarkoVidrih/Chat-With-PDF-document",
+     "samim2024/PDF-RAG",
+     "pritamdeka/pubmed-abstract-retriever",
+     "ysharma/Blip_PlaygroundAI",
+     "Aabbhishekk/ChatPdf",
+     "dorkai/text-generation-webui-main",
+     "yaoshining/text-generation-webui",
+     "bhavyagiri/retrieving-memes",
+     "Shouryahere/infy",
+     "raphaelsty/games",
+     "awinml/2-qa-earnings-sentencewise",
+     "BIOML-SVM/SVM",
+     "captain-awesome/Docuverse-zephyr-beta",
+     "avilum/anomaly-detection",
+     "GovindKurapati/dev_docs_chat",
+     "Hellisotherpeople/DebateKG",
+     "Aabbhishekk/Chat-Pdf-With-Search-Assistant",
+     "vaishnaveswar/AIVIZ-BOT",
+     "GeorgiosIoannouCoder/cuny-tech-prep-tutorial-5",
+     "lukasgarbas/transformer-ranker",
+     "ZeroTimo/RobotPai",
+     "rivapereira123/firstaid",
+     "summerstay/vectorAPI",
+     "hf-task-exploration/ExploreACMnaacl",
+     "srush/minichain",
+     "HuggingFaceM4/IDEFICS_Data_Measurement_Tool",
+     "Reiner4/extras",
+     "W404NET/My-Chat",
+     "lonardonifabio/MistralUncensoredChat",
+     "xsigus24/text-generation-webui",
+     "Udbhav44/VOX_RAG",
+     "tensorgirl/Restaurant-Chatbot",
+     "theArijitDas/Product-Description-Similarity",
+     "Mishal23/e-commerce-customer-support-chatbot",
+     "prathameshks/Multi-File-Chatting",
+     "m96tkmok/llama3.2_RAG_PDF_Chatbot",
+     "RaghuCourage9605/Multi-Modal-RAG",
+     "Reality123b/XylariaDeepReason",
+     "alx-d/PhiRAG",
+     "vikramronavrsc/BLOCHAIN_RAG_FOR_LASTDAY_EXAM_PREP",
+     "ChienChung/SmartRAG_Multi-Agent_Assistant_",
+     "KingName1/recipe_recommendation_system",
+     "Gabriel382/Final_Assignment_Template",
+     "atrmkj/medTranscript_QA_agent",
+     "pranavupadhyaya52/MediWiki_Medical_Assistant",
+     "MahekTrivedi/forensiqally",
+     "Chinar-Q-AI/Resume-Matcher-Advisor",
+     "yliu38/PhD-Graduation-UTH",
+     "ipepe/nomic-embeddings",
+     "anu151105/agentic-browser",
+     "martintaki/rp-chatbot",
+     "jnalv/embedding-fingerprints",
+     "sanket-ai-builder/medical-chatbot",
+     "pmikh26/emotion-speech-analyzer",
+     "amryassin/embedding-bench",
+     "bchoudha/C7HackathonGroup4",
+     "rizam/literature-research-tool",
+     "Dusan/clickbaitonator",
+     "haoqi7/research",
+     "Devap001/top-5_movies_recommendation",
+     "simplyjaga/movie_genius",
+     "at2507/SM_NLP_RecoSys",
+     "czczycz/QABot",
+     "anandaa/careerpal",
+     "pikto/Elite-text-gen-web",
+     "ashercn97/AsherTesting",
+     "jdonovan/text-generation-webui",
+     "autumn8/selectModel",
+     "czwQAQ/extras",
+     "anilkumar-kanasani/chat-with-your-pdf",
+     "angelayeu/my_hf_space",
+     "aiswaryamlds/YoutubeQA",
+     "anilkumar-kanasani/cloths_order_bot",
+     "zzzzred/extras",
+     "Anew5128/Anew51",
+     "Anew1007/extras"
+    ],
+    "createdAt": "2022-03-02T23:29:05.000Z",
+    "safetensors": {
+     "parameters": {
+      "I64": 514,
+      "F32": 109486464
+     },
+     "total": 109486978
+    },
+    "inference": "warm",
+    "usedStorage": 4105073268
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/e8c3b32edf5434bc2275fc9bab85f82640a19130/model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

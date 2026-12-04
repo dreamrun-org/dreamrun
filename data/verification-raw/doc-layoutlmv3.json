@@ -1,0 +1,382 @@
+{
+ "stack": "doc-layoutlmv3",
+ "repo": "microsoft/layoutlmv3-base",
+ "revision": "cfbbbff0762e6aab37086fdd4739ad14fe7d5db4",
+ "fetchedAt": "2026-12-03T22:00:12.895Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/microsoft/layoutlmv3-base/tree/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "a9d85166b958664ee9d7b7854c5e050a29823cb2",
+     "size": 1271,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "4e173911c7aa0b0afdbcac8a3bb0095ba6bc45d5",
+     "size": 1672,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "ec0aa732969695a03b4694f4119ff44f5b477d61",
+     "size": 856,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+     "size": 456318,
+     "path": "merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "80204c7f8f1f1ddd2f8564e277dbfb5b0cd68a8c",
+     "size": 501597822,
+     "lfs": {
+      "oid": "e8d1f8e133bc7e727ec873b400fa31b226a488bccf392c1fc97ec5e0bdbba96a",
+      "size": 501597822,
+      "pointerSize": 134
+     },
+     "xetHash": "ca31083649307180786ebdd797b8407cc3291526f9604ece8ab8b2c3ea58d0a2",
+     "path": "model.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "238a161ff077294bf55a4b39b6d802804d96b50e",
+     "size": 501338056,
+     "lfs": {
+      "oid": "3c6bd09290e28867c32adf634a6b36574ff43a9e53539633f5ac540015ac2baf",
+      "size": 501338056,
+      "pointerSize": 134
+     },
+     "xetHash": "4319cd0087908935d665569a387ef11929aaa30c9d82ef6911ab6776dfa87588",
+     "path": "model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "a0bc8712d624b7bf0338f7df42f66641170ef581",
+     "size": 275,
+     "path": "preprocessor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d83e049d2d5e414de91ebf9dc88323be8bc85b0c",
+     "size": 501380823,
+     "lfs": {
+      "oid": "3b631333e3cbcbef18801873b9f53c19bffddfd88922d805e7d309d7c019941f",
+      "size": 501380823,
+      "pointerSize": 134
+     },
+     "xetHash": "92ed467b9b2344819eceefbf7162fb61e2162fb7330d39cb38432fe5d15ad9d7",
+     "path": "pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "8b414ab504993a3e9fa8d3b14f136ebf3c0039a0",
+     "size": 501590056,
+     "lfs": {
+      "oid": "0e8ef2140ebbfb261a441cded24114ca32eaeb6ca4485aa06e81be7bdd790d40",
+      "size": 501590056,
+      "pointerSize": 134
+     },
+     "xetHash": "376072b54baf3c40431f644d1fb73b10be5299caaa77e400f9363950fa014bf3",
+     "path": "tf_model.h5"
+    },
+    {
+     "type": "file",
+     "oid": "7cfd8adde9cd57d6511e3fb0f89de48386d62406",
+     "size": 1144,
+     "path": "tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "0a39732b2d8be8e493cab3da68b68cc3e28221de",
+     "size": 898822,
+     "path": "vocab.json"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/microsoft/layoutlmv3-base?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "625d0ad17341c641426a1b83",
+    "id": "microsoft/layoutlmv3-base",
+    "private": false,
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "pytorch",
+     "tf",
+     "onnx",
+     "safetensors",
+     "layoutlmv3",
+     "en",
+     "arxiv:2204.08387",
+     "license:cc-by-nc-sa-4.0",
+     "endpoints_compatible",
+     "region:us"
+    ],
+    "downloads": 610464,
+    "likes": 518,
+    "modelId": "microsoft/layoutlmv3-base",
+    "author": "microsoft",
+    "sha": "cfbbbff0762e6aab37086fdd4739ad14fe7d5db4",
+    "lastModified": "2024-04-10T14:20:22.000Z",
+    "gated": false,
+    "disabled": false,
+    "mask_token": "<mask>",
+    "model-index": null,
+    "config": {
+     "model_type": "layoutlmv3",
+     "tokenizer_config": {
+      "bos_token": {
+       "__type": "AddedToken",
+       "content": "<s>",
+       "lstrip": false,
+       "normalized": true,
+       "rstrip": false,
+       "single_word": false
+      },
+      "eos_token": {
+       "__type": "AddedToken",
+       "content": "</s>",
+       "lstrip": false,
+       "normalized": true,
+       "rstrip": false,
+       "single_word": false
+      },
+      "unk_token": {
+       "__type": "AddedToken",
+       "content": "<unk>",
+       "lstrip": false,
+       "normalized": true,
+       "rstrip": false,
+       "single_word": false
+      },
+      "sep_token": {
+       "__type": "AddedToken",
+       "content": "</s>",
+       "lstrip": false,
+       "normalized": true,
+       "rstrip": false,
+       "single_word": false
+      },
+      "pad_token": {
+       "__type": "AddedToken",
+       "content": "<pad>",
+       "lstrip": false,
+       "normalized": true,
+       "rstrip": false,
+       "single_word": false
+      },
+      "cls_token": {
+       "__type": "AddedToken",
+       "content": "<s>",
+       "lstrip": false,
+       "normalized": true,
+       "rstrip": false,
+       "single_word": false
+      },
+      "mask_token": {
+       "__type": "AddedToken",
+       "content": "<mask>",
+       "lstrip": true,
+       "normalized": true,
+       "rstrip": false,
+       "single_word": false
+      }
+     }
+    },
+    "cardData": {
+     "language": "en",
+     "license": "cc-by-nc-sa-4.0"
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModel"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "merges.txt"
+     },
+     {
+      "rfilename": "model.onnx"
+     },
+     {
+      "rfilename": "model.safetensors"
+     },
+     {
+      "rfilename": "preprocessor_config.json"
+     },
+     {
+      "rfilename": "pytorch_model.bin"
+     },
+     {
+      "rfilename": "tf_model.h5"
+     },
+     {
+      "rfilename": "tokenizer_config.json"
+     },
+     {
+      "rfilename": "vocab.json"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "Shak33l-UiRev/Ui-Rev-Doc-Model",
+     "rajistics/receipt_extractor",
+     "jinhybr/OCR-LayoutLM-v3-Document-Parser",
+     "trissondon/document_layout_detection",
+     "permutans/LayoutLMv3-FUNSD",
+     "aegnor8/layoutlmv3",
+     "Msp/invoice_processing_layoutlmv3_custom",
+     "curiousily/layoutlmv3-financial-document-classification",
+     "gregojoh/layoutlmv3_document",
+     "nihalbaig/layoutlmv3_official_document",
+     "Msp/Funsd_Layoutlm_V3_Pretrained",
+     "Sarath2002/Form_Understanding_using_LayoutLMV3",
+     "fsommers/autofinance-us",
+     "our-sci/agriculture-experiments-document-processing",
+     "omarelsayeed/RT-Detr-ArabicLayoutAnalysisR",
+     "ivan-wald/layoutlmv3-finetuned-cord-dataset",
+     "Huy0502/Reciept_Analyzer",
+     "ignaciaginting/extract_from_doc",
+     "chandinisaisri/formiq",
+     "NTU-Peak-2/SIngtel-Bill-Scanner",
+     "RavindiG/document_classification",
+     "heerjtdev/LayoutLM_train",
+     "heerjtdev/yolo_layoutlm",
+     "Abdu-GH/OCR",
+     "acverma/documentAI",
+     "abhibisht89/layoutlm_v2_demo",
+     "balabis/testing",
+     "SickBoy/prueba_layout",
+     "keldrenloy/MLWorkSpace",
+     "oussama/LyoutLMv3_invoice",
+     "AnnasBlackHat/Supertmarket-Receipt-Extractor",
+     "alitavanaali/music",
+     "arthur-lima/layoutlmv3-triagem",
+     "arthur-lima/layout-lmv3-document-classification",
+     "phamvi856/layoutlmv3_invoice",
+     "phamvi856/invoice_processing_layoutlmv3_custom",
+     "mohanchinnappan/layoutlmv3",
+     "Sarath2002/Form_Understanding_sparkathon",
+     "marufahmed/layoutlmv3-demo",
+     "karolidaszak/LayoutLMv3_RFP",
+     "Innovex/ExCeipt",
+     "harray0408/ocr-test",
+     "awacke1/MS_LayoutLMv3_Document_OCR_Extraction",
+     "Yiwahpsp/myFirstLayoutLMv3",
+     "sxandie/doc-ai-extraction",
+     "england61300/working",
+     "udomsak/dup2024",
+     "capitaletech/LayoutLMv3-v1-languageLevels",
+     "derful/MinerU",
+     "bangaboy/nn",
+     "soluma/duki",
+     "AuditEdge/optimised-ocr",
+     "kryman27/pdf-extractor",
+     "bigodel/hydra-classifier",
+     "dmet2/donut-print-api",
+     "vaishupv/h22r",
+     "ManoVignesh/Invoice_Information_Extraction_using_a_LayoutLMv3",
+     "shouvik27/ocr-reorder-translation",
+     "SFEREWQW/114514",
+     "Striker34/pdf-heading-extractor",
+     "Uddipan107/OCR",
+     "darkbat/LayoutLMv3-Document-Analyzer",
+     "Uddipan107/ocr-dimt-model",
+     "shouvik27/ocr-dimt",
+     "pavansuresh/SmartContractMigrator",
+     "danishjameel003/OCRMODEL",
+     "noumanjavaid/Ui-Rev-Doc-Model",
+     "natalis3405/bank-statement",
+     "alfonsovelp/llm_document",
+     "GoldiSahoo/AIDocScanner",
+     "aaamaan/see-dr-ragbot",
+     "deepkansara-123/layout_latex",
+     "Rogue2003/Receipt_Agent",
+     "raahinaez/layoutlmv3-base_document_layout_detection",
+     "riazmo/ui-regression-tester-intel",
+     "GSoumyajit2005/invoice-processor-ml",
+     "lsuhails/layoutlm-docvqa-paddleocr-ar",
+     "heerjtdev/MLP_LayoutLMTrain",
+     "heerjtdev/MLP_Inference",
+     "heerjtdev/hybrid_train",
+     "heerjtdev/hybrid_inference",
+     "ravindranv/demo-deploy",
+     "blackcow63/spreadsheetlabeller",
+     "twktan/layoutlmv3-id-fraud-detector",
+     "Ihuoma2025/intelliformer-light",
+     "PT2104/vietnamese-receipt-extractor",
+     "SriganthVaratharaj/invoices2",
+     "SriganthGV/invoice1",
+     "jayantigoyal/docintel-ai",
+     "SriganthVaratharaj/invoice-ai-backend",
+     "AzizMiladi/FiberGate",
+     "AvoCahDoe/morocco-bo-region-classification-demo",
+     "jade2509/smart-auditor-ai",
+     "swagathreddy00/claimgpt-backend",
+     "kingkalash7/invoice-intelligence-demo",
+     "wjacksonuctest/WJ_Document_Verifier_Demo",
+     "raghavtripathi/docshield-ai",
+     "AvoCahDoe/sommaire-toc-final",
+     "joschetan/CK-Export-Invoice-Processor",
+     "VincentHancoder/RAP"
+    ],
+    "createdAt": "2022-04-18T06:53:05.000Z",
+    "safetensors": {
+     "parameters": {
+      "I64": 514,
+      "F32": 125326976
+     },
+     "total": 125327490
+    },
+    "usedStorage": 2005906757
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/microsoft/layoutlmv3-base/resolve/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4/model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/microsoft/layoutlmv3-base/blob/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4/model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/microsoft/layoutlmv3-base/resolve/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

@@ -1,0 +1,385 @@
+{
+ "stack": "bild-cogview3",
+ "repo": "THUDM/CogView3-Plus-3B",
+ "revision": "5d70e40732ac0efac98524c51a7fa9c82707f1e5",
+ "fetchedAt": "2026-12-03T21:59:35.379Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/THUDM/CogView3-Plus-3B/tree/5d70e40732ac0efac98524c51a7fa9c82707f1e5?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "396cd8c5e00428a97decf2044e6d934b0b514858",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "ac3010207fd0198fcf688134a6100faccf97fdf1",
+     "size": 0,
+     "path": "text_encoder"
+    },
+    {
+     "type": "directory",
+     "oid": "f4b4219c10ca21de97c0324d4cc7e17d1edabeb3",
+     "size": 0,
+     "path": "tokenizer"
+    },
+    {
+     "type": "directory",
+     "oid": "d3ab44414c0fc98ea5db4eb75d3a699f215fe78a",
+     "size": 0,
+     "path": "transformer"
+    },
+    {
+     "type": "directory",
+     "oid": "a2e3ec9bf8fdb53c808a790f0efa081614c61ee7",
+     "size": 0,
+     "path": "vae"
+    },
+    {
+     "type": "file",
+     "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+     "size": 1519,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "90b8f0e44308193e923760e039f3f7beb08821cd",
+     "size": 4006,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "b531857f9ff60cfba2fa7d2ebc33b80fb2ababe4",
+     "size": 3752,
+     "path": "README_zh.md"
+    },
+    {
+     "type": "file",
+     "oid": "d4b13b86910690327d7aac351eabfe9a42e829af",
+     "size": 56,
+     "path": "configuration.json"
+    },
+    {
+     "type": "file",
+     "oid": "8d34ec6111e5251f3b1035734f6192cbeec3b5a6",
+     "size": 408,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "10ec0dcddd4d592b2dc67b534778cc74540bb583",
+     "size": 482,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "b6bbd0d035d3d08609d33a1ae5dd9fadd6e3ae92",
+     "size": 809,
+     "path": "text_encoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "43dfa104e38036e2ab46b29f4b04539a7a9e2caa",
+     "size": 4989319680,
+     "lfs": {
+      "oid": "8e0e98242fed1de128a73ee6fee174aa30186c66f7d70811c8ebf67d72067f38",
+      "size": 4989319680,
+      "pointerSize": 135
+     },
+     "xetHash": "cec40a717abbf1ca90fe171c4c1efaf06cad576aeee6e6d8088a00d17b72c193",
+     "path": "text_encoder/model-00001-of-00004.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "d535209981fd15e7b80924f3fac943dedbabbe8f",
+     "size": 4999830656,
+     "lfs": {
+      "oid": "7309a33cd1780b20e3d84b2e14585d7a64ccea45079aecc86c507e381e00ed14",
+      "size": 4999830656,
+      "pointerSize": 135
+     },
+     "xetHash": "af78036b5f767a0bd01c93a183a6c9c76d4085b1b56f99bdd12c7b06a80c2dc2",
+     "path": "text_encoder/model-00002-of-00004.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "c32dd42f238e7522b484f5736a21dcbde1e06682",
+     "size": 4865612720,
+     "lfs": {
+      "oid": "d278bf7cb4de9957cb67d8a92dc9273f88186f0c90e0f2a3de13882217d9a95c",
+      "size": 4865612720,
+      "pointerSize": 135
+     },
+     "xetHash": "c264f9094bdcb1acd5e37eb0000e330c423c7922d4be3a9051a865d42a366f5d",
+     "path": "text_encoder/model-00003-of-00004.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "49f00fa9dafafdae154976e7703dedab64c5b132",
+     "size": 4194506688,
+     "lfs": {
+      "oid": "69afce9a62402b82095baa1dfef572be92dfd9a4062693d49a5948e4d27585a5",
+      "size": 4194506688,
+      "pointerSize": 135
+     },
+     "xetHash": "ca7b6d75ebc2f579e50f8b95adbe65e2e7d00f3b2880315a56c2abdbbca30d19",
+     "path": "text_encoder/model-00004-of-00004.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "0900b8ebd70052d4cccc2eacf6e07d75bb1f9cb8",
+     "size": 19886,
+     "path": "text_encoder/model.safetensors.index.json"
+    },
+    {
+     "type": "file",
+     "oid": "3f5132007c4fcf42b75b65c8b6aa49c7098bcdf4",
+     "size": 2593,
+     "path": "tokenizer/added_tokens.json"
+    },
+    {
+     "type": "file",
+     "oid": "17ade346a1042cbe0c1436f5bedcbd85c099d582",
+     "size": 2543,
+     "path": "tokenizer/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "317a5ccbde45300f5d1d970d4d449af2108b147e",
+     "size": 791656,
+     "lfs": {
+      "oid": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+      "size": 791656,
+      "pointerSize": 131
+     },
+     "xetHash": "e7463c1c6b7c46ae0de79b004f3d7318bf4307ef0bef4de3be2e38ae80fab160",
+     "path": "tokenizer/spiece.model"
+    },
+    {
+     "type": "file",
+     "oid": "a087222b06b0c1fa806c3dac4686516961fb79ab",
+     "size": 20617,
+     "path": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d9a52e5ae2a6da536cf45375f4a9bfe532252c7f",
+     "size": 391,
+     "path": "transformer/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "198e6c9140d953eb8d7feb80379242d5b977b84c",
+     "size": 4994474912,
+     "lfs": {
+      "oid": "f6227325d23f2e06c40b7f222322c1db36af8d0122d6f6cd99f395d63945ce7e",
+      "size": 4994474912,
+      "pointerSize": 135
+     },
+     "xetHash": "105f9f68bfd7b3f669fe0053eaabb91e928e2cada52c70a8509078e425ef2eac",
+     "path": "transformer/diffusion_pytorch_model-00001-of-00002.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "6800476c1dddba9034bc4e0ef4b884aa939972be",
+     "size": 703248424,
+     "lfs": {
+      "oid": "5e34e2a9eaf09ab752673a33d451cc0f5e5304cf32be7f98a6553a494fccecab",
+      "size": 703248424,
+      "pointerSize": 134
+     },
+     "xetHash": "4a481994715531e4f9fe007dc52013c9b8f29a3139f01e868d1cf7fdf9d70eeb",
+     "path": "transformer/diffusion_pytorch_model-00002-of-00002.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "94cdb8f14b09b806791fd88c33124f047f6ec182",
+     "size": 43943,
+     "path": "transformer/diffusion_pytorch_model.safetensors.index.json"
+    },
+    {
+     "type": "file",
+     "oid": "87a39344191468a2356913e9f78c0cba733876ff",
+     "size": 772,
+     "path": "vae/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "5dcb1eca26f739a4bf88f9a476e91155bef2f816",
+     "size": 812234342,
+     "lfs": {
+      "oid": "40aabe789e1591a3a3d8a2f598eda99f60a42275c410e7292a714b5270b97747",
+      "size": 812234342,
+      "pointerSize": 134
+     },
+     "xetHash": "640016d3ecf28b6ba4e79d0fb41d2763ecce4948a2c581fb6d476506442bf04f",
+     "path": "vae/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/THUDM/CogView3-Plus-3B?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "66fff8a6687876ea804724df",
+    "id": "zai-org/CogView3-Plus-3B",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "text-to-image",
+     "image-generation",
+     "cogview",
+     "en",
+     "arxiv:2403.05121",
+     "license:apache-2.0",
+     "diffusers:CogView3PlusPipeline",
+     "region:us"
+    ],
+    "downloads": 106,
+    "likes": 33,
+    "modelId": "zai-org/CogView3-Plus-3B",
+    "author": "zai-org",
+    "sha": "5d70e40732ac0efac98524c51a7fa9c82707f1e5",
+    "lastModified": "2024-10-12T12:09:56.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "CogView3PlusPipeline"
+     }
+    },
+    "cardData": {
+     "license": "apache-2.0",
+     "license_link": "LICENSE.md",
+     "language": [
+      "en"
+     ],
+     "tags": [
+      "text-to-image",
+      "image-generation",
+      "cogview"
+     ],
+     "inference": false
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "README_zh.md"
+     },
+     {
+      "rfilename": "configuration.json"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "text_encoder/config.json"
+     },
+     {
+      "rfilename": "text_encoder/model-00001-of-00004.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/model-00002-of-00004.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/model-00003-of-00004.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/model-00004-of-00004.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/model.safetensors.index.json"
+     },
+     {
+      "rfilename": "tokenizer/added_tokens.json"
+     },
+     {
+      "rfilename": "tokenizer/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer/spiece.model"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer_config.json"
+     },
+     {
+      "rfilename": "transformer/config.json"
+     },
+     {
+      "rfilename": "transformer/diffusion_pytorch_model-00001-of-00002.safetensors"
+     },
+     {
+      "rfilename": "transformer/diffusion_pytorch_model-00002-of-00002.safetensors"
+     },
+     {
+      "rfilename": "transformer/diffusion_pytorch_model.safetensors.index.json"
+     },
+     {
+      "rfilename": "vae/config.json"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "THUDM-HF-SPACE/CogView3-Plus-3B-Space",
+     "GlobalStudio/starflow"
+    ],
+    "createdAt": "2024-10-04T14:16:06.000Z",
+    "safetensors": {
+     "parameters": {
+      "BF16": 2848836672
+     },
+     "total": 2848836672
+    },
+    "usedStorage": 25560019078
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/THUDM/CogView3-Plus-3B/resolve/5d70e40732ac0efac98524c51a7fa9c82707f1e5/transformer/diffusion_pytorch_model-00001-of-00002.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/THUDM/CogView3-Plus-3B/blob/5d70e40732ac0efac98524c51a7fa9c82707f1e5/transformer/diffusion_pytorch_model-00001-of-00002.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/THUDM/CogView3-Plus-3B/resolve/5d70e40732ac0efac98524c51a7fa9c82707f1e5/transformer/diffusion_pytorch_model-00001-of-00002.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

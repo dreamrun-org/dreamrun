@@ -1,0 +1,775 @@
+{
+ "stack": "bild-opendalle",
+ "repo": "dataautogpt3/OpenDalleV1.1",
+ "revision": "0156da6857f31bece76ff5a847fe51bce0f81e0a",
+ "fetchedAt": "2026-12-03T21:59:37.549Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/dataautogpt3/OpenDalleV1.1/tree/0156da6857f31bece76ff5a847fe51bce0f81e0a?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "d36f8036e55590b3e2fbcf3353b6ad8bcbbc51ee",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "de736175962ef12d89ced728b0fdc406a646d7fb",
+     "size": 0,
+     "path": "text_encoder"
+    },
+    {
+     "type": "directory",
+     "oid": "8f4caadce3a5b1f33db24888853843ada1e5407a",
+     "size": 0,
+     "path": "text_encoder_2"
+    },
+    {
+     "type": "directory",
+     "oid": "db858036bf5f6d14496e6ff94fc9fdaaff5f9c6d",
+     "size": 0,
+     "path": "tokenizer"
+    },
+    {
+     "type": "directory",
+     "oid": "37da617ecb011e73c91db3cd599a00518791ba94",
+     "size": 0,
+     "path": "tokenizer_2"
+    },
+    {
+     "type": "directory",
+     "oid": "efa1e090f1738aa0374baa7af1b8e4b3d188c416",
+     "size": 0,
+     "path": "unet"
+    },
+    {
+     "type": "directory",
+     "oid": "de574257eb6e4be3f8285e858b69d7d5a5e8066d",
+     "size": 0,
+     "path": "vae"
+    },
+    {
+     "type": "file",
+     "oid": "e1a0864da7fe60262a63f44d3b8598d0bec0a3c1",
+     "size": 1687,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "2bf0965fe0f9db87a056354866a3bdf42caaa259",
+     "size": 139220,
+     "path": "ComfyUI_01500_.jpeg"
+    },
+    {
+     "type": "file",
+     "oid": "bec5bd756b72621eab9b7d851d1835087a514517",
+     "size": 135733,
+     "path": "ComfyUI_01501_.jpeg"
+    },
+    {
+     "type": "file",
+     "oid": "8df923d3113f0bd2e154484bea6cdd3bc7c7b8f9",
+     "size": 126236,
+     "path": "ComfyUI_01502_.jpeg"
+    },
+    {
+     "type": "file",
+     "oid": "5cc7275a8f998335697f75ea8a789ae8e997f45b",
+     "size": 191666,
+     "path": "ComfyUI_01517_.jpeg"
+    },
+    {
+     "type": "file",
+     "oid": "3bf67f5a0b398e87826684c22fc41401effd00a7",
+     "size": 120832,
+     "path": "ComfyUI_01519_.jpeg"
+    },
+    {
+     "type": "file",
+     "oid": "e7a1dd07bdb8c84529e42dab5b402a296dfd56d5",
+     "size": 101620,
+     "path": "ComfyUI_01528_.jpeg"
+    },
+    {
+     "type": "file",
+     "oid": "6fb3f52d6781fbe405b984f1d85b4db023a3d14a",
+     "size": 140316,
+     "path": "ComfyUI_01536_.jpeg"
+    },
+    {
+     "type": "file",
+     "oid": "f8d0d189895631a68c0b048c4b2fb4b20c16fadf",
+     "size": 208231,
+     "path": "ComfyUI_01542_.jpeg"
+    },
+    {
+     "type": "file",
+     "oid": "f3fe9bab3a220e777c725dabe4f7406b29fffee1",
+     "size": 116486,
+     "path": "ComfyUI_01556_.jpeg"
+    },
+    {
+     "type": "file",
+     "oid": "cd36673cb30fca12be360b8fc7f37743410b40b7",
+     "size": 138715,
+     "path": "ComfyUI_01609_.jpeg"
+    },
+    {
+     "type": "file",
+     "oid": "8f6b383fe7ea0647d18a9072965c8c1b6a826caa",
+     "size": 1384585,
+     "lfs": {
+      "oid": "ad617b8f05302e2c1cb263bf1af63db3be96243cec06a5e2bb60b8d91bcb8398",
+      "size": 1384585,
+      "pointerSize": 132
+     },
+     "xetHash": "0cb92d08e02250bd8eb0314a7f5a8a01fdcf13b01d2f3e4a79c1e76ff18e8bb8",
+     "path": "ComfyUI_01611_.png"
+    },
+    {
+     "type": "file",
+     "oid": "e6778179443346122a615690a7a53b494eed53d2",
+     "size": 1536909,
+     "lfs": {
+      "oid": "a58fea81e9d925bfdcd4ba2c0a2d20aa9bde7dde33f3522fa2ca8952968a25c2",
+      "size": 1536909,
+      "pointerSize": 132
+     },
+     "xetHash": "fb82b5acfc04ddc82f1a8738842455985083f67d3c4d0c013fe8b92e36d16ef2",
+     "path": "ComfyUI_01817_(1).png"
+    },
+    {
+     "type": "file",
+     "oid": "14b95040a8c967e33333c140c0b34573a7878b45",
+     "size": 1353878,
+     "lfs": {
+      "oid": "69af953827e77eaf54e1b8be1dabbf0553c96d40e260d9677b9528b967189f7f",
+      "size": 1353878,
+      "pointerSize": 132
+     },
+     "xetHash": "3ebf40a4c34f0b79ddeff581abcb0e501a882ede601cbc0cac60d2887d0e7cad",
+     "path": "ComfyUI_01882_.png"
+    },
+    {
+     "type": "file",
+     "oid": "e124ca1569220cc4f4247f492df2b3e99f255282",
+     "size": 6939232042,
+     "lfs": {
+      "oid": "673887ace8a5c56388a10e8d576d08f609393d981ea4938511179b50f09bdcc4",
+      "size": 6939232042,
+      "pointerSize": 135
+     },
+     "xetHash": "ae299b93590f19936589de4c6f71236675c5c2ada8b7b725b9148933b37f0066",
+     "path": "OpenDalleV1.1.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "3ef225ca6e29577f46573d8f16237d3b8a0bcb03",
+     "size": 7401,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "ecb65d6ce856adfab6edabd7bc371d848303cd4e",
+     "size": 591,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "99b66d77030290ce3a266b4159537d74daa258b4",
+     "size": 487,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "9ee7e5993fe7e0a32e41044a6deebcbd565064ca",
+     "size": 560,
+     "path": "text_encoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "079933bc3718e59dc5ab1bfb47b8ec274baae1f5",
+     "size": 246144152,
+     "lfs": {
+      "oid": "3dea4e3e892df8d0d41540f7bacfdec4d5c978d1aaf2375f0a56d41d814a640f",
+      "size": 246144152,
+      "pointerSize": 134
+     },
+     "xetHash": "b647f2da2f6f3f60c9e59125a37ba0ce062fffff60f69a437cabba581c97398d",
+     "path": "text_encoder/model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "b9ddb69947309e8c7675eee32f4235110a7cd82d",
+     "size": 492265168,
+     "lfs": {
+      "oid": "b228224841aae8307e93b49b58ef42451d9be2b1b1883dc2b6caba64ce9aa499",
+      "size": 492265168,
+      "pointerSize": 134
+     },
+     "xetHash": "d41649db424df229f95cbca4757aeea51bda4cbb1311a2986e0a960674b4a4f3",
+     "path": "text_encoder/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "377b4b20c68353e6cb6a906cf9e7f2a99dd26f5d",
+     "size": 570,
+     "path": "text_encoder_2/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "800fda6abe2d92fdcab978dc0e3a7bfb32b752f6",
+     "size": 1389382176,
+     "lfs": {
+      "oid": "30b466dbbac35c5c63d0fc1893c17433f0d367886c1081d4a699ce728ed013af",
+      "size": 1389382176,
+      "pointerSize": 135
+     },
+     "xetHash": "3e691841c63ff3f8d97a2f50a19872b7bb052ddd527213b12beaf814f14a21bf",
+     "path": "text_encoder_2/model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "0df56b180de04934cf719d2b7e9fc8c081b44638",
+     "size": 2778702264,
+     "lfs": {
+      "oid": "f8fa6edb5d2ab515a166410aeeb3d0d6517ba488d5aee10fe1b90ea45356e8e7",
+      "size": 2778702264,
+      "pointerSize": 135
+     },
+     "xetHash": "43f72129fe64b7b03581fdd2240d20caf3f7c86800899084987a5a1145b9babf",
+     "path": "text_encoder_2/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "73baf615fb9bb9f6135141084dedf0ea506d951c",
+     "size": 57,
+     "path": "tokenizer/added_tokens.json"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "d073e26c77c9d2dcb62c109b4488565af35fb5bb",
+     "size": 133,
+     "path": "tokenizer/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "7f1147c90c718c4bf175783994bf981d7db534b3",
+     "size": 904,
+     "path": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+     "size": 1059962,
+     "path": "tokenizer/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "5ff4ac542d5e800dd3aadbdcda354868b5f24ddd",
+     "size": 67,
+     "path": "tokenizer_2/added_tokens.json"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer_2/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "39808ac074d69141c0b2f065d16f56dfa5194cac",
+     "size": 121,
+     "path": "tokenizer_2/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "96fbe59743bb83b657f61d58f0041cdfef014034",
+     "size": 1066,
+     "path": "tokenizer_2/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+     "size": 1059962,
+     "path": "tokenizer_2/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "18d0f2c45917a6e9fcc45c646067a505c798fb6b",
+     "size": 1729,
+     "path": "unet/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "9dda016d8308aa8c009015bfefebcb9bce8ac877",
+     "size": 5135149760,
+     "lfs": {
+      "oid": "c0899fa944953c75de6dd05416cbf04135bb4b0754fea704ed56befdfdd19ce6",
+      "size": 5135149760,
+      "pointerSize": 135
+     },
+     "xetHash": "b84a34c327b87af0b8e08089fed988bed2d0c7f1da1f7a84cc094b82d0d9b3d0",
+     "path": "unet/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "3c851ded1f78be64ced3c015f63d0e07face496d",
+     "size": 10270077736,
+     "lfs": {
+      "oid": "b7afd5a6e42a5a42964cf151018bfaee7fd4a32e04549f06d96ceabca00befad",
+      "size": 10270077736,
+      "pointerSize": 136
+     },
+     "xetHash": "ff06031c489ac3091917bf7d8da6664200380d4ebf3982663bc69e34d25a6cca",
+     "path": "unet/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "124a4a6214f7849203a4e34021b07d7e1350b9c0",
+     "size": 606,
+     "path": "vae/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "636cd833232242f84581dba5c189200da2229acf",
+     "size": 167335342,
+     "lfs": {
+      "oid": "5198f78690bf2ddf70b19b106a860a49bec5aa3e5f8626efeff02f0c99c3986c",
+      "size": 167335342,
+      "pointerSize": 134
+     },
+     "xetHash": "7cb05637e5aa9ef304e29d3f3a471464698112eff42eb86831eb7816586f9295",
+     "path": "vae/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "da745ced1e8640889a9c1295b15d659ebb8bdba2",
+     "size": 334643268,
+     "lfs": {
+      "oid": "559fd681e8d18b185bd1ec037e14459debc554cfba067da941b1e3330b46d46a",
+      "size": 334643268,
+      "pointerSize": 134
+     },
+     "xetHash": "812b6ea10c332f019e2667f96b82699b9248aaed7dc08c8e8923a207ef24309d",
+     "path": "vae/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/dataautogpt3/OpenDalleV1.1?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "65846b84b378d311dcb56094",
+    "id": "dataautogpt3/OpenDalleV1.1",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "text-to-image",
+     "license:cc-by-nc-nd-4.0",
+     "endpoints_compatible",
+     "diffusers:StableDiffusionXLPipeline",
+     "region:us"
+    ],
+    "downloads": 1470,
+    "likes": 501,
+    "modelId": "dataautogpt3/OpenDalleV1.1",
+    "author": "dataautogpt3",
+    "sha": "0156da6857f31bece76ff5a847fe51bce0f81e0a",
+    "lastModified": "2024-01-19T15:24:06.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "black fluffy gorgeous dangerous cat animal creature, large orange eyes, big fluffy ears, piercing gaze, full moon, dark ambiance, best quality, extremely detailed",
+      "output": {
+       "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01611_.png"
+      }
+     },
+     {
+      "text": "(impressionistic realism by csybgh), a 50 something male, working in banking, very short dyed dark curly balding hair, Afro-Asiatic ancestry, talks a lot but listens poorly, stuck in the past, wearing a suit, he has a certain charm, bronze skintone, sitting in a bar at night, he is smoking and feeling cool, drunk on plum wine, masterpiece, 8k, hyper detailed, smokey ambiance, perfect hands AND fingers",
+      "output": {
+       "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01609_.jpeg"
+      }
+     },
+     {
+      "text": "an anime female general laughing, with a military cap, evil smile, sadistic, grim",
+      "output": {
+       "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01556_.jpeg"
+      }
+     },
+     {
+      "text": "John Berkey Style page,ral-oilspill, There is no road ahead,no land, Strangely,the river is still flowing,crossing the void into the mysterious unknown, The end of nothingness,a huge ripple,it is a kind of wave,and it is the law of time that lasts forever in that void, At the end of the infinite void,there is a colorful world,very hazy and mysterious,and it cannot be seen clearly,but it is real, And that's where the river goes",
+      "output": {
+       "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01519_.jpeg"
+      }
+     },
+     {
+      "text": "Super Closeup Portrait, action shot, Profoundly dark whitish meadow, glass flowers, Stains, space grunge style, Jeanne d'Arc wearing White Olive green used styled Cotton frock, Wielding thin silver sword, Sci-fi vibe, dirty, noisy, Vintage monk style, very detailed, hd",
+      "output": {
+       "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01817_(1).png"
+      }
+     },
+     {
+      "text": "cinematic film still of Kodak Motion Picture Film: (Sharp Detailed Image) An Oscar winning movie for Best Cinematography a woman in a kimono standing on a subway train in Japan Kodak Motion Picture Film Style, shallow depth of field, vignette, highly detailed, high budget, bokeh, cinemascope, moody, epic, gorgeous, film grain, grainy",
+      "output": {
+       "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01882_.png"
+      }
+     },
+     {
+      "text": "in the style of artgerm, comic style,3D model, mythical seascape, negative space, space quixotic dreams, temporal hallucination, psychedelic, mystical, intricate details, very bright neon colors, (vantablack background:1.5), pointillism, pareidolia, melting, symbolism, very high contrast, chiaroscuro",
+      "parameters": {
+       "negative_prompt": "bad quality, bad anatomy, worst quality, low quality, low resolutions, extra fingers, blur, blurry, ugly, wrongs proportions, watermark, image artifacts, lowres, ugly, jpeg artifacts, deformed, noisy image"
+      },
+      "output": {
+       "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01542_.jpeg"
+      }
+     },
+     {
+      "text": "((OpenDAlle!)text logo:1), ~*~aesthetic~*~",
+      "output": {
+       "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01528_.jpeg"
+      }
+     }
+    ],
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "StableDiffusionXLPipeline"
+     }
+    },
+    "cardData": {
+     "license": "cc-by-nc-nd-4.0",
+     "pipeline_tag": "text-to-image",
+     "widget": [
+      {
+       "text": "black fluffy gorgeous dangerous cat animal creature, large orange eyes, big fluffy ears, piercing gaze, full moon, dark ambiance, best quality, extremely detailed",
+       "output": {
+        "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01611_.png"
+       }
+      },
+      {
+       "text": "(impressionistic realism by csybgh), a 50 something male, working in banking, very short dyed dark curly balding hair, Afro-Asiatic ancestry, talks a lot but listens poorly, stuck in the past, wearing a suit, he has a certain charm, bronze skintone, sitting in a bar at night, he is smoking and feeling cool, drunk on plum wine, masterpiece, 8k, hyper detailed, smokey ambiance, perfect hands AND fingers",
+       "output": {
+        "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01609_.jpeg"
+       }
+      },
+      {
+       "text": "an anime female general laughing, with a military cap, evil smile, sadistic, grim",
+       "output": {
+        "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01556_.jpeg"
+       }
+      },
+      {
+       "text": "John Berkey Style page,ral-oilspill, There is no road ahead,no land, Strangely,the river is still flowing,crossing the void into the mysterious unknown, The end of nothingness,a huge ripple,it is a kind of wave,and it is the law of time that lasts forever in that void, At the end of the infinite void,there is a colorful world,very hazy and mysterious,and it cannot be seen clearly,but it is real, And that's where the river goes",
+       "output": {
+        "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01519_.jpeg"
+       }
+      },
+      {
+       "text": "Super Closeup Portrait, action shot, Profoundly dark whitish meadow, glass flowers, Stains, space grunge style, Jeanne d'Arc wearing White Olive green used styled Cotton frock, Wielding thin silver sword, Sci-fi vibe, dirty, noisy, Vintage monk style, very detailed, hd",
+       "output": {
+        "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01817_(1).png"
+       }
+      },
+      {
+       "text": "cinematic film still of Kodak Motion Picture Film: (Sharp Detailed Image) An Oscar winning movie for Best Cinematography a woman in a kimono standing on a subway train in Japan Kodak Motion Picture Film Style, shallow depth of field, vignette, highly detailed, high budget, bokeh, cinemascope, moody, epic, gorgeous, film grain, grainy",
+       "output": {
+        "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01882_.png"
+       }
+      },
+      {
+       "text": "in the style of artgerm, comic style,3D model, mythical seascape, negative space, space quixotic dreams, temporal hallucination, psychedelic, mystical, intricate details, very bright neon colors, (vantablack background:1.5), pointillism, pareidolia, melting, symbolism, very high contrast, chiaroscuro",
+       "parameters": {
+        "negative_prompt": "bad quality, bad anatomy, worst quality, low quality, low resolutions, extra fingers, blur, blurry, ugly, wrongs proportions, watermark, image artifacts, lowres, ugly, jpeg artifacts, deformed, noisy image"
+       },
+       "output": {
+        "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01542_.jpeg"
+       }
+      },
+      {
+       "text": "((OpenDAlle!)text logo:1), ~*~aesthetic~*~",
+       "output": {
+        "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/main/ComfyUI_01528_.jpeg"
+       }
+      }
+     ]
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "ComfyUI_01500_.jpeg"
+     },
+     {
+      "rfilename": "ComfyUI_01501_.jpeg"
+     },
+     {
+      "rfilename": "ComfyUI_01502_.jpeg"
+     },
+     {
+      "rfilename": "ComfyUI_01517_.jpeg"
+     },
+     {
+      "rfilename": "ComfyUI_01519_.jpeg"
+     },
+     {
+      "rfilename": "ComfyUI_01528_.jpeg"
+     },
+     {
+      "rfilename": "ComfyUI_01536_.jpeg"
+     },
+     {
+      "rfilename": "ComfyUI_01542_.jpeg"
+     },
+     {
+      "rfilename": "ComfyUI_01556_.jpeg"
+     },
+     {
+      "rfilename": "ComfyUI_01609_.jpeg"
+     },
+     {
+      "rfilename": "ComfyUI_01611_.png"
+     },
+     {
+      "rfilename": "ComfyUI_01817_(1).png"
+     },
+     {
+      "rfilename": "ComfyUI_01882_.png"
+     },
+     {
+      "rfilename": "OpenDalleV1.1.safetensors"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "text_encoder/config.json"
+     },
+     {
+      "rfilename": "text_encoder/model.fp16.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/model.safetensors"
+     },
+     {
+      "rfilename": "text_encoder_2/config.json"
+     },
+     {
+      "rfilename": "text_encoder_2/model.fp16.safetensors"
+     },
+     {
+      "rfilename": "text_encoder_2/model.safetensors"
+     },
+     {
+      "rfilename": "tokenizer/added_tokens.json"
+     },
+     {
+      "rfilename": "tokenizer/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer/vocab.json"
+     },
+     {
+      "rfilename": "tokenizer_2/added_tokens.json"
+     },
+     {
+      "rfilename": "tokenizer_2/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer_2/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer_2/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer_2/vocab.json"
+     },
+     {
+      "rfilename": "unet/config.json"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "vae/config.json"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "Nymbo/Serverless-ImgGen-Hub",
+     "BoobyBoobs/Flux_Lustly_AI_Uncensored_NSFW_V1",
+     "mrfakename/OpenDalleV1.1-GPU-Demo",
+     "Yntec/ToyWorldXL",
+     "Yntec/blitz_diffusion",
+     "Novaciano/Flux_Lustly_AI_Uncensored_NSFW_V1",
+     "Komorebizyd/DrawApp",
+     "PeepDaSlan9/B2BMGMT_Text-to-Image",
+     "diffusionai/ImgGenerator",
+     "ruslanmv/Text-to-Image",
+     "Marhill/Flux_Lustly_AI_Uncensored_NSFW_V1",
+     "NativeAngels/Compare-6",
+     "Abinivesh/Multi-models-prompt-to-image-generation",
+     "miittnnss/play-with-sd-models",
+     "awacke1/OpenDalleV1.1-GPU-Demo",
+     "Parmist/strangerzonehf-Flux-Super-Realism-LoRA",
+     "ruslanmv/GenerativeAI",
+     "alecinvan/text-to-image",
+     "NativeAngels/Serverless-ImgGen-Hub",
+     "ilhamap/text-to-image",
+     "mattou/dataautogpt3-OpenDalleV1.1",
+     "ichsanbhrd/ImgGenerator",
+     "Omnibus/top-20-flood",
+     "Kvikontent/OpenDalle-V1.1",
+     "dreamdrop-art/000555111",
+     "Omnibus/top-20-img-img-tint",
+     "AstroMash/Flux_Lustly_AI_Uncensored_NSFW_V1",
+     "Omnibus/Mixtral-RPG-image",
+     "johann22/chat-diffusion",
+     "johann22/mixtral-diffusion",
+     "Kvikontent/dalle3",
+     "Blasitoo/QM_R1",
+     "SlyyCooper/dataautogpt3-OpenDalleV1.1",
+     "Omnibus/top-20",
+     "Omnibus/top-20-img-img-basic",
+     "Dagfinn1962/DrawApp",
+     "Omnibus/meme_diffusion",
+     "ChenoAi/OpenDalle-demo",
+     "K00B404/image_gen_supaqueue_game_assets",
+     "Nymbo/Model-Status-Checker",
+     "santxe/Santxe6SKITTER-Diffusion80XX",
+     "Babyboy333/Flux_Lustly_AI_Uncensored_NSFW_V1",
+     "Moebius-pizza/Serverless-ImgGen-Hub",
+     "samsammysammy/Serverless-ImgGen-Hub",
+     "sufyn/promptathon",
+     "Themolecc/dataautogpt3-OpenDalleV1.1",
+     "morecreative/OpenDalleV1.1-GPU-Demo1",
+     "yaoguo/dataautogpt3-OpenDalleV1.1",
+     "JoPmt/Txt2Img_OpenDalle_v1.1_AutoPipe",
+     "SerSleepy/dataautogpt3-OpenDalleV1.1",
+     "ankit3305/dataautogpt3-OpenDalleV1.1",
+     "akankshajoshi/dataautogpt3-OpenDalleV1.1",
+     "ilhamap/AI-Diffusion",
+     "JellyPie06/dataautogpt3-OpenDalleV1.1",
+     "johann22/chat-diffusion-describe",
+     "kaissaglobal/OpenDalleV1.1-GPU-clone",
+     "kaissaglobal/test",
+     "OxMarco/dataautogpt3-OpenDalleV1.1",
+     "peterparker05/dataautogpt3-OpenDalleV1.1",
+     "Kvikontent/OpenDalle-V1.1-Docker-App",
+     "pedrod8/dataautogpt3-OpenDalleV1.1",
+     "SparshRastogi/ImageGeneration",
+     "teum254/dataautogpt3-OpenDalleV1.1",
+     "didao/dataautogpt3-OpenDalleV1.1",
+     "spacemon/dataautogpt3-OpenDalleV1.1",
+     "Jbrous96/dataautogpt3-OpenDalleV1.1",
+     "Rezaiam/dataautogpt3-OpenDalleV1.1",
+     "Satyam-Singh/dataautogpt3-OpenDalleV1.1",
+     "steff1L/OpenDalleV1.1-GPU-Demo",
+     "ATajuddin/dataautogpt3-OpenDalleV1.1",
+     "ehte89/dataautogpt3-OpenDalleV1.1",
+     "TheKitten/OpenDalleV1.1-GPU-Demo",
+     "Wakarimashita01/OpenDalleV1.1-GPU-Demo",
+     "Wakarimashita01/dataautogpt3-OpenDalleV1.1",
+     "Jagadish6213/dataautogpt3-OpenDalleV1.1",
+     "adildhkh/dataautogpt3-OpenDalleV1.1",
+     "ByHolySamurai/dataautogpt3-OpenDalleV1.1",
+     "ficelle/dataautogpt3-OpenDalleV1.1",
+     "Omnibus/vtracer",
+     "Omnibus/top-20-img-img",
+     "Omnibus/top-20-flood-tint",
+     "mateusoro/dataautogpt3-OpenDalleV1.1",
+     "xiexy/odalle-1.1",
+     "shengqiangShi/SV2",
+     "Nymbo/top-20",
+     "SilentWraith/OpenDalleV1.1-GPU-Demo",
+     "Rakesh443/text-image-gradio",
+     "Nick20241/OpenDalleV1.1-GPU-Demo",
+     "huubao/text-to-image-simple-stabilityAI",
+     "micohany/Text-to-Image-sheekoo",
+     "piyk/OpenDalle1.1",
+     "abhinandan1311/Face_gen",
+     "soiz1/Serverless-ImgGen-Hub",
+     "SnehaRavichandran/Prompt-To-Image",
+     "rafaelkamp/black-forest-labs-FLUX.1-dev",
+     "alyxsis/img",
+     "macieju/_V1F",
+     "macieju/Flux_Lustly_AI_Uncensored_NSFW_V1",
+     "kiracat/Flux_Lustly_AI",
+     "vhu973595/ImgGenerator"
+    ],
+    "createdAt": "2023-12-21T16:44:52.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 2567463684
+     },
+     "total": 2567463684
+    },
+    "usedStorage": 34696438746
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/0156da6857f31bece76ff5a847fe51bce0f81e0a/unet/diffusion_pytorch_model.fp16.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/blob/0156da6857f31bece76ff5a847fe51bce0f81e0a/unet/diffusion_pytorch_model.fp16.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/0156da6857f31bece76ff5a847fe51bce0f81e0a/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

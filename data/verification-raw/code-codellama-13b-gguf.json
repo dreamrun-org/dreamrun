@@ -1,0 +1,30 @@
+{
+ "url": "https://huggingface.co/TheBloke/CodeLlama-13B-Instruct-GGUF/resolve/82f1dd9567b9b20b7e8f8aa9ecf3d2f121e5d415/codellama-13b-instruct.Q4_K_M.gguf",
+ "version": 2,
+ "tensors": 363,
+ "metadataPairs": 20,
+ "complete": true,
+ "metadata": {
+  "general.architecture": "llama",
+  "general.name": "codellama_codellama-13b-instruct-hf",
+  "llama.context_length": 16384,
+  "llama.embedding_length": 5120,
+  "llama.block_count": 40,
+  "llama.feed_forward_length": 13824,
+  "llama.rope.dimension_count": 128,
+  "llama.attention.head_count": 40,
+  "llama.attention.head_count_kv": 40,
+  "llama.attention.layer_norm_rms_epsilon": 0.000009999999747378752,
+  "llama.rope.freq_base": 1000000,
+  "general.file_type": 15,
+  "tokenizer.ggml.model": "llama",
+  "tokenizer.ggml.tokens": "[32016 Einträge]",
+  "tokenizer.ggml.scores": "[32016 Einträge]",
+  "tokenizer.ggml.token_type": "[32016 Einträge]",
+  "tokenizer.ggml.bos_token_id": 1,
+  "tokenizer.ggml.eos_token_id": 2,
+  "tokenizer.ggml.unknown_token_id": 0,
+  "general.quantization_version": 2
+ },
+ "chatTemplate": null
+}

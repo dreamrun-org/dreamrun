@@ -1,0 +1,291 @@
+{
+ "stack": "audio-wav2vec2-englisch",
+ "repo": "facebook/wav2vec2-large-960h",
+ "revision": "bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab",
+ "fetchedAt": "2026-12-03T21:59:44.898Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/facebook/wav2vec2-large-960h/tree/bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "d699711d884c16db686245dffb53739ddf85119c",
+     "size": 736,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "83c36e83fab97ec9810d041c3ff5849f7a0ef0ef",
+     "size": 3532,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "2956803ead0f1359abf8107a71040fdc2c56c45e",
+     "size": 843,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "3f24dc078fcba55ee1d417a413847ead40c093a3",
+     "size": 159,
+     "path": "preprocessor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "1d254bc785f6fad2c125266b791906ee0c1cfc4f",
+     "size": 1262009187,
+     "lfs": {
+      "oid": "7aef99395c7b7ab5b78b6d00bdf71aebd93a7340b72d614303d598de8f94a10f",
+      "size": 1262009187,
+      "pointerSize": 135
+     },
+     "xetHash": "34cf66c07ea6eeddd6e5d7b4d603ecf0a52b64f0caafce231ad6348722306c90",
+     "path": "pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "25bc39604f72700b3b8e10bd69bb2f227157edd1",
+     "size": 85,
+     "path": "special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "978a15a96dbb2d23e2afbc70137cae6c5ce38c8d",
+     "size": 163,
+     "path": "tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "88181b954aa14df68be9b444b3c36585f3078c0a",
+     "size": 291,
+     "path": "vocab.json"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/facebook/wav2vec2-large-960h?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "621ffdc136468d709f17ae67",
+    "id": "facebook/wav2vec2-large-960h",
+    "private": false,
+    "pipeline_tag": "automatic-speech-recognition",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "pytorch",
+     "wav2vec2",
+     "automatic-speech-recognition",
+     "speech",
+     "en",
+     "dataset:librispeech_asr",
+     "arxiv:2006.11477",
+     "license:apache-2.0",
+     "eval-results",
+     "endpoints_compatible",
+     "deploy:azure",
+     "region:us"
+    ],
+    "downloads": 42350,
+    "likes": 35,
+    "modelId": "facebook/wav2vec2-large-960h",
+    "author": "facebook",
+    "sha": "bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab",
+    "lastModified": "2022-04-05T16:40:42.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "architectures": [
+      "Wav2Vec2ForCTC"
+     ],
+     "model_type": "wav2vec2",
+     "tokenizer_config": {
+      "bos_token": "<s>",
+      "eos_token": "</s>",
+      "unk_token": "<unk>",
+      "pad_token": "<pad>"
+     }
+    },
+    "cardData": {
+     "language": "en",
+     "datasets": [
+      "librispeech_asr"
+     ],
+     "tags": [
+      "speech"
+     ],
+     "license": "apache-2.0"
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModelForCTC",
+     "pipeline_tag": "automatic-speech-recognition",
+     "processor": "AutoProcessor"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "preprocessor_config.json"
+     },
+     {
+      "rfilename": "pytorch_model.bin"
+     },
+     {
+      "rfilename": "special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer_config.json"
+     },
+     {
+      "rfilename": "vocab.json"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "hf-audio/open_asr_leaderboard",
+     "ishiki-labs/weight-space-programming-for-audio-models",
+     "Manmay/tortoise-tts",
+     "radames/edit-video-by-editing-text",
+     "Gyufyjk/Voice-Clone",
+     "quinoad/Voice-Clone-Multilingual",
+     "Kikirilkov/Voice_Cloning",
+     "englissi/Voice-Clone-Multilingual",
+     "microsoft/paza-bench",
+     "KaioSan/Voice-Cloning22",
+     "Shadhil/Voice-Clone",
+     "GroNLP/neural-acoustic-distance",
+     "redradios/Voice-Clone-Multilingual",
+     "sarulab-speech/UTMOSv2",
+     "Barbarahit/clone-Voice-multilingual-com-pt-1",
+     "AiGuaratuba/Clonar-voz-guaratuba",
+     "VoClo/VoClo",
+     "peterpeter8585/Voice-Clone-Multilingual",
+     "AiGuaratuba/video-dubbing-3min",
+     "Steveeeeeeen/ASR-comparaison",
+     "ZoozDev/Voice-Clone",
+     "debatable/Voice-Clone-Multilingual",
+     "djkesu/tortoise5c",
+     "haydenbanz/Speechstylis-AI",
+     "Shanuka01/Voice_Cloning",
+     "kyriacou2009/voice-cloning-simple-with-gpu",
+     "geethareddy/Voiceassistant1",
+     "devan019/Voice-Clone-Multilingual",
+     "betheredge/air-vibrations",
+     "phonetoolzz/Voice-Clone-rapido29",
+     "jbetker/tortoise",
+     "renatotn7/editarVideoAtravesDeTexto",
+     "Deepsheka/newdemo-app",
+     "Shanuka01/Tortoise_TTS",
+     "TheMaisk/Voice-Clone2",
+     "Xennon-BD/Voice-cloning",
+     "salomonsky/Clonar-voz-guaratuba",
+     "ShahbazAlam/video-dubbing",
+     "Nasma/Voice-Clone-Multilingual",
+     "msandoval/CoquiTTSv1",
+     "Speedofmastery/orynxml-backend",
+     "hankzero00001/video-dubbing",
+     "Pranjal12345/Text_to_Speech",
+     "franmacias/tts",
+     "Epill/tortoise-tts",
+     "RhythmRemix14/video-dubbing",
+     "Saliba/BEBALingo",
+     "josecardido/Voice-Clone-XTTS",
+     "stack86/Voice-Cloning22",
+     "mannone/Voice-Clone-italiano",
+     "Anciente/Voice-Clone-Multilingual-pv",
+     "amgafarov/Voice-Clone",
+     "rolgor/voice-cloning-simple-with-gpu",
+     "Dhejan/Veritrue.ai",
+     "akthangdz/tts-vie",
+     "YetNak/video-dubbingiii",
+     "spandy9681/Odia-ASR-Web",
+     "Reyasun/Voice-Clone-Multilingual",
+     "creativepurus/accent_classification",
+     "skwow0w9/Voice-Clone-Multilingual",
+     "ybtheflash/otter-brain",
+     "Zenoharsh01/voice-detection-api",
+     "UpCoder/stt-uzbek",
+     "had345JER/VerbaCorrect",
+     "bertcryss/testtststst",
+     "syeuk2002/pyJUICE_gui",
+     "rosariomoscato/Wav2Vec_File_Transcriber",
+     "XXrandR/tortoise_api",
+     "Aspire56255/Tortoise-tts-fast",
+     "shiveshnavin/tortoise-tts",
+     "Cristian76/tortoise-tts",
+     "WhaleCancer/Tortoise",
+     "ZingyZa/tortoise-tts-test",
+     "Shanuka01/tortoise-tts-v2",
+     "projectsnightlight/tortoise-tts-working",
+     "Shanuka01/Accent_changer_test_02",
+     "Shanuka01/Accent_changer",
+     "hankzero00001/edit-video-by-editing-text",
+     "CodingBillionaire/Voice-TTS-And-Cloning",
+     "CodingBillionaire/tortoise-tts-v2",
+     "Pranjal12345/Text_to_Speech22",
+     "pencilsout/Manmay-tortoise-tts",
+     "AwesomeK/wanderful-voice",
+     "juliankoe/tts2jk",
+     "MasonCrinr/MySpace",
+     "yanzhelee/Voice-Clone",
+     "MasonCrinr/TortoiseTTS",
+     "MasonCrinr/Tortoise",
+     "fantos/vidvedit",
+     "Dprogrammer/tts-attemp",
+     "1337ai/skibidi-dub-dub",
+     "inemyrovsk/voice-clone",
+     "harishshankam/tortoise-tts",
+     "jayesh944/jayesh-tts-duplicate",
+     "Seqath/RVC-Conversations",
+     "eldavid/sound_music",
+     "lucianne/TheMaisk-Voice-Clone2",
+     "Alph4teK/tortoise-tts",
+     "lucianne/Voice-Clone2",
+     "soketlabs/Pragna_audio_chatbot"
+    ],
+    "createdAt": "2022-03-02T23:29:05.000Z",
+    "usedStorage": 3785795433
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/facebook/wav2vec2-large-960h/resolve/bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab/pytorch_model.bin",
+   "magic": "zip",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own picklescan: no dangerous globals in data.pkl inside the archive",
+    "evidence": "picklescan 1.0.4 · infected=0 · dangerous=0 · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/facebook/wav2vec2-large-960h/blob/bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab/pytorch_model.bin · data.pkl extracted via HTTP ranges",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "tool=picklescan 1.0.4\nmagic=zip\nfile=https://huggingface.co/facebook/wav2vec2-large-960h/resolve/bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab/pytorch_model.bin\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nDangerous globals: 0\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

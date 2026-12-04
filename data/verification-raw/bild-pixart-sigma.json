@@ -1,0 +1,358 @@
+{
+ "stack": "bild-pixart-sigma",
+ "repo": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
+ "revision": "e102b3591cc82e97071b8b4cb90d834d0c487207",
+ "fetchedAt": "2026-12-03T21:59:38.625Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS/tree/e102b3591cc82e97071b8b4cb90d834d0c487207?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "92b0f1843731d99284d5ac9d1f646b7da25f7f19",
+     "size": 0,
+     "path": "asset"
+    },
+    {
+     "type": "directory",
+     "oid": "58ba9ca73a615128c3e107107d5bd235c7722dc0",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "949dfd7e48ba50645f7fad75f0e45fff489828ff",
+     "size": 0,
+     "path": "text_encoder"
+    },
+    {
+     "type": "directory",
+     "oid": "7b3866b2c09696c8102f3b06728c93048247cc66",
+     "size": 0,
+     "path": "tokenizer"
+    },
+    {
+     "type": "directory",
+     "oid": "c353a136b88fa2e5e29e6e3a00ac892114e15b24",
+     "size": 0,
+     "path": "transformer"
+    },
+    {
+     "type": "directory",
+     "oid": "914acfaaf445023ee5f6f8b4a16584f57382b1c9",
+     "size": 0,
+     "path": "vae"
+    },
+    {
+     "type": "file",
+     "oid": "093d91771d98ed4a77cb4783ad12839878f74c07",
+     "size": 1574,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "02223649612d2d13a967955fd08d7fb39b970f8e",
+     "size": 5509,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "7f88ecc0cac73d8ebb96bc518b0bf175cd82644e",
+     "size": 3982883,
+     "lfs": {
+      "oid": "88c9c5f61938f70598b92106efcd0b86ef22e8c3afb1700253fe8ba27862d903",
+      "size": 3982883,
+      "pointerSize": 132
+     },
+     "xetHash": "8cf29cba3df312a3941825a8e1aed770958493c5035dab424309e9b55154f159",
+     "path": "asset/4K_image.jpg"
+    },
+    {
+     "type": "file",
+     "oid": "dc2fa7c8defb50b7deae3023186e78c812e96671",
+     "size": 54168,
+     "path": "asset/logo-sigma.png"
+    },
+    {
+     "type": "file",
+     "oid": "a8cbc4e3b298ff92b2b5e1f4c1d6b20ac4d66273",
+     "size": 221499,
+     "path": "asset/model.png"
+    },
+    {
+     "type": "file",
+     "oid": "3b2d29b560712a0dda616c841965e91ec62fccea",
+     "size": 400,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "5ea179c71754d1edbb1e2772820a56a077ac0a76",
+     "size": 655,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "f8bb31637b0367f1f52a6fcd015a22b45729cb12",
+     "size": 747,
+     "path": "text_encoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "22d6c9a88ce9656853a690446f03a46279f0ae95",
+     "size": 9989150328,
+     "lfs": {
+      "oid": "eb529f693f4b17773a24e787fcba29486d5e1700dadcc20bb91e4c8b00212d08",
+      "size": 9989150328,
+      "pointerSize": 135
+     },
+     "xetHash": "c130d9502ea2171964c3e5799f762da9735e07b1344c7da5ad55f57c25d18f97",
+     "path": "text_encoder/model-00001-of-00002.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "7840f1d8faec03d75ba7b7645b56d843ba2f895e",
+     "size": 9060119392,
+     "lfs": {
+      "oid": "58f33f4acba7a5502b6b3e4cb7863f8fd503d5012016428099bb460c98e2fe77",
+      "size": 9060119392,
+      "pointerSize": 135
+     },
+     "xetHash": "5690a4883014314ccbf47e00d1fdbce002e817d162d01e89d3a3d8e959d72760",
+     "path": "text_encoder/model-00002-of-00002.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "4065a5b676f48d0128f6f2563c2dfc7e2bd4f568",
+     "size": 19886,
+     "path": "text_encoder/model.safetensors.index.json"
+    },
+    {
+     "type": "file",
+     "oid": "2c19eb6e3b583f52d34b903b5978d3d30b6b7682",
+     "size": 2201,
+     "path": "tokenizer/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "317a5ccbde45300f5d1d970d4d449af2108b147e",
+     "size": 791656,
+     "lfs": {
+      "oid": "d60acb128cf7b7f2536e8f38a5b18a05535c9e14c7a355904270e15b0945ea86",
+      "size": 791656,
+      "pointerSize": 131
+     },
+     "xetHash": "e7463c1c6b7c46ae0de79b004f3d7318bf4307ef0bef4de3be2e38ae80fab160",
+     "path": "tokenizer/spiece.model"
+    },
+    {
+     "type": "file",
+     "oid": "e99a0d1df1d854da2da3e68e80a83ee379dff248",
+     "size": 2349,
+     "path": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "da55b34f7684ae762732eb9ca5ecf2fb4d9f7b4a",
+     "size": 785,
+     "path": "transformer/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "f1493c05bd232572f92820b03c0aa47a5d574f4b",
+     "size": 2443492488,
+     "lfs": {
+      "oid": "2fa4dee9229c02b03163f57bdb8e80c7a5ee364b7161796abe9c05e8dd13f239",
+      "size": 2443492488,
+      "pointerSize": 135
+     },
+     "xetHash": "afab9085b4ae6e77c28f77935df3b9b4d7d469566b43661d45dbea6de2c10a4a",
+     "path": "transformer/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "a0fc2b4620b60f1e599418c4de1c3d5e45db875a",
+     "size": 631,
+     "path": "vae/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "15f9a8f8da4643044029d5db07d8eabb19970113",
+     "size": 334643238,
+     "lfs": {
+      "oid": "1b909373b28f2137098b0fd9dbc6f97f8410854f31f84ddc9fa04b077b0ace2c",
+      "size": 334643238,
+      "pointerSize": 134
+     },
+     "xetHash": "5931b71de20c950c303f4262fab96ff0999b6be75af78fa590811eaeadd89ad5",
+     "path": "vae/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "6617b2aa0a23d0566b956993",
+    "id": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "text-to-image",
+     "PixArt-Σ",
+     "arxiv:2403.04692",
+     "arxiv:2310.00426",
+     "arxiv:2112.10752",
+     "arxiv:2309.05019",
+     "license:openrail++",
+     "diffusers:PixArtSigmaPipeline",
+     "region:us"
+    ],
+    "downloads": 7962,
+    "likes": 112,
+    "modelId": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
+    "author": "PixArt-alpha",
+    "sha": "e102b3591cc82e97071b8b4cb90d834d0c487207",
+    "lastModified": "2024-05-04T12:52:44.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "PixArtSigmaPipeline"
+     }
+    },
+    "cardData": {
+     "license": "openrail++",
+     "tags": [
+      "text-to-image",
+      "PixArt-Σ"
+     ]
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "asset/4K_image.jpg"
+     },
+     {
+      "rfilename": "asset/logo-sigma.png"
+     },
+     {
+      "rfilename": "asset/model.png"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "text_encoder/config.json"
+     },
+     {
+      "rfilename": "text_encoder/model-00001-of-00002.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/model-00002-of-00002.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/model.safetensors.index.json"
+     },
+     {
+      "rfilename": "tokenizer/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer/spiece.model"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer_config.json"
+     },
+     {
+      "rfilename": "transformer/config.json"
+     },
+     {
+      "rfilename": "transformer/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "vae/config.json"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": [
+      {
+       "path": ".gitattributes",
+       "level": "error"
+      }
+     ]
+    },
+    "spaces": [
+     "PixArt-alpha/PixArt-Sigma",
+     "artificialguybr/Pixart-Sigma",
+     "dataautogpt3/PixArt-Sigma-900M",
+     "bghira/PixArt-900M-EDiffi",
+     "RageshAntony/ragesh-stable-diffusion-3.5-large",
+     "Xtenda/PixArt-alpha-PixArt-Sigma-XL-2-1024-MS",
+     "Jyothirmai782/Pixart-Sigma",
+     "Viswanath999/Pixart-Sigma",
+     "Eliyas217/PixArt-alpha-PixArt-Sigma-XL-2-1024-MS",
+     "aswerdlow/unidisc",
+     "Matthewsadbear/PixArt-alpha-PixArt-Sigma-XL-2-1024-MS",
+     "TheKernel01/DeForge-AIGIBench-Space",
+     "artificiallover0/multimodal-bot",
+     "jimminycricket/PixArt-Sigma",
+     "KomuraPVP/PineViIm-AI",
+     "KomuraPVP/PineVilm",
+     "Yupip111/UniGen"
+    ],
+    "createdAt": "2024-04-11T09:51:38.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 610856096
+     },
+     "total": 610856096
+    },
+    "usedStorage": 24275672473
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS/resolve/e102b3591cc82e97071b8b4cb90d834d0c487207/transformer/diffusion_pytorch_model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS/blob/e102b3591cc82e97071b8b4cb90d834d0c487207/transformer/diffusion_pytorch_model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS/resolve/e102b3591cc82e97071b8b4cb90d834d0c487207/transformer/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

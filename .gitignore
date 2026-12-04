@@ -1,0 +1,10 @@
+node_modules
+.next
+out
+.env*
+*.tsbuildinfo
+*.log
+.dev-pid
+/freebuff-sites-build/
+/.open-next/
+/.wrangler/

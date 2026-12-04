@@ -1,0 +1,221 @@
+{
+ "stack": "audio-vocos",
+ "repo": "charactr/vocos-mel-24khz",
+ "revision": "0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21",
+ "fetchedAt": "2026-12-03T21:59:43.688Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/charactr/vocos-mel-24khz/tree/0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "c7d9f3332a950355d5a77d85000f05e6f45435ea",
+     "size": 1477,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "226bd9452b8561a28a5633a4e1576e883984cc5f",
+     "size": 1830,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "538262138a8b43863802f279909f26ec31c766b3",
+     "size": 461,
+     "path": "config.yaml"
+    },
+    {
+     "type": "file",
+     "oid": "1e837026c9a3bb538af2c093041587f3d565f12a",
+     "size": 54365991,
+     "lfs": {
+      "oid": "97ec976ad1fd67a33ab2682d29c0ac7df85234fae875aefcc5fb215681a91b2a",
+      "size": 54365991,
+      "pointerSize": 133
+     },
+     "xetHash": "f2b45ec349db11285b5311d5a26b96ba8adb97f24eb87f68bd0995e82cac95ba",
+     "path": "pytorch_model.bin"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/charactr/vocos-mel-24khz?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "6485f88d2e6087929e2f662e",
+    "id": "charactr/vocos-mel-24khz",
+    "private": false,
+    "tags": [
+     "pytorch",
+     "arxiv:2306.00814",
+     "license:mit",
+     "region:us"
+    ],
+    "downloads": 3318389,
+    "likes": 45,
+    "modelId": "charactr/vocos-mel-24khz",
+    "author": "charactr",
+    "sha": "0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21",
+    "lastModified": "2023-10-17T14:08:53.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "license": "mit"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "config.yaml"
+     },
+     {
+      "rfilename": "pytorch_model.bin"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "mrfakename/E2-F5-TTS",
+     "embedl/hfviewer",
+     "kevinwang676/F5-TTS",
+     "abidlabs/E2-F5-TTS",
+     "hynt/F5-TTS-Vietnamese-100h",
+     "redradios/E2-F5-TTS",
+     "ThreadAbort/E2-F5-TTS",
+     "Gregniuki/f5-tts_Polish_English_German",
+     "kevinwang676/E2-F5-TTS",
+     "mrfakename/DMOSpeech2",
+     "emilalvaro/E2-F5-TTS",
+     "yl4579/DMOSpeech2-demo",
+     "emanforhelp/model-pulse",
+     "hynt/ZipVoice-Vietnamese-100h",
+     "ASLP-lab/YingMusic-Singer-Plus",
+     "RASPIAUDIO/f5-tts_french",
+     "zchipitt/E2-F5-TTS",
+     "JyuViole/E2-F5-TTS-RUS",
+     "YetNak/E2-F5-TTSi",
+     "SpongeBobFan2002/E2-F5-TTS",
+     "cocktailpeanut/E2-F5-TTS",
+     "LEMAS-Project/LEMAS-TTS",
+     "Hemant0000/Voice_cloning",
+     "johnc-transforms/E2-F5-TTS",
+     "guanwenhao/VoxMel-0.3B",
+     "mrfakename/TTTS",
+     "M4xjunior/E2-F5-TTS",
+     "attashe/F5-TTS-RU",
+     "lshzhm/Video-to-Audio-and-Piano",
+     "giorgoskyriacou2009tv/F5-TTS-Unlimited-fast",
+     "pythonlearnreal/F5-TTS-THAI",
+     "zameer2662/jam-f5",
+     "kjanh/text_to_speech_Vietnamese",
+     "hvoss-techfak/F5-TTS-Deutsch",
+     "LEMAS-Project/LEMAS-Edit",
+     "TodyZhao/YingMusic-Singer-Plus",
+     "Patriae/patriae-cuban-voices-tts",
+     "madoc87/E2-F5-TTS",
+     "harisprabowo/my-voice-clone",
+     "Shamik3/tts",
+     "BharatYadav00/voice",
+     "Mohit8219/voice_clone",
+     "Bantikumar/tts-app",
+     "marcosegura34/Spanish-F5",
+     "romgomez101/E2-F5-TTS",
+     "3morrrrr/Ai-Voice-Cloner",
+     "eBlessings/E2-F5-TTS",
+     "doannguyenmmo/VI-TEXT-TO-SPEECH",
+     "lshzhm/DeepAudio-V1",
+     "trantuanthanh1305/F5-TTS-Vietnamese-100h",
+     "shortsxx/E2-F5-TTS",
+     "ashishkblink/vakya-tts-playground",
+     "Chouio/E2-F5-TTS",
+     "Umong/MayerBhasha",
+     "karim1993/zipvoice-multilingual-tts-demo",
+     "oktaydegerli/Kanade_Tokenizer",
+     "YashMachineLearning/indicF5",
+     "dinhphuongvn/text_to_speech_Vietnamese",
+     "sleeper371/zipvoice_vi",
+     "Yash3786/VoxMirrorAi",
+     "somosnlp-hackathon-2026/patriae-cuban-voices-tts",
+     "SonorousName/E2-F5-TTS",
+     "abhi199424/voice-clone-studio",
+     "klabusta/f5-tts-de",
+     "Mors1A4/bramble-tts-api",
+     "xiiqj/namaa-saudi-tts-v2",
+     "PraveenOjha/f5tts-voice-api",
+     "AkVash14/hindi-voice-cloner",
+     "mrfakename/steer-tts",
+     "zenglian110110/f5-tts-studio",
+     "ArthurZ/transformers-triage",
+     "Mitechcorporation134/E2-F5-TTS",
+     "Tung3726/vieneu-tts",
+     "Andreevai/f5-tts-russian-emotional",
+     "brickhousestudiosllc/E2-F5-TTS",
+     "Jetetes/E2-F5-TTS",
+     "DelinaresMassates/E2-F5-TTS",
+     "JoPmt/E2-F5-TTS_tstng",
+     "BadriNarayanan/gradio-text-to-speech-app",
+     "mohaimenulshawon/E2-F5-TTS",
+     "Dragunflie-420/E2-F5-TTS",
+     "mayduamengungu/E2-F5-TTS",
+     "YetNak/E2-F5-TTS",
+     "unity0090/E2-F5-TTS",
+     "YetNak/E2-F5-TTSgi",
+     "rainnee0925/E2-F5-TTS",
+     "rainnee/E2-F5-TTS",
+     "Masterdqqq/E2-F5-TTSgb",
+     "emilalvaro/E2-F5-TTS-EMILIO-LLM",
+     "prabaerode/zero-shot-tts",
+     "EronSamez/E2-F5-TTS-Pt-Br",
+     "goku1911/E2-F5-TTS",
+     "crypticbyte/infer",
+     "NemesisAlm/E2-F5-TTS",
+     "BMCVRN/E2-F5-TTS",
+     "RioTus/aivoice",
+     "SpongeBobFan2002/E2-F5-TTSII",
+     "M4xjunior/locseed",
+     "EronSamez/E2-F5-TTS-portugues",
+     "smjkshp123/F5-TTS"
+    ],
+    "createdAt": "2023-06-11T16:38:37.000Z",
+    "usedStorage": 163082681
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/charactr/vocos-mel-24khz/resolve/0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21/pytorch_model.bin",
+   "magic": "zip",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own picklescan: no dangerous globals in data.pkl inside the archive",
+    "evidence": "picklescan 1.0.4 · infected=0 · dangerous=0 · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/charactr/vocos-mel-24khz/blob/0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21/pytorch_model.bin · data.pkl extracted via HTTP ranges",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "tool=picklescan 1.0.4\nmagic=zip\nfile=https://huggingface.co/charactr/vocos-mel-24khz/resolve/0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21/pytorch_model.bin\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nDangerous globals: 0\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

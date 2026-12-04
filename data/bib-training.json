@@ -1,0 +1,450 @@
+[
+  {
+    "name": "pytorch",
+    "titel": "PyTorch",
+    "kurzbeschreibung": "Framework für Training und Inference eigener Modelle auf CPU und GPU.",
+    "en": {
+      "titel": "PyTorch",
+      "kurzbeschreibung": "Framework for training and running your own models on CPU and GPU."
+    },
+    "kategorie": "Training",
+    "sprache": "Python, C++",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/pytorch/pytorch",
+    "docs": "https://pytorch.org/docs/stable/",
+    "download": "https://pytorch.org/get-started/locally/",
+    "install": "pip install torch"
+  },
+  {
+    "name": "transformers",
+    "titel": "Transformers",
+    "kurzbeschreibung": "Modelle, Tokenizer und Trainingsschleifen für Text, Bild und Audio.",
+    "en": {
+      "titel": "Transformers",
+      "kurzbeschreibung": "Models, tokenizers and training loops for text, image and audio."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/transformers",
+    "docs": "https://huggingface.co/docs/transformers",
+    "download": "https://pypi.org/project/transformers/",
+    "install": "pip install transformers"
+  },
+  {
+    "name": "diffusers",
+    "titel": "Diffusers",
+    "kurzbeschreibung": "Bibliothek zum Trainieren und Ausführen von Diffusionsmodellen für Bild und Video.",
+    "en": {
+      "titel": "Diffusers",
+      "kurzbeschreibung": "Library for training and running diffusion models for image and video."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/diffusers",
+    "docs": "https://huggingface.co/docs/diffusers",
+    "download": "https://pypi.org/project/diffusers/",
+    "install": "pip install diffusers"
+  },
+  {
+    "name": "peft",
+    "titel": "PEFT",
+    "kurzbeschreibung": "Parameter-effizientes Fine-Tuning mit LoRA und verwandten Verfahren.",
+    "en": {
+      "titel": "PEFT",
+      "kurzbeschreibung": "Parameter-efficient fine-tuning with LoRA and related methods."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/peft",
+    "docs": "https://huggingface.co/docs/peft",
+    "download": "https://pypi.org/project/peft/",
+    "install": "pip install peft"
+  },
+  {
+    "name": "trl",
+    "titel": "TRL",
+    "kurzbeschreibung": "Trainingsverfahren für Sprachmodelle wie SFT, DPO und Reward Modeling.",
+    "en": {
+      "titel": "TRL",
+      "kurzbeschreibung": "Training methods for language models such as SFT, DPO and reward modelling."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/trl",
+    "docs": "https://huggingface.co/docs/trl",
+    "download": "https://pypi.org/project/trl/",
+    "install": "pip install trl"
+  },
+  {
+    "name": "accelerate",
+    "titel": "Accelerate",
+    "kurzbeschreibung": "Verteiltes Training und gemischte Präzision ohne eigene Launcher-Logik.",
+    "en": {
+      "titel": "Accelerate",
+      "kurzbeschreibung": "Distributed training and mixed precision without custom launcher code."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/accelerate",
+    "docs": "https://huggingface.co/docs/accelerate",
+    "download": "https://pypi.org/project/accelerate/",
+    "install": "pip install accelerate"
+  },
+  {
+    "name": "deepspeed",
+    "titel": "DeepSpeed",
+    "kurzbeschreibung": "ZeRO-Optimierungen für das Training großer Modelle über mehrere GPUs.",
+    "en": {
+      "titel": "DeepSpeed",
+      "kurzbeschreibung": "ZeRO optimisations for training large models across multiple GPUs."
+    },
+    "kategorie": "Training",
+    "sprache": "Python, C++",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/deepspeedai/DeepSpeed",
+    "docs": "https://www.deepspeed.ai/",
+    "download": "https://pypi.org/project/deepspeed/",
+    "install": "pip install deepspeed"
+  },
+  {
+    "name": "bitsandbytes",
+    "titel": "bitsandbytes",
+    "kurzbeschreibung": "Quantisierung in 8 und 4 Bit für Training und Inference auf GPUs.",
+    "en": {
+      "titel": "bitsandbytes",
+      "kurzbeschreibung": "8-bit and 4-bit quantisation for training and inference on GPUs."
+    },
+    "kategorie": "Training",
+    "sprache": "Python, C++",
+    "lizenz": "MIT",
+    "repo": "https://github.com/bitsandbytes-foundation/bitsandbytes",
+    "docs": "https://huggingface.co/docs/bitsandbytes",
+    "download": "https://pypi.org/project/bitsandbytes/",
+    "install": "pip install bitsandbytes"
+  },
+  {
+    "name": "axolotl",
+    "titel": "Axolotl",
+    "kurzbeschreibung": "Fine-Tuning über YAML-Konfigurationen für viele offene Modellfamilien.",
+    "en": {
+      "titel": "Axolotl",
+      "kurzbeschreibung": "Fine-tuning driven by YAML configs across many open model families."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/axolotl-ai-cloud/axolotl",
+    "docs": "https://docs.axolotl.ai/",
+    "download": "https://pypi.org/project/axolotl/",
+    "install": "pip install axolotl"
+  },
+  {
+    "name": "unsloth",
+    "titel": "Unsloth",
+    "kurzbeschreibung": "Schnelleres Fine-Tuning offener Modelle mit geringem Speicherbedarf.",
+    "en": {
+      "titel": "Unsloth",
+      "kurzbeschreibung": "Faster fine-tuning of open models with a small memory footprint."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/unslothai/unsloth",
+    "docs": "https://docs.unsloth.ai/",
+    "download": "https://pypi.org/project/unsloth/",
+    "install": "pip install unsloth"
+  },
+  {
+    "name": "llama-factory",
+    "titel": "LLaMA-Factory",
+    "kurzbeschreibung": "Web-Oberfläche und CLI zum Trainieren vieler offener Modelle.",
+    "en": {
+      "titel": "LLaMA-Factory",
+      "kurzbeschreibung": "Web UI and CLI for training many open models."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/hiyouga/LLaMA-Factory",
+    "docs": "https://llamafactory.readthedocs.io/",
+    "download": "https://pypi.org/project/llamafactory/",
+    "install": "pip install llamafactory"
+  },
+  {
+    "name": "torchtune",
+    "titel": "torchtune",
+    "kurzbeschreibung": "PyTorch-Bibliothek für nachvollziehbares Fine-Tuning mit Rezepten.",
+    "en": {
+      "titel": "torchtune",
+      "kurzbeschreibung": "PyTorch library for readable fine-tuning built around recipes."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/meta-pytorch/torchtune",
+    "docs": "https://docs.pytorch.org/torchtune/stable/",
+    "download": "https://pypi.org/project/torchtune/",
+    "install": "pip install torchtune"
+  },
+  {
+    "name": "megatron-lm",
+    "titel": "Megatron-LM",
+    "kurzbeschreibung": "NVIDIA-Bibliothek für Tensor- und Pipeline-Parallelismus großer Modelle.",
+    "en": {
+      "titel": "Megatron-LM",
+      "kurzbeschreibung": "NVIDIA library for tensor and pipeline parallelism on large models."
+    },
+    "kategorie": "Training",
+    "sprache": "Python, C++",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/NVIDIA/Megatron-LM",
+    "docs": "https://github.com/NVIDIA/Megatron-LM/tree/main/docs",
+    "download": "https://pypi.org/project/megatron-core/",
+    "install": "pip install megatron-core"
+  },
+  {
+    "name": "jax",
+    "titel": "JAX",
+    "kurzbeschreibung": "Numerisches Rechnen mit automatischer Differenzierung und XLA-Kompilierung.",
+    "en": {
+      "titel": "JAX",
+      "kurzbeschreibung": "Numerical computing with automatic differentiation and XLA compilation."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/jax-ml/jax",
+    "docs": "https://docs.jax.dev/",
+    "download": "https://pypi.org/project/jax/",
+    "install": "pip install jax"
+  },
+  {
+    "name": "flax",
+    "titel": "Flax",
+    "kurzbeschreibung": "Neuronale Netze auf JAX mit funktionalem Modell- und Zustandsmodell.",
+    "en": {
+      "titel": "Flax",
+      "kurzbeschreibung": "Neural networks on JAX with a functional model and state design."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/google/flax",
+    "docs": "https://flax.readthedocs.io/",
+    "download": "https://pypi.org/project/flax/",
+    "install": "pip install flax"
+  },
+  {
+    "name": "optax",
+    "titel": "Optax",
+    "kurzbeschreibung": "Optimierer und Gradiententransformationen für JAX.",
+    "en": {
+      "titel": "Optax",
+      "kurzbeschreibung": "Optimisers and gradient transformations for JAX."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/google-deepmind/optax",
+    "docs": "https://optax.readthedocs.io/",
+    "download": "https://pypi.org/project/optax/",
+    "install": "pip install optax"
+  },
+  {
+    "name": "keras",
+    "titel": "Keras",
+    "kurzbeschreibung": "Hohe API für neuronale Netze mit mehreren Backends.",
+    "en": {
+      "titel": "Keras",
+      "kurzbeschreibung": "High-level API for neural networks with several backends."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/keras-team/keras",
+    "docs": "https://keras.io/",
+    "download": "https://pypi.org/project/keras/",
+    "install": "pip install keras"
+  },
+  {
+    "name": "scikit-learn",
+    "titel": "scikit-learn",
+    "kurzbeschreibung": "Klassisches maschinelles Lernen mit einheitlicher Estimator-API.",
+    "en": {
+      "titel": "scikit-learn",
+      "kurzbeschreibung": "Classical machine learning behind one consistent estimator API."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "BSD-3-Clause",
+    "repo": "https://github.com/scikit-learn/scikit-learn",
+    "docs": "https://scikit-learn.org/stable/",
+    "download": "https://pypi.org/project/scikit-learn/",
+    "install": "pip install scikit-learn"
+  },
+  {
+    "name": "xgboost",
+    "titel": "XGBoost",
+    "kurzbeschreibung": "Gradient Boosting für tabellarische Daten mit GPU-Unterstützung.",
+    "en": {
+      "titel": "XGBoost",
+      "kurzbeschreibung": "Gradient boosting for tabular data with GPU support."
+    },
+    "kategorie": "Training",
+    "sprache": "Python, C++",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/dmlc/xgboost",
+    "docs": "https://xgboost.readthedocs.io/",
+    "download": "https://pypi.org/project/xgboost/",
+    "install": "pip install xgboost"
+  },
+  {
+    "name": "lightgbm",
+    "titel": "LightGBM",
+    "kurzbeschreibung": "Schnelles Gradient Boosting mit histogrammbasiertem Lernen.",
+    "en": {
+      "titel": "LightGBM",
+      "kurzbeschreibung": "Fast gradient boosting built on histogram-based learning."
+    },
+    "kategorie": "Training",
+    "sprache": "Python, C++",
+    "lizenz": "MIT",
+    "repo": "https://github.com/microsoft/LightGBM",
+    "docs": "https://lightgbm.readthedocs.io/",
+    "download": "https://pypi.org/project/lightgbm/",
+    "install": "pip install lightgbm"
+  },
+  {
+    "name": "mlflow",
+    "titel": "MLflow",
+    "kurzbeschreibung": "Experimente, Metriken und Modelle versioniert verwalten.",
+    "en": {
+      "titel": "MLflow",
+      "kurzbeschreibung": "Track experiments, metrics and models with versioning."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/mlflow/mlflow",
+    "docs": "https://mlflow.org/docs/latest/",
+    "download": "https://pypi.org/project/mlflow/",
+    "install": "pip install mlflow"
+  },
+  {
+    "name": "dvc",
+    "titel": "DVC",
+    "kurzbeschreibung": "Daten und Modelle versionieren, ohne sie ins Repository zu legen.",
+    "en": {
+      "titel": "DVC",
+      "kurzbeschreibung": "Version data and models without storing them in the repository."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/iterative/dvc",
+    "docs": "https://dvc.org/doc",
+    "download": "https://pypi.org/project/dvc/",
+    "install": "pip install dvc"
+  },
+  {
+    "name": "ray-train",
+    "titel": "Ray Train",
+    "kurzbeschreibung": "Verteiltes Training über Rechner mit denselben Trainingsfunktionen.",
+    "en": {
+      "titel": "Ray Train",
+      "kurzbeschreibung": "Distributed training across machines using the same training code."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/ray-project/ray",
+    "docs": "https://docs.ray.io/en/latest/train/train.html",
+    "download": "https://pypi.org/project/ray/",
+    "install": "pip install \"ray[train]\""
+  },
+  {
+    "name": "colossalai",
+    "titel": "Colossal-AI",
+    "kurzbeschreibung": "Systeme für großskaliges Training mit Speicheroptimierungen.",
+    "en": {
+      "titel": "Colossal-AI",
+      "kurzbeschreibung": "Systems for large-scale training with memory optimisations."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/hpcaitech/ColossalAI",
+    "docs": "https://colossalai.org/",
+    "download": "https://pypi.org/project/colossalai/",
+    "install": "pip install colossalai"
+  },
+  {
+    "name": "mmengine",
+    "titel": "MMEngine",
+    "kurzbeschreibung": "Trainings-Engine mit Runnern, Hooks und Konfigurationssystem.",
+    "en": {
+      "titel": "MMEngine",
+      "kurzbeschreibung": "Training engine with runners, hooks and a config system."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/open-mmlab/mmengine",
+    "docs": "https://mmengine.readthedocs.io/",
+    "download": "https://pypi.org/project/mmengine/",
+    "install": "pip install mmengine"
+  },
+  {
+    "name": "timm",
+    "titel": "timm",
+    "kurzbeschreibung": "Sammlung vortrainierter Vision-Modelle und Trainingsrezepte.",
+    "en": {
+      "titel": "timm",
+      "kurzbeschreibung": "Collection of pretrained vision models and training recipes."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/huggingface/pytorch-image-models",
+    "docs": "https://huggingface.co/docs/timm",
+    "download": "https://pypi.org/project/timm/",
+    "install": "pip install timm"
+  },
+  {
+    "name": "pytorch-lightning",
+    "titel": "PyTorch Lightning",
+    "kurzbeschreibung": "Struktur für PyTorch-Training mit Loop, Logging und Checkpoints.",
+    "en": {
+      "titel": "PyTorch Lightning",
+      "kurzbeschreibung": "Structure for PyTorch training with loop, logging and checkpoints."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/Lightning-AI/pytorch-lightning",
+    "docs": "https://lightning.ai/docs/pytorch/stable/",
+    "download": "https://pypi.org/project/pytorch-lightning/",
+    "install": "pip install pytorch-lightning"
+  },
+  {
+    "name": "sentence-transformers",
+    "titel": "sentence-transformers",
+    "kurzbeschreibung": "Embedding-Modelle trainieren und für Suche oder Clustering nutzen.",
+    "en": {
+      "titel": "sentence-transformers",
+      "kurzbeschreibung": "Train embedding models and use them for search or clustering."
+    },
+    "kategorie": "Training",
+    "sprache": "Python",
+    "lizenz": "Apache-2.0",
+    "repo": "https://github.com/UKPLab/sentence-transformers",
+    "docs": "https://sbert.net/",
+    "download": "https://pypi.org/project/sentence-transformers/",
+    "install": "pip install -U sentence-transformers"
+  }
+]

@@ -1,0 +1,153 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://dreamrun.org/schema/dream.v1.json",
+  "title": "Dreamrun stack manifest",
+  "description": "A single local AI stack: code repository, pinned model file, runtime, hardware requirements and verification checks.",
+  "type": "object",
+  "required": ["apiVersion", "kind", "metadata", "spec"],
+  "additionalProperties": false,
+  "properties": {
+    "apiVersion": { "const": "dreamrun.org/v1" },
+    "kind": { "const": "Stack" },
+    "metadata": {
+      "type": "object",
+      "required": ["name", "displayName", "version", "summary", "category", "license", "maintainer", "tags"],
+      "additionalProperties": false,
+      "properties": {
+        "name": { "type": "string", "pattern": "^[a-z0-9][a-z0-9-]{1,63}$" },
+        "displayName": { "$ref": "#/$defs/localised" },
+        "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+\\.[0-9]+$" },
+        "summary": { "$ref": "#/$defs/localised" },
+        "category": { "enum": ["chat", "image", "audio", "agents", "code", "documents", "other"] },
+        "license": { "type": "string", "minLength": 1 },
+        "maintainer": {
+          "type": "object",
+          "required": ["github"],
+          "additionalProperties": false,
+          "properties": { "github": { "type": "string", "minLength": 1 } }
+        },
+        "tags": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+      }
+    },
+    "spec": {
+      "type": "object",
+      "required": ["code", "runtime", "model", "requirements", "verification", "telemetry"],
+      "additionalProperties": false,
+      "properties": {
+        "code": {
+          "type": "object",
+          "required": ["provider", "repo", "license"],
+          "additionalProperties": false,
+          "properties": {
+            "provider": { "const": "github" },
+            "repo": { "type": "string", "minLength": 1 },
+            "license": { "type": "string", "minLength": 1 }
+          }
+        },
+        "runtime": {
+          "type": "object",
+          "required": ["engine", "modelFormat", "image", "port", "healthCheck"],
+          "additionalProperties": false,
+          "properties": {
+            "engine": { "type": "string", "minLength": 1 },
+            "modelFormat": { "type": "string", "minLength": 1 },
+            "image": { "type": ["string", "null"] },
+            "port": { "type": "integer", "minimum": 1, "maximum": 65535 },
+            "healthCheck": {
+              "type": "object",
+              "required": ["type", "path", "timeoutSec"],
+              "additionalProperties": false,
+              "properties": {
+                "type": { "const": "http" },
+                "path": { "type": "string", "pattern": "^/" },
+                "timeoutSec": { "type": "integer", "minimum": 1, "maximum": 3600 }
+              }
+            }
+          }
+        },
+        "model": {
+          "type": "object",
+          "required": [
+            "provider", "repo", "revision", "file", "format", "contextTokens", "sizeGB",
+            "sha256", "license", "baseModel", "licenseUrl", "commercialUse"
+          ],
+          "additionalProperties": false,
+          "properties": {
+            "provider": { "const": "huggingface" },
+            "repo": { "type": "string" },
+            "revision": { "type": "string" },
+            "file": { "type": "string" },
+            "format": { "type": "string" },
+            "quantization": { "type": "string", "minLength": 1 },
+            "contextTokens": { "type": "integer", "minimum": 128 },
+            "sizeGB": { "type": "number", "minimum": 0 },
+            "sha256": { "type": ["string", "null"], "pattern": "^([0-9a-f]{64})?$" },
+            "license": { "type": "string", "minLength": 1 },
+            "baseModel": { "type": ["string", "null"] },
+            "licenseUrl": { "type": "string" },
+            "commercialUse": { "enum": ["yes", "yes_with_conditions", "no", "check"] }
+          }
+        },
+        "requirements": {
+          "type": "object",
+          "required": ["accelerators", "minRamGB", "recommendedRamGB", "minVramGB", "diskGB"],
+          "additionalProperties": false,
+          "properties": {
+            "accelerators": {
+              "type": "array",
+              "minItems": 1,
+              "items": { "enum": ["apple-metal", "nvidia-cuda", "cpu", "rocm"] }
+            },
+            "minRamGB": { "type": "integer", "minimum": 1 },
+            "recommendedRamGB": { "type": "integer", "minimum": 1 },
+            "minVramGB": { "type": "integer", "minimum": 0 },
+            "diskGB": { "type": "integer", "minimum": 1 }
+          }
+        },
+        "verification": {
+          "type": "object",
+          "required": ["checkedAt", "checks"],
+          "additionalProperties": false,
+          "properties": {
+            "checkedAt": { "$ref": "#/$defs/date" },
+            "checks": { "type": "array", "items": { "$ref": "#/$defs/check" } }
+          }
+        },
+        "telemetry": {
+          "type": "object",
+          "required": ["optInDefault", "fields"],
+          "additionalProperties": false,
+          "properties": {
+            "optInDefault": { "type": "boolean" },
+            "fields": { "type": "array", "items": { "type": "string", "minLength": 1 } }
+          }
+        }
+      }
+    }
+  },
+  "$defs": {
+    "localised": {
+      "type": "object",
+      "required": ["de", "en"],
+      "additionalProperties": false,
+      "properties": {
+        "de": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      }
+    },
+    "date": { "type": "string", "pattern": "^[0-9]{4}-[0-9]{2}-[0-9]{2}$" },
+    "check": {
+      "type": "object",
+      "required": ["id", "status", "detail", "evidence", "checkedAt"],
+      "additionalProperties": false,
+      "properties": {
+        "id": { "type": "string", "pattern": "^[a-z0-9_]+$" },
+        "status": { "enum": ["passed", "warning", "failed", "unavailable"] },
+        "detail": { "type": "string", "minLength": 1 },
+        "evidence": { "type": ["string", "null"] },
+        "evidenceNote": { "type": "string" },
+        "checkedAt": { "$ref": "#/$defs/date" }
+      }
+    }
+  }
+}

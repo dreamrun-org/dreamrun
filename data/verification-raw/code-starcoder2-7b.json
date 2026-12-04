@@ -1,0 +1,545 @@
+{
+ "stack": "code-starcoder2-7b",
+ "repo": "bigcode/starcoder2-7b",
+ "revision": "bb9afde76d7945da5745592525db122d4d729eb1",
+ "fetchedAt": "2026-12-03T22:00:07.363Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bigcode/starcoder2-7b/tree/bb9afde76d7945da5745592525db122d4d729eb1?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+     "size": 1519,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "d74442bf8313938df7ec034fc30bfcec89596c95",
+     "size": 8516,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "ed4a0e761628a161b1dfd5094f67269e5cef28e2",
+     "size": 893,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "55aae30143aab0831d9357e7def840cda4b8bf8a",
+     "size": 116,
+     "path": "generation_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "dc848ee612b08aea786a8cf4abb7fc1ff528a181",
+     "size": 441705,
+     "path": "merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "946cd40b687674727e32b592810441e425866b44",
+     "size": 4889534952,
+     "lfs": {
+      "oid": "a8af6f18f9527fece36992ca3cda7ea257f37839539d26f5bf42997edfe3e3f5",
+      "size": 4889534952,
+      "pointerSize": 135
+     },
+     "xetHash": "c4bbd4f76590be9afb4e45f2111e7c325743ccfe4783ea03dbf4aaa80ced832d",
+     "path": "model-00001-of-00003.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "ec75e1b35096942196c364aebcf8e770764ac661",
+     "size": 4946278984,
+     "lfs": {
+      "oid": "5432ea6c03caf138258efd8acd0434c64a2c22524ed0863671546627d6db6cb0",
+      "size": 4946278984,
+      "pointerSize": 135
+     },
+     "xetHash": "a9b97e6f50c5867094980d0b72b42296180c467cec9ed97a6fc955f76047f6ef",
+     "path": "model-00002-of-00003.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "cf22c966773fedd0f20cb180d0e6b8a72869d0a5",
+     "size": 4512091576,
+     "lfs": {
+      "oid": "da5c636da861b5f0a8e01dbee183e6a814d612c454055449e3a9146d05e0ee3d",
+      "size": 4512091576,
+      "pointerSize": 135
+     },
+     "xetHash": "8a6e1248d1838039a0536106574080a2db62c38c5c913415f551e7b97265f7a9",
+     "path": "model-00003-of-00003.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "914b4b38f072e2d2f527dd5af6d854ba3c547756",
+     "size": 41641,
+     "path": "model.safetensors.index.json"
+    },
+    {
+     "type": "file",
+     "oid": "be92cbb8ee29740d5e58a8b9b1f867e7eb398602",
+     "size": 958,
+     "path": "special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "d6f3ae7bda4a1718b847d6f9234bd1a69a62ba03",
+     "size": 2060919,
+     "path": "tokenizer.json"
+    },
+    {
+     "type": "file",
+     "oid": "7ab761cba63d59f29c68046788766ca886b74364",
+     "size": 7877,
+     "path": "tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "ce6ed34e317bf5811bb557c2148e4724667e108d",
+     "size": 777202,
+     "path": "vocab.json"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bigcode/starcoder2-7b?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "65d4e8bbd80effa0b8deaedb",
+    "id": "bigcode/starcoder2-7b",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "safetensors",
+     "starcoder2",
+     "text-generation",
+     "code",
+     "dataset:bigcode/the-stack-v2-train",
+     "arxiv:2305.13245",
+     "arxiv:2205.14135",
+     "arxiv:2004.05150",
+     "arxiv:2207.14255",
+     "arxiv:2402.19173",
+     "license:bigcode-openrail-m",
+     "model-index",
+     "text-generation-inference",
+     "endpoints_compatible",
+     "deploy:azure",
+     "region:us"
+    ],
+    "downloads": 14389,
+    "likes": 227,
+    "modelId": "bigcode/starcoder2-7b",
+    "author": "bigcode",
+    "sha": "bb9afde76d7945da5745592525db122d4d729eb1",
+    "lastModified": "2024-06-11T08:15:50.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "def print_hello_world():",
+      "example_title": "Hello world",
+      "group": "Python"
+     }
+    ],
+    "model-index": [
+     {
+      "name": "starcoder2-7b",
+      "results": [
+       {
+        "task": {
+         "type": "text-generation"
+        },
+        "dataset": {
+         "name": "CruxEval-I",
+         "type": "cruxeval-i"
+        },
+        "metrics": [
+         {
+          "type": "pass@1",
+          "value": 34.6,
+          "verified": false
+         }
+        ]
+       },
+       {
+        "task": {
+         "type": "text-generation"
+        },
+        "dataset": {
+         "name": "DS-1000",
+         "type": "ds-1000"
+        },
+        "metrics": [
+         {
+          "type": "pass@1",
+          "value": 27.8,
+          "verified": false
+         }
+        ]
+       },
+       {
+        "task": {
+         "type": "text-generation"
+        },
+        "dataset": {
+         "name": "GSM8K (PAL)",
+         "type": "gsm8k-pal"
+        },
+        "metrics": [
+         {
+          "type": "accuracy",
+          "value": 40.4,
+          "verified": false
+         }
+        ]
+       },
+       {
+        "task": {
+         "type": "text-generation"
+        },
+        "dataset": {
+         "name": "HumanEval+",
+         "type": "humanevalplus"
+        },
+        "metrics": [
+         {
+          "type": "pass@1",
+          "value": 29.9,
+          "verified": false
+         }
+        ]
+       },
+       {
+        "task": {
+         "type": "text-generation"
+        },
+        "dataset": {
+         "name": "HumanEval",
+         "type": "humaneval"
+        },
+        "metrics": [
+         {
+          "type": "pass@1",
+          "value": 35.4,
+          "verified": false
+         }
+        ]
+       },
+       {
+        "task": {
+         "type": "text-generation"
+        },
+        "dataset": {
+         "name": "RepoBench-v1.1",
+         "type": "repobench-v1.1"
+        },
+        "metrics": [
+         {
+          "type": "edit-smiliarity",
+          "value": 72.07,
+          "verified": false
+         }
+        ]
+       }
+      ]
+     }
+    ],
+    "config": {
+     "architectures": [
+      "Starcoder2ForCausalLM"
+     ],
+     "model_type": "starcoder2",
+     "tokenizer_config": {
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|endoftext|>",
+      "unk_token": "<|endoftext|>"
+     }
+    },
+    "cardData": {
+     "pipeline_tag": "text-generation",
+     "inference": {
+      "parameters": {
+       "temperature": 0.2,
+       "top_p": 0.95
+      }
+     },
+     "widget": [
+      {
+       "text": "def print_hello_world():",
+       "example_title": "Hello world",
+       "group": "Python"
+      }
+     ],
+     "datasets": [
+      "bigcode/the-stack-v2-train"
+     ],
+     "license": "bigcode-openrail-m",
+     "library_name": "transformers",
+     "tags": [
+      "code"
+     ],
+     "model-index": [
+      {
+       "name": "starcoder2-7b",
+       "results": [
+        {
+         "task": {
+          "type": "text-generation"
+         },
+         "dataset": {
+          "name": "CruxEval-I",
+          "type": "cruxeval-i"
+         },
+         "metrics": [
+          {
+           "type": "pass@1",
+           "value": 34.6,
+           "verified": false
+          }
+         ]
+        },
+        {
+         "task": {
+          "type": "text-generation"
+         },
+         "dataset": {
+          "name": "DS-1000",
+          "type": "ds-1000"
+         },
+         "metrics": [
+          {
+           "type": "pass@1",
+           "value": 27.8,
+           "verified": false
+          }
+         ]
+        },
+        {
+         "task": {
+          "type": "text-generation"
+         },
+         "dataset": {
+          "name": "GSM8K (PAL)",
+          "type": "gsm8k-pal"
+         },
+         "metrics": [
+          {
+           "type": "accuracy",
+           "value": 40.4,
+           "verified": false
+          }
+         ]
+        },
+        {
+         "task": {
+          "type": "text-generation"
+         },
+         "dataset": {
+          "name": "HumanEval+",
+          "type": "humanevalplus"
+         },
+         "metrics": [
+          {
+           "type": "pass@1",
+           "value": 29.9,
+           "verified": false
+          }
+         ]
+        },
+        {
+         "task": {
+          "type": "text-generation"
+         },
+         "dataset": {
+          "name": "HumanEval",
+          "type": "humaneval"
+         },
+         "metrics": [
+          {
+           "type": "pass@1",
+           "value": 35.4,
+           "verified": false
+          }
+         ]
+        },
+        {
+         "task": {
+          "type": "text-generation"
+         },
+         "dataset": {
+          "name": "RepoBench-v1.1",
+          "type": "repobench-v1.1"
+         },
+         "metrics": [
+          {
+           "type": "edit-smiliarity",
+           "value": 72.07,
+           "verified": false
+          }
+         ]
+        }
+       ]
+      }
+     ]
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModelForCausalLM",
+     "pipeline_tag": "text-generation",
+     "processor": "AutoTokenizer"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "generation_config.json"
+     },
+     {
+      "rfilename": "merges.txt"
+     },
+     {
+      "rfilename": "model-00001-of-00003.safetensors"
+     },
+     {
+      "rfilename": "model-00002-of-00003.safetensors"
+     },
+     {
+      "rfilename": "model-00003-of-00003.safetensors"
+     },
+     {
+      "rfilename": "model.safetensors.index.json"
+     },
+     {
+      "rfilename": "special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer.json"
+     },
+     {
+      "rfilename": "tokenizer_config.json"
+     },
+     {
+      "rfilename": "vocab.json"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "bigcode/bigcode-models-leaderboard",
+     "KBaba7/Quant",
+     "FallnAI/Quantize-HF-Models",
+     "openfree/LLM_Quantization",
+     "bhaskartripathi/LLM_Quantization",
+     "lhs9101/starvector-1b-im2svg",
+     "Justinrune/LLaMA-Factory",
+     "ruslanmv/convert_to_gguf",
+     "aquanode/gpu-vram-calculator",
+     "wzxii/Memorization-or-Generation-of-Big-Code-Models-Leaderboard",
+     "seawolf2357/LLM_Quantization",
+     "atlasas/bigcode-models-leaderboard",
+     "totolook/Quant",
+     "K00B404/LLM_Quantization",
+     "Speedofmastery/orynxml-backend",
+     "Timxjl/text2svg-demo-app",
+     "Xlnk/Quantize-HF-Models",
+     "exploitz3r0bbd/Quantize-HF-Models",
+     "Oss11/Quantize-HF-Models",
+     "levin0914/bigcode-starcoder2-7b",
+     "Omnibus/Starcode-Completer",
+     "helenai/dataset-token-distribution",
+     "stefstefstef/commit-message",
+     "msun415/Llamole",
+     "riccione55/multi-agent-system",
+     "Aryansamsukha/starcoder2-api",
+     "albmor/llm-hill-climber",
+     "fradav/text2svg-demo-app",
+     "JimmyNewton/app-generator-ai",
+     "umarfarooqtoru/prompt-to-app-generator",
+     "Speedofmastery/or",
+     "K00B404/convert_to_gguf",
+     "Zen0/auscyberbench-evaluator",
+     "AiCoderv2/app-cmkofd-64",
+     "Speedofmastery/yyuujhu",
+     "PGSCOM/starvector-8b-im2svg",
+     "Speedofmastery/yyuu-complete-ai",
+     "Speedofmastery/orynxml-ai",
+     "Speedofmastery/orynxml-complete",
+     "Speedofmastery/orynxml",
+     "luquiT4/starvector-8b-im2svg",
+     "aagha/text2svg-demo-app",
+     "mostafasmart/try-Starcoder2",
+     "jasonfd/test_not_censored_llm",
+     "GTOMA83/Quantize-HF-Models",
+     "nhkr/ai-website-builder",
+     "Guilherme34/convert_to_gguf",
+     "junma/automsc-dataset005-mu-glioma-post",
+     "junma/automsc-dataset003-bmlmps-t1ce",
+     "junma/automsc-dataset006-jsc-ucsd-ptgb",
+     "junma/automsc-dataset004-brainmets",
+     "junma/automsc-dataset002-bmlmps-flair",
+     "junma/automsc-dataset001-petwb-lung",
+     "junma/automsc-dataset007-picai",
+     "junma/automsc-dataset009-luna25",
+     "junma/automsc-dataset008-petwb-liver",
+     "mdabdulhadi/starvector-1b-im2svg",
+     "gauravkumar80500/ai-ide-backend",
+     "PGSCOM/starvector-1b-im2svg",
+     "justan-uset123/starvector-1b-im2svg",
+     "dev-row1/ai-skill-forge-auto-generate-ai-skills-for-any-task",
+     "GTO83/LLM_Quantization"
+    ],
+    "createdAt": "2024-02-20T18:00:27.000Z",
+    "safetensors": {
+     "parameters": {
+      "BF16": 7173923840
+     },
+     "total": 7173923840
+    },
+    "usedStorage": 14347914754
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bigcode/starcoder2-7b/resolve/bb9afde76d7945da5745592525db122d4d729eb1/model-00001-of-00003.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bigcode/starcoder2-7b/blob/bb9afde76d7945da5745592525db122d4d729eb1/model-00001-of-00003.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/bigcode/starcoder2-7b/resolve/bb9afde76d7945da5745592525db122d4d729eb1/model-00001-of-00003.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

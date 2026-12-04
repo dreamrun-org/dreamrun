@@ -1,0 +1,647 @@
+{
+ "stack": "audio-distil-small-en",
+ "repo": "distil-whisper/distil-small.en",
+ "revision": "9e4a67ca4569c30be43a3fe7fba1621e504f0093",
+ "fetchedAt": "2026-12-03T21:59:40.781Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/distil-whisper/distil-small.en/tree/9e4a67ca4569c30be43a3fe7fba1621e504f0093?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "9f21f61ef7cf527e75178bee64dfb16ca387d262",
+     "size": 0,
+     "path": ".eval_results"
+    },
+    {
+     "type": "directory",
+     "oid": "3adabcf2eaee2e5bceeccb07f0aed55a9e25a722",
+     "size": 0,
+     "path": "onnx"
+    },
+    {
+     "type": "directory",
+     "oid": "ba4a738e5d791f2adc8d6230dd9a58005fd7e626",
+     "size": 0,
+     "path": "runs"
+    },
+    {
+     "type": "file",
+     "oid": "02ad06adf1fd2bfd58a4b98dc61e59fdd3b07701",
+     "size": 2138,
+     "path": ".eval_results/open_asr_leaderboard.yaml"
+    },
+    {
+     "type": "file",
+     "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+     "size": 1519,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "91b96cec72394bac495003390a963dfa030b8962",
+     "size": 26003,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "0b661e7eeafa60f4366f802cc18d99a08574861c",
+     "size": 34604,
+     "path": "added_tokens.json"
+    },
+    {
+     "type": "file",
+     "oid": "515a3df5f273c89be144ce85aea02a73ac8867ca",
+     "size": 2262,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "f144e2deb25fb8c4597256428fdff70a1f5ee840",
+     "size": 1918,
+     "path": "generation_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "a4517d953cb26b7e9e1ec4e4f9f6dc72cd82d51d",
+     "size": 336191657,
+     "lfs": {
+      "oid": "7691eb11167ab7aaf6b3e05d8266f2fd9ad89c550e433f86ac266ebdee6c970a",
+      "size": 336191657,
+      "pointerSize": 134
+     },
+     "xetHash": "e8a676964fd3f78b021a385f078a18863712ca10fdc907a685eee9c0e71d7a62",
+     "path": "ggml-distil-small.en.bin"
+    },
+    {
+     "type": "file",
+     "oid": "1f413e40d820b4f9d6fe470768183b07b3f4f94c",
+     "size": 665129129,
+     "lfs": {
+      "oid": "5fe36f7a61b2d350672401b178a56d47f5c4983968d3926ddca059dfc8dc9e67",
+      "size": 665129129,
+      "pointerSize": 134
+     },
+     "xetHash": "decca8cb5730697672842552a311fa31fc1b76cd78a83eec003e1e64dd51b8d5",
+     "path": "ggml-distil-small.en.fp32.bin"
+    },
+    {
+     "type": "file",
+     "oid": "226b0752cac7789c48f0cb3ec53eda48b7be36cc",
+     "size": 456318,
+     "path": "merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "086ca7cec938d032099186351f00f2fafb2714e7",
+     "size": 664561848,
+     "lfs": {
+      "oid": "73ace7d54a06f532ddb8a865488a061eea97093e7931d26c5e2dd90daeeaaf1b",
+      "size": 664561848,
+      "pointerSize": 134
+     },
+     "xetHash": "d4cbcd93b3dd6f87a5ea9273f0c22143a0b92496ea9f89f751809c6814f1aab7",
+     "path": "model.fp32.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "a5d2f61870482ac370907e02a42d6766f9b75419",
+     "size": 332297344,
+     "lfs": {
+      "oid": "b1312c5e27c750ea877235ae51b47b9b42d1298d17d387bec4b58a00fe644f50",
+      "size": 332297344,
+      "pointerSize": 134
+     },
+     "xetHash": "284ea8d15991d6fc08df324d3c0cbd2b32a40e5f2413360e2fb603f97fb1f3b8",
+     "path": "model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "dd6ae819ad738ac1a546e9f9282ef325c33b9ea0",
+     "size": 52666,
+     "path": "normalizer.json"
+    },
+    {
+     "type": "file",
+     "oid": "3d63435fcb4878820c282dccda11d01d0577827b",
+     "size": 312110390,
+     "lfs": {
+      "oid": "e66463191601bbd1cad460433dfba364b6a329a6370b6f92aabdcea21fdb2729",
+      "size": 312110390,
+      "pointerSize": 134
+     },
+     "xetHash": "b674a1da1adfb66a91d9528f11c12c5963fbe30d6f95a2d07be84dba8ef9ac55",
+     "path": "onnx/decoder_model.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "f43fa73c3403fd0855f4f2bde61c263cf69fc969",
+     "size": 312283332,
+     "lfs": {
+      "oid": "b0dbb4be7ad95608c78e95e40aeeaa295318eeecfe2ba2ee62173016f083fa18",
+      "size": 312283332,
+      "pointerSize": 134
+     },
+     "xetHash": "1987986b8a033adb6e2e4d543aa9378d532ca43860b50e887ce4e094e99edf8e",
+     "path": "onnx/decoder_model_merged.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "fb30ca6332bef03274c9c7f02e3bbf83b1f67ae1",
+     "size": 79750697,
+     "lfs": {
+      "oid": "c9b2f6ad89dfded7c52f2744accb15a413c425ba339ca560fd88d1c6187d6b43",
+      "size": 79750697,
+      "pointerSize": 133
+     },
+     "xetHash": "1618d38fc3dffca715be928f2e6c01bcf744ea08383209c6a8638c44f6aebab0",
+     "path": "onnx/decoder_model_merged_quantized.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "f8f1ae307f8d7f07c4384fa10a825cf80fb7cde6",
+     "size": 79483034,
+     "lfs": {
+      "oid": "c975f0f8d12abc14584d385dd66f0fd47b9aa37dcde2c72e73596b2c9e8563d3",
+      "size": 79483034,
+      "pointerSize": 133
+     },
+     "xetHash": "388631a5b67c4cf5bc8712df9df9edeb130fe7d8cfda33ebfc2c7275a56b706e",
+     "path": "onnx/decoder_model_quantized.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "c47c1725bb5b4a812a373da0a923319814fd9ed4",
+     "size": 293196105,
+     "lfs": {
+      "oid": "d29285fd429c1d6c4bde447048190a0dc9f87f8023aa3b128b08b1dea5751181",
+      "size": 293196105,
+      "pointerSize": 134
+     },
+     "xetHash": "41b431a980ec176720f0afdd5c6504e6986631035a3ed535a4ccd53e086d4e1b",
+     "path": "onnx/decoder_with_past_model.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "cf3c35318bd5886e8cf133cc83254e8e4abc68f1",
+     "size": 74706640,
+     "lfs": {
+      "oid": "f3ff77a9ab54987d2cef3a951142489c3a1125f2876e940c62bcc97ce0127d5e",
+      "size": 74706640,
+      "pointerSize": 133
+     },
+     "xetHash": "6f69448c5d83cab0e5a2a56bc9c1b2d615a5ceb9af1ac5fd313a90c8ad5cd43a",
+     "path": "onnx/decoder_with_past_model_quantized.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "37e1825fb90e574e4da0022284457a1fcddcbe84",
+     "size": 352839390,
+     "lfs": {
+      "oid": "a4965e975c7a3fdd353d00228fba9a1a02ffc4aebc279219b2b27b11b360ce9f",
+      "size": 352839390,
+      "pointerSize": 134
+     },
+     "xetHash": "0bb64875fe611838d5f4f6c637c8fc02489815f55b1c0d7903b226272a837551",
+     "path": "onnx/encoder_model.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "5370d37435a38f5a437cb8152094804a1a093c96",
+     "size": 92324820,
+     "lfs": {
+      "oid": "3b5945b90be2ae313f688f5f8b2ccc28626961a423adcc1dabc0c3c5dcdaac99",
+      "size": 92324820,
+      "pointerSize": 133
+     },
+     "xetHash": "1cf47eeaa9c1631137c0b91e156f83e46d75a8234a12c96349fa6fb72e1d4144",
+     "path": "onnx/encoder_model_quantized.onnx"
+    },
+    {
+     "type": "file",
+     "oid": "32073ad226a4ad6244336f58d3c6269742948e35",
+     "size": 332355241,
+     "lfs": {
+      "oid": "2935bcbfe2eb807e3c8cc1817054d814ca342e7872d4a8e5ad700fcdcdf353de",
+      "size": 332355241,
+      "pointerSize": 134
+     },
+     "xetHash": "df0283b7231ac76faca556839c78c7cc65262cd79252b2a6ec68b8f8538da2ea",
+     "path": "original-model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "8e435d6cb4fcfa49f2bdf3e0f6952aa2f927e7e6",
+     "size": 664621144,
+     "lfs": {
+      "oid": "15ef9cdbfb4ab85c93c7620a71b869127cfc6feacbd13551c3afe7df3e3e7eea",
+      "size": 664621144,
+      "pointerSize": 134
+     },
+     "xetHash": "5de0229be6f37f42f3a6ef30310fa0ade266f1dff93a0921dc633b5a78b8075a",
+     "path": "original-model.fp32.bin"
+    },
+    {
+     "type": "file",
+     "oid": "91876762a536a746d268353c5cba57286e76b058",
+     "size": 339,
+     "path": "preprocessor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "f1ab7a3bd9556157510822d6aaacb0bb9f9a21d2",
+     "size": 332358150,
+     "lfs": {
+      "oid": "f1b67c5ed4359d67d30a373bd619a33daa95e497ab177b588450a0cd6a442462",
+      "size": 332358150,
+      "pointerSize": 134
+     },
+     "xetHash": "e236c210957fd84bfd2db197c13a148bebd943212c598d3e7d16c4f75d95901a",
+     "path": "pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "2cd79386607453feb8058ac2516cd6dabb892599",
+     "size": 664624053,
+     "lfs": {
+      "oid": "0c4489cfd5f9daae6606c8b0d72a2983d1085a36f8d4e14c32a0cb45dcc656d6",
+      "size": 664624053,
+      "pointerSize": 134
+     },
+     "xetHash": "b9f3cce8bf631b8783c3a680d4455c64cbd6025fa01ce1d0ae52d015348f0ac1",
+     "path": "pytorch_model.fp32.bin"
+    },
+    {
+     "type": "file",
+     "oid": "fd52b3f1533b3647743bf8e12c629ca6fc176126",
+     "size": 726493,
+     "lfs": {
+      "oid": "3fdf522f1ef1e7a64250c11b3688b9203c968e2430059369d932e8f64e9c76d6",
+      "size": 726493,
+      "pointerSize": 131
+     },
+     "xetHash": "c090fd1d655f1c63ca57dd513a7bb237f66d1b7f3375f7d775f07d01bbc30176",
+     "path": "runs/events.out.tfevents.1701442148.t1v-n-10629e19-w-0.36003.0.v2"
+    },
+    {
+     "type": "file",
+     "oid": "1a004872c15629ce6f265d4c67079c534ab630fc",
+     "size": 2169,
+     "path": "special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "d7cd7ef030d38ff11df010adc96a29e3a0222151",
+     "size": 2405466,
+     "path": "tokenizer.json"
+    },
+    {
+     "type": "file",
+     "oid": "f9d4873763aaa804a77c9d4bd7c9cc6b6f4225c4",
+     "size": 282499,
+     "path": "tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "a15dd0028acd1dd2c1c2394c80e1de8f3f12a0e4",
+     "size": 999186,
+     "path": "vocab.json"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/distil-whisper/distil-small.en?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "65705c94f6b924b7690af252",
+    "id": "distil-whisper/distil-small.en",
+    "private": false,
+    "pipeline_tag": "automatic-speech-recognition",
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "pytorch",
+     "tensorboard",
+     "onnx",
+     "safetensors",
+     "whisper",
+     "automatic-speech-recognition",
+     "audio",
+     "transformers.js",
+     "en",
+     "arxiv:2311.00430",
+     "arxiv:2210.13352",
+     "license:mit",
+     "eval-results",
+     "region:us"
+    ],
+    "downloads": 17691,
+    "likes": 119,
+    "modelId": "distil-whisper/distil-small.en",
+    "author": "distil-whisper",
+    "sha": "9e4a67ca4569c30be43a3fe7fba1621e504f0093",
+    "lastModified": "2026-04-21T08:00:13.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "src": "https://cdn-media.huggingface.co/speech_samples/sample1.flac",
+      "example_title": "Librispeech sample 1",
+      "output": {
+       "text": "going along slushy country roads and speaking to damp audiences in draughty schoolrooms day after day for a fortnight he'll have to put in an appearance at some place of worship on sunday morning and he can come to us immediately afterwards"
+      }
+     },
+     {
+      "src": "https://cdn-media.huggingface.co/speech_samples/sample2.flac",
+      "example_title": "Librispeech sample 2",
+      "output": {
+       "text": "before he had time to answer a much-encumbered vera burst into the room with the question i say can i leave these here these were a small black pig and a lusty specimen of black-red game-cock"
+      }
+     }
+    ],
+    "model-index": null,
+    "config": {
+     "architectures": [
+      "WhisperForConditionalGeneration"
+     ],
+     "model_type": "whisper",
+     "tokenizer_config": {
+      "bos_token": "<|endoftext|>",
+      "eos_token": "<|endoftext|>",
+      "pad_token": "<|endoftext|>",
+      "unk_token": "<|endoftext|>"
+     }
+    },
+    "cardData": {
+     "language": [
+      "en"
+     ],
+     "tags": [
+      "audio",
+      "automatic-speech-recognition",
+      "transformers.js"
+     ],
+     "inference": false,
+     "widget": [
+      {
+       "src": "https://cdn-media.huggingface.co/speech_samples/sample1.flac",
+       "example_title": "Librispeech sample 1",
+       "output": {
+        "text": "going along slushy country roads and speaking to damp audiences in draughty schoolrooms day after day for a fortnight he'll have to put in an appearance at some place of worship on sunday morning and he can come to us immediately afterwards"
+       }
+      },
+      {
+       "src": "https://cdn-media.huggingface.co/speech_samples/sample2.flac",
+       "example_title": "Librispeech sample 2",
+       "output": {
+        "text": "before he had time to answer a much-encumbered vera burst into the room with the question i say can i leave these here these were a small black pig and a lusty specimen of black-red game-cock"
+       }
+      }
+     ],
+     "pipeline_tag": "automatic-speech-recognition",
+     "license": "mit",
+     "library_name": "transformers"
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModelForSpeechSeq2Seq",
+     "pipeline_tag": "automatic-speech-recognition",
+     "processor": "AutoProcessor"
+    },
+    "siblings": [
+     {
+      "rfilename": ".eval_results/open_asr_leaderboard.yaml"
+     },
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "added_tokens.json"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "generation_config.json"
+     },
+     {
+      "rfilename": "ggml-distil-small.en.bin"
+     },
+     {
+      "rfilename": "ggml-distil-small.en.fp32.bin"
+     },
+     {
+      "rfilename": "merges.txt"
+     },
+     {
+      "rfilename": "model.fp32.safetensors"
+     },
+     {
+      "rfilename": "model.safetensors"
+     },
+     {
+      "rfilename": "normalizer.json"
+     },
+     {
+      "rfilename": "onnx/decoder_model.onnx"
+     },
+     {
+      "rfilename": "onnx/decoder_model_merged.onnx"
+     },
+     {
+      "rfilename": "onnx/decoder_model_merged_quantized.onnx"
+     },
+     {
+      "rfilename": "onnx/decoder_model_quantized.onnx"
+     },
+     {
+      "rfilename": "onnx/decoder_with_past_model.onnx"
+     },
+     {
+      "rfilename": "onnx/decoder_with_past_model_quantized.onnx"
+     },
+     {
+      "rfilename": "onnx/encoder_model.onnx"
+     },
+     {
+      "rfilename": "onnx/encoder_model_quantized.onnx"
+     },
+     {
+      "rfilename": "original-model.bin"
+     },
+     {
+      "rfilename": "original-model.fp32.bin"
+     },
+     {
+      "rfilename": "preprocessor_config.json"
+     },
+     {
+      "rfilename": "pytorch_model.bin"
+     },
+     {
+      "rfilename": "pytorch_model.fp32.bin"
+     },
+     {
+      "rfilename": "runs/events.out.tfevents.1701442148.t1v-n-10629e19-w-0.36003.0.v2"
+     },
+     {
+      "rfilename": "special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer.json"
+     },
+     {
+      "rfilename": "tokenizer_config.json"
+     },
+     {
+      "rfilename": "vocab.json"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "Xenova/distil-whisper-web",
+     "gobeldan/insanely-fast-whisper-webui",
+     "reach-vb/distil-small.en",
+     "mfielding92/insanely-fast-whisper-webui-zero",
+     "Steveeeeeeen/ASR-comparaison",
+     "amrelshall/Speech2Text-API",
+     "Ericboi229-gmx-co-uk/insanely-fast-whisper-webui",
+     "frimelle/RepeatAfterMe",
+     "Ane4ka/422_MTDDP",
+     "build-small-hackathon/roast-battle-arena",
+     "therealcyberlord/whisper-diarization",
+     "MSaadTariq/automatic-speech-recognititon",
+     "Eldermind/Ai-Transcript",
+     "Soham98/Language_Translation",
+     "Soham98/EmotionDetection",
+     "IldarS2000/project",
+     "dtkne/project1",
+     "dtkne/project",
+     "Wasim0606/serenity_ai_advanced_mental_health_assistance",
+     "bismay/gradio-transcript-mcp",
+     "sanikjohn/auto_speech_recognition",
+     "NamitSood/justawake",
+     "Zappandy/Kirana_AI",
+     "trysem/distil-whisper-web",
+     "abcdofbigdata/asrspace",
+     "GenAICoder/Audio_Transcript1",
+     "GenAICoder/English_To_Hindi_Audio_Translator",
+     "zivzhao/insanely-fast-whisper-webui",
+     "jhparmar/automatic_speech_recognice",
+     "ChandJain/AudioTranslator",
+     "Julienxu/huggingface",
+     "taizhehui/test",
+     "amrelshall/Speech2Text",
+     "nisten/distil-whisper-web",
+     "sachinbluechip/Automatic_Speech_Recognition_with_whisper_model",
+     "hubsnippetai/medimage",
+     "Similoluwa/testing-hf-spaces",
+     "phuntshowangdi/Automatic_sound_recognition",
+     "gosha2602/insanely-fast-whisper-webui",
+     "marlonbarrios/distil-whisper-web",
+     "MaryamTavakoli/speech_to_text",
+     "msaid1976/Automatic-Speech-Recognition",
+     "Jimmy-Rais/Voice-Cloning-MultiLingual-Translator",
+     "ThreadAbort/insanely-fast-whisper-webui",
+     "vsrinivas/Transcribe_English_Audio_into_any_Language",
+     "NeuraFusionAI/WhisperFast",
+     "munzirahangar/ASR",
+     "RanjithkumarPanjabikesan/whisper-distil-small-automatic-speech-recognition",
+     "Alidr79/SpokenLLM-en",
+     "minhpng/test_python",
+     "dynstat/test2",
+     "tonyliu404/Audio-to-text-Translated",
+     "awebdesigner09/speech-transcribe",
+     "adityas2410/Speech_Recognition_App",
+     "talhabarkaatahmad/Speech-to-text",
+     "adelechka/text-recognition",
+     "novabouncer/distil-whisper-web",
+     "bujowi/interpreter_en_ar",
+     "sudocoder98/yeah-i-was-listening",
+     "olaurine/agression-detection",
+     "agnixcode/voice_chatbot",
+     "SiddarthReddy/distil-whisper-distil-small.en",
+     "Viberti/en_speech_to_it_speech",
+     "rnirms/test-whisper",
+     "abyaankhwaja/openai-whisper-large-v31",
+     "leotod/Final_Assignment_Template",
+     "v-e-n-o-m/my-whisper-asr",
+     "fireedman/EKNA_V1",
+     "MuhammadFarhanAslam/AI-Powered_Speech-to-Text_Transcriber",
+     "MahdeenSky/insanely-fast-whisper-webui-zero",
+     "nxaura/Transcribe_English_Audio_into_any_Language",
+     "Ugochi-AI/Transcriptiontrial",
+     "ssandeep0000/translation",
+     "Samyak38/Wispersmall",
+     "maniiiiiiiii03/my-stt-api",
+     "444nazifa/InterPrep-Summary",
+     "varundevmishra09/voice-backend",
+     "Marcusfam/11-422_Browin_audio_video",
+     "AlsuGibadullina/Image",
+     "sahithreddy32/speech-to-sql-project",
+     "arshenoy/somAI-media",
+     "Ulyha/422-transformers-hw",
+     "Ulyha/audio-hw",
+     "abazjw/mason-whisper-api",
+     "iacobescurazvan/demo_space",
+     "mirrorviewmarketing/my-whisper-transcriber",
+     "sukumar1929/voice-controlled-query-system",
+     "sukumar1929/speech-to-sql-project",
+     "sahithreddy32/voice-controlled-query-system",
+     "Nijanth/teaching-assistant-backend",
+     "kaiozwald/reachy-stuart-v1",
+     "Silavon/insanely-fast-whisper-webui",
+     "itamarcohen/qcar_project_DS",
+     "abidlabs/fast-whisper-en-api",
+     "ushna22/accentify-audio-conversation",
+     "Ahmad7080/accentify-audio-conversation",
+     "hbenali/Cabinos-ai",
+     "MARIAM336/Speech_To_Text",
+     "Mariamrafi/speech_to_text",
+     "melvin1117/audio-intel-backend"
+    ],
+    "createdAt": "2023-12-06T11:35:48.000Z",
+    "safetensors": {
+     "parameters": {
+      "F16": 166132224
+     },
+     "total": 166132224
+    },
+    "usedStorage": 5589559467
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/distil-whisper/distil-small.en/resolve/9e4a67ca4569c30be43a3fe7fba1621e504f0093/ggml-distil-small.en.fp32.bin",
+   "magic": "andere",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: binary file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/distil-whisper/distil-small.en/blob/9e4a67ca4569c30be43a3fe7fba1621e504f0093/ggml-distil-small.en.fp32.bin",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=andere\nfile=https://huggingface.co/distil-whisper/distil-small.en/resolve/9e4a67ca4569c30be43a3fe7fba1621e504f0093/ggml-distil-small.en.fp32.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

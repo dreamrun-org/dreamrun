@@ -1,0 +1,383 @@
+{
+ "stack": "bild-wuerstchen",
+ "repo": "warp-ai/wuerstchen",
+ "revision": "c3da41406ddd4d9c48c49aa93981a82354351b83",
+ "fetchedAt": "2026-12-03T21:59:40.639Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/warp-ai/wuerstchen/tree/c3da41406ddd4d9c48c49aa93981a82354351b83?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "737f189a0b79e7f5e51b9c0c6796fcd82390497f",
+     "size": 0,
+     "path": "decoder"
+    },
+    {
+     "type": "directory",
+     "oid": "a49b1950e9ce71fb0e2f55221f157cff93942860",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "0507b212828d07548260c6693fa9bb1bafe8cbd4",
+     "size": 0,
+     "path": "text_encoder"
+    },
+    {
+     "type": "directory",
+     "oid": "a6ad0935a376c3b211bda8a5a00bdf6c9a870067",
+     "size": 0,
+     "path": "tokenizer"
+    },
+    {
+     "type": "directory",
+     "oid": "e226b543eabb69fc96dc0b8a4ce816fbedb1c661",
+     "size": 0,
+     "path": "vqgan"
+    },
+    {
+     "type": "file",
+     "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+     "size": 1519,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "5ae94b62099a58a1dbef5733e6dcec2eed3261ac",
+     "size": 5376,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "0594fc1eb227ac7497b4eeaae886d913c37b5611",
+     "size": 525,
+     "path": "decoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "75b75c4affc239c6a9714a0965a1f22041e2ec7a",
+     "size": 4221843094,
+     "lfs": {
+      "oid": "b2e99829fe0a2c946ec6b4ef6979aee78bfaa05f87b0cf7b80ecafa20272ef60",
+      "size": 4221843094,
+      "pointerSize": 135
+     },
+     "xetHash": "8c48a5d55a46ff4e6a0ea134ff271efe2f1c01f58b1f3cb6b6fea3bd0d0a89cf",
+     "path": "decoder/diffusion_pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "97b9eb7a2abfcf0bc71ecb5417c1c14692c1732e",
+     "size": 4221568336,
+     "lfs": {
+      "oid": "1510c2cc1a891df02d61d79866c40c506e9099519829e0282c2a79d7e9c7e66f",
+      "size": 4221568336,
+      "pointerSize": 135
+     },
+     "xetHash": "ac6559f38ed37e8fbd402e7ee47396cf06745b01fb7d6d91fc9d860f2f62a470",
+     "path": "decoder/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "943b9626e37ff95f106e0c75b5e92905860c37d3",
+     "size": 436,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "74b8ba4e103336c7dede23226eaeb2f486b265e2",
+     "size": 117,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "a2bf27202b8a104a4e29c2e2da5172e381119f20",
+     "size": 621,
+     "path": "text_encoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "76c00d06f5f119327c94481f87f4161c99625ca8",
+     "size": 1411983168,
+     "lfs": {
+      "oid": "bd94a7ea6922e8028227567fe14e04d2989eec31c482e0813e9006afea6637f1",
+      "size": 1411983168,
+      "pointerSize": 135
+     },
+     "xetHash": "8024859cdd1384d2de55e44bb1ce2f2202fdbbccc9444b9b70fc72a832bdc68a",
+     "path": "text_encoder/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "efcaa048f0e47676839af6952b90feb8098f5bb0",
+     "size": 1412064410,
+     "lfs": {
+      "oid": "0483b11b48b0f5a5079f778c0df4057d7b797cf58ef176087ec03a236d3e16e0",
+      "size": 1412064410,
+      "pointerSize": 135
+     },
+     "xetHash": "7d50a4f06056a92254cdec7274bc20d2014c0d62f27785ced30e69366a2f5d16",
+     "path": "text_encoder/pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "2c2130b544c0c5a72d5d00da071ba130a9800fb2",
+     "size": 472,
+     "path": "tokenizer/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "bc1f77d20440541dd073ebae6f6c401087c7d34e",
+     "size": 2224119,
+     "path": "tokenizer/tokenizer.json"
+    },
+    {
+     "type": "file",
+     "oid": "2e8612a429492973fe60635b3f44a28b065cfac0",
+     "size": 737,
+     "path": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "182766ce89b439768edadda342519f33802f5364",
+     "size": 862328,
+     "path": "tokenizer/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "a33b7958a350223b26092f40b73e81f4168eff12",
+     "size": 287,
+     "path": "vqgan/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "b12d0dff41e1a8ba99ecb47bb6191f78cdab847d",
+     "size": 73674142,
+     "lfs": {
+      "oid": "f3ab7752b474058d177e8565860367a438b8016ba788954394fbb7f1da16d6e1",
+      "size": 73674142,
+      "pointerSize": 133
+     },
+     "xetHash": "8d61a4349c7a9c64f53e9196d18b3a4317e834091283a8f0a7f350855ca15b0c",
+     "path": "vqgan/diffusion_pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "1ab7e5ed217f814d9daf9f3e671a55ba3f2a32b8",
+     "size": 73639568,
+     "lfs": {
+      "oid": "052db8852c0d8b117e6d2a59ae3e0c7d7aaae3d00f247e392ef8e9837e11d6c4",
+      "size": 73639568,
+      "pointerSize": 133
+     },
+     "xetHash": "975754924f0e27fbfd8f946cbeb1a2692d9a29c1add75f55a9ba52656dfd47e0",
+     "path": "vqgan/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/warp-ai/wuerstchen?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "64b835286a68a9a715d0c96b",
+    "id": "warp-ai/wuerstchen",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "text-to-image",
+     "wuerstchen",
+     "arxiv:2306.00637",
+     "arxiv:1910.09700",
+     "license:mit",
+     "diffusers:WuerstchenDecoderPipeline",
+     "region:us"
+    ],
+    "downloads": 147,
+    "likes": 177,
+    "modelId": "warp-ai/wuerstchen",
+    "author": "warp-ai",
+    "sha": "c3da41406ddd4d9c48c49aa93981a82354351b83",
+    "lastModified": "2024-03-12T12:32:51.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "WuerstchenDecoderPipeline"
+     }
+    },
+    "cardData": {
+     "license": "mit",
+     "prior": [
+      "warp-diffusion/wuerstchen-prior"
+     ],
+     "tags": [
+      "text-to-image",
+      "wuerstchen"
+     ]
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "decoder/config.json"
+     },
+     {
+      "rfilename": "decoder/diffusion_pytorch_model.bin"
+     },
+     {
+      "rfilename": "decoder/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "text_encoder/config.json"
+     },
+     {
+      "rfilename": "text_encoder/model.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/pytorch_model.bin"
+     },
+     {
+      "rfilename": "tokenizer/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer.json"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer/vocab.json"
+     },
+     {
+      "rfilename": "vqgan/config.json"
+     },
+     {
+      "rfilename": "vqgan/diffusion_pytorch_model.bin"
+     },
+     {
+      "rfilename": "vqgan/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "6chan/Cobra",
+     "warp-ai/Wuerstchen",
+     "TencentARC/ColorFlow",
+     "jeasinema/UltraEdit-SD3",
+     "prs-eth/rollingdepth",
+     "OpenGenAI/parti-prompts-leaderboard",
+     "OpenGenAI/open-parti-prompts",
+     "LTT/DiMeR",
+     "theSure/Omnieraser",
+     "multimodalart/Cosmos-Predict2-2B",
+     "LTT/Kiss3DGen",
+     "fffiloni/Cobra",
+     "JunhaoZhuang/Cobra",
+     "Achyuth4/ImMagician-Image-Generator",
+     "huggingface-projects/wuerstchen-bot",
+     "APGASU/RefEdit-SD3",
+     "buxiangzhiren/GeoRemover",
+     "LLMaster/warp-ai-wuerstchen",
+     "svjack/Wuerstchen",
+     "JoPmt/Txt2Img_Wrstchn_SD",
+     "sm0l/warp-ai-wuerstchen",
+     "FlowChef/RefEdit-SD3",
+     "iresolver/Wuerstchen",
+     "tmfrisinger/warp-ai-wuerstchen",
+     "PhilippWalter/warp-ai-wuerstchen",
+     "lollolollolollol/warp-ai-wuerstchen",
+     "Jelikgelik/warp-ai-wuerstchen",
+     "candalf/warp-ai-wuerstchen",
+     "george-eliot/warp-ai-wuerstchen",
+     "Vivawaves/Wavesweaves",
+     "inevitableAI/warp-ai-wuerstchen",
+     "Lookimi/Wuerstchen",
+     "CuriousDolphin/Wuerstchen",
+     "yassinedh/warp-ai-wuerstchen",
+     "fantast1k/warp-ai-wuerstchen",
+     "diffusers/benchmark-pt2.1",
+     "gstaff/wuerstchen_test",
+     "JoPmt/AutoPipeText2Img_SD_Multi",
+     "mygyasir/warp-diffusion-WuerstchenDecoderPipeline",
+     "patrickvonplaten/parti-prompts-leaderboard",
+     "Vivawaves/Wavesweaves1",
+     "danieleito/warp-ai-wuerstchen",
+     "darknoon/image-tokens",
+     "svjack/ColorFlow",
+     "anonymous-upload-neurips-2025/PinPoint",
+     "eftal/Cosmos-Predict2-2BASD",
+     "seawolf2357/eawolf2357-git",
+     "farjadmalik/fromWordsToMedia",
+     "CHAITron/Cobra",
+     "Nilco991/Cobra",
+     "iosca/Omnieraser",
+     "David0326/Cobra",
+     "Bruce76218/Cobra",
+     "sfpaul/Omnieraser",
+     "klin20/Cobra_demo",
+     "facehuggingjay/ColorFlow",
+     "ruslanmv/blog-image-generator",
+     "freebg/cobra"
+    ],
+    "createdAt": "2023-07-19T19:10:32.000Z",
+    "usedStorage": 20095386977
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/warp-ai/wuerstchen/resolve/c3da41406ddd4d9c48c49aa93981a82354351b83/decoder/diffusion_pytorch_model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/warp-ai/wuerstchen/blob/c3da41406ddd4d9c48c49aa93981a82354351b83/decoder/diffusion_pytorch_model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/warp-ai/wuerstchen/resolve/c3da41406ddd4d9c48c49aa93981a82354351b83/decoder/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

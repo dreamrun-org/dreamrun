@@ -1,0 +1,11 @@
+# Dreamrun compose file – start with: docker compose up
+# The model must be downloaded and verified first: ./start.sh  (or .\start.ps1 on Windows)
+services:
+  stack:
+    # No verified container image exists for this engine yet.
+    # Add the runtime you use here, or follow README.md.
+    image: ${DREAMRUNTIME_IMAGE:-alpine:3.20}
+    profiles: ["template"]
+    command: ["sh", "-lc", "echo This bundle has no verified container yet. See README.md."]
+
+# stack: audio-whisper-small

@@ -1,0 +1,515 @@
+{
+ "stack": "bild-realvis-xl",
+ "repo": "SG161222/RealVisXL_V4.0",
+ "revision": "26dfe44930964cd70d0a817b6d1cc945c130e38d",
+ "fetchedAt": "2026-12-03T21:59:39.050Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/SG161222/RealVisXL_V4.0/tree/26dfe44930964cd70d0a817b6d1cc945c130e38d?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "bd10fb71d472dc7edfc5f2117cef9e99f2a2da88",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "974954f48319e8bba895bcb194c7c3d163cac365",
+     "size": 0,
+     "path": "text_encoder"
+    },
+    {
+     "type": "directory",
+     "oid": "337dbb5f6da05415994f607233c9eefbbc12b395",
+     "size": 0,
+     "path": "text_encoder_2"
+    },
+    {
+     "type": "directory",
+     "oid": "ac353610e671b97fdae68cfa09a2b0bf2067b812",
+     "size": 0,
+     "path": "tokenizer"
+    },
+    {
+     "type": "directory",
+     "oid": "d470d78114d4e4b3ea54482c9d6138dc262390fc",
+     "size": 0,
+     "path": "tokenizer_2"
+    },
+    {
+     "type": "directory",
+     "oid": "b2314aec7fdf2916b6e27e8f14a60a4f2cc06fbf",
+     "size": 0,
+     "path": "unet"
+    },
+    {
+     "type": "directory",
+     "oid": "966bbf16cb18d7ebf5e122fd6171f323703194d7",
+     "size": 0,
+     "path": "vae"
+    },
+    {
+     "type": "file",
+     "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+     "size": 1519,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "5b14631f1145a5f0bcbed43fbf92418adc5ee56e",
+     "size": 2288,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "60f6ceb154f4041bc198fbc1a97dcc3d3d9e49e8",
+     "size": 6938040706,
+     "lfs": {
+      "oid": "912c9dc74f5855175c31a7993f863a043ac8dcc31732b324cd05d75cd7e16844",
+      "size": 6938040706,
+      "pointerSize": 135
+     },
+     "xetHash": "13a99f0edcfff5950c88ae3939cd7a291f73b11660086e064482877fd597478a",
+     "path": "RealVisXL_V4.0.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "1ff4c03f970d403155a07e6b2983725de90606b1",
+     "size": 577,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "db3b8c5dc1bc0f7d6f4c375c34f2f4a2cc10437f",
+     "size": 474,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "848fc7cd1e0f11b451c64e2a31ce73fc12f2ae65",
+     "size": 560,
+     "path": "text_encoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "773811e006a967497aa41694794ae1bfaf9e130a",
+     "size": 246144864,
+     "lfs": {
+      "oid": "261b2e72bd3b76723eff6f9857c23cd8f8de6a12129d5351b56271b9202ac0aa",
+      "size": 246144864,
+      "pointerSize": 134
+     },
+     "xetHash": "08cef9ccbad187e8a33dd33af51a577fac871bc3ae91d182be5daf54fad50db1",
+     "path": "text_encoder/model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "eabaf29e81008bf4de6288ace90f7693023297c6",
+     "size": 492265880,
+     "lfs": {
+      "oid": "c4cc307234f0bdbf4f078ca9d62efc6d6f58995d25f1be1626db13bf1d5ae0d6",
+      "size": 492265880,
+      "pointerSize": 134
+     },
+     "xetHash": "dcc29251fc61c065f774f6c5aedf55f20ee2cdcd1a4ce51c1cedab9332e5f2da",
+     "path": "text_encoder/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "f6aa15cd32ced05793c21ec5c1b3db01cc08fa9b",
+     "size": 570,
+     "path": "text_encoder_2/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "faad10ef7fb4b66298040675b0b083a3a0bd3351",
+     "size": 1389382880,
+     "lfs": {
+      "oid": "de815ea750a4ceeeff4452c6023f894fa66db5db6e7053e589be3104922dd8e2",
+      "size": 1389382880,
+      "pointerSize": 135
+     },
+     "xetHash": "8eceb564090e4be2db570e074e35d31311e855f73452e83af7aa624fe80daa7a",
+     "path": "text_encoder_2/model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "bf68d054160b4c9bdf0e7425a933ea0577de6165",
+     "size": 2778702976,
+     "lfs": {
+      "oid": "12837bb720fa6758ea501af6fc19e8ef95642f409e82833cb9bee97bfc58ece0",
+      "size": 2778702976,
+      "pointerSize": 135
+     },
+     "xetHash": "7a5c195c2b02f497dc1d495f4b2451ef5d3d545e54001bd7740df4e4d968d722",
+     "path": "text_encoder_2/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "2c2130b544c0c5a72d5d00da071ba130a9800fb2",
+     "size": 472,
+     "path": "tokenizer/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "2e8612a429492973fe60635b3f44a28b065cfac0",
+     "size": 737,
+     "path": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+     "size": 1059962,
+     "path": "tokenizer/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer_2/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "ae0c5be6f35217e51c4c000fd325d8de0294e99c",
+     "size": 460,
+     "path": "tokenizer_2/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "a8438e020c4497a429240d6b89e0bf9a6e2ffa92",
+     "size": 725,
+     "path": "tokenizer_2/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+     "size": 1059962,
+     "path": "tokenizer_2/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "0a8196c3cb2a5489e8561ebbb718c6a97f6a2432",
+     "size": 1675,
+     "path": "unet/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "2b0fc94d91ff874d6fbd6d8bc08dcb8b09ebde2f",
+     "size": 5135149760,
+     "lfs": {
+      "oid": "dc2027ec2344f8554ba3a691130f41707b23bb4822db44463b5434343c856003",
+      "size": 5135149760,
+      "pointerSize": 135
+     },
+     "xetHash": "798be56f0248b02657a9ae575c22f6598f9d61a8f5cf468c441d6490dd76c741",
+     "path": "unet/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "a1e269be70e79f7677d7661f57292b1936b7c51d",
+     "size": 10270077736,
+     "lfs": {
+      "oid": "8924e82b9cab81e8eadeddc78faee044e99e89ff46a3106e29f1d0c840920bc0",
+      "size": 10270077736,
+      "pointerSize": 136
+     },
+     "xetHash": "5b7007abe55fe7c473371d5beb0be597e4b12c691c86a7678f70465450ba2fc1",
+     "path": "unet/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "d98cd39c2312a40589e461e99fc5189f4f51cd7d",
+     "size": 602,
+     "path": "vae/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "c4663db966f401ce4f88d6b895023bf966ed6f92",
+     "size": 167335342,
+     "lfs": {
+      "oid": "6353737672c94b96174cb590f711eac6edf2fcce5b6e91aa9d73c5adc589ee48",
+      "size": 167335342,
+      "pointerSize": 134
+     },
+     "xetHash": "01e7a673a361e9764c0cc8d373e002ac9554e8a4b1f9e9c2e7b58f8af31b1801",
+     "path": "vae/diffusion_pytorch_model.fp16.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "4c1622aabca6d653aff336025ebd82e98f9545a6",
+     "size": 334643268,
+     "lfs": {
+      "oid": "78f6189c8492013e3cac81637a1f657f790a237387f8a9dfd6bfa5fee28eb646",
+      "size": 334643268,
+      "pointerSize": 134
+     },
+     "xetHash": "3f4876c4b36b6239c358032bdee9a1054f5dacb7e840d112e3fd28f5fc5da5be",
+     "path": "vae/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/SG161222/RealVisXL_V4.0?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "65ca454e1602b3bf21295ea5",
+    "id": "SG161222/RealVisXL_V4.0",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "doi:10.57967/hf/5476",
+     "license:openrail++",
+     "endpoints_compatible",
+     "diffusers:StableDiffusionXLPipeline",
+     "region:us"
+    ],
+    "downloads": 137352,
+    "likes": 302,
+    "modelId": "SG161222/RealVisXL_V4.0",
+    "author": "SG161222",
+    "sha": "26dfe44930964cd70d0a817b6d1cc945c130e38d",
+    "lastModified": "2024-10-08T16:34:46.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "StableDiffusionXLPipeline"
+     }
+    },
+    "cardData": {
+     "license": "openrail++"
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "RealVisXL_V4.0.safetensors"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "text_encoder/config.json"
+     },
+     {
+      "rfilename": "text_encoder/model.fp16.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/model.safetensors"
+     },
+     {
+      "rfilename": "text_encoder_2/config.json"
+     },
+     {
+      "rfilename": "text_encoder_2/model.fp16.safetensors"
+     },
+     {
+      "rfilename": "text_encoder_2/model.safetensors"
+     },
+     {
+      "rfilename": "tokenizer/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer/vocab.json"
+     },
+     {
+      "rfilename": "tokenizer_2/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer_2/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer_2/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer_2/vocab.json"
+     },
+     {
+      "rfilename": "unet/config.json"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "vae/config.json"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.fp16.safetensors"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "TencentARC/PhotoMaker-V2",
+     "mukaist/DALLE-4K",
+     "lllyasviel/Omost",
+     "YupengZhou/StoryDiffusion",
+     "KingNish/Image-Gen-Pro",
+     "artificialguybr/RealVisXL-Free-DEMO",
+     "abreza/3d_animation_toolkit",
+     "ijohn07/DALLE-4K",
+     "ddosxd/realvisxl",
+     "Mayara3167/NewNSFWSpaceMultiModelGen",
+     "DawnC/SceneWeaver",
+     "NativeAngels/Compare-6",
+     "Abinivesh/Multi-models-prompt-to-image-generation",
+     "ChenoAi/Playground-v1.0",
+     "ijohn07/DALLE-COLLAGE",
+     "linoyts/olympics-photobooth",
+     "DazDin/Diff3",
+     "awacke1/3d_animation_toolkit",
+     "FilipeR/CloneJourney",
+     "mantrakp/aai",
+     "Mccscs2/Z-Image-Turbo_with_image",
+     "zerhero/DiffuseCraft",
+     "mckeeboards/Image-Gen-Pro",
+     "markmagic/Omost",
+     "FilipeR/Better-IMAGINEO-4K",
+     "wayzha/SG161222-RealVisXL_V4.0",
+     "measmonysuon/DALLE-4K",
+     "RSPMetaAdmin/WebUIwControlNetwXL_Group1",
+     "RSPMetaAdmin/WebUIwControlNetwXL_Group2",
+     "svjack/PhotoMaker-V2",
+     "PandaArtStation/InteriorDesignerPro",
+     "chenglonglu/Omost",
+     "Indrajit30/SG161222-RealVisXL_V4.0",
+     "AiGuaratuba/DALLE-4K-GUARATUBA-FOTOS-DE-QUALIDADE",
+     "nightfury/DALLE_4K",
+     "Darkhousestudio/Text-to-image",
+     "Westlake-AGI-Lab/Detail-plus-plus",
+     "Speedofmastery/orynxml-backend",
+     "ZENLLC/StoryDiffusion",
+     "rahul202/SG161222-RealVisXL_V4.0",
+     "iamrobotbear/Omost",
+     "AI-Journey2/MidjourneyTest",
+     "kasper-boy/T-T-I-VisXL",
+     "unknown2U/DALLE-4K",
+     "Sera-666/SG161222-RealVisXL_V4.0.Original",
+     "waloneai/WalOPhotoSt",
+     "santxe/Santxe6SKITTER-Diffusion80XX",
+     "LorD276/FunAIImageGenerator",
+     "BoobyBoobs/DiffuseCraft",
+     "NiranjanWaghmare/modelGen",
+     "seawolf2357/gini-avatar",
+     "cocktailpeanut/StoryDiffusion",
+     "ChrisJohnson111/test1",
+     "jtanner/StoryDiffusion",
+     "jacktheporsche/StoryDiffusion",
+     "ConceptaMAGIC/demo-text2video-storydiffusion",
+     "benskibenski/JingleSharkStories",
+     "Polaroid765/xyz",
+     "mberke11/content",
+     "shawn642/StoryDiffusion-main",
+     "mberke11/story",
+     "jasoncharles/StoryDiffusion",
+     "Vignesh455/Realistic-Generation",
+     "ronfe/oommoosssn",
+     "timedevv/image-generator-2k",
+     "immanuelzhu/StoryDiffusion",
+     "Severian/Omost",
+     "aforabbasi/DALLE-4K",
+     "kasper-boy/Text-to-Image-4K",
+     "topxai-stark/Midjourney",
+     "Imspungettinsukd/SG161222-RealVisXL_V4.0",
+     "superboy521/YOU-4K",
+     "jacktheporsche/RealVisV4",
+     "aatir/test_omo",
+     "InfomericaInc/LLM-image-text-high-resolution-custom-width",
+     "Neoolord/SG161222-RealVisXL_V4.0",
+     "kimmydeee/SG161222-RealVisXL_V4.0",
+     "iqra785/starfleet_DeckAdmiral",
+     "gaur3009/Image-Gen-Pro",
+     "dadaJI2232/Cat",
+     "unbrandedhuman/StableDiffusion24",
+     "vishnux/photorealistic_generator",
+     "yuvanelson/image_gen",
+     "yuvanelson/img",
+     "My-AI-Projects/txt2image",
+     "w1ms/novelo",
+     "bala0o8o0/Omost",
+     "cocktailpeanut/PhotoMaker-V2",
+     "eCoreAI/PhotoReal",
+     "vampayr/fluxSG161222-RealVisXL_V4.0",
+     "yliyli/EncoreStory",
+     "FlexTheAi/Flexstorydiff",
+     "TheWeirdo69/SG161222-RealVisXL_V4.0",
+     "FearmessTop1/DALLE-Fearmess",
+     "MohamedTalaat91/Photomaker-2B-Egypt",
+     "fantaxy/sola",
+     "MasterDee/Image-Gen-Pro",
+     "Rooc/PhotoMaker-V2",
+     "JoPmt/DiffuseCraft_tstng",
+     "RonYin/ron"
+    ],
+    "createdAt": "2024-02-12T16:20:30.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 2567463684
+     },
+     "total": 2567463684
+    },
+    "usedStorage": 27758849081
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/SG161222/RealVisXL_V4.0/resolve/26dfe44930964cd70d0a817b6d1cc945c130e38d/unet/diffusion_pytorch_model.fp16.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/SG161222/RealVisXL_V4.0/blob/26dfe44930964cd70d0a817b6d1cc945c130e38d/unet/diffusion_pytorch_model.fp16.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/SG161222/RealVisXL_V4.0/resolve/26dfe44930964cd70d0a817b6d1cc945c130e38d/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

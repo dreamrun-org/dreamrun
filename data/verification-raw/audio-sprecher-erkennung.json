@@ -1,0 +1,333 @@
+{
+ "stack": "audio-sprecher-erkennung",
+ "repo": "speechbrain/spkrec-ecapa-voxceleb",
+ "revision": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
+ "fetchedAt": "2026-12-03T21:59:42.389Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/speechbrain/spkrec-ecapa-voxceleb/tree/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "c79d72cc1197b4b32646fb55b18f4baf69a33dc1",
+     "size": 858,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "6023cecccb30eba7ed77fea84a9e47d334dd3a6c",
+     "size": 5377,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "d6f70f222826ea5490bfad657373af3d6d2a08ba",
+     "size": 5534328,
+     "lfs": {
+      "oid": "fd9e3634fe68bd0a427c95e354c0c677374f62b3f434e45b78599950d860d535",
+      "size": 5534328,
+      "pointerSize": 132
+     },
+     "xetHash": "68375f3bef5a0d19fe2ead1bfa3bcbf02e253ca7de8a72dd56cabdafc2395104",
+     "path": "classifier.ckpt"
+    },
+    {
+     "type": "file",
+     "oid": "2e8b3b4d97ae58d7daa78954a5c7f5b8abb42934",
+     "size": 51,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "8ba959669e5570dbbf8076bc6b8a79555a81d5c4",
+     "size": 83316686,
+     "lfs": {
+      "oid": "0575cb64845e6b9a10db9bcb74d5ac32b326b8dc90352671d345e2ee3d0126a2",
+      "size": 83316686,
+      "pointerSize": 133
+     },
+     "xetHash": "ed9dd7eecfc31c6d3ae8a40ffddc72eb46384afc894b362440ff84f267d67ef9",
+     "path": "embedding_model.ckpt"
+    },
+    {
+     "type": "file",
+     "oid": "2d5abbd526328179f0516569cb9ff5ddd289a1fc",
+     "size": 104390,
+     "path": "example1.wav"
+    },
+    {
+     "type": "file",
+     "oid": "a38e3061f91ba51b02b7ef4c5fd4d088659c183d",
+     "size": 39589,
+     "path": "example2.flac"
+    },
+    {
+     "type": "file",
+     "oid": "70e4cd0beb74ca08a2df9de6bd79d938670a4d15",
+     "size": 1919,
+     "path": "hyperparams.yaml"
+    },
+    {
+     "type": "file",
+     "oid": "72c6fa7b170cbfd169df5e09326cd97febdf086a",
+     "size": 128619,
+     "path": "label_encoder.txt"
+    },
+    {
+     "type": "file",
+     "oid": "1978c5e7f20d5ffd14c8a932a7e85a09816f3da9",
+     "size": 1921,
+     "path": "mean_var_norm_emb.ckpt"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/speechbrain/spkrec-ecapa-voxceleb?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "621ffdc136468d709f1807d3",
+    "id": "speechbrain/spkrec-ecapa-voxceleb",
+    "private": false,
+    "library_name": "speechbrain",
+    "tags": [
+     "speechbrain",
+     "embeddings",
+     "Speaker",
+     "Verification",
+     "Identification",
+     "pytorch",
+     "ECAPA",
+     "TDNN",
+     "en",
+     "dataset:voxceleb",
+     "arxiv:2106.04624",
+     "license:apache-2.0",
+     "region:us"
+    ],
+    "downloads": 2556504,
+    "likes": 366,
+    "modelId": "speechbrain/spkrec-ecapa-voxceleb",
+    "author": "speechbrain",
+    "sha": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
+    "lastModified": "2025-02-18T12:29:58.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "example_title": "VoxCeleb Speaker id10003",
+      "src": "https://cdn-media.huggingface.co/speech_samples/VoxCeleb1_00003.wav"
+     },
+     {
+      "example_title": "VoxCeleb Speaker id10004",
+      "src": "https://cdn-media.huggingface.co/speech_samples/VoxCeleb_00004.wav"
+     }
+    ],
+    "model-index": null,
+    "config": {
+     "speechbrain": {
+      "speechbrain_interface": "SpeakerRecognition"
+     }
+    },
+    "cardData": {
+     "language": "en",
+     "thumbnail": null,
+     "tags": [
+      "speechbrain",
+      "embeddings",
+      "Speaker",
+      "Verification",
+      "Identification",
+      "pytorch",
+      "ECAPA",
+      "TDNN"
+     ],
+     "license": "apache-2.0",
+     "datasets": [
+      "voxceleb"
+     ],
+     "metrics": [
+      "EER"
+     ],
+     "widget": [
+      {
+       "example_title": "VoxCeleb Speaker id10003",
+       "src": "https://cdn-media.huggingface.co/speech_samples/VoxCeleb1_00003.wav"
+      },
+      {
+       "example_title": "VoxCeleb Speaker id10004",
+       "src": "https://cdn-media.huggingface.co/speech_samples/VoxCeleb_00004.wav"
+      }
+     ]
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "classifier.ckpt"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "embedding_model.ckpt"
+     },
+     {
+      "rfilename": "example1.wav"
+     },
+     {
+      "rfilename": "example2.flac"
+     },
+     {
+      "rfilename": "hyperparams.yaml"
+     },
+     {
+      "rfilename": "label_encoder.txt"
+     },
+     {
+      "rfilename": "mean_var_norm_emb.ckpt"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "embedl/hfviewer",
+     "pupunpu/Jev-Interaction",
+     "Flux9665/MassivelyMultilingualTTS",
+     "jan-hq/Llama3.1-s-v0.2",
+     "dwarkesh/whisper-speaker-recognition",
+     "Flux9665/IMS-Toucan",
+     "salmanmapkar/audio-video-transcriber",
+     "ysharma/whisper-diarization",
+     "emanforhelp/model-pulse",
+     "Tonic/whisperspeech",
+     "Halfzipp/reachy_mini_megan",
+     "andyfe/Whisper_speaker_diarization2",
+     "eaysu/Voice_Similarity_Checker",
+     "sakasegawa/whisper-speaker-diarization-assign",
+     "marccgrau/whisper-asr-diarization",
+     "AIDHD/audio-video-transcriber",
+     "Flux9665/EnglishToucan",
+     "prathameshv07/Multilingual-Audio-Intelligence-System",
+     "sarinam/speaker-anonymization",
+     "yamashiro3/Whisper-gpt-voicescribe",
+     "MihaiHuggingFace/MassivelyMultilingualTTS",
+     "Flux9665/NeutralToucan",
+     "rakhlin/SpeechT5",
+     "Agents-MCP-Hackathon/Deepfake-Watchdog",
+     "yuAIDaren/Text-to-Speech-BG",
+     "sarinam/speaker-anonymization-gan",
+     "Amr453/Transcription",
+     "SoulAbi/whisper-audio-text-speaker-recognition",
+     "pedromsfaria/Whisper_Diariazacao",
+     "peb-peb/shravan",
+     "aegon-h/Speech-t5",
+     "Bindu36/Diarization",
+     "NorHsangPha/IMS-ToucanTTS",
+     "sachinsen1295/Transcribe_with_speaker",
+     "Nusri7/voice_comparison",
+     "Josejorgem/ECAPA-TDNN_Speaker_Verification",
+     "Agents-MCP-Hackathon/MCP-Hackathon-Deepfake-Watchdog",
+     "RudraKsh-00/voice-cloning-system",
+     "Trelis/tiron-meeting-transcriber",
+     "khanguyen/voice-password-app",
+     "spock74/whisper-speaker-diarization",
+     "ArtificialWF/Voice-Recognition",
+     "DataForGood/bechdelai-demo",
+     "kabita-choudhary/minutesofmeeting",
+     "maxwelljgordon/whisper-speaker",
+     "alexiserodriguez/whisper-transcription-app",
+     "giorgoskyriacou2009tv/MassivelyMultilingualTTS",
+     "abhishekkumar800/dubify",
+     "Gar2007/DeepFake-Demo",
+     "haoyue518/audio-separator",
+     "gumi8090/killer-voice",
+     "KunalGupta1212/voicekey",
+     "jeremymboe/avid-mm-embed-sim",
+     "junaid1232/deepfake",
+     "KunalGupta1212/Final-Product",
+     "etienne0114/vibeon-translator",
+     "M7jj/ECAPA-TDNN_Cosine_Similarity",
+     "amika-alankara/audio-extractor",
+     "mmrech/tater_reachy_standalone",
+     "Pranjal99/voicepay-HF",
+     "TTS-AGI/moss-voice-profiles",
+     "KnuckleHead1/VoiceDiary",
+     "devanshshar01/satyavoice-gpu",
+     "SohelK/voice-mom",
+     "Sandeep84/voice-comparison-studio",
+     "loganblack0/spacepipe-transcriber",
+     "TheComputerMan/IMS-Toucan-modified",
+     "ACLDemo/anon_demo",
+     "TomCallan/whisper-speaker-diarization",
+     "notydna/Voice-Recognition",
+     "igor-alexandrov/whisper-diarization",
+     "manosplitsis/whisper_video_diarization_subtitles",
+     "aim9061/sentiment-analysis",
+     "aiscientist/stt",
+     "eliteminer/tts-reference",
+     "arahrooh31/Coaching-Analysis",
+     "fffiloni/Whisper_speaker_diarization-clone",
+     "nisten/whispy_diarize",
+     "Staqt/Whisper_speaker_diarization",
+     "jduckles/test-diarize",
+     "Muyzaf/Speech-Diarization",
+     "Aashir01/WhisAI",
+     "jamie001/Solox_Whisper_speaker_diarization",
+     "Aditya02/Speech-Transcription-Diarization",
+     "remotewith/Mercer",
+     "remotewith/shravan",
+     "peb-peb/speaker-recognition",
+     "abhi99555/abhi",
+     "peb-peb/shravan_duplicate",
+     "MedSpeech/MedSpeechPro",
+     "Persival123/SpeakerDeriziationRepeat",
+     "williserdman/my-first-space-lol",
+     "Mohannad/rehab",
+     "xrainx0123/whisper-diarization",
+     "imampamuji/speaker_diarization",
+     "NicolasDenier/speech-to-speech-translation",
+     "andyfe/Whisper_speaker_diarization",
+     "akashkumarbtc/bluetick-sales-call-evaluator",
+     "dexxxed/whisper-speaker-recognition",
+     "irfan989/Audio_Summarization"
+    ],
+    "createdAt": "2022-03-02T23:29:05.000Z",
+    "usedStorage": 177636063
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb/resolve/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286/embedding_model.ckpt",
+   "magic": "zip",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "unavailable",
+    "detail": "Own scan could not read the pickle payload (ZIP-Ende nicht lesbar)",
+    "evidence": null,
+    "evidenceNote": "https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb/blob/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286/embedding_model.ckpt",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "tool=picklescan 1.0.4\nmagic=zip\nerror=ZIP-Ende nicht lesbar\nurl=https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb/resolve/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286/embedding_model.ckpt\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

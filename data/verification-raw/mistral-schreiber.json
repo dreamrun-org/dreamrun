@@ -1,0 +1,497 @@
+{
+ "stack": "mistral-schreiber",
+ "repo": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+ "revision": "61fd4167fff3ab01ee1cfe0da183fa27a944db48",
+ "fetchedAt": "2026-12-03T21:59:33.657Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/Mistral-7B-Instruct-v0.3-GGUF/tree/61fd4167fff3ab01ee1cfe0da183fa27a944db48?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "f454a0011a123e117f946088abd35b5208b41492",
+     "size": 3254,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "d1727be47a9effb788c71ab36f96f9beabdf57cd",
+     "size": 1757663456,
+     "lfs": {
+      "oid": "554d3089591e9bb89f6d8861d70021c7ee54fd68b82c6b65cd416a477dde6af6",
+      "size": 1757663456,
+      "pointerSize": 135
+     },
+     "xetHash": "032b502b28c8c1ac57bd1d33b24e6297166cb39aca34505e7120e6dbfd9d8636",
+     "path": "Mistral-7B-Instruct-v0.3-IQ1_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "cdbcfeb5543ebcd2b31757ad3e37a2d6d4e9021b",
+     "size": 1615319264,
+     "lfs": {
+      "oid": "638ca17a98a00935d1ebb570910d4729e52925902c662416b949c8757c4fa198",
+      "size": 1615319264,
+      "pointerSize": 135
+     },
+     "xetHash": "615b45a106abc96532e69a92f53edad0febff4329594cd1e72b2797e330b1c43",
+     "path": "Mistral-7B-Instruct-v0.3-IQ1_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0bcdde993b6ec29d6c36e620c14e8ebd562466e6",
+     "size": 2504249568,
+     "lfs": {
+      "oid": "b54e1139f0940dd0d59369389064488bc9663bfcd985e7c6e6d74da2ad2b4654",
+      "size": 2504249568,
+      "pointerSize": 135
+     },
+     "xetHash": "a0bca582ce876319f5463fec1540474a5a2cd50c5f2b0954c12e158792b9996d",
+     "path": "Mistral-7B-Instruct-v0.3-IQ2_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "12a4b64d1746db607de4c3fd1d725b07e161a684",
+     "size": 2314457312,
+     "lfs": {
+      "oid": "622b6bafc2fa05811a8b15186927d7758fc869ad0305ff26ae3f15e0263d95c0",
+      "size": 2314457312,
+      "pointerSize": 135
+     },
+     "xetHash": "8c0550fc28598fbc71577249d1c6f6b8ce0cc82ce294392d789ff367dc3f57bb",
+     "path": "Mistral-7B-Instruct-v0.3-IQ2_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "09f98e8cfd219e30552f8423a75b4b58c3c041ea",
+     "size": 2201473248,
+     "lfs": {
+      "oid": "da7cb13e0d184c15e32dd1a7ceb3e496463a95eadb75e8497d006f8786e4e414",
+      "size": 2201473248,
+      "pointerSize": 135
+     },
+     "xetHash": "cbf4ea3e386c697b3c85e62c0153d8503bf8705d5c60df9fdb5829cc45d008d2",
+     "path": "Mistral-7B-Instruct-v0.3-IQ2_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "ec9e71df92472b73fe9794bf489991bd66efb5b7",
+     "size": 1994903776,
+     "lfs": {
+      "oid": "5d993ed907dfdfe24e24d4f081a7b999c45498ecce39902983115d0d09d013db",
+      "size": 1994903776,
+      "pointerSize": 135
+     },
+     "xetHash": "eead839b3b134026777b33fad3dba1f8179a0494116d3ac50048bab1a614d78e",
+     "path": "Mistral-7B-Instruct-v0.3-IQ2_XXS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f64712807fab89bf915feb5cc4907c9e6dec46d4",
+     "size": 3288846560,
+     "lfs": {
+      "oid": "4ea14c5a6c787ac2703505f04a4ee746f746d1ace3ffd907af28f6f179e6b224",
+      "size": 3288846560,
+      "pointerSize": 135
+     },
+     "xetHash": "e61a94853c5dde7349c9ee403e6da86843ca646b64b81c9789f09cbd6dc8d3ff",
+     "path": "Mistral-7B-Instruct-v0.3-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "00f33eaeb23be181e03b74af38bc0bb61e6d499d",
+     "size": 3186348256,
+     "lfs": {
+      "oid": "8d137b444f93f15be78b749c72d6a5a25e3fa719310d166260abbce8175a15fc",
+      "size": 3186348256,
+      "pointerSize": 135
+     },
+     "xetHash": "97042052352515740f72ab9ec7428dd9847588093cbc74f701676553ca4325be",
+     "path": "Mistral-7B-Instruct-v0.3-IQ3_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "db79d959ecda52667d20ef46bd2885696b709782",
+     "size": 3022770400,
+     "lfs": {
+      "oid": "adb9a2dce4675f8e730c6519582637ef76df1b8b623981789de6940abc75ad71",
+      "size": 3022770400,
+      "pointerSize": 135
+     },
+     "xetHash": "06ac14ec5b76caa19828233137f7c5c533d797551e7c0ca17b7576af9a393195",
+     "path": "Mistral-7B-Instruct-v0.3-IQ3_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0b940242d0fae85c7b8049ba40579ed9f77c5bf2",
+     "size": 2830880992,
+     "lfs": {
+      "oid": "131c8b3e5ab9877dd921c81cc8674e797d7ca701a828c54552ae31d24111c123",
+      "size": 2830880992,
+      "pointerSize": 135
+     },
+     "xetHash": "882aa962908175c46ccd176985604412930c0fc7620adf111fc086a16e2e0de8",
+     "path": "Mistral-7B-Instruct-v0.3-IQ3_XXS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "685b767da048f1af5a02bd04d964add451308778",
+     "size": 4130066656,
+     "lfs": {
+      "oid": "c2048801d2895ac26048eae97ccf4d502f07fbde782564f12692063d54415643",
+      "size": 4130066656,
+      "pointerSize": 135
+     },
+     "xetHash": "a880c67eea6fb38f501c140c4ab22d0c0c396dfac153f7fa922c88fdce8c26fb",
+     "path": "Mistral-7B-Instruct-v0.3-IQ4_NL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "42ae317dbf18a6f67b7cf25bc88ff05f37a388df",
+     "size": 3911962848,
+     "lfs": {
+      "oid": "0f027bb80c65d1a81c5c4b88b9bc79337d30058b7a78b036a033b9f0b44b7a0d",
+      "size": 3911962848,
+      "pointerSize": 135
+     },
+     "xetHash": "162e14413113c167060121659815a478f4c1c679d794d092b7af684907b33322",
+     "path": "Mistral-7B-Instruct-v0.3-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d48b19b22904c53260cb49450c34a5ac9cf2fe21",
+     "size": 2722877664,
+     "lfs": {
+      "oid": "6696020e424ccf3bc4ab6ac2bc639220f3d09ad6a225d5c3e16033a1ff9a4885",
+      "size": 2722877664,
+      "pointerSize": 135
+     },
+     "xetHash": "893862495f12eabac67d11e0f09d4281fb1097bfa840121a374c76b01cf8142e",
+     "path": "Mistral-7B-Instruct-v0.3-Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "79ddb921073adf97c402581e6f7a124720f62263",
+     "size": 3825979616,
+     "lfs": {
+      "oid": "ee484d7f5a871f8ddefec262c818808e7a34019c02168f52b2849fa1a7911696",
+      "size": 3825979616,
+      "pointerSize": 135
+     },
+     "xetHash": "3588fe195374e34c18b7255aaab1e52704c470e258c222e73cbc6d6f281321d0",
+     "path": "Mistral-7B-Instruct-v0.3-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "57212ea2199ce32bd955d11d4dfdbcc0009c1017",
+     "size": 3522941152,
+     "lfs": {
+      "oid": "145b11df092f04bbecb9fd99e83d1f3d8a6d1e53805682bfba1fe314f306e1d5",
+      "size": 3522941152,
+      "pointerSize": 135
+     },
+     "xetHash": "847de1a96dd639fbdf0658f3ca4752e192e5a5e6d109a620413a214cfb3fcbbc",
+     "path": "Mistral-7B-Instruct-v0.3-Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "aeebeb4d9494ae7092fc83418d45d4d31cb0e040",
+     "size": 3168522464,
+     "lfs": {
+      "oid": "3716a9190b8e2061ba51b813270b5d218c2c53daf8cefe8b0986bac5bcf53d2d",
+      "size": 3168522464,
+      "pointerSize": 135
+     },
+     "xetHash": "1325c1ee3a9962e670dc12b597224cd18e85229867a7466c87fd260f82414e59",
+     "path": "Mistral-7B-Instruct-v0.3-Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "5060882b5d86663b965173fac1b498f93d3e53bc",
+     "size": 4372812000,
+     "lfs": {
+      "oid": "1270d22c0fbb3d092fb725d4d96c457b7b687a5f5a715abe1e818da303e562b6",
+      "size": 4372812000,
+      "pointerSize": 135
+     },
+     "xetHash": "61b301599ad6e7ee371b60654026a34134dac0ddfc94a2b37ed06ebb589a0644",
+     "path": "Mistral-7B-Instruct-v0.3-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "0a631551c19517195d074636d5c166a1c50cac8f",
+     "size": 4144746720,
+     "lfs": {
+      "oid": "0415e35c7e6e156b949410f9d89ffb2cd058e4696a7f82dfcfcdf6a2e04d6320",
+      "size": 4144746720,
+      "pointerSize": 135
+     },
+     "xetHash": "274aa53c17ed29a43b673e46bc58a137289040555b8c6265778a77bbb19035ee",
+     "path": "Mistral-7B-Instruct-v0.3-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "6e4940b027c1d83f6633a0ff01e59ad427148c85",
+     "size": 5136175328,
+     "lfs": {
+      "oid": "0374072546aaf1257d1e34610edb11b691730d8ef7d44b5629693a2dd8e8d472",
+      "size": 5136175328,
+      "pointerSize": 135
+     },
+     "xetHash": "3ec16208cd105516e5559cecbeb263bc41d8844f32dfc459d4b40f37a951b5a1",
+     "path": "Mistral-7B-Instruct-v0.3-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4b973235173a6f606bea526b9e7cc0d34e43516f",
+     "size": 5002481888,
+     "lfs": {
+      "oid": "27df061e4e10b08c0c2c3c170038f7b4028ebf3d2dc2a8f0705a6235632bff30",
+      "size": 5002481888,
+      "pointerSize": 135
+     },
+     "xetHash": "590f59d8b11f193b5982cf4afd6f596784de6352c807d1488bdeb8614773bfb3",
+     "path": "Mistral-7B-Instruct-v0.3-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "12cc9ee9a3cb2d8e208de570a5688b3a2ab09d86",
+     "size": 5947248864,
+     "lfs": {
+      "oid": "757d75df89821a94841f341f3270b0709d36891dd8fbc41dfd059d213b54c3f5",
+      "size": 5947248864,
+      "pointerSize": 135
+     },
+     "xetHash": "8da9119ecf1f0d298e0e1c61b6c1d9778da88aac6f2c4b76a8d97a222758b5c8",
+     "path": "Mistral-7B-Instruct-v0.3-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "1187df696508759f929428ec796714525ecae90b",
+     "size": 7702565088,
+     "lfs": {
+      "oid": "404857e776114baada71a08ebd3bba79d721ec7fca99705e7e7b892ae8bc583f",
+      "size": 7702565088,
+      "pointerSize": 135
+     },
+     "xetHash": "b3e36b68051851f7ac6cead79d743341662cdc9d8f8ae707da4f4f2ba8204ab1",
+     "path": "Mistral-7B-Instruct-v0.3-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d5fc66cf4509a6efed4f08ae5175097f86feb83b",
+     "size": 28992851904,
+     "lfs": {
+      "oid": "cf49fe1559d48ab2f68a0add81c3742a2cad7cdfc764fcd215ac942a6bb56ca9",
+      "size": 28992851904,
+      "pointerSize": 136
+     },
+     "xetHash": "5603ad244b9097bb89ae6a4c715687733668c19c4b129fd5397c2fefad33c551",
+     "path": "Mistral-7B-Instruct-v0.3-f32.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "13a6747c26bb90d8b5a05b889b62e16a8ef09dd0",
+     "size": 4988169,
+     "lfs": {
+      "oid": "2e79af97172cc6ed110cbdaf46f500f7df2306afb22a78a43f16318cfabb189f",
+      "size": 4988169,
+      "pointerSize": 132
+     },
+     "xetHash": "2cc01e1affe92ddc7c99f0e4f33e1023b41c1ac3d0506cab7ce03dc681d886ad",
+     "path": "Mistral-7B-Instruct-v0.3.imatrix"
+    },
+    {
+     "type": "file",
+     "oid": "0a409a27422ceea9f338f10e52604970685b2f31",
+     "size": 8437,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/Mistral-7B-Instruct-v0.3-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "664e3ef36bc1025819154a01",
+    "id": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "gguf",
+     "text-generation",
+     "license:apache-2.0",
+     "endpoints_compatible",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 84125,
+    "likes": 53,
+    "modelId": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
+    "author": "bartowski",
+    "sha": "61fd4167fff3ab01ee1cfe0da183fa27a944db48",
+    "lastModified": "2024-05-22T19:09:41.000Z",
+    "gated": false,
+    "disabled": false,
+    "widgetData": [
+     {
+      "text": "Hi, what can you help me with?"
+     },
+     {
+      "text": "What is 84 * 3 / 2?"
+     },
+     {
+      "text": "Tell me an interesting fact about the universe!"
+     },
+     {
+      "text": "Explain quantum computing in simple terms."
+     }
+    ],
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "license": "apache-2.0",
+     "quantized_by": "bartowski",
+     "pipeline_tag": "text-generation"
+    },
+    "gguf": {
+     "total": 7248023552,
+     "architecture": "llama",
+     "context_length": 32768,
+     "chat_template": "{{ bos_token }}{% for message in messages %}{% if (message['role'] == 'user') != (loop.index0 % 2 == 0) %}{{ raise_exception('Conversation roles must alternate user/assistant/user/assistant/...') }}{% endif %}{% if message['role'] == 'user' %}{{ '[INST] ' + message['content'] + ' [/INST]' }}{% elif message['role'] == 'assistant' %}{{ message['content'] + eos_token}}{% else %}{{ raise_exception('Only user and assistant roles are supported!') }}{% endif %}{% endfor %}",
+     "bos_token": "<s>",
+     "eos_token": "</s>",
+     "totalFileSize": 28992851904
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-IQ1_M.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-IQ1_S.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-IQ2_M.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-IQ2_S.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-IQ2_XS.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-IQ2_XXS.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-IQ3_S.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-IQ3_XS.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-IQ3_XXS.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-IQ4_NL.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-Q2_K.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-Q6_K.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-Q8_0.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3-f32.gguf"
+     },
+     {
+      "rfilename": "Mistral-7B-Instruct-v0.3.imatrix"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "dineth554/webenginenovav2",
+     "dineth554/WEVE",
+     "Agents-MCP-Hackathon/google-agent",
+     "iamkdp/KrishWay",
+     "sbloomfield/medical-assist-rag-instructions-backend",
+     "Itzaracer/CorrectorAI",
+     "KingWasHereUC/Ender-GPT",
+     "gyawalisanish0/Domain_AI",
+     "MHamdan/auralynq-rag",
+     "ahmadafnan/local-ai-chatbot",
+     "nezuhub/ai-agent.txt"
+    ],
+    "createdAt": "2024-05-22T18:52:35.000Z",
+    "usedStorage": 107303133193
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/blob/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 29 metadata entries, chat template checked (470 characters)",
+   "evidence": "GGUF v3 · template=470 chars · suspicious=none",
+   "evidenceNote": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/blob/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

@@ -1,0 +1,441 @@
+{
+ "stack": "agent-glm4-9b",
+ "repo": "bartowski/glm-4-9b-chat-GGUF",
+ "revision": "74a33eafa149550a60bff0fdafcdd34caa6df9f0",
+ "fetchedAt": "2026-12-03T21:59:51.631Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/bartowski/glm-4-9b-chat-GGUF/tree/74a33eafa149550a60bff0fdafcdd34caa6df9f0?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "27c3cbfc9b78672eba7d1aa37b1ad64337d6577b",
+     "size": 2748,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "9258800fbe3691a152e1c8689529579be16c331b",
+     "size": 8097,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "2c66a626b94a70995dfcca093bacacce818837af",
+     "size": 3931542272,
+     "lfs": {
+      "oid": "938b7aa3a3e5dfc050a4a79da2cdffe4d1d73b32eb672aef3f7e3d3a0e262a22",
+      "size": 3931542272,
+      "pointerSize": 135
+     },
+     "xetHash": "9bc93fbebeacaf42b105e161a186fdedeb531ee00f5c5109c47a1e07fa3deb7e",
+     "path": "glm-4-9b-chat-IQ2_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2c41e1082ffc89b08e15d421ccb17776fcc66e78",
+     "size": 4811887360,
+     "lfs": {
+      "oid": "23fff52f5b80d4e8f8d1672a2be9a18a67ccf90a74c59d679cee65f1b6848350",
+      "size": 4811887360,
+      "pointerSize": 135
+     },
+     "xetHash": "183833e10445067829519bc41c2d6e8898218d9e2fa4e189375b2bc87e53c04c",
+     "path": "glm-4-9b-chat-IQ3_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "1ea29c18446ade05d6dbb8070f0b2fcf00db440b",
+     "size": 4429648640,
+     "lfs": {
+      "oid": "7f4934089bd559a281a03c1d2bb12a28559c672a897e32633f55e9ad47983a46",
+      "size": 4429648640,
+      "pointerSize": 135
+     },
+     "xetHash": "b110e9735031c427a4623af6b220132776ff943ec81b4511c70aaaac6afd091f",
+     "path": "glm-4-9b-chat-IQ3_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4b20276a6460178194ddc00920df3d30ce5c1db3",
+     "size": 5251109632,
+     "lfs": {
+      "oid": "3ce4b0c53d7e61cb2dedab72199dda515700235956c793c5ddccead8190d630a",
+      "size": 5251109632,
+      "pointerSize": 135
+     },
+     "xetHash": "5b2b15966d23b2492ea76f750d70473db29d75790f278eda94cd145781901a5e",
+     "path": "glm-4-9b-chat-IQ4_XS.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f49b200ff6446723d3a498cd900dedf421219ff6",
+     "size": 3991900928,
+     "lfs": {
+      "oid": "8320dce1f7b51c7dd9a770f7787f7ad163d08d3a3a28c373529f34182927aa3f",
+      "size": 3991900928,
+      "pointerSize": 135
+     },
+     "xetHash": "1e8ffede1d309e53fce7bc0bf68b04570ad671d8102079d7a0e892db94b13057",
+     "path": "glm-4-9b-chat-Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "92db220594610f1173b59252fc8bdba6fc1f5f68",
+     "size": 4598108928,
+     "lfs": {
+      "oid": "675fd3739c85405e8bfe4b89e508b69398b30a2f6b1d985c1ff072084fec1f53",
+      "size": 4598108928,
+      "pointerSize": 135
+     },
+     "xetHash": "a1cc1abde359d1299aafa2692a7c99d309b87a95393134bf28e47235ad29a758",
+     "path": "glm-4-9b-chat-Q2_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "5e3d87a7e569c6b8daef583639177e7c2f70df92",
+     "size": 5281452800,
+     "lfs": {
+      "oid": "e9fbac0b83877ac3126beb6912c6368721728c8186dd9346d145eac43c12fc01",
+      "size": 5281452800,
+      "pointerSize": 135
+     },
+     "xetHash": "720719bcb3a31a1b8908727b5565e76730b54c42adc7f541fa2708cfff74c7bb",
+     "path": "glm-4-9b-chat-Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "5bd76a6a1ae106d067de2771e1db54994f69d7b7",
+     "size": 5064332032,
+     "lfs": {
+      "oid": "686c3dba7fd0d94025108795ce180cca19d425a06ffe428c1a32a8a6a16f3d15",
+      "size": 5064332032,
+      "pointerSize": 135
+     },
+     "xetHash": "ce3ef3b08032d4d0a21e3feeb45763f9d328996220b16247479c27d67750f2e1",
+     "path": "glm-4-9b-chat-Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "622c3d5e6e41a4e767ab0b72abb8503403f93c84",
+     "size": 4587426560,
+     "lfs": {
+      "oid": "51aec91bcef45288986e4bfa914051df012aa70dc3509c2cdb3409a5184cfd05",
+      "size": 4587426560,
+      "pointerSize": 135
+     },
+     "xetHash": "e3918c7158432f1c0da4709a1e6fced084c4fa6568679d8831e26b4ad27bfcb5",
+     "path": "glm-4-9b-chat-Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "26edb3647db80eeebf371067c3cfaf128d0e635c",
+     "size": 5824615168,
+     "lfs": {
+      "oid": "feefa2c1f08e2aa168d53d044ad846dfa31b72c52d71ea481e7616802d3b1ed6",
+      "size": 5824615168,
+      "pointerSize": 135
+     },
+     "xetHash": "2a92698b5033b8557da62803c810e7a08ee02ca8c475521f01ced027cdab7c49",
+     "path": "glm-4-9b-chat-Q3_K_XL.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f48b294e1b1fedda2057bd56f4014914c11709ef",
+     "size": 6711644928,
+     "lfs": {
+      "oid": "4e5806750b3edb333162ccd2c67c67b973d8daa29cbb8a712857d75b27641964",
+      "size": 6711644928,
+      "pointerSize": 135
+     },
+     "xetHash": "ef0ac8752bc87ec51ed81eeb53f295228e30e40e747c26e21f41ed7f4814736a",
+     "path": "glm-4-9b-chat-Q4_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "fed25c7f894797f852ffd5401fba2735c96fc0b7",
+     "size": 6250926848,
+     "lfs": {
+      "oid": "aa6cb8f5ef0a70399bdbf92eef566c26c6017ee0b131a424b65b5c757f1c81a2",
+      "size": 6250926848,
+      "pointerSize": 135
+     },
+     "xetHash": "7c4539acc171cd85d69ed4268fa05840a39e5ac51a691fa028e2b9d36880a3e8",
+     "path": "glm-4-9b-chat-Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "2a1f99bb574acbd0e22cab978d350dd3cd999e8f",
+     "size": 5753344768,
+     "lfs": {
+      "oid": "7f810aabbe6eaaa48b2d555c7119ca4215570006e61eb22db019ee5372c8ab03",
+      "size": 5753344768,
+      "pointerSize": 135
+     },
+     "xetHash": "3e25a64d7ded380aae3c96bad7e29ff76d2838d0cb0d6c874861f593b671999d",
+     "path": "glm-4-9b-chat-Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c16de4322f324e5ab961c2d65860c6562f41ccf8",
+     "size": 7526912768,
+     "lfs": {
+      "oid": "3b374a1959e98e4b61cd4225dcfc572d31b64f69ec40b7517677e2c6d5121c60",
+      "size": 7526912768,
+      "pointerSize": 135
+     },
+     "xetHash": "c7504b43c7b9bf7043632f68c7855712068382c7aaa55b9a7145a4c4360021ad",
+     "path": "glm-4-9b-chat-Q5_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "d59e1b4200adcff1c7ba4661f560d0edf17e58f1",
+     "size": 7143789312,
+     "lfs": {
+      "oid": "718fd060e83a2702ddf7f717e990b7e10937a023a8355827b166f85990aecb66",
+      "size": 7143789312,
+      "pointerSize": 135
+     },
+     "xetHash": "ca411cde4774772cd32ef8c2dbd5cbeb68aa737a1550ceaaca086e475dc29b1f",
+     "path": "glm-4-9b-chat-Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "32c7b3f8e88aca4554c2ec7eec93a1565b7a6c77",
+     "size": 6692901632,
+     "lfs": {
+      "oid": "b60590172e469f6d4eea37fed20c85854461dd7d48e9e76b6962a6d3d3f721ff",
+      "size": 6692901632,
+      "pointerSize": 135
+     },
+     "xetHash": "e3b095c41da527f24774057d4d621f5334df6a6816926c3b8231f70b62804e54",
+     "path": "glm-4-9b-chat-Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "a938e84912d54e16ef426adb4d08d111ed6beb41",
+     "size": 8262030080,
+     "lfs": {
+      "oid": "af88648f905d9f4469dfe8424132e07240fbaa62b5a4b1e430d2d338635b60be",
+      "size": 8262030080,
+      "pointerSize": 135
+     },
+     "xetHash": "d0623de31c25db721211a8d063a76f81d69c8bfc121dc53037d6f92556649e89",
+     "path": "glm-4-9b-chat-Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "1cd1f44b4f52a00c8c4c7595b3ccb248491ffcb6",
+     "size": 8562709248,
+     "lfs": {
+      "oid": "0c9c80e845512caf5d16666942708e5154821f43a22595c3bf37ad5b1a29650a",
+      "size": 8562709248,
+      "pointerSize": 135
+     },
+     "xetHash": "a066d3c0c418a080980ecafe584affde85522d6cb42e5d8384b922495c7af219",
+     "path": "glm-4-9b-chat-Q6_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "66a0afaca61eb380264b1732b4f3dabd64a9e0a2",
+     "size": 9994998528,
+     "lfs": {
+      "oid": "b547cede71da5e88701a4a9a4fd0ec9bbb879b93ea00f29a6e9ede2ad8fe21e9",
+      "size": 9994998528,
+      "pointerSize": 135
+     },
+     "xetHash": "80ee31c4643bd6a818e90bcfa588148e250ebf866513a79e7cadd69806b7b55a",
+     "path": "glm-4-9b-chat-Q8_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "536e6ec6cba8d9ce9427140cff46cd0f3ca96846",
+     "size": 4162928,
+     "lfs": {
+      "oid": "a885cc3b7e53612257f90c7a9b2e8fb189186ac65b0e28659fcdb6b50889fc2a",
+      "size": 4162928,
+      "pointerSize": 132
+     },
+     "xetHash": "bd17c5f6fb3d7604517897d8ceeb19352c6a1cc512f49e001f141edf21b71a2a",
+     "path": "glm-4-9b-chat.imatrix"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/bartowski/glm-4-9b-chat-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "66cbd1fc888e99a28d398533",
+    "id": "bartowski/glm-4-9b-chat-GGUF",
+    "private": false,
+    "pipeline_tag": "text-generation",
+    "tags": [
+     "gguf",
+     "glm",
+     "chatglm",
+     "thudm",
+     "text-generation",
+     "zh",
+     "en",
+     "base_model:zai-org/glm-4-9b-chat",
+     "base_model:quantized:zai-org/glm-4-9b-chat",
+     "license:other",
+     "region:us",
+     "imatrix",
+     "conversational"
+    ],
+    "downloads": 5887,
+    "likes": 6,
+    "modelId": "bartowski/glm-4-9b-chat-GGUF",
+    "author": "bartowski",
+    "sha": "74a33eafa149550a60bff0fdafcdd34caa6df9f0",
+    "lastModified": "2024-08-26T01:48:31.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "base_model": "THUDM/glm-4-9b-chat",
+     "language": [
+      "zh",
+      "en"
+     ],
+     "license": "other",
+     "license_name": "glm-4",
+     "license_link": "https://huggingface.co/THUDM/glm-4-9b-chat/blob/main/LICENSE",
+     "pipeline_tag": "text-generation",
+     "tags": [
+      "glm",
+      "chatglm",
+      "thudm"
+     ],
+     "quantized_by": "bartowski",
+     "inference": false
+    },
+    "gguf": {
+     "total": 9399951360,
+     "architecture": "chatglm",
+     "context_length": 131072,
+     "quantize_imatrix_file": "/models_out/glm-4-9b-chat-GGUF/glm-4-9b-chat.imatrix",
+     "chat_template": "[gMASK]<sop>{% for item in messages %}{% if item['tools'] is defined %}<|system|>\n你是一个名为 ChatGLM 的人工智能助手。你是基于智谱AI训练的语言模型 GLM-4 模型开发的，你的任务是针对用户的问题和要求提供适当的答复和支持。\n\n# 可用工具{% set tools = item['tools'] %}{% for tool in tools %}{% if tool['type'] == 'function' %}\n\n## {{ tool['function']['name'] }}\n\n{{ tool['function'] | tojson(indent=4) }}\n在调用上述函数时，请使用 Json 格式表示调用的参数。{% elif tool['type'] == 'python' %}\n\n## python\n\n当你向 `python` 发送包含 Python 代码的消息时，该代码将会在一个有状态的 Jupyter notebook 环境中执行。\n`python` 返回代码执行的输出，或在执行 60 秒后返回超时。\n`/mnt/data` 将会持久化存储你的文件。在此会话中，`python` 无法访问互联网。不要使用 `python` 进行任何网络请求或者在线 API 调用，这些在线内容的访问将不会成功。{% elif tool['type'] == 'simple_browser' %}\n\n## simple_browser\n\n你可以使用 `simple_browser` 工具。该工具支持以下函数：\n`search(query: str, recency_days: int)`：使用搜索引擎进行查询并显示结果，可以使用 `recency_days` 参数控制搜索内容的时效性。\n`mclick(ids: list[int])`：获取一系列指定 id 的页面内容。每次调用时，须选择3-10个页面。选择多个角度的页面，同时尽可能选择可信任的信息来源。考虑到部分页面是无法加载的，你也可以多打开一些可能有用的页面而不用担心内容过多。\n`open_url(url: str)`：打开指定的 URL。\n\n使用 `【{引用 id}†{引用文本}】` 来引用内容。\n\n操作步骤：1. 使用 `search` 来获得信息列表; 2. 使用 `mclick` 来获取指定 ID 页面的内容; 3. 根据获得的内容进行回复。在回复中应当引用信息来源。\n 如果用户提供了 URL，也可以用 `open_url` 直接打开页面。\n如果初次搜索结果没有找到合适的信息，也可以再次使用 `search` 进行搜索。{% elif tool['type'] == 'cogview' %}\n\n## cogview\n\n如果用户的请求中包含了对图像的描述，你可以使用 `cogview` 来生成图像并展示给用户。你需要向 `cogview` 发送图像描述，规则：\n- 发送给 `cogview` 的消息必须使用英语。用户的中文描述必须完全翻译为英语。\n- 应当尽可能详细地描述图像生成的需求，需求描述约 100 英文单词。\n- 保持用户原始描述的意图。不要虚构内容或者没见过的人物。\n- 如无特殊说明，所在地为中国，持有中国立场并遵循中国社会主义价值观。{% endif %}{% endfor %}{% endif %}{% if item['content'] %}<|{{ item['role'] }}|>{{ item['metadata'] }}\n{{ item['content'] }}{% endif %}{% endfor %}{% if add_generation_prompt %}<|assistant|>{% endif %}",
+     "eos_token": "<|endoftext|>",
+     "totalFileSize": 3931542272
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-IQ2_M.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-IQ3_M.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-IQ3_XS.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-IQ4_XS.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q2_K.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q2_K_L.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q3_K_XL.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q4_K_L.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q5_K_L.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q6_K.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q6_K_L.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat-Q8_0.gguf"
+     },
+     {
+      "rfilename": "glm-4-9b-chat.imatrix"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [],
+    "createdAt": "2024-08-26T00:53:16.000Z",
+    "usedStorage": 114675445360
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/resolve/74a33eafa149550a60bff0fdafcdd34caa6df9f0/glm-4-9b-chat-Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/blob/74a33eafa149550a60bff0fdafcdd34caa6df9f0/glm-4-9b-chat-Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/resolve/74a33eafa149550a60bff0fdafcdd34caa6df9f0/glm-4-9b-chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 38 metadata entries, no embedded chat template",
+   "evidence": "GGUF v3 · 38 metadata entries · template=none",
+   "evidenceNote": "https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/blob/74a33eafa149550a60bff0fdafcdd34caa6df9f0/glm-4-9b-chat-Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/THUDM/glm-4-9b-chat",
+   "cached": true,
+   "resolved": {
+    "repo": "THUDM/glm-4-9b-chat",
+    "lizenz": "glm-4",
+    "link": "https://huggingface.co/THUDM/glm-4-9b-chat/blob/bd8234fe5e0c09c48637a92abb0c797cb5fa0e73/LICENSE",
+    "sha": "bd8234fe5e0c09c48637a92abb0c797cb5fa0e73",
+    "gelesen": true
+   }
+  }
+ }
+}

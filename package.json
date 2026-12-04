@@ -1,0 +1,33 @@
+{
+  "name": "dream-community",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "predev": "node scripts/bundles.mjs",
+    "build": "next build",
+    "prebuild": "node scripts/bundles.mjs",
+    "manifests:validate": "node scripts/validate-manifests.mjs",
+    "manifests:format": "node scripts/format-manifests.mjs --check",
+    "i18n:check": "node scripts/check-i18n.mjs"
+  },
+  "dependencies": {
+    "@fontsource/nunito": "^5.2.6",
+    "@freebuff/auth": "^0.1.0",
+    "lucide-react": "^0.468.0",
+    "next": "^16",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  },
+  "devDependencies": {
+    "@opennextjs/cloudflare": "1.20.12",
+    "@tailwindcss/postcss": "^4.1.0",
+    "@types/node": "^22.0.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "tailwindcss": "^4.1.0",
+    "typescript": "^5.0.0",
+    "yaml": "^2.9.1",
+    "wrangler": "4.148.0"
+  }
+}

@@ -1,0 +1,503 @@
+{
+ "stack": "bild-openjourney-v4",
+ "repo": "prompthero/openjourney-v4",
+ "revision": "b195ed2d503f3eb29637050a886d77bd81d35f0e",
+ "fetchedAt": "2026-12-03T21:59:38.868Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/prompthero/openjourney-v4/tree/b195ed2d503f3eb29637050a886d77bd81d35f0e?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "aa536c4ea18073388b5b0bc791057a7296a00398",
+     "size": 0,
+     "path": "feature_extractor"
+    },
+    {
+     "type": "directory",
+     "oid": "65aef9d787e5557373fdf714d6c34d4fcdd70440",
+     "size": 0,
+     "path": "safety_checker"
+    },
+    {
+     "type": "directory",
+     "oid": "7ff9bc5f532d9432007b3ba68f0dcfcf11fd82f6",
+     "size": 0,
+     "path": "scheduler"
+    },
+    {
+     "type": "directory",
+     "oid": "7729b98adce706f079d42f4ee542c10f13ac48a8",
+     "size": 0,
+     "path": "text_encoder"
+    },
+    {
+     "type": "directory",
+     "oid": "cda83a0968a0aaa3e2c19f239edb9b1b1ebb4a97",
+     "size": 0,
+     "path": "tokenizer"
+    },
+    {
+     "type": "directory",
+     "oid": "a0ecda71c06b1b4596643bf808880452f86ed1db",
+     "size": 0,
+     "path": "unet"
+    },
+    {
+     "type": "directory",
+     "oid": "158b40fb12069a090169c490284ef2a47880b129",
+     "size": 0,
+     "path": "vae"
+    },
+    {
+     "type": "file",
+     "oid": "55baaf5e977b87cc847e6cf4c8b830013a098d85",
+     "size": 618,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "3b0baa7521d8cc6847ca69e4e53dec7724d559fc",
+     "size": 981,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "e0675735fd0052745f2f7b7291e4aa7859389998",
+     "size": 520,
+     "path": "feature_extractor/preprocessor_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d3d7c1e8c3e78eeb1640b8e2041ee256e24c9ee1",
+     "size": 582,
+     "path": "model_index.json"
+    },
+    {
+     "type": "file",
+     "oid": "eb989f5a6a01031d262835c97d01912a330eb13f",
+     "size": 2132910209,
+     "lfs": {
+      "oid": "02e37aad9f74f574808ad456043b89e8c6b24e22828743fcf002168f76493d9b",
+      "size": 2132910209,
+      "pointerSize": 135
+     },
+     "xetHash": "24d52b2d413d91daa2a5ccb6e45405a23d2c4f15da936e316f8001e997b06f52",
+     "path": "openjourney-v4.ckpt"
+    },
+    {
+     "type": "file",
+     "oid": "f357c0fbef14f47ee765d1edf9240a1207d4f5ec",
+     "size": 4533,
+     "path": "safety_checker/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "6da99e10f8a250dbfa0c2adea131364d3c897ac5",
+     "size": 1215981830,
+     "lfs": {
+      "oid": "9d6a233ff6fd5ccb9f76fd99618d73369c52dd3d8222376384d0e601911089e8",
+      "size": 1215981830,
+      "pointerSize": 135
+     },
+     "xetHash": "3e6084a7831fd989ab9e7a6a88745fce55823b69b6ea6832ff6c5cc08fee958f",
+     "path": "safety_checker/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "c8835557a0d3af583cb06c7c154b7e54a069c41d",
+     "size": 1216064769,
+     "lfs": {
+      "oid": "16d28f2b37109f222cdc33620fdd262102ac32112be0352a7f77e9614b35a394",
+      "size": 1216064769,
+      "pointerSize": 135
+     },
+     "xetHash": "dae2b9c11da7fdd8e5538e85a207eb6867e15e7bb9145110161c85345cf7f83a",
+     "path": "safety_checker/pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "70d55e3e9679f41cbc66222831b38d5abce683dd",
+     "size": 465,
+     "path": "scheduler/scheduler_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "204c1f4102c4c49fc9f585073d43c7df7f5dda18",
+     "size": 602,
+     "path": "text_encoder/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "b60ec6bf0e596fe4e899319dc207111356850cef",
+     "size": 492265874,
+     "lfs": {
+      "oid": "94137adceaf0637d2001e12815408e6b3b4be8026110e7b3c7453b7c44db1ce6",
+      "size": 492265874,
+      "pointerSize": 134
+     },
+     "xetHash": "49c72f30c89c0b3fe0d1499e0719bf1965bede4d4398007461e92c2f80aabadf",
+     "path": "text_encoder/model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "52021832aa78ab6e8083508a372fa3b8d8b892a4",
+     "size": 492307041,
+     "lfs": {
+      "oid": "10a7e470bf9dcee2628823009d05535c1e4187ec84bea9f3b85505a952306358",
+      "size": 492307041,
+      "pointerSize": 134
+     },
+     "xetHash": "79e781d26780403311a0a7d4f5e290ef8d7380ef011455a37d3990cc3a983492",
+     "path": "text_encoder/pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "76e821f1b6f0a9709293c3b6b51ed90980b3166b",
+     "size": 524619,
+     "path": "tokenizer/merges.txt"
+    },
+    {
+     "type": "file",
+     "oid": "2c2130b544c0c5a72d5d00da071ba130a9800fb2",
+     "size": 472,
+     "path": "tokenizer/special_tokens_map.json"
+    },
+    {
+     "type": "file",
+     "oid": "3baf9da0bd70a98f4d11b784d094285246e2cc19",
+     "size": 755,
+     "path": "tokenizer/tokenizer_config.json"
+    },
+    {
+     "type": "file",
+     "oid": "469be27c5c010538f845f518c4f5e8574c78f7c8",
+     "size": 1059962,
+     "path": "tokenizer/vocab.json"
+    },
+    {
+     "type": "file",
+     "oid": "97ad8ae41558473f5b0427b8584b2c6b0e7f8963",
+     "size": 1244,
+     "path": "unet/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "c85b2f6bfdd57068eee0238ee745326d2c9e0c89",
+     "size": 3438366373,
+     "lfs": {
+      "oid": "c95a09ddc504c0175cd5d24539ba45d154b02d47dc69f1682711c39034ef1fd0",
+      "size": 3438366373,
+      "pointerSize": 135
+     },
+     "xetHash": "50d1bf549bb7d9e039d4cae8d781c67baeec33c2437eb13e810185a1a2481ec1",
+     "path": "unet/diffusion_pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "2dd5554447831ecfdf7447bcc370f4d78f719bcc",
+     "size": 3438167540,
+     "lfs": {
+      "oid": "5e9d371c67da8911865895914f993775a06e3b5f3a2e721e8977abdf33d8cee7",
+      "size": 3438167540,
+      "pointerSize": 135
+     },
+     "xetHash": "48e36298e37e8b30cf377b1a323f2b3afafefe330913dfca7c0f1ed7b8b38616",
+     "path": "unet/diffusion_pytorch_model.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "2ba4f3934d1c221f0a20cbf4f34e43b21450f05a",
+     "size": 610,
+     "path": "vae/config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d2343d78b33ac03dade1d525538b02b130d0a3a0",
+     "size": 334711857,
+     "lfs": {
+      "oid": "dcf4507d99b88db73f3916e2a20169fe74ada6b5582e9af56cfa80f5f3141765",
+      "size": 334711857,
+      "pointerSize": 134
+     },
+     "xetHash": "475785fdc9f216675c26221c62892c0e0d03a53c3e205678a5f38ce12fed8eaf",
+     "path": "vae/diffusion_pytorch_model.bin"
+    },
+    {
+     "type": "file",
+     "oid": "cfcefbc452a7ba33b8c82b2a05c8615d90db0d75",
+     "size": 334643276,
+     "lfs": {
+      "oid": "55ad9628530430eed28c01dcf3c971a29ffe5d657856cb054728b6c956da3037",
+      "size": 334643276,
+      "pointerSize": 134
+     },
+     "xetHash": "ab434d9f36b1d2cb91777c8c4b5828dddef9ca5a69c83434c61c002adf6413b7",
+     "path": "vae/diffusion_pytorch_model.safetensors"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/prompthero/openjourney-v4?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "63961573185ff1b6d606b84d",
+    "id": "prompthero/openjourney-v4",
+    "private": false,
+    "pipeline_tag": "text-to-image",
+    "library_name": "diffusers",
+    "tags": [
+     "diffusers",
+     "safetensors",
+     "stable-diffusion",
+     "text-to-image",
+     "license:creativeml-openrail-m",
+     "endpoints_compatible",
+     "diffusers:StableDiffusionPipeline",
+     "region:us"
+    ],
+    "downloads": 1187,
+    "likes": 1253,
+    "modelId": "prompthero/openjourney-v4",
+    "author": "prompthero",
+    "sha": "b195ed2d503f3eb29637050a886d77bd81d35f0e",
+    "lastModified": "2023-05-15T22:41:59.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "diffusers": {
+      "_class_name": "StableDiffusionPipeline"
+     }
+    },
+    "cardData": {
+     "license": "creativeml-openrail-m",
+     "tags": [
+      "stable-diffusion",
+      "text-to-image"
+     ],
+     "pinned": true
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "feature_extractor/preprocessor_config.json"
+     },
+     {
+      "rfilename": "model_index.json"
+     },
+     {
+      "rfilename": "openjourney-v4.ckpt"
+     },
+     {
+      "rfilename": "safety_checker/config.json"
+     },
+     {
+      "rfilename": "safety_checker/model.safetensors"
+     },
+     {
+      "rfilename": "safety_checker/pytorch_model.bin"
+     },
+     {
+      "rfilename": "scheduler/scheduler_config.json"
+     },
+     {
+      "rfilename": "text_encoder/config.json"
+     },
+     {
+      "rfilename": "text_encoder/model.safetensors"
+     },
+     {
+      "rfilename": "text_encoder/pytorch_model.bin"
+     },
+     {
+      "rfilename": "tokenizer/merges.txt"
+     },
+     {
+      "rfilename": "tokenizer/special_tokens_map.json"
+     },
+     {
+      "rfilename": "tokenizer/tokenizer_config.json"
+     },
+     {
+      "rfilename": "tokenizer/vocab.json"
+     },
+     {
+      "rfilename": "unet/config.json"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.bin"
+     },
+     {
+      "rfilename": "unet/diffusion_pytorch_model.safetensors"
+     },
+     {
+      "rfilename": "vae/config.json"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.bin"
+     },
+     {
+      "rfilename": "vae/diffusion_pytorch_model.safetensors"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": [
+      {
+       "path": "openjourney-v4.ckpt",
+       "level": "error"
+      },
+      {
+       "path": "text_encoder/model.safetensors",
+       "level": "error"
+      }
+     ]
+    },
+    "spaces": [
+     "kadirnar/Video-Diffusion-WebUI",
+     "ennov8ion/3dart-Models",
+     "PartyPlus/PornGen",
+     "ennov8ion/comicbook-models",
+     "diffusionai/ImgGenerator",
+     "SUPERSHANKY/Finetuned_Diffusion_Max",
+     "yuan2023/Stable-Diffusion-ControlNet-WebUI",
+     "miittnnss/play-with-sd-models",
+     "Nymbo/PornGen",
+     "shi-labs/Smooth-Diffusion",
+     "mindtube/Diffusion50XX",
+     "JoPmt/Multi-SD_Cntrl_Cny_Pse_Img2Img",
+     "Omnibus/Video-Diffusion-WebUI",
+     "totalbogus/prompthero-openjourney-v4",
+     "duchaba/sd_prompt_helper",
+     "ennov8ion/stablediffusion-models",
+     "JoPmt/Vid2Vid_Cntrl_Canny_Multi_SD",
+     "JoPmt/Img2Img_SD_Control_Canny_Pose_Multi",
+     "majedk01/Text2Image-IMAGINE",
+     "NeuroModern/MidJourney-SD-finetune",
+     "ennov8ion/Scifi-Models",
+     "ennov8ion/semirealistic-models",
+     "ennov8ion/dreamlike-models",
+     "ennov8ion/FantasyArt-Models",
+     "OsituKengere/Sauti-Midjourney",
+     "noes14155/img_All_models",
+     "ennov8ion/500models",
+     "AnimeStudio/anime-models",
+     "xuanzang/prompthero-openjourney-v2",
+     "Dao3/Top-20-Models",
+     "VincentZB/Stable-Diffusion-ControlNet-WebUI",
+     "Omnibus/game-test",
+     "SHOOL45/ImgGen",
+     "ichsanbhrd/ImgGenerator",
+     "Ntdeseb/ntia",
+     "Harshveer/Finetuned_Diffusion_Max",
+     "rzzgate/Stable-Diffusion-ControlNet-WebUI",
+     "mindtube/maximum_multiplier_places",
+     "animeartstudio/AnimeArtmodels2",
+     "animeartstudio/ArtModels",
+     "animeartstudio/AnimeModels",
+     "pikto/Elite-Scifi-Models",
+     "EmRa228/Image-Models-Test1001",
+     "mixcard/prompthero-openjourney-v4",
+     "ennov8ion/anime-models",
+     "Omnibus/Social-Card-Maker-DL",
+     "PixelistStudio/3dart-Models",
+     "JoPmt/Txt2Img_SD_LORA_MixMatch_Multi",
+     "Nymbo/Social-Card-Maker-DL",
+     "BwayKC/prompthero-openjourney-v2",
+     "wongchaerim/prompthero-openjourney-v2v3",
+     "achajon/prompthero-openjourney-v2",
+     "CrabApple/prompthero-openjourney-v2",
+     "Gallifraid/prompthero-openjourney-v2",
+     "ivanmeyer/Finetuned_Diffusion_Max",
+     "Karumoon/test007",
+     "xp3857/ph-oj-2",
+     "ygtrfed/pp-web-ui",
+     "lychees/Stable-Diffusion-ControlNet-WebUI",
+     "sidhusmart/prompthero-openjourney-v4",
+     "tenhulek/prompthero-openjourney-v4",
+     "WatchOutForMike/Character",
+     "samle/prompthero-openjourney-v4",
+     "CillySu/prompthero-openjourney-v4",
+     "itacaiunas/gerador-imagens",
+     "cloudwp/Top-20-Diffusion",
+     "LLxD/prompthero-openjourney-v4",
+     "Yarumo/prompthero-openjourney-v4",
+     "Shad0ws/ImageModelTestEnvironment",
+     "ennov8ion/Landscapes-models",
+     "sohoso/anime348756",
+     "kbora/minerva-generate-docker",
+     "HarisAli-007/Image-generation",
+     "ennov8ion/art-models",
+     "ennov8ion/photo-models",
+     "ennov8ion/art-multi",
+     "vih-v/x_mod",
+     "Omnibus/top-20-diffusion",
+     "nzkashan/prompthero-openjourney-v4",
+     "PeepDaSlan9/prompthero-openjourney-v4",
+     "johann22/chat-diffusion",
+     "Araeynn/lyre",
+     "Araeynn/Luminary-Yarn-of-Robotic-Excellence",
+     "K00B404/generate_many_models",
+     "jmalaynas/Enas",
+     "mirun23/ai-yt-factory-backend",
+     "Hexequin/openjourney-v2",
+     "digy/prompthero-openjourney-v2",
+     "roseyai/prompthero-openjourney-v2",
+     "idirectork/prompthero-openjourney-v2",
+     "pashaigood/prompthero-openjourney-v2",
+     "princelros/prompthero-openjourney-v2",
+     "ismot/11t1",
+     "CyberCat404/prompthero-openjourney-v2",
+     "beratcmn/prompthero-openjourney-v2",
+     "jjwwcc/prompthero-openjourney-v2",
+     "Whitescar/prompthero-openjourney-v2",
+     "jeroen-n-n/prompthero-openjourney-v2",
+     "tjpulwy/prompthero-openjourney-v2",
+     "Anon240/prompthero-openjourney-v2"
+    ],
+    "createdAt": "2022-12-11T17:37:55.000Z",
+    "safetensors": {
+     "parameters": {
+      "F32": 859520964
+     },
+     "total": 859520964
+    },
+    "usedStorage": 67770573355
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/prompthero/openjourney-v4/resolve/b195ed2d503f3eb29637050a886d77bd81d35f0e/unet/diffusion_pytorch_model.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/prompthero/openjourney-v4/blob/b195ed2d503f3eb29637050a886d77bd81d35f0e/unet/diffusion_pytorch_model.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/prompthero/openjourney-v4/resolve/b195ed2d503f3eb29637050a886d77bd81d35f0e/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

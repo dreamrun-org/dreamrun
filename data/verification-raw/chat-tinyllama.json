@@ -1,0 +1,435 @@
+{
+ "stack": "chat-tinyllama",
+ "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+ "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+ "fetchedAt": "2026-12-03T21:59:31.838Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF/tree/52e7645ba7c309695bec7ac98f4f005b139cf465?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "file",
+     "oid": "d62b0fdde7f4bfc3028db00eca61c81f3289a8e0",
+     "size": 2385,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "a4ea30cb78856439b9551d32d5d84a231903ec71",
+     "size": 21855,
+     "path": "README.md"
+    },
+    {
+     "type": "file",
+     "oid": "b2ffcdb64ce4658c43c27ea847e39bf929921847",
+     "size": 33,
+     "path": "config.json"
+    },
+    {
+     "type": "file",
+     "oid": "d23f37326d7a802759db7a0d4aa39dd4b92ff9f3",
+     "size": 483116416,
+     "lfs": {
+      "oid": "030a469a63576d59f601ef5608846b7718eaa884dd820e9aa7493efec1788afa",
+      "size": 483116416,
+      "pointerSize": 134
+     },
+     "xetHash": "f43c1b180b32a59ade7014bcc836b9b86cb8fec5eebd3eb262d302ce4653335c",
+     "path": "tinyllama-1.1b-chat-v1.0.Q2_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "28b05bcb2419628c6614c2c6f3c5879430c37ffb",
+     "size": 592500096,
+     "lfs": {
+      "oid": "3c725e62c1e9a16d949ade83c2a561be1330eaaf41d98773c3fe929512a70aaf",
+      "size": 592500096,
+      "pointerSize": 134
+     },
+     "xetHash": "0dde548cec97a99f6230e88c631325679a4d206ba0409b7cd9446a00870390d3",
+     "path": "tinyllama-1.1b-chat-v1.0.Q3_K_L.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "eb43f33aea45a335d48ccdf51b4327637dc50e29",
+     "size": 550819200,
+     "lfs": {
+      "oid": "ec461c4d2b60896152bca3978aa49cd70edad7298715e4222e12af1eefea2125",
+      "size": 550819200,
+      "pointerSize": 134
+     },
+     "xetHash": "fdda987a3279fae7e050f2343e591d54a14fc2352787f15cc9d755af3b27879d",
+     "path": "tinyllama-1.1b-chat-v1.0.Q3_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "ac6076b528f1d18d3ee549442bcc43d8f956687a",
+     "size": 500315520,
+     "lfs": {
+      "oid": "6d58c8fbdaa822b004d7ba473f9b9ad4d1ef7c2dd2c4cf9f9856451aa44bf0ca",
+      "size": 500315520,
+      "pointerSize": 134
+     },
+     "xetHash": "13a5df3561e61a63fd0e407f2776c6aa767871b1576dd721f631579625636d5c",
+     "path": "tinyllama-1.1b-chat-v1.0.Q3_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "fee5bc6db3d3a837183f00d506cc171ecc0388dc",
+     "size": 637699456,
+     "lfs": {
+      "oid": "da3087fb14aede55fde6eb81a0e55e886810e43509ec82ecdc7aa5d62a03b556",
+      "size": 637699456,
+      "pointerSize": 134
+     },
+     "xetHash": "96cc578396664839e2cf7802a561b5ed71f534b81a9f38af62489c478d971748",
+     "path": "tinyllama-1.1b-chat-v1.0.Q4_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "e373839887c5ea4ce53051edb9f7a6dcd62a844a",
+     "size": 668788096,
+     "lfs": {
+      "oid": "9fecc3b3cd76bba89d504f29b616eedf7da85b96540e490ca5824d3f7d2776a0",
+      "size": 668788096,
+      "pointerSize": 134
+     },
+     "xetHash": "015c9bb0376d9c3c9dab434ecb3bd57961dce1921a5b1bf134c6f1b824c25c8d",
+     "path": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c0580567e2f30a8202ba5e5de22fba4bae330014",
+     "size": 643728768,
+     "lfs": {
+      "oid": "fdf50b4eebd34ccd953b2061d8b4b504f59a8e88d570adf035b1405154d12c29",
+      "size": 643728768,
+      "pointerSize": 134
+     },
+     "xetHash": "4e6722489d2cd0477593210706e140bb6adcd2c696fe75d6904d9c9bc12e0028",
+     "path": "tinyllama-1.1b-chat-v1.0.Q4_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "4bb1477aea4a61d9f68ebc015e9354f04df12e8b",
+     "size": 767001984,
+     "lfs": {
+      "oid": "bf0264251d7c9406983b6beb71b2242428d4564f5a5154bc00825b43965f89b2",
+      "size": 767001984,
+      "pointerSize": 134
+     },
+     "xetHash": "ac6913fe8b414a4c29b645d56eb122426f13d1890094acc9e52205f72fe4ca4e",
+     "path": "tinyllama-1.1b-chat-v1.0.Q5_0.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "c0bce7dbaa0d8dd197a2175bbbf6920e979264d9",
+     "size": 783017344,
+     "lfs": {
+      "oid": "aa54a5fb99ace5b964859cf072346631b2da6109715a805d07161d157c66ce7f",
+      "size": 783017344,
+      "pointerSize": 134
+     },
+     "xetHash": "e53345403914e41edd0b4762eb7a699fe64a8f9df05b8b370a13551e4ded2fba",
+     "path": "tinyllama-1.1b-chat-v1.0.Q5_K_M.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "f60f1d88087f1bacf85245d83d5f3ae2bac98bd1",
+     "size": 767001984,
+     "lfs": {
+      "oid": "87dfd8c5111e6e0b87c5bac654ce01eae412fb3bed24067c75aba60e454b5399",
+      "size": 767001984,
+      "pointerSize": 134
+     },
+     "xetHash": "f0b372d9638112559b9d02588115897b6cef9132eda8d273183cbdb4b027b819",
+     "path": "tinyllama-1.1b-chat-v1.0.Q5_K_S.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "816feee55504be0e08693e2599fc1f0400ce6048",
+     "size": 904385920,
+     "lfs": {
+      "oid": "9fb2be7c8bbc0ca358ae88cef6d9e6844b81929eaffa5016a543e6f56b22cb6d",
+      "size": 904385920,
+      "pointerSize": 134
+     },
+     "xetHash": "85b8f81f426cc20fbbfc5bca0cbb25d448de535856309b8033f6b1f7ea3c3630",
+     "path": "tinyllama-1.1b-chat-v1.0.Q6_K.gguf"
+    },
+    {
+     "type": "file",
+     "oid": "da0fc9dca55442146b03183c50f7c7ef3dfd4fa9",
+     "size": 1170781568,
+     "lfs": {
+      "oid": "a4c9bb1dbaa372f6381a035fa5c02ef087aaa1ff1f843a56a22328114f03fc59",
+      "size": 1170781568,
+      "pointerSize": 135
+     },
+     "xetHash": "af3d4c9c752f6b73d20c2438137ba7482f2aa543bcdaf7c40f5c734dc10cab60",
+     "path": "tinyllama-1.1b-chat-v1.0.Q8_0.gguf"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "6591d4d754f88261730df832",
+    "id": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "private": false,
+    "library_name": "transformers",
+    "tags": [
+     "transformers",
+     "gguf",
+     "tinyllama",
+     "en",
+     "dataset:cerebras/SlimPajama-627B",
+     "dataset:bigcode/starcoderdata",
+     "dataset:OpenAssistant/oasst_top1_2023-08-25",
+     "base_model:TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+     "base_model:quantized:TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+     "license:apache-2.0",
+     "region:us",
+     "conversational"
+    ],
+    "downloads": 74698,
+    "likes": 241,
+    "modelId": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
+    "author": "TheBloke",
+    "sha": "52e7645ba7c309695bec7ac98f4f005b139cf465",
+    "lastModified": "2023-12-31T21:29:33.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {
+     "model_type": "tinyllama"
+    },
+    "cardData": {
+     "base_model": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+     "datasets": [
+      "cerebras/SlimPajama-627B",
+      "bigcode/starcoderdata",
+      "OpenAssistant/oasst_top1_2023-08-25"
+     ],
+     "inference": false,
+     "language": [
+      "en"
+     ],
+     "license": "apache-2.0",
+     "model_creator": "TinyLlama",
+     "model_name": "Tinyllama 1.1B Chat v1.0",
+     "model_type": "tinyllama",
+     "prompt_template": "<|system|>\n{system_message}</s>\n<|user|>\n{prompt}</s>\n<|assistant|>\n",
+     "quantized_by": "TheBloke"
+    },
+    "transformersInfo": {
+     "auto_model": "AutoModel"
+    },
+    "gguf": {
+     "total": 1100048384,
+     "architecture": "llama",
+     "context_length": 2048,
+     "chat_template": "{% for message in messages %}\n{% if message['role'] == 'user' %}\n{{ '<|user|>\n' + message['content'] + eos_token }}\n{% elif message['role'] == 'system' %}\n{{ '<|system|>\n' + message['content'] + eos_token }}\n{% elif message['role'] == 'assistant' %}\n{{ '<|assistant|>\n'  + message['content'] + eos_token }}\n{% endif %}\n{% if loop.last and add_generation_prompt %}\n{{ '<|assistant|>' }}\n{% endif %}\n{% endfor %}",
+     "bos_token": "<s>",
+     "eos_token": "</s>",
+     "totalFileSize": 483116416
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "README.md"
+     },
+     {
+      "rfilename": "config.json"
+     },
+     {
+      "rfilename": "tinyllama-1.1b-chat-v1.0.Q2_K.gguf"
+     },
+     {
+      "rfilename": "tinyllama-1.1b-chat-v1.0.Q3_K_L.gguf"
+     },
+     {
+      "rfilename": "tinyllama-1.1b-chat-v1.0.Q3_K_M.gguf"
+     },
+     {
+      "rfilename": "tinyllama-1.1b-chat-v1.0.Q3_K_S.gguf"
+     },
+     {
+      "rfilename": "tinyllama-1.1b-chat-v1.0.Q4_0.gguf"
+     },
+     {
+      "rfilename": "tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf"
+     },
+     {
+      "rfilename": "tinyllama-1.1b-chat-v1.0.Q4_K_S.gguf"
+     },
+     {
+      "rfilename": "tinyllama-1.1b-chat-v1.0.Q5_0.gguf"
+     },
+     {
+      "rfilename": "tinyllama-1.1b-chat-v1.0.Q5_K_M.gguf"
+     },
+     {
+      "rfilename": "tinyllama-1.1b-chat-v1.0.Q5_K_S.gguf"
+     },
+     {
+      "rfilename": "tinyllama-1.1b-chat-v1.0.Q6_K.gguf"
+     },
+     {
+      "rfilename": "tinyllama-1.1b-chat-v1.0.Q8_0.gguf"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": false,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "Fraser/web-chat",
+     "Agents-MCP-Hackathon/MedCodeMCP",
+     "akra35567/akira",
+     "educatedlucifer12/whisper-ai",
+     "dl4ds/dl4ds_tutor",
+     "tools4ds/ai_tutor",
+     "aaronzwe/Meroni-v.0.0.1",
+     "Zoro-chi/ai-creative-studio",
+     "the-dev-kumar/json-structured",
+     "gpaasch/MedCodeMCP",
+     "solfedge/Clause_Lense",
+     "chaitanyababu5803/Custom-Chatbot",
+     "hari7261/Super-text-generation",
+     "saemstunes/STA-AI",
+     "adnanprayogo/pneumonia-detector-app",
+     "SHERJINAG/Ai_Learning",
+     "pathumpasindu41/pathum-ai",
+     "NEXO-MAESTRO/srodolfobarbosa",
+     "Ariyan-Pro/rag-latency-optimization",
+     "meetyehu/RAG_chatbot_for_website",
+     "Softedge/AKIRA-SOFTEDGE",
+     "Saphire2415/TinyLlama-400M",
+     "Theright07/Ai2",
+     "hari7775/fsconvo",
+     "AEUPH/HYPER-DIMENSIONAL-COMPUTING-INFINITE-VIRTUAL-RAM",
+     "w84death/GenBlogDemo",
+     "Ebimsv/Tinyllama-chatbot",
+     "Namitg02/Test",
+     "dl4ds/tutor_dev",
+     "Namitg02/Diabeteschatbot",
+     "rajeshlion/ask-baba-bhAIro",
+     "cazador1/hola_optica_lux",
+     "atlury/edgellms",
+     "Bvishnu/speech-to-speech-llm",
+     "dl4ds/sp25_tutor",
+     "Ishann933/ai-assist",
+     "edubotics/DS542-Deep_Learning",
+     "27Praveen/new-bot",
+     "Manojkec/RAG_APP",
+     "as32608/rag-app",
+     "hmrizal/CSVBot-OpenSource",
+     "edubotics/cs111_assistant",
+     "translators-will/LLM-Data-Cleaner",
+     "ResearchAISwan/ResearchAISwanKindstateChatbotLocation",
+     "Angelarenotfound/AdonisExcept",
+     "shreshthsk/Excuis-AI",
+     "tamzidfrombl/bornoAI",
+     "gampala1234/testingspace",
+     "hugobl4ck/agentellmhugging",
+     "BillionForgeAi/BillionForgeAi_Quantum_Leap",
+     "CAGILDENIZCANDURGUN/Phi4",
+     "blackprozac/204609",
+     "saarphk/PPLLM",
+     "letaken-olam/rabenuBOT",
+     "eternal-novice/TemplateA",
+     "LOLA9/hura-chatbot-web",
+     "Lola97/hura-chatbot",
+     "tumwesigeibra/medical_translator",
+     "MusaR/NLP-RAG-world-news",
+     "paulinusjua/cm_penal_code",
+     "YOUSEF2434/Muslim-Bot",
+     "ranamilon41/TinyLlama-TinyLlama-1.1B-Chat-v1.0",
+     "Mr-dinesh/scriptguide-ai",
+     "jan01/Mindmentor_offline_app",
+     "ranggafermata/fermata-light",
+     "Pooja-2025/BiliPT-AI-Assistant",
+     "HemanthKumar10/AI_Career_Advisor",
+     "tumwesigeibra/Medical_chatbot",
+     "jaezon/llama-lounge",
+     "chaitanyababu5803/Custom-Data-AI-CHATBOT",
+     "geeky-1/socialbot",
+     "steve678/Arelia-Chat",
+     "ankit21311/Myapp",
+     "Cjoshee/sql-llm",
+     "Cjoshee/nl_sql_agent_cpu",
+     "anslem19/llm-fastapi-boilerplate",
+     "LuisCarlos/eu-li-os-jornais-hoje",
+     "Priyanshu631/LearnovaLLMServer",
+     "melissalau/streamlit-ollama-chatbot",
+     "mimi800/Llama7hf",
+     "Slaveg-85/invest",
+     "MatoWiz/schools-rules-api",
+     "migandhi/chatggufoss",
+     "migandhi/mistral7B",
+     "CapStone98/Chef-GPT",
+     "Saran08/rag_llm_chatbot_backend",
+     "OdaTheAiEngineer/Papelitos",
+     "AlexyBinu/AetherMind-AI-Engineer",
+     "IgorValpassos/financebot-ifrj",
+     "Abhayranaa3/Blog-Generation",
+     "starboy19/chat-bot",
+     "SatyuktAnalytics/generator_based_backend",
+     "vishwashrisairam/international-student-buddy",
+     "milton124/descripcion-ia",
+     "amitbhatt6075/reachify-ai-service",
+     "bmsuser/bms-ai-assistant",
+     "bmsuser/BMS-AI-BOT",
+     "Zoroplimpas/ia.plimplim",
+     "Zoroplimpas/plimpplim.ia",
+     "Zoroplimpas/plimpas.ia.sh"
+    ],
+    "createdAt": "2023-12-31T20:53:43.000Z",
+    "usedStorage": 9171507040
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF/resolve/52e7645ba7c309695bec7ac98f4f005b139cf465/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+   "magic": "gguf",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: GGUF file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF/blob/52e7645ba7c309695bec7ac98f4f005b139cf465/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=gguf\nfile=https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF/resolve/52e7645ba7c309695bec7ac98f4f005b139cf465/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "passed",
+   "detail": "GGUF v3: 23 metadata entries, chat template checked (410 characters)",
+   "evidence": "GGUF v3 · template=410 chars · suspicious=none",
+   "evidenceNote": "https://huggingface.co/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF/blob/52e7645ba7c309695bec7ac98f4f005b139cf465/tinyllama-1.1b-chat-v1.0.Q4_K_M.gguf",
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": {
+   "url": "https://huggingface.co/api/models/TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+   "cached": true,
+   "resolved": {
+    "repo": "TinyLlama/TinyLlama-1.1B-Chat-v1.0",
+    "lizenz": "apache-2.0",
+    "link": "https://www.apache.org/licenses/LICENSE-2.0",
+    "sha": "fe8a4ea1ffedaf415f4da2f062534de366a451e6",
+    "gelesen": true
+   }
+  }
+ }
+}

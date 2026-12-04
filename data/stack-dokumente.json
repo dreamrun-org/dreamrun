@@ -1,0 +1,1262 @@
+[
+  {
+    "name": "doc-bge-m3",
+    "titel": "BGE-M3",
+    "kurzbeschreibung": "Mehrsprachige Embeddings mit langem Kontext für Suche und RAG.",
+    "beschreibung": "BGE-M3 bildet Texte in Vektoren ab und deckt dichte, sparse und Multi-Vektor-Suche in einem Modell ab. Die Modellkarte nennt bis zu 8.192 Token Kontext; gedacht für mehrsprachige Dokumentbestände.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 4,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/FlagOpen/FlagEmbedding",
+    "huggingface": "https://huggingface.co/BAAI/bge-m3",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell BAAI/bge-m3 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "BGE-M3",
+      "kurzbeschreibung": "Multilingual embeddings with a long context for search and RAG.",
+      "beschreibung": "BGE-M3 turns text into vectors and covers dense, sparse and multi-vector retrieval in one model. Its model card lists up to 8,192 tokens of context; built for multilingual document collections.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model BAAI/bge-m3.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "BAAI/bge-m3",
+      "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+      "datei": "pytorch_model.bin",
+      "groesseGb": 2.27,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "F32",
+      "format": "pytorch",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 5,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-bge-large",
+    "titel": "BGE Large (EN)",
+    "kurzbeschreibung": "Großes englisches Embedding-Modell für semantische Suche.",
+    "beschreibung": "Die große Variante der BGE-Reihe mit 1,34 GB Gewichten und 1.024 Token Kontext laut Modellkarte. Für deutschsprachige oder gemischte Bestände ist ein multilinguales Modell die bessere Wahl.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/FlagOpen/FlagEmbedding",
+    "huggingface": "https://huggingface.co/BAAI/bge-large-en-v1.5",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell BAAI/bge-large-en-v1.5 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "BGE Large (EN)",
+      "kurzbeschreibung": "Large English embedding model for semantic search.",
+      "beschreibung": "The large variant of the BGE family with 1.34 GB of weights and 1,024 tokens of context per its model card. For German or mixed collections a multilingual model is the better fit.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model BAAI/bge-large-en-v1.5.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "BAAI/bge-large-en-v1.5",
+      "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
+      "datei": "model.safetensors",
+      "groesseGb": 1.34,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": 0.335,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-bge-base",
+    "titel": "BGE Base (EN)",
+    "kurzbeschreibung": "Mittlere Größe der BGE-Reihe für englische Suche.",
+    "beschreibung": "BGE Base hat 0,11 Milliarden Parameter und 0,44 GB Gewichte. Ein Kompromiss aus Qualität und Platzbedarf für englischsprachige Dokumente.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/FlagOpen/FlagEmbedding",
+    "huggingface": "https://huggingface.co/BAAI/bge-base-en-v1.5",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell BAAI/bge-base-en-v1.5 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "BGE Base (EN)",
+      "kurzbeschreibung": "Mid-sized BGE model for English search.",
+      "beschreibung": "Smaller than the large variant: BGE Base has 0.11 billion parameters and 0.44 GB of weights. A compromise between quality and footprint for English documents.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model BAAI/bge-base-en-v1.5.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "BAAI/bge-base-en-v1.5",
+      "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
+      "datei": "model.safetensors",
+      "groesseGb": 0.44,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": 0.109,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-bge-small",
+    "titel": "BGE Small (EN)",
+    "kurzbeschreibung": "Kleines englisches Embedding-Modell, das schnell auf der CPU läuft.",
+    "beschreibung": "Mit 0,13 GB Gewichten ist BGE Small die leichteste Variante der Reihe. Geeignet für Notebooks und große Textmengen, bei denen Geschwindigkeit wichtiger ist als das letzte Prozent Trefferqualität.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/FlagOpen/FlagEmbedding",
+    "huggingface": "https://huggingface.co/BAAI/bge-small-en-v1.5",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell BAAI/bge-small-en-v1.5 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "BGE Small (EN)",
+      "kurzbeschreibung": "Small English embedding model that runs quickly on a CPU.",
+      "beschreibung": "At 0.13 GB of weights, BGE Small is the lightest model in the family. Suited to laptops and large text volumes where speed matters more than the last percent of retrieval quality.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model BAAI/bge-small-en-v1.5.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "BAAI/bge-small-en-v1.5",
+      "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
+      "datei": "model.safetensors",
+      "groesseGb": 0.13,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": 0.033,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-bge-reranker",
+    "titel": "BGE Reranker v2",
+    "kurzbeschreibung": "Reranker, der Suchtreffer mehrsprachig nach Relevanz sortiert.",
+    "beschreibung": "BGE Reranker v2 m3 bewertet Frage-Passage-Paare und sortiert eine Kandidatenliste neu. Er ersetzt kein Embedding-Modell, sondern kommt als zweite Stufe nach der Vektorsuche.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 4,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/FlagOpen/FlagEmbedding",
+    "huggingface": "https://huggingface.co/BAAI/bge-reranker-v2-m3",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "CrossEncoder mit BAAI/bge-reranker-v2-m3 laden.",
+      "Kandidaten aus der Vektorsuche paarweise bewerten und neu sortieren."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "BGE Reranker v2",
+      "kurzbeschreibung": "Reranker that reorders search hits by relevance across languages.",
+      "beschreibung": "BGE Reranker v2 m3 scores query-passage pairs and reorders a candidate list. It does not replace an embedding model; it runs as a second stage after vector search.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the cross-encoder BAAI/bge-reranker-v2-m3.",
+        "Score candidate pairs from vector search and reorder them."
+      ]
+    },
+    "fakten": {
+      "repo": "BAAI/bge-reranker-v2-m3",
+      "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+      "datei": "model.safetensors",
+      "groesseGb": 2.27,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 0.568,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 5,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-bge-reranker-base",
+    "titel": "BGE Reranker Base",
+    "kurzbeschreibung": "Kompakter englischer Reranker für die zweite Stufe der Suche.",
+    "beschreibung": "Die kleinere Reranker-Variante mit 0,28 Milliarden Parametern und 1,11 GB Gewichten. Englischsprachig; für mehrsprachige Bestände ist bge-reranker-v2-m3 gedacht.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/FlagOpen/FlagEmbedding",
+    "huggingface": "https://huggingface.co/BAAI/bge-reranker-base",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "CrossEncoder mit BAAI/bge-reranker-base laden.",
+      "Kandidaten aus der Vektorsuche paarweise bewerten und neu sortieren."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "BGE Reranker Base",
+      "kurzbeschreibung": "Compact English reranker for the second retrieval stage.",
+      "beschreibung": "The smaller reranker variant with 0.28 billion parameters and 1.11 GB of weights. English-only; bge-reranker-v2-m3 is the multilingual option.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the cross-encoder BAAI/bge-reranker-base.",
+        "Score candidate pairs from vector search and reorder them."
+      ]
+    },
+    "fakten": {
+      "repo": "BAAI/bge-reranker-base",
+      "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
+      "datei": "model.safetensors",
+      "groesseGb": 1.11,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": 0.278,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-paraphrase-minilm",
+    "titel": "Paraphrase Multilingual",
+    "kurzbeschreibung": "Mehrsprachiges Embedding-Modell für ähnliche Sätze und Paraphrasen.",
+    "beschreibung": "Auf Paraphrasen trainiert und mehrsprachig einsetzbar; 0,47 GB Gewichte. Gut geeignet, um Duplikate, ähnliche Textstellen und Übersetzungen zueinander zu finden.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/UKPLab/sentence-transformers",
+    "huggingface": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Paraphrase Multilingual",
+      "kurzbeschreibung": "Multilingual embedding model for similar sentences and paraphrases.",
+      "beschreibung": "Trained on paraphrases and usable across languages; 0.47 GB of weights. Well suited to finding duplicates, similar passages and translations of the same text.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+      "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+      "datei": "model.safetensors",
+      "groesseGb": 0.47,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 0.118,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-paraphrase-mpnet",
+    "titel": "Paraphrase MPNet Multilingual",
+    "kurzbeschreibung": "Größere mehrsprachige Variante des Paraphrase-Modells.",
+    "beschreibung": "MPNet-Basis mit 1,11 GB Gewichten und 0,28 Milliarden Parametern. Braucht mehr Platz als die MiniLM-Variante und ist für mehrsprachige Ähnlichkeitssuche gedacht.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/UKPLab/sentence-transformers",
+    "huggingface": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell sentence-transformers/paraphrase-multilingual-mpnet-base-v2 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Paraphrase MPNet Multilingual",
+      "kurzbeschreibung": "Larger multilingual variant of the paraphrase model.",
+      "beschreibung": "MPNet backbone with 1.11 GB of weights and 0.28 billion parameters. Needs more room than the MiniLM variant and targets multilingual similarity search.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model sentence-transformers/paraphrase-multilingual-mpnet-base-v2.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "sentence-transformers/paraphrase-multilingual-mpnet-base-v2",
+      "revision": "4328cf26390c98c5e3c738b4460a05b95f4911f5",
+      "datei": "model.safetensors",
+      "groesseGb": 1.11,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 0.278,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-e5-large",
+    "titel": "E5 Large",
+    "kurzbeschreibung": "Englisches Embedding-Modell für Suche mit Query- und Passage-Präfixen.",
+    "beschreibung": "E5 erwartet, dass Anfragen mit „query: “ und Dokumente mit „passage: “ beginnen; die Modellkarte beschreibt dieses Vorgehen. 1,34 GB Gewichte, englischsprachig.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/microsoft/unilm",
+    "huggingface": "https://huggingface.co/intfloat/e5-large-v2",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell intfloat/e5-large-v2 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "E5 Large",
+      "kurzbeschreibung": "English embedding model for retrieval with query and passage prefixes.",
+      "beschreibung": "E5 expects queries prefixed with “query: ” and documents with “passage: ”, as its model card describes. 1.34 GB of weights, English only.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model intfloat/e5-large-v2.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "intfloat/e5-large-v2",
+      "revision": "f169b11e22de13617baa190a028a32f3493550b6",
+      "datei": "model.safetensors",
+      "groesseGb": 1.34,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": 0.335,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-e5-base",
+    "titel": "E5 Base",
+    "kurzbeschreibung": "Kompaktes englisches E5-Modell für die Dokumentensuche.",
+    "beschreibung": "0,44 GB Gewichte und dieselbe Präfix-Konvention wie E5 Large. Für englische Bestände auf Geräten mit wenig Speicher.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/microsoft/unilm",
+    "huggingface": "https://huggingface.co/intfloat/e5-base-v2",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell intfloat/e5-base-v2 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "E5 Base",
+      "kurzbeschreibung": "Compact English E5 model for document search.",
+      "beschreibung": "0.44 GB of weights and the same prefix convention as E5 Large. For English collections on devices with little memory.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model intfloat/e5-base-v2.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "intfloat/e5-base-v2",
+      "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
+      "datei": "model.safetensors",
+      "groesseGb": 0.44,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": 0.109,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-e5-multilingual",
+    "titel": "E5 Multilingual Large",
+    "kurzbeschreibung": "Mehrsprachiges E5-Modell in großer Ausführung.",
+    "beschreibung": "2,24 GB Gewichte und 0,56 Milliarden Parameter. Die mehrsprachige Variante der E5-Reihe, ebenfalls mit den Präfixen „query: “ und „passage: “.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 8,
+    "vram": 4,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/microsoft/unilm",
+    "huggingface": "https://huggingface.co/intfloat/multilingual-e5-large",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell intfloat/multilingual-e5-large laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "E5 Multilingual Large",
+      "kurzbeschreibung": "Multilingual E5 model in its large variant.",
+      "beschreibung": "2.24 GB of weights and 0.56 billion parameters. The multilingual variant of the E5 family, also using the “query: ” and “passage: ” prefixes.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model intfloat/multilingual-e5-large.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "intfloat/multilingual-e5-large",
+      "revision": "3d7cfbdacd47fdda877c5cd8a79fbcc4f2a574f3",
+      "datei": "model.safetensors",
+      "groesseGb": 2.24,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": 0.56,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 5,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-e5-multilingual-base",
+    "titel": "E5 Multilingual Base",
+    "kurzbeschreibung": "Mehrsprachiges E5-Modell in mittlerer Größe.",
+    "beschreibung": "1,11 GB Gewichte, 0,28 Milliarden Parameter. Gleiche Schnittstelle wie die große Variante, aber deutlich weniger Speicherbedarf.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/microsoft/unilm",
+    "huggingface": "https://huggingface.co/intfloat/multilingual-e5-base",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell intfloat/multilingual-e5-base laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "E5 Multilingual Base",
+      "kurzbeschreibung": "Mid-sized multilingual E5 model.",
+      "beschreibung": "1.11 GB of weights, 0.28 billion parameters. Same interface as the large variant with a clearly smaller memory footprint.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model intfloat/multilingual-e5-base.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "intfloat/multilingual-e5-base",
+      "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+      "datei": "model.safetensors",
+      "groesseGb": 1.11,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": 0.278,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-jina-de",
+    "titel": "Jina Embeddings Deutsch",
+    "kurzbeschreibung": "Embeddings für deutsche und englische Texte mit langem Kontext.",
+    "beschreibung": "Die Modellkarte nennt bis zu 8.192 Token Kontext; 0,32 GB Gewichte. Der Alibi-Aufmerksamkeitsmechanismus erlaubt lange Dokumente ohne Zerstückelung.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/jina-ai/jina",
+    "huggingface": "https://huggingface.co/jinaai/jina-embeddings-v2-base-de",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell jinaai/jina-embeddings-v2-base-de laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Jina Embeddings German",
+      "kurzbeschreibung": "Embeddings for German and English text with a long context.",
+      "beschreibung": "The model card lists up to 8,192 tokens of context; 0.32 GB of weights. Its alibi attention allows long documents without splitting them first.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model jinaai/jina-embeddings-v2-base-de.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "jinaai/jina-embeddings-v2-base-de",
+      "revision": "3f9eede875721714945b6a99a3198299243cf2be",
+      "datei": "model.safetensors",
+      "groesseGb": 0.32,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 0.161,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-gte-large",
+    "titel": "GTE Large",
+    "kurzbeschreibung": "Englisches Embedding-Modell mit langem Kontext.",
+    "beschreibung": "1,74 GB Gewichte und 0,43 Milliarden Parameter; die Modellkarte nennt 8.192 Token Kontext. Englischsprachig, für längere Abschnitte gedacht.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/UKPLab/sentence-transformers",
+    "huggingface": "https://huggingface.co/Alibaba-NLP/gte-large-en-v1.5",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell Alibaba-NLP/gte-large-en-v1.5 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "GTE Large",
+      "kurzbeschreibung": "English embedding model with a long context.",
+      "beschreibung": "1.74 GB of weights and 0.43 billion parameters; the model card lists 8,192 tokens of context. English-only, aimed at longer passages.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model Alibaba-NLP/gte-large-en-v1.5.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "Alibaba-NLP/gte-large-en-v1.5",
+      "revision": "64398e609b86432f369a09219c102a3eaa1d3c9e",
+      "datei": "model.safetensors",
+      "groesseGb": 1.74,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 0.434,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 4,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-uae-large",
+    "titel": "UAE Large",
+    "kurzbeschreibung": "Englisches Embedding-Modell, ausgelegt auf Ähnlichkeitsaufgaben.",
+    "beschreibung": "1,34 GB Gewichte und 1.024 Token Kontext laut Modellkarte. Das Modell wurde auf semantische Textähnlichkeit trainiert, nicht auf Frage-Antwort-Suche.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/SeanLee97/AnglE",
+    "huggingface": "https://huggingface.co/WhereIsAI/UAE-Large-V1",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell WhereIsAI/UAE-Large-V1 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "UAE Large",
+      "kurzbeschreibung": "English embedding model built for similarity tasks.",
+      "beschreibung": "1.34 GB of weights and 1,024 tokens of context per its model card. The model was trained for semantic text similarity rather than question answering.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model WhereIsAI/UAE-Large-V1.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "WhereIsAI/UAE-Large-V1",
+      "revision": "9c9b2c999b3350cfb3171ed429320668e39b00b8",
+      "datei": "model.safetensors",
+      "groesseGb": 1.34,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": 0.335,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-arctic-embed",
+    "titel": "Arctic Embed Large",
+    "kurzbeschreibung": "Englisches Embedding-Modell für Suche und RAG.",
+    "beschreibung": "Die große Variante der Arctic-Embed-Reihe mit 1,34 GB Gewichten und 512 Token Kontext. Für längere Abschnitte muss der Text vorher aufgeteilt werden.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/Snowflake-Labs/arctic-embed",
+    "huggingface": "https://huggingface.co/Snowflake/snowflake-arctic-embed-l",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell Snowflake/snowflake-arctic-embed-l laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Arctic Embed Large",
+      "kurzbeschreibung": "English embedding model for search and RAG.",
+      "beschreibung": "The large variant of the Arctic Embed family with 1.34 GB of weights and 512 tokens of context. Longer passages must be split beforehand.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model Snowflake/snowflake-arctic-embed-l.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "Snowflake/snowflake-arctic-embed-l",
+      "revision": "d8fb21ca8d905d2832ee8b96c894d3298964346b",
+      "datei": "model.safetensors",
+      "groesseGb": 1.34,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 0.334,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-mxbai-embed",
+    "titel": "MXBai Embed Large",
+    "kurzbeschreibung": "Englisches Embedding-Modell mit 512 Token Kontext.",
+    "beschreibung": "0,67 GB Gewichte in float32. Laut Modellkarte sind 512 Token Kontext vorgesehen; für Retrieval wird der Text in Abschnitte zerlegt.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/UKPLab/sentence-transformers",
+    "huggingface": "https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell mixedbread-ai/mxbai-embed-large-v1 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "MXBai Embed Large",
+      "kurzbeschreibung": "English embedding model with 512 tokens of context.",
+      "beschreibung": "0.67 GB of weights in float32. Per its model card it expects 512 tokens of context; for retrieval the text is split into passages.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model mixedbread-ai/mxbai-embed-large-v1.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "mixedbread-ai/mxbai-embed-large-v1",
+      "revision": "b33106f585b9ce46904ad7443a3b52b7a63e231c",
+      "datei": "model.safetensors",
+      "groesseGb": 0.67,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 0.335,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-msmarco-6",
+    "titel": "MS MARCO Cross-Encoder 6",
+    "kurzbeschreibung": "Kleiner Cross-Encoder, der Frage und Passage gemeinsam bewertet.",
+    "beschreibung": "Sechs Transformer-Schichten, 0,09 GB Gewichte, englisch. Gedacht als Reranking-Stufe nach einer Vektorsuche, nicht als alleinige Suche über große Bestände.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/UKPLab/sentence-transformers",
+    "huggingface": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "CrossEncoder mit cross-encoder/ms-marco-MiniLM-L-6-v2 laden.",
+      "Kandidaten aus der Vektorsuche paarweise bewerten und neu sortieren."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "MS MARCO Cross-Encoder 6",
+      "kurzbeschreibung": "Small cross-encoder that scores query and passage together.",
+      "beschreibung": "Six transformer layers, 0.09 GB of weights, English. Meant as a reranking stage after vector search, not as the only search over large collections.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the cross-encoder cross-encoder/ms-marco-MiniLM-L-6-v2.",
+        "Score candidate pairs from vector search and reorder them."
+      ]
+    },
+    "fakten": {
+      "repo": "cross-encoder/ms-marco-MiniLM-L-6-v2",
+      "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
+      "datei": "model.safetensors",
+      "groesseGb": 0.09,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 0.023,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-msmarco-12",
+    "titel": "MS MARCO Cross-Encoder 12",
+    "kurzbeschreibung": "Etwas größerer Cross-Encoder für präziseres Reranking.",
+    "beschreibung": "Zwölf Schichten und 0,13 GB Gewichte; langsamer als die 6-Schichten-Variante, dafür mit mehr Rechenzeit pro Paar. Englischsprachig.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/UKPLab/sentence-transformers",
+    "huggingface": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-12-v2",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "CrossEncoder mit cross-encoder/ms-marco-MiniLM-L-12-v2 laden.",
+      "Kandidaten aus der Vektorsuche paarweise bewerten und neu sortieren."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "MS MARCO Cross-Encoder 12",
+      "kurzbeschreibung": "Slightly larger cross-encoder for more precise reranking.",
+      "beschreibung": "Twelve layers and 0.13 GB of weights; slower than the 6-layer variant but with more compute per pair. English-only.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the cross-encoder cross-encoder/ms-marco-MiniLM-L-12-v2.",
+        "Score candidate pairs from vector search and reorder them."
+      ]
+    },
+    "fakten": {
+      "repo": "cross-encoder/ms-marco-MiniLM-L-12-v2",
+      "revision": "7b0235231ca2674cb8ca8f022859a6eba2b1c968",
+      "datei": "model.safetensors",
+      "groesseGb": 0.13,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 0.033,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-mpnet",
+    "titel": "MPNet Base",
+    "kurzbeschreibung": "Allzweck-Embedding-Modell für englische Sätze und Absätze.",
+    "beschreibung": "0,44 GB Gewichte und 0,11 Milliarden Parameter. Ein breit eingesetztes Basismodell für semantische Suche und Clustering im Englischen.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/UKPLab/sentence-transformers",
+    "huggingface": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell sentence-transformers/all-mpnet-base-v2 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "MPNet Base",
+      "kurzbeschreibung": "General-purpose embedding model for English sentences and paragraphs.",
+      "beschreibung": "0.44 GB of weights and 0.11 billion parameters. A widely used baseline for English semantic search and clustering.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model sentence-transformers/all-mpnet-base-v2.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "sentence-transformers/all-mpnet-base-v2",
+      "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
+      "datei": "model.safetensors",
+      "groesseGb": 0.44,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 0.109,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-minilm-l12",
+    "titel": "MiniLM L12",
+    "kurzbeschreibung": "Kompaktes Embedding-Modell, etwas genauer als die 6-Schichten-Variante.",
+    "beschreibung": "0,13 GB Gewichte bei 12 Schichten. Für englische Suche auf kleinen Geräten, wenn die 6-Schichten-Variante zu grob ist.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/UKPLab/sentence-transformers",
+    "huggingface": "https://huggingface.co/sentence-transformers/all-MiniLM-L12-v2",
+    "lizenz": "apache-2.0",
+    "anleitung": [
+      "Python 3.11 und sentence-transformers installieren.",
+      "Modell sentence-transformers/all-MiniLM-L12-v2 laden.",
+      "Dokumente einbetten und die Suche über die Vektoren aufbauen."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "MiniLM L12",
+      "kurzbeschreibung": "Compact embedding model, slightly more accurate than the 6-layer variant.",
+      "beschreibung": "0.13 GB of weights across 12 layers. For English search on small devices when the 6-layer variant is too coarse.",
+      "anleitung": [
+        "Install Python 3.11 and sentence-transformers.",
+        "Load the model sentence-transformers/all-MiniLM-L12-v2.",
+        "Embed documents and build search over the vectors."
+      ]
+    },
+    "fakten": {
+      "repo": "sentence-transformers/all-MiniLM-L12-v2",
+      "revision": "a50ef00143b4d5391434df20ae11632588ac25be",
+      "datei": "model.safetensors",
+      "groesseGb": 0.13,
+      "lizenz": "apache-2.0",
+      "gated": false,
+      "parameterB": 0.033,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "Apache-2.0",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-nougat",
+    "titel": "Nougat (PDF)",
+    "kurzbeschreibung": "Wandelt wissenschaftliche PDFs in Markdown um, inklusive Formeln.",
+    "beschreibung": "Nougat liest die Seite als Bild und gibt strukturierten Text mit LaTeX-Formeln aus. Die Gewichte stehen unter CC BY-NC 4.0 und sind damit nicht für kommerzielle Nutzung freigegeben.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA"
+    ],
+    "ram": 4,
+    "vram": 3,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/facebookresearch/nougat",
+    "huggingface": "https://huggingface.co/facebook/nougat-base",
+    "lizenz": "cc-by-nc-4.0",
+    "anleitung": [
+      "Python 3.11 und die Projektabhängigkeiten installieren.",
+      "Modell facebook/nougat-base von Hugging Face laden.",
+      "Dokumentseite übergeben und den strukturierten Text bzw. die Felder speichern."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Nougat (PDF)",
+      "kurzbeschreibung": "Turns scientific PDFs into Markdown, formulas included.",
+      "beschreibung": "Nougat reads the page as an image and returns structured text with LaTeX formulas. The weights are licensed CC BY-NC 4.0, so commercial use is not permitted.",
+      "anleitung": [
+        "Install Python 3.11 and the project dependencies.",
+        "Load the model facebook/nougat-base from Hugging Face.",
+        "Pass a document page and store the structured text or fields."
+      ]
+    },
+    "fakten": {
+      "repo": "facebook/nougat-base",
+      "revision": "abfecedbb34367c820e233f710fdc7f54e6ab249",
+      "datei": "model.safetensors",
+      "groesseGb": 1.4,
+      "lizenz": "cc-by-nc-4.0",
+      "gated": false,
+      "parameterB": 0.349,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-donut",
+    "titel": "Donut (Formulare)",
+    "kurzbeschreibung": "Liest Formulare und Belege als Bild und gibt strukturierte Felder aus.",
+    "beschreibung": "Donut verbindet einen Bild-Encoder mit einem Text-Decoder und kommt ohne separate OCR-Stufe aus. Das hier verlinkte Basismodell braucht für konkrete Aufgaben ein Fine-Tuning auf dem eigenen Dokumenttyp.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/clovaai/donut",
+    "huggingface": "https://huggingface.co/naver-clova-ix/donut-base",
+    "lizenz": "mit",
+    "anleitung": [
+      "Python 3.11 und die Projektabhängigkeiten installieren.",
+      "Modell naver-clova-ix/donut-base von Hugging Face laden.",
+      "Dokumentseite übergeben und den strukturierten Text bzw. die Felder speichern."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "Donut (Forms)",
+      "kurzbeschreibung": "Reads forms and receipts as images and returns structured fields.",
+      "beschreibung": "Donut pairs an image encoder with a text decoder and needs no separate OCR step. The base model linked here requires fine-tuning on your document type for concrete tasks.",
+      "anleitung": [
+        "Install Python 3.11 and the project dependencies.",
+        "Load the model naver-clova-ix/donut-base from Hugging Face.",
+        "Pass a document page and store the structured text or fields."
+      ]
+    },
+    "fakten": {
+      "repo": "naver-clova-ix/donut-base",
+      "revision": "a959cf33c20e09215873e338299c900f57047c61",
+      "datei": "pytorch_model.bin",
+      "groesseGb": 0.81,
+      "lizenz": "mit",
+      "gated": false,
+      "parameterB": null,
+      "quantisierung": "F32",
+      "format": "pytorch",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 3,
+      "geprueftAm": "2026-12-03"
+    }
+  },
+  {
+    "name": "doc-layoutlmv3",
+    "titel": "LayoutLMv3",
+    "kurzbeschreibung": "Versteht Layout und Text von Dokumentseiten gemeinsam.",
+    "beschreibung": "LayoutLMv3 verarbeitet Text, Positionen und Bildelemente einer Seite in einem Modell; gedacht für Klassifikation und Feldextraktion. Die Gewichte stehen unter CC BY-NC-SA 4.0 – nicht-kommerziell und Weitergabe unter gleicher Lizenz.",
+    "kategorie": "Dokumente",
+    "hardware": [
+      "Mac Apple Silicon",
+      "NVIDIA",
+      "nur CPU"
+    ],
+    "ram": 4,
+    "vram": 0,
+    "schwierigkeit": "Einsteiger",
+    "pruefstatus": "Anleitung",
+    "featured": false,
+    "beispiel": false,
+    "github": "https://github.com/microsoft/unilm/tree/master/layoutlmv3",
+    "huggingface": "https://huggingface.co/microsoft/layoutlmv3-base",
+    "lizenz": "cc-by-nc-sa-4.0",
+    "anleitung": [
+      "Python 3.11 und die Projektabhängigkeiten installieren.",
+      "Modell microsoft/layoutlmv3-base von Hugging Face laden.",
+      "Dokumentseite übergeben und den strukturierten Text bzw. die Felder speichern."
+    ],
+    "rueckmeldungen": [],
+    "en": {
+      "titel": "LayoutLMv3",
+      "kurzbeschreibung": "Understands layout and text of document pages together.",
+      "beschreibung": "LayoutLMv3 processes text, positions and image patches of a page in one model; intended for classification and field extraction. The weights are CC BY-NC-SA 4.0 – non-commercial, share-alike.",
+      "anleitung": [
+        "Install Python 3.11 and the project dependencies.",
+        "Load the model microsoft/layoutlmv3-base from Hugging Face.",
+        "Pass a document page and store the structured text or fields."
+      ]
+    },
+    "fakten": {
+      "repo": "microsoft/layoutlmv3-base",
+      "revision": "cfbbbff0762e6aab37086fdd4739ad14fe7d5db4",
+      "datei": "model.safetensors",
+      "groesseGb": 0.5,
+      "lizenz": "cc-by-nc-sa-4.0",
+      "gated": false,
+      "parameterB": 0.125,
+      "quantisierung": "F32",
+      "format": "safetensors",
+      "engine": "python",
+      "codeLizenz": "MIT",
+      "startfaehig": false,
+      "minSpeicherGb": 2,
+      "geprueftAm": "2026-12-03"
+    }
+  }
+]

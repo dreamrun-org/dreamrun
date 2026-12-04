@@ -1,0 +1,323 @@
+{
+ "stack": "audio-f5-tts",
+ "repo": "SWivid/F5-TTS",
+ "revision": "84e5a410d9cead4de2f847e7c9369a6440bdfaca",
+ "fetchedAt": "2026-12-03T21:59:41.024Z",
+ "requests": {
+  "tree": {
+   "url": "https://huggingface.co/api/models/SWivid/F5-TTS/tree/84e5a410d9cead4de2f847e7c9369a6440bdfaca?recursive=true",
+   "status": 200,
+   "ok": true,
+   "response": [
+    {
+     "type": "directory",
+     "oid": "acde993718188758d1640be9b4c81a1264c2a52c",
+     "size": 0,
+     "path": "F5TTS_Base"
+    },
+    {
+     "type": "directory",
+     "oid": "7bcaf7c0e685f0cba8e258f1d60cfa54cf94448e",
+     "size": 0,
+     "path": "F5TTS_Base_bigvgan"
+    },
+    {
+     "type": "directory",
+     "oid": "22ffe421034470b280e6172d0650ae0273a5c479",
+     "size": 0,
+     "path": "F5TTS_v1_Base"
+    },
+    {
+     "type": "directory",
+     "oid": "a6a9e01459dba57c78372b1b5a9b29d05c63cfa8",
+     "size": 0,
+     "path": "F5TTS_v1_Base_no_zero_init"
+    },
+    {
+     "type": "file",
+     "oid": "a6344aac8c09253b3b630fb776ae94478aa0275b",
+     "size": 1519,
+     "path": ".gitattributes"
+    },
+    {
+     "type": "file",
+     "oid": "86246aaaf5a1e6bdab0c5f38b6ffe266b56c69b8",
+     "size": 1348767810,
+     "lfs": {
+      "oid": "c2f1bcbe1582a04468920abf227aa75f18faf57d24d5b141195eb4e55f39bc03",
+      "size": 1348767810,
+      "pointerSize": 135
+     },
+     "xetHash": "1f7f7c49adb219cfa37a15fe0554d0c499f483d4435b1359e1f28fd5e10aa7e9",
+     "path": "F5TTS_Base/model_1200000.pt"
+    },
+    {
+     "type": "file",
+     "oid": "e51ef9abbbbaeb35d541bbbc3d890869306611ec",
+     "size": 1348645281,
+     "lfs": {
+      "oid": "4180310f91d592cee4bc14998cd37c781f779cf105e8ca8744d9bd48ca7046ae",
+      "size": 1348645281,
+      "pointerSize": 135
+     },
+     "xetHash": "b41838ce3f1e7e8ed5a2b42fd1e55cdd448964911dd81034ea076c20f8e6a145",
+     "path": "F5TTS_Base/model_1200000.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "cd934390e8f4b3ce98eb319ae618c084d01504b5",
+     "size": 13800,
+     "path": "F5TTS_Base/vocab.txt"
+    },
+    {
+     "type": "file",
+     "oid": "eefddedcaf2e03ea69dafb395032140bbb528fc8",
+     "size": 1348555394,
+     "lfs": {
+      "oid": "bdab3e92fc2b77447aa8c46aac77531d970822b191ca198e5ab94aef99265df9",
+      "size": 1348555394,
+      "pointerSize": 135
+     },
+     "xetHash": "8f6b77cd5a8a392cdcf87541c69242f8e4105585c2e1a1adc029d7fc00931f8e",
+     "path": "F5TTS_Base_bigvgan/model_1250000.pt"
+    },
+    {
+     "type": "file",
+     "oid": "c8bc622144d98f868d3156d6af4e5ed345d6e287",
+     "size": 1348435761,
+     "lfs": {
+      "oid": "670900fd14e6c458b95da6e9ed317cdb20dbaf7a1c02ac06a05475a9d32b6a38",
+      "size": 1348435761,
+      "pointerSize": 135
+     },
+     "xetHash": "6922d59301bb18dcf296c0e8ab885ee77168c88bb6582121761e308c202c85f5",
+     "path": "F5TTS_v1_Base/model_1250000.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "cd934390e8f4b3ce98eb319ae618c084d01504b5",
+     "size": 13800,
+     "path": "F5TTS_v1_Base/vocab.txt"
+    },
+    {
+     "type": "file",
+     "oid": "517b11d5a286e97baf49083d1fff1a087be77d90",
+     "size": 1348435761,
+     "lfs": {
+      "oid": "790d5b83e2afea3cc879fabfed58b2b4da214c882ef34513adfed82684a4c47f",
+      "size": 1348435761,
+      "pointerSize": 135
+     },
+     "xetHash": "18809b40e37ce500dd6cbc11d2d3469ec87a0a28edfb1c3580e881830ad968fa",
+     "path": "F5TTS_v1_Base_no_zero_init/model_1250000.safetensors"
+    },
+    {
+     "type": "file",
+     "oid": "ab52c656ddb4f42f47a60f7ee4d747237a4803fe",
+     "size": 630,
+     "path": "README.md"
+    }
+   ]
+  },
+  "model": {
+   "url": "https://huggingface.co/api/models/SWivid/F5-TTS?securityStatus=true",
+   "status": 200,
+   "ok": true,
+   "response": {
+    "_id": "6703f246708ff00515dc6b9f",
+    "id": "SWivid/F5-TTS",
+    "private": false,
+    "pipeline_tag": "text-to-speech",
+    "library_name": "f5-tts",
+    "tags": [
+     "f5-tts",
+     "text-to-speech",
+     "dataset:amphion/Emilia-Dataset",
+     "arxiv:2410.06885",
+     "license:cc-by-nc-4.0",
+     "region:us"
+    ],
+    "downloads": 1030619,
+    "likes": 1232,
+    "modelId": "SWivid/F5-TTS",
+    "author": "SWivid",
+    "sha": "84e5a410d9cead4de2f847e7c9369a6440bdfaca",
+    "lastModified": "2025-03-21T05:05:00.000Z",
+    "gated": false,
+    "disabled": false,
+    "model-index": null,
+    "config": {},
+    "cardData": {
+     "license": "cc-by-nc-4.0",
+     "pipeline_tag": "text-to-speech",
+     "library_name": "f5-tts",
+     "datasets": [
+      "amphion/Emilia-Dataset"
+     ]
+    },
+    "siblings": [
+     {
+      "rfilename": ".gitattributes"
+     },
+     {
+      "rfilename": "F5TTS_Base/model_1200000.pt"
+     },
+     {
+      "rfilename": "F5TTS_Base/model_1200000.safetensors"
+     },
+     {
+      "rfilename": "F5TTS_Base/vocab.txt"
+     },
+     {
+      "rfilename": "F5TTS_Base_bigvgan/model_1250000.pt"
+     },
+     {
+      "rfilename": "F5TTS_v1_Base/model_1250000.safetensors"
+     },
+     {
+      "rfilename": "F5TTS_v1_Base/vocab.txt"
+     },
+     {
+      "rfilename": "F5TTS_v1_Base_no_zero_init/model_1250000.safetensors"
+     },
+     {
+      "rfilename": "README.md"
+     }
+    ],
+    "securityRepoStatus": {
+     "scansDone": true,
+     "filesWithIssues": []
+    },
+    "spaces": [
+     "mrfakename/E2-F5-TTS",
+     "Pendrokar/TTS-Spaces-Arena",
+     "mrfakename/MegaTTS3-Voice-Cloning",
+     "Soul-AILab/SoulX-Singer",
+     "ByteDance/MegaTTS3",
+     "kevinwang676/F5-TTS",
+     "Inferless/Open-Source-TTS-Gallary",
+     "abidlabs/E2-F5-TTS",
+     "hynt/F5-TTS-Vietnamese-100h",
+     "redradios/E2-F5-TTS",
+     "ThreadAbort/E2-F5-TTS",
+     "toandev/F5-TTS-Vietnamese",
+     "kevinwang676/E2-F5-TTS",
+     "mrfakename/DMOSpeech2",
+     "emilalvaro/E2-F5-TTS",
+     "yl4579/DMOSpeech2-demo",
+     "wildflowerdewdrop/eBook_to_Audiobook_with_F5-TTS",
+     "vincenthugging/SoulX-Singer-with-background",
+     "RASPIAUDIO/f5-tts_french",
+     "zchipitt/E2-F5-TTS",
+     "JyuViole/E2-F5-TTS-RUS",
+     "prashantrajm/SWivid-F5-TTS",
+     "YetNak/E2-F5-TTSi",
+     "SpongeBobFan2002/E2-F5-TTS",
+     "Thomcles/yodalingua-tts-arena",
+     "mrboost/voice-clone-studio",
+     "cocktailpeanut/E2-F5-TTS",
+     "tiezhen/MegaTTS3",
+     "Gapeleon/MegaTTS3-Voice-Cloning",
+     "Rezuwan/Aktar_Khan_TTS",
+     "Hemant0000/Voice_cloning",
+     "johnc-transforms/E2-F5-TTS",
+     "aiqtech/Open-Source-TTS-Gallary",
+     "zermok/ebook2audiobook",
+     "build-small-hackathon/glossolalia",
+     "M4xjunior/E2-F5-TTS",
+     "drewThomasson/ebook2audiobook_F5-TTS",
+     "attashe/F5-TTS-RU",
+     "giorgoskyriacou2009tv/F5-TTS-Unlimited-fast",
+     "pythonlearnreal/F5-TTS-THAI",
+     "zameer2662/jam-f5",
+     "teamup-tech/MegaTTS3",
+     "hvoss-techfak/F5-TTS-Deutsch",
+     "Patriae/patriae-cuban-voices-tts",
+     "madoc87/E2-F5-TTS",
+     "harisprabowo/my-voice-clone",
+     "Tonyhug/SWivid-F5-TTS",
+     "Shamik3/tts",
+     "BharatYadav00/voice",
+     "Mohit8219/voice_clone",
+     "Bantikumar/tts-app",
+     "marcosegura34/Spanish-F5",
+     "romgomez101/E2-F5-TTS",
+     "3morrrrr/Ai-Voice-Cloner",
+     "eBlessings/E2-F5-TTS",
+     "doannguyenmmo/VI-TEXT-TO-SPEECH",
+     "whatvn/vietnamese-tts",
+     "lshzhm/DeepAudio-V1",
+     "trantuanthanh1305/F5-TTS-Vietnamese-100h",
+     "shortsxx/E2-F5-TTS",
+     "ashishkblink/vakya-tts-playground",
+     "Chouio/E2-F5-TTS",
+     "Umong/MayerBhasha",
+     "FatimahEmadEldin/Habibi-tts",
+     "YashMachineLearning/indicF5",
+     "vincenthugging/soulx-svc-api",
+     "build-small-hackathon/glossolalia-dial",
+     "akshan-main/glossolalia",
+     "Yash3786/VoxMirrorAi",
+     "somosnlp-hackathon-2026/patriae-cuban-voices-tts",
+     "SonorousName/E2-F5-TTS",
+     "Hhh654/Akmae",
+     "Mors1A4/bramble-tts-api",
+     "eroock/SoulX-Singer",
+     "hugging-apps/cutetts-demo",
+     "AkVash14/hindi-voice-cloner",
+     "amaai-lab/define",
+     "zenglian110110/f5-tts-studio",
+     "donotproject/SoulXXX",
+     "AVOiD/derja-tts",
+     "lvlianabid/Jojo-cloner",
+     "Mitechcorporation134/E2-F5-TTS",
+     "NateSpAIce/Voice-Clone",
+     "Andreevai/f5-tts-russian-emotional",
+     "brickhousestudiosllc/E2-F5-TTS",
+     "Jetetes/E2-F5-TTS",
+     "DelinaresMassates/E2-F5-TTS",
+     "JoPmt/E2-F5-TTS_tstng",
+     "Vincentt/SWivid-F5-TTS",
+     "Ekr4t/SWivid-F5-TTS",
+     "LeonEr/SWivid-F5-TTS",
+     "Thevive/SWivid-F5-TTS",
+     "wangfei0001/SWivid-F5-TTS",
+     "Kb89/SWivid-F5-TTS",
+     "mpuche3/SWivid-F5-TTS",
+     "TTSmaker12/SWivid-F5-TTS",
+     "trieste/SWivid-F5-TTS",
+     "banditsmile/F5-TTS",
+     "tfzxyinhao/SWivid-F5-TTS",
+     "molattam/SWivid-F5-TTS"
+    ],
+    "createdAt": "2024-10-07T14:37:58.000Z",
+    "usedStorage": 14834664139
+   }
+  },
+  "content": {
+   "url": "https://huggingface.co/SWivid/F5-TTS/resolve/84e5a410d9cead4de2f847e7c9369a6440bdfaca/F5TTS_Base/model_1200000.safetensors",
+   "magic": "safetensors",
+   "headerStatus": 206
+  },
+  "ownScan": {
+   "tool": "picklescan 1.0.4",
+   "result": {
+    "id": "dreamrun_scan",
+    "status": "passed",
+    "detail": "Own scan: Safetensors file, no pickle payload",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-03",
+    "evidenceNote": "https://huggingface.co/SWivid/F5-TTS/blob/84e5a410d9cead4de2f847e7c9369a6440bdfaca/F5TTS_Base/model_1200000.safetensors",
+    "checkedAt": "2026-12-03"
+   },
+   "raw": "magic=safetensors\nfile=https://huggingface.co/SWivid/F5-TTS/resolve/84e5a410d9cead4de2f847e7c9369a6440bdfaca/F5TTS_Base/model_1200000.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-03\n"
+  },
+  "gguf": {
+   "id": "gguf_metadata",
+   "status": "unavailable",
+   "detail": "Not a GGUF file – no embedded chat template to inspect",
+   "evidence": null,
+   "checkedAt": "2026-12-03"
+  },
+  "baseModel": null
+ }
+}

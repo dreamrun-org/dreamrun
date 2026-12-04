@@ -1,0 +1,27 @@
+{
+ "url": "https://huggingface.co/bartowski/DeepSeek-R1-Distill-Qwen-7B-GGUF/resolve/361004151d4f4f6b446dc5e6d46fbf4422a80d5f/DeepSeek-R1-Distill-Qwen-7B-Q4_K_M.gguf",
+ "version": 3,
+ "tensors": 339,
+ "metadataPairs": 30,
+ "complete": false,
+ "metadata": {
+  "general.architecture": "qwen2",
+  "general.type": "model",
+  "general.name": "DeepSeek R1 Distill Qwen 7B",
+  "general.basename": "DeepSeek-R1-Distill-Qwen",
+  "general.size_label": "7B",
+  "qwen2.block_count": 28,
+  "qwen2.context_length": 131072,
+  "qwen2.embedding_length": 3584,
+  "qwen2.feed_forward_length": 18944,
+  "qwen2.attention.head_count": 28,
+  "qwen2.attention.head_count_kv": 4,
+  "qwen2.rope.freq_base": 10000,
+  "qwen2.attention.layer_norm_rms_epsilon": 9.999999974752427e-7,
+  "tokenizer.ggml.model": "gpt2",
+  "tokenizer.ggml.pre": "deepseek-r1-qwen",
+  "tokenizer.ggml.tokens": "[152064 Einträge]",
+  "tokenizer.ggml.token_type": "[152064 Einträge]"
+ },
+ "chatTemplate": null
+}

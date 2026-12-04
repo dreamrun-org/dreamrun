@@ -1,0 +1,8 @@
+picklescan 1.0.4
+file=https://huggingface.co/openai/whisper-small/resolve/973afd24965f72e36ca33b3055d56a652f456b4d/model.safetensors
+
+WARNING: could not parse /var/folders/j9/xswc4mvs7cz1vw5tn5j1d_x40000gn/T/dreamrun-audio-whisper-small-1796335186993.pkl as pickle: at position 2, opcode b'\x00' unknown
+----------- SCAN SUMMARY -----------
+Scanned files: 1
+Infected files: 0
+Dangerous globals: 0
