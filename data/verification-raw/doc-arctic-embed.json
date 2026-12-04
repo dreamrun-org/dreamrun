@@ -2,7 +2,7 @@
  "stack": "doc-arctic-embed",
  "repo": "Snowflake/snowflake-arctic-embed-l",
  "revision": "d8fb21ca8d905d2832ee8b96c894d3298964346b",
- "fetchedAt": "2026-12-04T11:51:48.796Z",
+ "fetchedAt": "2026-12-04T23:06:58.640Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Snowflake/snowflake-arctic-embed-l/tree/d8fb21ca8d905d2832ee8b96c894d3298964346b?recursive=true",
@@ -215,7 +215,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 304131,
+    "downloads": 304486,
     "likes": 105,
     "modelId": "Snowflake/snowflake-arctic-embed-l",
     "author": "Snowflake",

@@ -2,7 +2,7 @@
  "stack": "doc-layoutlmv3",
  "repo": "microsoft/layoutlmv3-base",
  "revision": "cfbbbff0762e6aab37086fdd4739ad14fe7d5db4",
- "fetchedAt": "2026-12-04T11:51:50.564Z",
+ "fetchedAt": "2026-12-04T23:06:59.638Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/microsoft/layoutlmv3-base/tree/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4?recursive=true",
@@ -123,7 +123,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 610582,
+    "downloads": 621850,
     "likes": 518,
     "modelId": "microsoft/layoutlmv3-base",
     "author": "microsoft",

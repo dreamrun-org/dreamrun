@@ -2,7 +2,7 @@
  "stack": "code-qwen15-7b",
  "repo": "bartowski/CodeQwen1.5-7B-Chat-GGUF",
  "revision": "1546e4cb85cb9c8b402193f01e3f8bac97398e1e",
- "fetchedAt": "2026-12-04T11:51:47.198Z",
+ "fetchedAt": "2026-12-04T23:06:56.064Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/CodeQwen1.5-7B-Chat-GGUF/tree/1546e4cb85cb9c8b402193f01e3f8bac97398e1e?recursive=true",
@@ -318,7 +318,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 808,
+    "downloads": 815,
     "likes": 10,
     "modelId": "bartowski/CodeQwen1.5-7B-Chat-GGUF",
     "author": "bartowski",

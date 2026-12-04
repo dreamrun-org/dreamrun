@@ -2,7 +2,7 @@
  "stack": "audio-sprecher-erkennung",
  "repo": "speechbrain/spkrec-ecapa-voxceleb",
  "revision": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
- "fetchedAt": "2026-12-04T11:51:34.322Z",
+ "fetchedAt": "2026-12-04T23:06:42.787Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/speechbrain/spkrec-ecapa-voxceleb/tree/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286?recursive=true",
@@ -107,7 +107,7 @@
      "license:apache-2.0",
      "region:us"
     ],
-    "downloads": 2603115,
+    "downloads": 2657868,
     "likes": 366,
     "modelId": "speechbrain/spkrec-ecapa-voxceleb",
     "author": "speechbrain",

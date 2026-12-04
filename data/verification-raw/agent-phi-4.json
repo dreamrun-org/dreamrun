@@ -2,7 +2,7 @@
  "stack": "agent-phi-4",
  "repo": "bartowski/phi-4-GGUF",
  "revision": "19cd65f97c2f1712a81c506611d3f9c94b16a1e1",
- "fetchedAt": "2026-12-04T11:51:42.612Z",
+ "fetchedAt": "2026-12-04T23:06:52.479Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/phi-4-GGUF/tree/19cd65f97c2f1712a81c506611d3f9c94b16a1e1?recursive=true",
@@ -391,7 +391,7 @@
      "region:us",
      "imatrix"
     ],
-    "downloads": 14541,
+    "downloads": 14115,
     "likes": 65,
     "modelId": "bartowski/phi-4-GGUF",
     "author": "bartowski",

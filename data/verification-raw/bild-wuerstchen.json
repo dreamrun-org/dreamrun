@@ -2,7 +2,7 @@
  "stack": "bild-wuerstchen",
  "repo": "warp-ai/wuerstchen",
  "revision": "c3da41406ddd4d9c48c49aa93981a82354351b83",
- "fetchedAt": "2026-12-04T11:51:32.985Z",
+ "fetchedAt": "2026-12-04T23:06:41.086Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/warp-ai/wuerstchen/tree/c3da41406ddd4d9c48c49aa93981a82354351b83?recursive=true",
@@ -206,7 +206,7 @@
      "diffusers:WuerstchenDecoderPipeline",
      "region:us"
     ],
-    "downloads": 148,
+    "downloads": 149,
     "likes": 177,
     "modelId": "warp-ai/wuerstchen",
     "author": "warp-ai",

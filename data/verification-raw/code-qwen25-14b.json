@@ -2,7 +2,7 @@
  "stack": "code-qwen25-14b",
  "repo": "Qwen/Qwen2.5-Coder-14B-Instruct-GGUF",
  "revision": "d0a692ef765eefbf2fabb130b3cb2e8917e3d225",
- "fetchedAt": "2026-12-04T11:51:47.204Z",
+ "fetchedAt": "2026-12-04T23:06:56.821Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-14B-Instruct-GGUF/tree/d0a692ef765eefbf2fabb130b3cb2e8917e3d225?recursive=true",
@@ -340,8 +340,8 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 164858,
-    "likes": 284,
+    "downloads": 167733,
+    "likes": 286,
     "modelId": "Qwen/Qwen2.5-Coder-14B-Instruct-GGUF",
     "author": "Qwen",
     "sha": "d0a692ef765eefbf2fabb130b3cb2e8917e3d225",

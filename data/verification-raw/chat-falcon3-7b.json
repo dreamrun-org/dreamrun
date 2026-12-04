@@ -2,7 +2,7 @@
  "stack": "chat-falcon3-7b",
  "repo": "bartowski/Falcon3-7B-Instruct-GGUF",
  "revision": "808173089c283af58de6ca926db1e591fc89f2ea",
- "fetchedAt": "2026-12-04T11:51:25.446Z",
+ "fetchedAt": "2026-12-04T23:06:32.546Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Falcon3-7B-Instruct-GGUF/tree/808173089c283af58de6ca926db1e591fc89f2ea?recursive=true",
@@ -323,7 +323,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 3331,
+    "downloads": 3649,
     "likes": 2,
     "modelId": "bartowski/Falcon3-7B-Instruct-GGUF",
     "author": "bartowski",

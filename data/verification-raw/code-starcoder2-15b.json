@@ -2,7 +2,7 @@
  "stack": "code-starcoder2-15b",
  "repo": "dranger003/starcoder2-15b-GGUF",
  "revision": "652898e2235cd61c5648fefb4e03e66a434f8b4d",
- "fetchedAt": "2026-12-04T11:51:48.320Z",
+ "fetchedAt": "2026-12-04T23:06:58.084Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/dranger003/starcoder2-15b-GGUF/tree/652898e2235cd61c5648fefb4e03e66a434f8b4d?recursive=true",
@@ -100,7 +100,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 1117,
+    "downloads": 1119,
     "likes": 11,
     "modelId": "dranger003/starcoder2-15b-GGUF",
     "author": "dranger003",

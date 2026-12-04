@@ -2,7 +2,7 @@
  "stack": "audio-wav2vec2-deutsch",
  "repo": "facebook/wav2vec2-large-xlsr-53-german",
  "revision": "97e1c5b2b100529bbbd80d32c5b6862116beffab",
- "fetchedAt": "2026-12-04T11:51:35.442Z",
+ "fetchedAt": "2026-12-04T23:06:43.830Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/facebook/wav2vec2-large-xlsr-53-german/tree/97e1c5b2b100529bbbd80d32c5b6862116beffab?recursive=true",
@@ -102,7 +102,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 2103,
+    "downloads": 2109,
     "likes": 4,
     "modelId": "facebook/wav2vec2-large-xlsr-53-german",
     "author": "facebook",

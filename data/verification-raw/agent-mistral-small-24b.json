@@ -2,7 +2,7 @@
  "stack": "agent-mistral-small-24b",
  "repo": "bartowski/Mistral-Small-24B-Instruct-2501-GGUF",
  "revision": "62a613c92d5a5f73bba6d348b51433b232c4640c",
- "fetchedAt": "2026-12-04T11:51:41.317Z",
+ "fetchedAt": "2026-12-04T23:06:50.188Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Mistral-Small-24B-Instruct-2501-GGUF/tree/62a613c92d5a5f73bba6d348b51433b232c4640c?recursive=true",
@@ -406,7 +406,7 @@
      "imatrix",
      "conversational"
     ],
-    "downloads": 15709,
+    "downloads": 16045,
     "likes": 111,
     "modelId": "bartowski/Mistral-Small-24B-Instruct-2501-GGUF",
     "author": "bartowski",

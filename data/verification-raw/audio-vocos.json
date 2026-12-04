@@ -2,7 +2,7 @@
  "stack": "audio-vocos",
  "repo": "charactr/vocos-mel-24khz",
  "revision": "0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21",
- "fetchedAt": "2026-12-04T11:51:34.645Z",
+ "fetchedAt": "2026-12-04T23:06:43.247Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/charactr/vocos-mel-24khz/tree/0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21?recursive=true",
@@ -55,8 +55,8 @@
      "license:mit",
      "region:us"
     ],
-    "downloads": 3338275,
-    "likes": 45,
+    "downloads": 3400097,
+    "likes": 46,
     "modelId": "charactr/vocos-mel-24khz",
     "author": "charactr",
     "sha": "0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21",

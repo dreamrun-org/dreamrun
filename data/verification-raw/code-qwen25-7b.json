@@ -2,7 +2,7 @@
  "stack": "code-qwen25-7b",
  "repo": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
  "revision": "13fb94bfda8c8cf22497dc57b78f391a9acb426a",
- "fetchedAt": "2026-12-04T11:51:48.220Z",
+ "fetchedAt": "2026-12-04T23:06:57.375Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/tree/13fb94bfda8c8cf22497dc57b78f391a9acb426a?recursive=true",
@@ -364,8 +364,8 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 555363,
-    "likes": 682,
+    "downloads": 562054,
+    "likes": 683,
     "modelId": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
     "author": "Qwen",
     "sha": "13fb94bfda8c8cf22497dc57b78f391a9acb426a",
@@ -538,8 +538,8 @@
      "gamansai/astria",
      "AInive/Nive-lite0.1-beta",
      "DD8777/MYAI",
-     "lavanyalavu123/Astra_AI",
      "Leftfordeadkuro/qwen-coder-4bit-rag",
+     "lavanyalavu123/Astra_AI",
      "khabmk9/indusAi",
      "Erinaldordso1996/Udud",
      "EdwarKath/mi-api-coder",

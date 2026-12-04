@@ -2,7 +2,7 @@
  "stack": "chat-smollm2-17b",
  "repo": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
  "revision": "1f03464768bfcc0319fc50da8ff5fb20b6417ba2",
- "fetchedAt": "2026-12-04T11:51:27.583Z",
+ "fetchedAt": "2026-12-04T23:06:35.061Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/SmolLM2-1.7B-Instruct-GGUF/tree/1f03464768bfcc0319fc50da8ff5fb20b6417ba2?recursive=true",
@@ -331,7 +331,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 21344,
+    "downloads": 21818,
     "likes": 22,
     "modelId": "bartowski/SmolLM2-1.7B-Instruct-GGUF",
     "author": "bartowski",

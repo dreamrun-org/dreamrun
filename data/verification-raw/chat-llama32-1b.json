@@ -2,7 +2,7 @@
  "stack": "chat-llama32-1b",
  "repo": "bartowski/Llama-3.2-1B-Instruct-GGUF",
  "revision": "067b946cf014b7c697f3654f621d577a3e3afd1c",
- "fetchedAt": "2026-12-04T11:51:25.049Z",
+ "fetchedAt": "2026-12-04T23:06:32.226Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Llama-3.2-1B-Instruct-GGUF/tree/067b946cf014b7c697f3654f621d577a3e3afd1c?recursive=true",
@@ -282,7 +282,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 310853,
+    "downloads": 312586,
     "likes": 196,
     "modelId": "bartowski/Llama-3.2-1B-Instruct-GGUF",
     "author": "bartowski",

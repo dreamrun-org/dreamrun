@@ -2,7 +2,7 @@
  "stack": "code-phi35-mini",
  "repo": "bartowski/Phi-3.5-mini-instruct-GGUF",
  "revision": "6d70da17e749a471ccb62ade694486011a75cda3",
- "fetchedAt": "2026-12-04T11:51:46.284Z",
+ "fetchedAt": "2026-12-04T23:06:55.894Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Phi-3.5-mini-instruct-GGUF/tree/6d70da17e749a471ccb62ade694486011a75cda3?recursive=true",
@@ -347,7 +347,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 50589,
+    "downloads": 51770,
     "likes": 98,
     "modelId": "bartowski/Phi-3.5-mini-instruct-GGUF",
     "author": "bartowski",

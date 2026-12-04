@@ -2,7 +2,7 @@
  "stack": "doc-e5-large",
  "repo": "intfloat/e5-large-v2",
  "revision": "f169b11e22de13617baa190a028a32f3493550b6",
- "fetchedAt": "2026-12-04T11:51:49.722Z",
+ "fetchedAt": "2026-12-04T23:06:59.384Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/intfloat/e5-large-v2/tree/f169b11e22de13617baa190a028a32f3493550b6?recursive=true",
@@ -223,7 +223,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 780894,
+    "downloads": 789147,
     "likes": 284,
     "modelId": "intfloat/e5-large-v2",
     "author": "intfloat",
@@ -12161,14 +12161,14 @@
      ]
     },
     "spaces": [
+     "multabench/leaderboard",
      "camel-ai/Paper2Poster",
      "hakari-bench/leaderboard",
      "agora-protocol/agora-demo",
      "Mqleet/AutoPage",
-     "multabench/leaderboard",
      "Pixeltable/Call-Analysis-AI-Tool",
-     "sambanovasystems/enterprise_knowledge_retriever",
      "Pixeltable/AI-Chatbot-With-Retrieval-Augmented-Generation",
+     "sambanovasystems/enterprise_knowledge_retriever",
      "itachi-ai/Chat-Bot",
      "li-qing/FIRE",
      "SeatechProjet/Les_Chats_De_SeaTech",
@@ -12212,8 +12212,8 @@
      "yuantao-infini-ai/demo_test",
      "MaksymOrlianskyi/NLP6",
      "AI-trainer1/PDF_QA_Assistant1",
-     "iamironman4279/Chat-Bot",
      "iamironman4279/ai",
+     "iamironman4279/Chat-Bot",
      "TheMihirNaik/generate-embeddings-api",
      "Duradharsh09/Quantum-Nexus",
      "kevin050/locali",
@@ -12257,8 +12257,8 @@
      "roybishal943/hackrx-api",
      "Bocklitz-Lab/lit2vec-subfield-classifier-space",
      "shara/XT",
-     "ChrisSaws/mes-chatbot-rag-backend",
      "stevafernandes/personal_statement",
+     "ChrisSaws/mes-chatbot-rag-backend",
      "pepperumo/peppegpt",
      "navaneethakrishnan1234/BERT-Semantic-search-engine"
     ],

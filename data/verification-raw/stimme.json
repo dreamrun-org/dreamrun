@@ -2,7 +2,7 @@
  "stack": "stimme",
  "repo": "hexgrad/Kokoro-82M",
  "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
- "fetchedAt": "2026-12-04T11:51:36.856Z",
+ "fetchedAt": "2026-12-04T23:06:46.548Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987?recursive=true",
@@ -847,8 +847,8 @@
      "license:apache-2.0",
      "region:us"
     ],
-    "downloads": 13923369,
-    "likes": 7399,
+    "downloads": 14053286,
+    "likes": 7402,
     "modelId": "hexgrad/Kokoro-82M",
     "author": "hexgrad",
     "sha": "f3ff3571791e39611d31c381e3a41a3af07b4987",

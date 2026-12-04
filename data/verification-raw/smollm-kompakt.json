@@ -2,7 +2,7 @@
  "stack": "smollm-kompakt",
  "repo": "HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF",
  "revision": "2d4a76a30b4af41ecd395c35725ac11688d4cfe4",
- "fetchedAt": "2026-12-04T11:51:29.586Z",
+ "fetchedAt": "2026-12-04T23:06:37.216Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF/tree/2d4a76a30b4af41ecd395c35725ac11688d4cfe4?recursive=true",
@@ -59,7 +59,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 14397,
+    "downloads": 14547,
     "likes": 57,
     "modelId": "HuggingFaceTB/SmolLM2-1.7B-Instruct-GGUF",
     "author": "HuggingFaceTB",

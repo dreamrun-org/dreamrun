@@ -2,7 +2,7 @@
  "stack": "agent-aya-expanse-8b",
  "repo": "bartowski/aya-expanse-8b-GGUF",
  "revision": "f9d62ed0c58e6f2ae17975df990b1b8a4013b596",
- "fetchedAt": "2026-12-04T11:51:37.467Z",
+ "fetchedAt": "2026-12-04T23:06:46.235Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/aya-expanse-8b-GGUF/tree/f9d62ed0c58e6f2ae17975df990b1b8a4013b596?recursive=true",
@@ -364,7 +364,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 10442,
+    "downloads": 10484,
     "likes": 47,
     "modelId": "bartowski/aya-expanse-8b-GGUF",
     "author": "bartowski",

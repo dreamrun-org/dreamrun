@@ -2,7 +2,7 @@
  "stack": "doc-mxbai-embed",
  "repo": "mixedbread-ai/mxbai-embed-large-v1",
  "revision": "b33106f585b9ce46904ad7443a3b52b7a63e231c",
- "fetchedAt": "2026-12-04T11:51:51.384Z",
+ "fetchedAt": "2026-12-04T23:07:00.331Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/mixedbread-ai/mxbai-embed-large-v1/tree/b33106f585b9ce46904ad7443a3b52b7a63e231c?recursive=true",
@@ -232,7 +232,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 1858152,
+    "downloads": 1902540,
     "likes": 834,
     "modelId": "mixedbread-ai/mxbai-embed-large-v1",
     "author": "mixedbread-ai",

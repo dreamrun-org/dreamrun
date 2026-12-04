@@ -2,7 +2,7 @@
  "stack": "audio-wav2vec2-englisch",
  "repo": "facebook/wav2vec2-large-960h",
  "revision": "bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab",
- "fetchedAt": "2026-12-04T11:51:36.019Z",
+ "fetchedAt": "2026-12-04T23:06:44.968Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/facebook/wav2vec2-large-960h/tree/bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab?recursive=true",
@@ -90,7 +90,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 42054,
+    "downloads": 43208,
     "likes": 35,
     "modelId": "facebook/wav2vec2-large-960h",
     "author": "facebook",

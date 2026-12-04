@@ -2,7 +2,7 @@
  "stack": "agent-llama31-8b",
  "repo": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
  "revision": "bf5b95e96dac0462e2a09145ec66cae9a3f12067",
- "fetchedAt": "2026-12-04T11:51:40.404Z",
+ "fetchedAt": "2026-12-04T23:06:48.761Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Meta-Llama-3.1-8B-Instruct-GGUF/tree/bf5b95e96dac0462e2a09145ec66cae9a3f12067?recursive=true",
@@ -355,7 +355,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 396675,
+    "downloads": 399608,
     "likes": 442,
     "modelId": "bartowski/Meta-Llama-3.1-8B-Instruct-GGUF",
     "author": "bartowski",
@@ -538,8 +538,8 @@
      "YZ-TAN/flask-llama",
      "KBaba7/llama.cpp",
      "balaji4991512/PDF_Chatbot",
-     "iamabhi1373/friendly-ai-chatbot",
      "iamabhi1373/mychatbot1",
+     "iamabhi1373/friendly-ai-chatbot",
      "Enrique6ss/rag-robot-2025",
      "TIIUSD/lucky",
      "kines9661/whisper-ai",
@@ -559,8 +559,7 @@
      "toolss180/gini-creative",
      "HulkToigo/THCLLM",
      "aktassoguz/roman-ceviri-api",
-     "moradaliramanof1990/firstspace",
-     "nezuhub/ai-agent.txt"
+     "moradaliramanof1990/firstspace"
     ],
     "createdAt": "2024-07-23T15:36:34.000Z",
     "usedStorage": 538821279080

@@ -2,7 +2,7 @@
  "stack": "doc-jina-de",
  "repo": "jinaai/jina-embeddings-v2-base-de",
  "revision": "3f9eede875721714945b6a99a3198299243cf2be",
- "fetchedAt": "2026-12-04T11:51:50.354Z",
+ "fetchedAt": "2026-12-04T23:06:59.668Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/jinaai/jina-embeddings-v2-base-de/tree/3f9eede875721714945b6a99a3198299243cf2be?recursive=true",
@@ -193,7 +193,7 @@
      "text-embeddings-inference",
      "region:eu"
     ],
-    "downloads": 130597,
+    "downloads": 131867,
     "likes": 85,
     "modelId": "jinaai/jina-embeddings-v2-base-de",
     "author": "jinaai",
@@ -14289,8 +14289,8 @@
      "MetAInoia/metainoia",
      "kazutab/mindmap-studio",
      "AFischer1985/BERUFENET.AI",
-     "pngwn/df_scroll_bug_fix",
      "pngwn/df_scroll_bug_repo",
+     "pngwn/df_scroll_bug_fix",
      "pngwn/df_scroll_bug_fix-two",
      "Kadi-IAM/KadiChat",
      "Arrcttacsrks/Chat_X",

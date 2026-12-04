@@ -2,7 +2,7 @@
  "stack": "bild-realistic-vision",
  "repo": "SG161222/Realistic_Vision_V5.1_noVAE",
  "revision": "1e9f017a7b1eaefb63a1900ea6c5953d2739fd21",
- "fetchedAt": "2026-12-04T11:51:31.845Z",
+ "fetchedAt": "2026-12-04T23:06:40.240Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/SG161222/Realistic_Vision_V5.1_noVAE/tree/1e9f017a7b1eaefb63a1900ea6c5953d2739fd21?recursive=true",
@@ -263,7 +263,7 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 209327,
+    "downloads": 212708,
     "likes": 284,
     "modelId": "SG161222/Realistic_Vision_V5.1_noVAE",
     "author": "SG161222",

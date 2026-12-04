@@ -2,7 +2,7 @@
  "stack": "doc-bge-large",
  "repo": "BAAI/bge-large-en-v1.5",
  "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
- "fetchedAt": "2026-12-04T11:51:49.078Z",
+ "fetchedAt": "2026-12-04T23:06:58.826Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/BAAI/bge-large-en-v1.5/tree/d4aa6901d3a41ba39fb536a557fa166f842b0e09?recursive=true",
@@ -160,7 +160,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 15305062,
+    "downloads": 15399180,
     "likes": 698,
     "modelId": "BAAI/bge-large-en-v1.5",
     "author": "BAAI",
@@ -12068,8 +12068,8 @@
     },
     "spaces": [
      "mteb/leaderboard",
-     "Dhshshd/Ninqggoai",
      "cfahlgren1/pixel-search",
+     "Dhshshd/Ninqggoai",
      "embedl/hfviewer",
      "sai-Rohan/Legora",
      "hammad986/video-qa-rag",

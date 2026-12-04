@@ -2,7 +2,7 @@
  "stack": "doc-bge-base",
  "repo": "BAAI/bge-base-en-v1.5",
  "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
- "fetchedAt": "2026-12-04T11:51:48.974Z",
+ "fetchedAt": "2026-12-04T23:06:58.728Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/BAAI/bge-base-en-v1.5/tree/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a?recursive=true",
@@ -159,7 +159,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 8635668,
+    "downloads": 8769880,
     "likes": 463,
     "modelId": "BAAI/bge-base-en-v1.5",
     "author": "BAAI",

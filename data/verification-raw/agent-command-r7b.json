@@ -2,7 +2,7 @@
  "stack": "agent-command-r7b",
  "repo": "bartowski/c4ai-command-r7b-12-2024-GGUF",
  "revision": "bfc7a934c45cb839d84c8ca01d87f1cfa51aaa3f",
- "fetchedAt": "2026-12-04T11:51:37.735Z",
+ "fetchedAt": "2026-12-04T23:06:46.505Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/c4ai-command-r7b-12-2024-GGUF/tree/bfc7a934c45cb839d84c8ca01d87f1cfa51aaa3f?recursive=true",
@@ -352,7 +352,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 5055,
+    "downloads": 4767,
     "likes": 17,
     "modelId": "bartowski/c4ai-command-r7b-12-2024-GGUF",
     "author": "bartowski",

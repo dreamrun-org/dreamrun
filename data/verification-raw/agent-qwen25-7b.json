@@ -2,7 +2,7 @@
  "stack": "agent-qwen25-7b",
  "repo": "Qwen/Qwen2.5-7B-Instruct-GGUF",
  "revision": "bb5d59e06d9551d752d08b292a50eb208b07ab1f",
- "fetchedAt": "2026-12-04T11:51:42.721Z",
+ "fetchedAt": "2026-12-04T23:06:52.784Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-7B-Instruct-GGUF/tree/bb5d59e06d9551d752d08b292a50eb208b07ab1f?recursive=true",
@@ -279,7 +279,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 373138,
+    "downloads": 380089,
     "likes": 224,
     "modelId": "Qwen/Qwen2.5-7B-Instruct-GGUF",
     "author": "Qwen",

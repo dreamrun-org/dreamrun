@@ -2,7 +2,7 @@
  "stack": "doc-e5-base",
  "repo": "intfloat/e5-base-v2",
  "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
- "fetchedAt": "2026-12-04T11:51:49.468Z",
+ "fetchedAt": "2026-12-04T23:06:59.208Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/intfloat/e5-base-v2/tree/f52bf8ec8c7124536f0efb74aca902b2995e5bcd?recursive=true",
@@ -246,7 +246,7 @@
      "deploy:sagemaker",
      "region:us"
     ],
-    "downloads": 945307,
+    "downloads": 958350,
     "likes": 159,
     "modelId": "intfloat/e5-base-v2",
     "author": "intfloat",

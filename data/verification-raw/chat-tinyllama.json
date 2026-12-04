@@ -2,7 +2,7 @@
  "stack": "chat-tinyllama",
  "repo": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
  "revision": "52e7645ba7c309695bec7ac98f4f005b139cf465",
- "fetchedAt": "2026-12-04T11:51:28.422Z",
+ "fetchedAt": "2026-12-04T23:06:35.749Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF/tree/52e7645ba7c309695bec7ac98f4f005b139cf465?recursive=true",
@@ -196,7 +196,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 74809,
+    "downloads": 75662,
     "likes": 241,
     "modelId": "TheBloke/TinyLlama-1.1B-Chat-v1.0-GGUF",
     "author": "TheBloke",

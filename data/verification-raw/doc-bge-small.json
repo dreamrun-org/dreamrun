@@ -2,7 +2,7 @@
  "stack": "doc-bge-small",
  "repo": "BAAI/bge-small-en-v1.5",
  "revision": "5c38ec7c405ec4b44b94cc5a9bb96e735b38267a",
- "fetchedAt": "2026-12-04T11:51:50.227Z",
+ "fetchedAt": "2026-12-04T23:06:59.066Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/BAAI/bge-small-en-v1.5/tree/5c38ec7c405ec4b44b94cc5a9bb96e735b38267a?recursive=true",
@@ -159,7 +159,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 41438035,
+    "downloads": 42020885,
     "likes": 575,
     "modelId": "BAAI/bge-small-en-v1.5",
     "author": "BAAI",
@@ -12068,8 +12068,8 @@
     "spaces": [
      "mteb/leaderboard",
      "MTEB-BR/leaderboard",
-     "Dhshshd/Ninqggoai",
      "cfahlgren1/pixel-search",
+     "Dhshshd/Ninqggoai",
      "embedl/hfviewer",
      "uv-scripts/run-on-jobs",
      "dhanrajpandya/autoarchitect-ai",

@@ -2,7 +2,7 @@
  "stack": "doc-donut",
  "repo": "naver-clova-ix/donut-base",
  "revision": "a959cf33c20e09215873e338299c900f57047c61",
- "fetchedAt": "2026-12-04T11:51:50.557Z",
+ "fetchedAt": "2026-12-04T23:06:59.802Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/naver-clova-ix/donut-base/tree/a959cf33c20e09215873e338299c900f57047c61?recursive=true",
@@ -112,7 +112,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 21819,
+    "downloads": 21990,
     "likes": 260,
     "modelId": "naver-clova-ix/donut-base",
     "author": "naver-clova-ix",

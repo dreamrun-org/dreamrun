@@ -2,7 +2,7 @@
  "stack": "agent-exaone-35",
  "repo": "bartowski/EXAONE-3.5-7.8B-Instruct-GGUF",
  "revision": "d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe",
- "fetchedAt": "2026-12-04T11:51:38.444Z",
+ "fetchedAt": "2026-12-04T23:06:47.319Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/EXAONE-3.5-7.8B-Instruct-GGUF/tree/d8feb5af8cc3edc7efddf187e8a9f8dcff2e0cfe?recursive=true",
@@ -384,7 +384,7 @@
      "imatrix",
      "conversational"
     ],
-    "downloads": 1684,
+    "downloads": 1795,
     "likes": 16,
     "modelId": "bartowski/EXAONE-3.5-7.8B-Instruct-GGUF",
     "author": "bartowski",

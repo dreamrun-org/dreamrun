@@ -2,7 +2,7 @@
  "stack": "coder-7b",
  "repo": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF",
  "revision": "1f629da0c8bed16b9e50cee91c70693650e66c35",
- "fetchedAt": "2026-12-04T11:51:48.736Z",
+ "fetchedAt": "2026-12-04T23:06:58.465Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Qwen2.5-Coder-7B-Instruct-GGUF/tree/1f629da0c8bed16b9e50cee91c70693650e66c35?recursive=true",
@@ -350,7 +350,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 96541,
+    "downloads": 97864,
     "likes": 81,
     "modelId": "bartowski/Qwen2.5-Coder-7B-Instruct-GGUF",
     "author": "bartowski",
@@ -496,8 +496,7 @@
      "jeanmarcocruz207/CCI_OLLAMA_CODE_CHAT",
      "shahzeb171/code-compass",
      "QJMKWB/qwen-coder-1",
-     "tieuhung/gini-coder-api",
-     "nezuhub/ai-agent.txt"
+     "tieuhung/gini-coder-api"
     ],
     "createdAt": "2024-09-17T19:32:30.000Z",
     "usedStorage": 248367558982

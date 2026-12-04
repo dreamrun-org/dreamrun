@@ -2,7 +2,7 @@
  "stack": "code-llama32-3b",
  "repo": "bartowski/Llama-3.2-3B-Instruct-GGUF",
  "revision": "5ab33fa94d1d04e903623ae72c95d1696f09f9e8",
- "fetchedAt": "2026-12-04T11:51:46.677Z",
+ "fetchedAt": "2026-12-04T23:06:54.886Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Llama-3.2-3B-Instruct-GGUF/tree/5ab33fa94d1d04e903623ae72c95d1696f09f9e8?recursive=true",
@@ -282,7 +282,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 192758,
+    "downloads": 194327,
     "likes": 269,
     "modelId": "bartowski/Llama-3.2-3B-Instruct-GGUF",
     "author": "bartowski",
@@ -480,8 +480,8 @@
      "KaustubhAS/Autonomous-VRA",
      "Rei-xx1/Rei_iD",
      "Shraddhasm/slm-doctor-assistant",
-     "jd-vijay/manusclaw",
      "jd-vijay/jd-ai-agent",
+     "jd-vijay/manusclaw",
      "ttt795420/Aigodot",
      "Mohamed-20/sahel-api",
      "Budlee/townlet",
@@ -496,9 +496,9 @@
      "Sirmos/arm-pulse",
      "gyawalisanish0/Domain_AI",
      "HulkToigo/THCLLM",
-     "MaduRox/Kalpana-Plain-Models-API",
      "archeese/safeseedops-lite",
      "Cristobal299/tanakh-translator",
+     "MaduRox/Kalpana-Plain-Models-API",
      "TheknownStranger/ste-checker",
      "Rahmat15/anirag-chatbot",
      "Echizen5135/theology-rag-api",

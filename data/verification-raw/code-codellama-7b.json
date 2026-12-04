@@ -2,7 +2,7 @@
  "stack": "code-codellama-7b",
  "repo": "TheBloke/CodeLlama-7B-Instruct-GGUF",
  "revision": "2f064ee0c6ae3f025ec4e392c6ba5dd049c77969",
- "fetchedAt": "2026-12-04T11:51:44.022Z",
+ "fetchedAt": "2026-12-04T23:06:53.750Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/TheBloke/CodeLlama-7B-Instruct-GGUF/tree/2f064ee0c6ae3f025ec4e392c6ba5dd049c77969?recursive=true",
@@ -212,7 +212,7 @@
      "license:llama2",
      "region:us"
     ],
-    "downloads": 13697,
+    "downloads": 13834,
     "likes": 153,
     "modelId": "TheBloke/CodeLlama-7B-Instruct-GGUF",
     "author": "TheBloke",
@@ -314,9 +314,9 @@
     },
     "spaces": [
      "arborvitae/GalaxiCode.ai",
-     "hArshi07/codellama_deploy",
-     "hArshi07/Code_standarization",
      "hArshi07/hackathon",
+     "hArshi07/Code_standarization",
+     "hArshi07/codellama_deploy",
      "Diamanta/JBAIP",
      "KJ24/chunkr-api",
      "jashu827/manim-code-gen",

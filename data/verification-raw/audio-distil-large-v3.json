@@ -2,7 +2,7 @@
  "stack": "audio-distil-large-v3",
  "repo": "distil-whisper/distil-large-v3",
  "revision": "8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5",
- "fetchedAt": "2026-12-04T11:51:32.895Z",
+ "fetchedAt": "2026-12-04T23:06:41.433Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/distil-whisper/distil-large-v3/tree/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5?recursive=true",
@@ -315,7 +315,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 575924,
+    "downloads": 580132,
     "likes": 389,
     "modelId": "distil-whisper/distil-large-v3",
     "author": "distil-whisper",

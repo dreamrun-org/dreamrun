@@ -2,7 +2,7 @@
  "stack": "code-starcoder2-7b",
  "repo": "bigcode/starcoder2-7b",
  "revision": "bb9afde76d7945da5745592525db122d4d729eb1",
- "fetchedAt": "2026-12-04T11:51:48.264Z",
+ "fetchedAt": "2026-12-04T23:06:57.860Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bigcode/starcoder2-7b/tree/bb9afde76d7945da5745592525db122d4d729eb1?recursive=true",
@@ -136,7 +136,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 14229,
+    "downloads": 14384,
     "likes": 227,
     "modelId": "bigcode/starcoder2-7b",
     "author": "bigcode",

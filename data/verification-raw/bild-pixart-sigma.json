@@ -2,7 +2,7 @@
  "stack": "bild-pixart-sigma",
  "repo": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
  "revision": "e102b3591cc82e97071b8b4cb90d834d0c487207",
- "fetchedAt": "2026-12-04T11:51:31.858Z",
+ "fetchedAt": "2026-12-04T23:06:39.888Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/PixArt-alpha/PixArt-Sigma-XL-2-1024-MS/tree/e102b3591cc82e97071b8b4cb90d834d0c487207?recursive=true",
@@ -214,7 +214,7 @@
      "diffusers:PixArtSigmaPipeline",
      "region:us"
     ],
-    "downloads": 7830,
+    "downloads": 7883,
     "likes": 112,
     "modelId": "PixArt-alpha/PixArt-Sigma-XL-2-1024-MS",
     "author": "PixArt-alpha",

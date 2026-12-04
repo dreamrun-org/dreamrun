@@ -2,7 +2,7 @@
  "stack": "chat-qwen15",
  "repo": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
  "revision": "91cad51170dc346986eccefdc2dd33a9da36ead9",
- "fetchedAt": "2026-12-04T11:51:26.922Z",
+ "fetchedAt": "2026-12-04T23:06:34.337Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-1.5B-Instruct-GGUF/tree/91cad51170dc346986eccefdc2dd33a9da36ead9?recursive=true",
@@ -159,8 +159,8 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 935441,
-    "likes": 219,
+    "downloads": 959163,
+    "likes": 220,
     "modelId": "Qwen/Qwen2.5-1.5B-Instruct-GGUF",
     "author": "Qwen",
     "sha": "91cad51170dc346986eccefdc2dd33a9da36ead9",
