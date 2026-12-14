@@ -2,7 +2,7 @@
  "stack": "chat-phi35-mini",
  "repo": "bartowski/Phi-3.5-mini-instruct-GGUF",
  "revision": "6d70da17e749a471ccb62ade694486011a75cda3",
- "fetchedAt": "2026-12-04T11:51:26.716Z",
+ "fetchedAt": "2026-12-14T20:36:31.192Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Phi-3.5-mini-instruct-GGUF/tree/6d70da17e749a471ccb62ade694486011a75cda3?recursive=true",
@@ -347,7 +347,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 50589,
+    "downloads": 53743,
     "likes": 98,
     "modelId": "bartowski/Phi-3.5-mini-instruct-GGUF",
     "author": "bartowski",
@@ -509,7 +509,8 @@
      "AjinkyaPagare/Phi-3.5-mini-instruct",
      "irreva/irreva-llm",
      "toolss180/gini-fast",
-     "Rik0411/medproqa"
+     "Rik0411/medproqa",
+     "KhimmyX8/CloudAIstudynotes"
     ],
     "createdAt": "2024-08-20T19:56:23.000Z",
     "usedStorage": 67446602288
@@ -526,11 +527,11 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/blob/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/resolve/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/resolve/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -538,7 +539,7 @@
    "detail": "GGUF v3: 40 metadata entries, chat template checked (430 characters)",
    "evidence": "GGUF v3 · template=430 chars · suspicious=none",
    "evidenceNote": "https://huggingface.co/bartowski/Phi-3.5-mini-instruct-GGUF/blob/6d70da17e749a471ccb62ade694486011a75cda3/Phi-3.5-mini-instruct-Q4_K_M.gguf",
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/microsoft/Phi-3.5-mini-instruct",

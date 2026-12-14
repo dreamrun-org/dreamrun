@@ -2,7 +2,7 @@
  "stack": "doc-e5-base",
  "repo": "intfloat/e5-base-v2",
  "revision": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
- "fetchedAt": "2026-12-04T11:51:49.468Z",
+ "fetchedAt": "2026-12-14T20:36:50.345Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/intfloat/e5-base-v2/tree/f52bf8ec8c7124536f0efb74aca902b2995e5bcd?recursive=true",
@@ -246,8 +246,8 @@
      "deploy:sagemaker",
      "region:us"
     ],
-    "downloads": 945307,
-    "likes": 159,
+    "downloads": 970737,
+    "likes": 160,
     "modelId": "intfloat/e5-base-v2",
     "author": "intfloat",
     "sha": "f52bf8ec8c7124536f0efb74aca902b2995e5bcd",
@@ -12196,8 +12196,8 @@
      ]
     },
     "spaces": [
-     "nickmuchi/semantic-search-with-retrieve-and-rerank",
      "hakari-bench/leaderboard",
+     "nickmuchi/semantic-search-with-retrieve-and-rerank",
      "radames/Candle-BERT-Semantic-Similarity-Wasm",
      "Tarka-AIR/Tarka-Embedding",
      "Lihuchen/pearl_leaderboard",
@@ -12320,18 +12320,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/intfloat/e5-base-v2/blob/f52bf8ec8c7124536f0efb74aca902b2995e5bcd/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/intfloat/e5-base-v2/resolve/f52bf8ec8c7124536f0efb74aca902b2995e5bcd/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/intfloat/e5-base-v2/resolve/f52bf8ec8c7124536f0efb74aca902b2995e5bcd/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

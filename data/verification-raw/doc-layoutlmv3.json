@@ -2,7 +2,7 @@
  "stack": "doc-layoutlmv3",
  "repo": "microsoft/layoutlmv3-base",
  "revision": "cfbbbff0762e6aab37086fdd4739ad14fe7d5db4",
- "fetchedAt": "2026-12-04T11:51:50.564Z",
+ "fetchedAt": "2026-12-14T20:36:51.721Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/microsoft/layoutlmv3-base/tree/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4?recursive=true",
@@ -123,8 +123,8 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 610582,
-    "likes": 518,
+    "downloads": 650262,
+    "likes": 520,
     "modelId": "microsoft/layoutlmv3-base",
     "author": "microsoft",
     "sha": "cfbbbff0762e6aab37086fdd4739ad14fe7d5db4",
@@ -327,8 +327,8 @@
      "twktan/layoutlmv3-id-fraud-detector",
      "Ihuoma2025/intelliformer-light",
      "PT2104/vietnamese-receipt-extractor",
-     "SriganthVaratharaj/invoices2",
      "SriganthGV/invoice1",
+     "SriganthVaratharaj/invoices2",
      "jayantigoyal/docintel-ai",
      "SriganthVaratharaj/invoice-ai-backend",
      "AzizMiladi/FiberGate",
@@ -364,18 +364,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/microsoft/layoutlmv3-base/blob/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/microsoft/layoutlmv3-base/resolve/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/microsoft/layoutlmv3-base/resolve/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

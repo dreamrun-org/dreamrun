@@ -2,7 +2,7 @@
  "stack": "agent-glm4-9b",
  "repo": "bartowski/glm-4-9b-chat-GGUF",
  "revision": "74a33eafa149550a60bff0fdafcdd34caa6df9f0",
- "fetchedAt": "2026-12-04T11:51:39.416Z",
+ "fetchedAt": "2026-12-14T20:36:42.592Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/glm-4-9b-chat-GGUF/tree/74a33eafa149550a60bff0fdafcdd34caa6df9f0?recursive=true",
@@ -287,7 +287,7 @@
      "imatrix",
      "conversational"
     ],
-    "downloads": 6048,
+    "downloads": 6603,
     "likes": 6,
     "modelId": "bartowski/glm-4-9b-chat-GGUF",
     "author": "bartowski",
@@ -412,11 +412,11 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/blob/74a33eafa149550a60bff0fdafcdd34caa6df9f0/glm-4-9b-chat-Q4_K_M.gguf",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/resolve/74a33eafa149550a60bff0fdafcdd34caa6df9f0/glm-4-9b-chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/resolve/74a33eafa149550a60bff0fdafcdd34caa6df9f0/glm-4-9b-chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -424,7 +424,7 @@
    "detail": "GGUF v3: 38 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 38 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/bartowski/glm-4-9b-chat-GGUF/blob/74a33eafa149550a60bff0fdafcdd34caa6df9f0/glm-4-9b-chat-Q4_K_M.gguf",
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/THUDM/glm-4-9b-chat",

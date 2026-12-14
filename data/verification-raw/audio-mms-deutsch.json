@@ -2,7 +2,7 @@
  "stack": "audio-mms-deutsch",
  "repo": "facebook/mms-tts-deu",
  "revision": "5cbe521869fcf9da4b2b3e85d7810e3005a121dc",
- "fetchedAt": "2026-12-04T11:51:33.467Z",
+ "fetchedAt": "2026-12-14T20:36:38.572Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/facebook/mms-tts-deu/tree/5cbe521869fcf9da4b2b3e85d7810e3005a121dc?recursive=true",
@@ -94,7 +94,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 3661,
+    "downloads": 4150,
     "likes": 15,
     "modelId": "facebook/mms-tts-deu",
     "author": "facebook",
@@ -167,7 +167,6 @@
      "JonnyTran/SoniTranslate",
      "ROGSOL/SoniTranslate_translate_audio_of_a_video_content",
      "MartsoBodziu1994/SoniTranslate_translate_audio_of_a_video_content",
-     "G-Rost/SoniTranslate_2",
      "build-small-hackathon/lingo-shadow-daily-language-practice",
      "RO-Rtechs/Aleph-Weo-Webeta",
      "gnosticdev/SoniTranslate_translate_audio_of_a_video_content",
@@ -184,7 +183,6 @@
      "ferdous31/tp_project2",
      "build-small-hackathon/turntable-time-machine",
      "irulmun/SoniTranslate_translate_audio_of_a_video_content",
-     "bh-ab/Deepmind",
      "flopro/facebook-mms-tts-deu",
      "Shamik/cascaded_speech_to_speech_translation_in_deutsch",
      "jaymanvirk/speech-to-speech-translation",
@@ -256,7 +254,9 @@
      "GillJatt123/LFG-Translate",
      "nutribody/SoniTranslate",
      "gteryo/video_dubbing_sonitr_demo",
-     "jitendra6371/Frozentra_video_dubbing_audio.1.0_version"
+     "jitendra6371/Frozentra_video_dubbing_audio.1.0_version",
+     "hoangquocviet/video_dubbing_sonitr",
+     "EnochQuayson/s2s-translator"
     ],
     "createdAt": "2023-09-01T10:25:13.000Z",
     "safetensors": {
@@ -279,18 +279,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/facebook/mms-tts-deu/blob/5cbe521869fcf9da4b2b3e85d7810e3005a121dc/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/facebook/mms-tts-deu/resolve/5cbe521869fcf9da4b2b3e85d7810e3005a121dc/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/facebook/mms-tts-deu/resolve/5cbe521869fcf9da4b2b3e85d7810e3005a121dc/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

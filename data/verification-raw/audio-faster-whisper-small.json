@@ -2,7 +2,7 @@
  "stack": "audio-faster-whisper-small",
  "repo": "Systran/faster-whisper-small",
  "revision": "536b0662742c02347bc0e980a01041f333bce120",
- "fetchedAt": "2026-12-04T11:51:33.238Z",
+ "fetchedAt": "2026-12-14T20:36:38.172Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Systran/faster-whisper-small/tree/536b0662742c02347bc0e980a01041f333bce120?recursive=true",
@@ -169,8 +169,8 @@
      "license:mit",
      "region:us"
     ],
-    "downloads": 7959151,
-    "likes": 85,
+    "downloads": 9439516,
+    "likes": 93,
     "modelId": "Systran/faster-whisper-small",
     "author": "Systran",
     "sha": "536b0662742c02347bc0e980a01041f333bce120",
@@ -313,12 +313,12 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "FayezAlkh12/darby",
      "emanforhelp/model-pulse",
      "KaanGoker/GetSubtitlesApp",
      "fedirz/faster-whisper-server",
      "saumilyajj/driftcall",
      "abalanescu/flow2",
+     "FayezAlkh12/darby",
      "ColinGPT9/Clips-Studio",
      "BravoRobots/lexia",
      "SohelK/voice-mom",
@@ -348,6 +348,7 @@
      "RAJAWAT/cognitive-voice-backend",
      "brainproject/BrainGPT",
      "henry99a/ChickenRice",
+     "phucsd/oloka-voice-studio",
      "soow0n/mission2-ai-ears",
      "SrabonMono/ai-subtitle-generator",
      "SrabonMono/ai-subtitle-generator1",
@@ -359,7 +360,10 @@
      "ruslanmv/SonicAgent",
      "murtadha9/dub-video-to-arabic",
      "asadmazari9/vibecutz-engine",
-     "defeatmod1/openvietsub-studio"
+     "defeatmod1/openvietsub-studio",
+     "Elhusseny/piper-dataset",
+     "shubhjn/artemis-backend",
+     "zoltanturo/lovari"
     ],
     "createdAt": "2023-11-23T09:53:51.000Z",
     "usedStorage": 483546902
@@ -376,18 +380,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: binary file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/Systran/faster-whisper-small/blob/536b0662742c02347bc0e980a01041f333bce120/model.bin",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=andere\nfile=https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=andere\nfile=https://huggingface.co/Systran/faster-whisper-small/resolve/536b0662742c02347bc0e980a01041f333bce120/model.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

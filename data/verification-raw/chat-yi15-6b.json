@@ -2,7 +2,7 @@
  "stack": "chat-yi15-6b",
  "repo": "bartowski/Yi-1.5-6B-Chat-GGUF",
  "revision": "d91a0cede594cb9f627e4601b8660b55d09dd3c2",
- "fetchedAt": "2026-12-04T11:51:28.574Z",
+ "fetchedAt": "2026-12-14T20:36:33.610Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Yi-1.5-6B-Chat-GGUF/tree/d91a0cede594cb9f627e4601b8660b55d09dd3c2?recursive=true",
@@ -328,7 +328,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 8317,
+    "downloads": 7601,
     "likes": 2,
     "modelId": "bartowski/Yi-1.5-6B-Chat-GGUF",
     "author": "bartowski",
@@ -466,11 +466,11 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/bartowski/Yi-1.5-6B-Chat-GGUF/blob/d91a0cede594cb9f627e4601b8660b55d09dd3c2/Yi-1.5-6B-Chat-Q4_K_M.gguf",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Yi-1.5-6B-Chat-GGUF/resolve/d91a0cede594cb9f627e4601b8660b55d09dd3c2/Yi-1.5-6B-Chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Yi-1.5-6B-Chat-GGUF/resolve/d91a0cede594cb9f627e4601b8660b55d09dd3c2/Yi-1.5-6B-Chat-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -478,7 +478,7 @@
    "detail": "GGUF v3: 29 metadata entries, chat template checked (441 characters)",
    "evidence": "GGUF v3 · template=441 chars · suspicious=none",
    "evidenceNote": "https://huggingface.co/bartowski/Yi-1.5-6B-Chat-GGUF/blob/d91a0cede594cb9f627e4601b8660b55d09dd3c2/Yi-1.5-6B-Chat-Q4_K_M.gguf",
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

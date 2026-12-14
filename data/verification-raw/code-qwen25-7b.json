@@ -2,7 +2,7 @@
  "stack": "code-qwen25-7b",
  "repo": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
  "revision": "13fb94bfda8c8cf22497dc57b78f391a9acb426a",
- "fetchedAt": "2026-12-04T11:51:48.220Z",
+ "fetchedAt": "2026-12-14T20:36:48.464Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/tree/13fb94bfda8c8cf22497dc57b78f391a9acb426a?recursive=true",
@@ -364,8 +364,8 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 555363,
-    "likes": 682,
+    "downloads": 561897,
+    "likes": 695,
     "modelId": "Qwen/Qwen2.5-Coder-7B-Instruct-GGUF",
     "author": "Qwen",
     "sha": "13fb94bfda8c8cf22497dc57b78f391a9acb426a",
@@ -531,15 +531,15 @@
      "ADICODERID/chiper-7Alpha",
      "Pugazh24/qwen-coder-engine",
      "Abuhurira009/Cpu-coding-ai",
-     "Tagado/taga-coder",
+     "Asyxeena/taga-coder",
      "thegreatshingsquare/hermes-cloud-rotator",
      "thegreatshingsquare/hermes-cloud-rotatorv2",
      "hiiiii22/Ggg",
      "gamansai/astria",
      "AInive/Nive-lite0.1-beta",
      "DD8777/MYAI",
-     "lavanyalavu123/Astra_AI",
      "Leftfordeadkuro/qwen-coder-4bit-rag",
+     "lavanyalavu123/Astra_AI",
      "khabmk9/indusAi",
      "Erinaldordso1996/Udud",
      "EdwarKath/mi-api-coder",
@@ -568,11 +568,11 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/blob/13fb94bfda8c8cf22497dc57b78f391a9acb426a/qwen2.5-coder-7b-instruct-q4_k_m.gguf",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/13fb94bfda8c8cf22497dc57b78f391a9acb426a/qwen2.5-coder-7b-instruct-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/resolve/13fb94bfda8c8cf22497dc57b78f391a9acb426a/qwen2.5-coder-7b-instruct-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -580,7 +580,7 @@
    "detail": "GGUF v3: 29 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 29 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/Qwen/Qwen2.5-Coder-7B-Instruct-GGUF/blob/13fb94bfda8c8cf22497dc57b78f391a9acb426a/qwen2.5-coder-7b-instruct-q4_k_m.gguf",
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-7B-Instruct",

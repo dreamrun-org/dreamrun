@@ -2,7 +2,7 @@
  "stack": "bild-realvis-xl",
  "repo": "SG161222/RealVisXL_V4.0",
  "revision": "26dfe44930964cd70d0a817b6d1cc945c130e38d",
- "fetchedAt": "2026-12-04T11:51:32.216Z",
+ "fetchedAt": "2026-12-14T20:36:36.784Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/SG161222/RealVisXL_V4.0/tree/26dfe44930964cd70d0a817b6d1cc945c130e38d?recursive=true",
@@ -276,8 +276,8 @@
      "diffusers:StableDiffusionXLPipeline",
      "region:us"
     ],
-    "downloads": 139621,
-    "likes": 302,
+    "downloads": 159772,
+    "likes": 303,
     "modelId": "SG161222/RealVisXL_V4.0",
     "author": "SG161222",
     "sha": "26dfe44930964cd70d0a817b6d1cc945c130e38d",
@@ -385,9 +385,9 @@
      "ijohn07/DALLE-4K",
      "ddosxd/realvisxl",
      "Mayara3167/NewNSFWSpaceMultiModelGen",
+     "Abinivesh/Multi-models-prompt-to-image-generation",
      "DawnC/SceneWeaver",
      "NativeAngels/Compare-6",
-     "Abinivesh/Multi-models-prompt-to-image-generation",
      "ChenoAi/Playground-v1.0",
      "ijohn07/DALLE-COLLAGE",
      "linoyts/olympics-photobooth",
@@ -424,7 +424,6 @@
      "santxe/Santxe6SKITTER-Diffusion80XX",
      "LorD276/FunAIImageGenerator",
      "BoobyBoobs/DiffuseCraft",
-     "NiranjanWaghmare/modelGen",
      "seawolf2357/gini-avatar",
      "cocktailpeanut/StoryDiffusion",
      "ChrisJohnson111/test1",
@@ -474,7 +473,8 @@
      "MasterDee/Image-Gen-Pro",
      "Rooc/PhotoMaker-V2",
      "JoPmt/DiffuseCraft_tstng",
-     "RonYin/ron"
+     "RonYin/ron",
+     "Sqxww/gradio_test"
     ],
     "createdAt": "2024-02-12T16:20:30.000Z",
     "safetensors": {
@@ -497,18 +497,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/SG161222/RealVisXL_V4.0/blob/26dfe44930964cd70d0a817b6d1cc945c130e38d/unet/diffusion_pytorch_model.fp16.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/SG161222/RealVisXL_V4.0/resolve/26dfe44930964cd70d0a817b6d1cc945c130e38d/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/SG161222/RealVisXL_V4.0/resolve/26dfe44930964cd70d0a817b6d1cc945c130e38d/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

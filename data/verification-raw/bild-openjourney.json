@@ -2,7 +2,7 @@
  "stack": "bild-openjourney",
  "repo": "prompthero/openjourney",
  "revision": "f4572661b028c732b2b97c8fbdc32fa5db3afe03",
- "fetchedAt": "2026-12-04T11:51:31.374Z",
+ "fetchedAt": "2026-12-14T20:36:36.222Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/prompthero/openjourney/tree/f4572661b028c732b2b97c8fbdc32fa5db3afe03?recursive=true",
@@ -285,8 +285,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 6459,
-    "likes": 3191,
+    "downloads": 6714,
+    "likes": 3192,
     "modelId": "prompthero/openjourney",
     "author": "prompthero",
     "sha": "f4572661b028c732b2b97c8fbdc32fa5db3afe03",
@@ -389,7 +389,6 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "6chan/Cobra",
      "anzorq/finetuned_diffusion",
      "fantaxy/Sound-AI-SFX",
      "TIGER-Lab/GenAI-Arena",
@@ -416,9 +415,9 @@
      "SUPERSHANKY/Finetuned_Diffusion_Max",
      "LTT/DiMeR",
      "svjack/AIIDiffusion",
+     "Abinivesh/Multi-models-prompt-to-image-generation",
      "Rifd/ngees_doang",
      "NativeAngels/Compare-6",
-     "Abinivesh/Multi-models-prompt-to-image-generation",
      "theSure/Omnieraser",
      "multimodalart/Cosmos-Predict2-2B",
      "Evel/Evel_Space",
@@ -426,12 +425,12 @@
      "Dao3/Text-To-image-AllModels",
      "blanchon/qrcode-diffusion",
      "miittnnss/play-with-sd-models",
-     "sasaro/webui",
      "ConceptArtHouse/webui-gameasset",
      "akhaliq/webui-orangemixs",
      "svjack/Next-Diffusion-SD-Demo",
      "declare-lab/tango2-full",
      "LTT/Kiss3DGen",
+     "sasaro/webui",
      "mindtube/Diffusion50XX",
      "YeOldHermit/StableDiffusion_AnythingV3_ModelCamenduru",
      "zwv9/webui-cpu",
@@ -488,7 +487,8 @@
      "Dao3/Top-20-Models",
      "NickKolok/converter",
      "hylee/finetuned_diffusion",
-     "coreml-community/converter"
+     "coreml-community/converter",
+     "Omnibus/game-test"
     ],
     "createdAt": "2022-11-08T09:44:58.000Z",
     "safetensors": {
@@ -512,18 +512,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/prompthero/openjourney/blob/f4572661b028c732b2b97c8fbdc32fa5db3afe03/mdjrny-v4.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/prompthero/openjourney/resolve/f4572661b028c732b2b97c8fbdc32fa5db3afe03/mdjrny-v4.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/prompthero/openjourney/resolve/f4572661b028c732b2b97c8fbdc32fa5db3afe03/mdjrny-v4.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

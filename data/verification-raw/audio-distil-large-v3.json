@@ -2,7 +2,7 @@
  "stack": "audio-distil-large-v3",
  "repo": "distil-whisper/distil-large-v3",
  "revision": "8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5",
- "fetchedAt": "2026-12-04T11:51:32.895Z",
+ "fetchedAt": "2026-12-14T20:36:37.962Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/distil-whisper/distil-large-v3/tree/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5?recursive=true",
@@ -315,8 +315,8 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 575924,
-    "likes": 389,
+    "downloads": 525440,
+    "likes": 390,
     "modelId": "distil-whisper/distil-large-v3",
     "author": "distil-whisper",
     "sha": "8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5",
@@ -466,6 +466,7 @@
      "distil-whisper/whisper-vs-distil-whisper",
      "gobeldan/insanely-fast-whisper-webui",
      "devilent2/whisper-v3-zero",
+     "microsoft/paza-bench",
      "ethanchern/Anole",
      "mfielding92/insanely-fast-whisper-webui-zero",
      "aquanode/gpu-vram-calculator",
@@ -496,8 +497,8 @@
      "AhmadMahmood447/speech-text",
      "umarasif/Transcription",
      "trayanovboris/whisper",
-     "devilent2/whisper-v3-cpu",
      "devilent2/whisper-vs-distil-whisper",
+     "devilent2/whisper-v3-cpu",
      "devilent2/distil-whisper-distil-large-v3",
      "JordiFFJ/CC-FEKOU-FRANCK-JORDAN",
      "rodrigodocarmo/whisper",
@@ -542,8 +543,8 @@
      "avinash445/Final_Assignment_Avinash",
      "Deenu/Huggingfacedemo1",
      "Grinding/SpeechtoTextMicroservice5",
-     "Deenu/Hugging_Face_demo",
      "Deenu/huggingface2",
+     "Deenu/Hugging_Face_demo",
      "Shami96/YT_Video",
      "aryan083/Speech-To-Text",
      "Tishagg/Hugging_Face_demo",
@@ -557,12 +558,11 @@
      "NishaShrini1872/ml",
      "orreries/Audio-Transcription",
      "jzumaran/MeetingTranscribing",
-     "Speedofmastery/yyhh",
      "Speedofmastery/uhhjj",
+     "Speedofmastery/yyhh",
      "Speedofmastery/hhhhh",
      "Speedofmastery/yyuujhu",
-     "Speedofmastery/yyuu-complete-ai",
-     "Speedofmastery/orynxml"
+     "Speedofmastery/yyuu-complete-ai"
     ],
     "createdAt": "2024-03-21T12:10:42.000Z",
     "safetensors": {
@@ -585,18 +585,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/distil-whisper/distil-large-v3/blob/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/distil-whisper/distil-large-v3/resolve/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/distil-whisper/distil-large-v3/resolve/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

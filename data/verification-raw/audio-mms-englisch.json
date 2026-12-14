@@ -2,7 +2,7 @@
  "stack": "audio-mms-englisch",
  "repo": "facebook/mms-tts-eng",
  "revision": "c71de0fe7204c83f1c10820a7d696d0b450048ba",
- "fetchedAt": "2026-12-04T11:51:33.819Z",
+ "fetchedAt": "2026-12-14T20:36:38.515Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/facebook/mms-tts-eng/tree/c71de0fe7204c83f1c10820a7d696d0b450048ba?recursive=true",
@@ -94,8 +94,8 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 56475,
-    "likes": 180,
+    "downloads": 55074,
+    "likes": 179,
     "modelId": "facebook/mms-tts-eng",
     "author": "facebook",
     "sha": "c71de0fe7204c83f1c10820a7d696d0b450048ba",
@@ -157,6 +157,8 @@
      "filesWithIssues": []
     },
     "spaces": [
+     "onitsche/talk_with_claude",
+     "Nisiy/nisiy-khmer-asr-api",
      "r3gm/SoniTranslate_translate_audio_of_a_video_content",
      "Daniel9046/SoniTranslate",
      "GeorgiosIoannouCoder/cuny-tech-prep-tutorial-1",
@@ -177,11 +179,9 @@
      "ROGSOL/SoniTranslate_translate_audio_of_a_video_content",
      "OOI-FrontierTech/tts_mockingbird",
      "MartsoBodziu1994/SoniTranslate_translate_audio_of_a_video_content",
-     "G-Rost/SoniTranslate_2",
      "RO-Rtechs/Aleph-Weo-Webeta",
      "isom5240/SA",
      "gnosticdev/SoniTranslate_translate_audio_of_a_video_content",
-     "onitsche/talk_with_claude",
      "build-small-hackathon/WitGym",
      "ArtFix0/speech-to-speech-dashboard",
      "PrinceAlhassanNasamu/tekyerema-lang",
@@ -234,7 +234,6 @@
      "hoangquocviet/SoniTranslate_2",
      "Finiflowlabs/sauti-demo",
      "ferdous31/tp_project2",
-     "flipova-app/flippa-ai",
      "KURMANPAVANKUMAR/AYUSHMAN_BHARATH_REGISTRATION_V-2",
      "tkawen/tkawen-voice",
      "ahtisham89/voice-to-voice",
@@ -246,7 +245,6 @@
      "JARVIShks/JARVIS-Space",
      "rakumar25/discharge-simplifier-voice",
      "irulmun/SoniTranslate_translate_audio_of_a_video_content",
-     "bh-ab/Deepmind",
      "surya696030/facebook-mms-tts-eng",
      "surya696030/facebook-mms-tts-eng1",
      "Sleepyp00/SwedishSpeechRecognition",
@@ -256,7 +254,9 @@
      "adinarayana/gradiodemo",
      "flow84/facebook-mms-tts-eng",
      "aeViktor/aeSSISTANT",
-     "micoirvin-up/my_alexa"
+     "micoirvin-up/my_alexa",
+     "resix237/text_to_speech",
+     "AudreyMireille/Text_to_speech_converter"
     ],
     "createdAt": "2023-08-24T09:09:22.000Z",
     "safetensors": {
@@ -279,18 +279,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/facebook/mms-tts-eng/blob/c71de0fe7204c83f1c10820a7d696d0b450048ba/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/facebook/mms-tts-eng/resolve/c71de0fe7204c83f1c10820a7d696d0b450048ba/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/facebook/mms-tts-eng/resolve/c71de0fe7204c83f1c10820a7d696d0b450048ba/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

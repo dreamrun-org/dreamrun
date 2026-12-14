@@ -2,7 +2,7 @@
  "stack": "doc-donut",
  "repo": "naver-clova-ix/donut-base",
  "revision": "a959cf33c20e09215873e338299c900f57047c61",
- "fetchedAt": "2026-12-04T11:51:50.557Z",
+ "fetchedAt": "2026-12-14T20:36:50.707Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/naver-clova-ix/donut-base/tree/a959cf33c20e09215873e338299c900f57047c61?recursive=true",
@@ -112,7 +112,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 21819,
+    "downloads": 17540,
     "likes": 260,
     "modelId": "naver-clova-ix/donut-base",
     "author": "naver-clova-ix",
@@ -238,7 +238,8 @@
      "jo8780/ai-certificate",
      "egozjulian/attest-ai-labs",
      "to-be/invoice_document_headers_extraction_with_donut",
-     "medot26/ktp-ocr-demo"
+     "medot26/ktp-ocr-demo",
+     "hajeongun/K_Menu"
     ],
     "createdAt": "2022-07-19T13:49:17.000Z",
     "usedStorage": 14865929213
@@ -255,9 +256,9 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own picklescan: no dangerous globals in data.pkl inside the archive",
-    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-04",
+    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-14",
     "evidenceNote": "https://huggingface.co/naver-clova-ix/donut-base/blob/a959cf33c20e09215873e338299c900f57047c61/pytorch_model.bin · data.pkl extracted via HTTP ranges",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
    "raw": "tool=picklescan 1.0.5\nmagic=zip\nfile=https://huggingface.co/naver-clova-ix/donut-base/resolve/a959cf33c20e09215873e338299c900f57047c61/pytorch_model.bin\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0\n"
   },
@@ -266,7 +267,7 @@
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

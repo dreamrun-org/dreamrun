@@ -2,7 +2,7 @@
  "stack": "chat-qwen3b",
  "repo": "Qwen/Qwen2.5-3B-Instruct-GGUF",
  "revision": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
- "fetchedAt": "2026-12-04T11:51:27.176Z",
+ "fetchedAt": "2026-12-14T20:36:32.476Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct-GGUF/tree/7dabda4d13d513e3e842b20f0d435c732f172cbe?recursive=true",
@@ -171,8 +171,8 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 429684,
-    "likes": 237,
+    "downloads": 511553,
+    "likes": 241,
     "modelId": "Qwen/Qwen2.5-3B-Instruct-GGUF",
     "author": "Qwen",
     "sha": "7dabda4d13d513e3e842b20f0d435c732f172cbe",
@@ -263,16 +263,17 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "teszenofficial/Aster",
      "build-small-hackathon/dempsters-court",
      "build-small-hackathon/Crop-Guard-AI",
      "build-small-hackathon/lesson-agent",
+     "teszenofficial/Aster",
      "Dark-Davies/freellm",
      "IDKHowToCodeFr/vera-engine",
      "build-small-hackathon/wikipedia-companion",
      "build-small-hackathon/flashcard-generator-slm",
      "XyloDev/DocuMind.Ai_V.1",
      "Awk123/workspace",
+     "Rhodham96/Final_Assignment_Template",
      "omaryasserhassan/flight_delay_chatbot",
      "AhmadA82/coder-demo",
      "muhammadasgoraya/GoGram_space",
@@ -313,7 +314,6 @@
      "Unmid/Ana-2",
      "Biraboro/My",
      "Nomos42/nomos-cpu-gemma4",
-     "pinchezz/linkbuild",
      "sfzsd/qwen3-cpu-api",
      "ZyncWolf/Gemma-AI-WA",
      "rsl-ai/qwen-assistant",
@@ -362,7 +362,7 @@
      "bahvi/Autumn",
      "euefrai/api-llm-qwen",
      "Classnow/interview-evidence-desk",
-     "MF180/LitLens"
+     "Hazard-1234/HERMES-SQTM-AGENT"
     ],
     "createdAt": "2024-09-17T13:58:05.000Z",
     "usedStorage": 27341259040
@@ -379,11 +379,11 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/resolve/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -391,7 +391,7 @@
    "detail": "GGUF v3: 26 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 26 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/Qwen/Qwen2.5-3B-Instruct-GGUF/blob/7dabda4d13d513e3e842b20f0d435c732f172cbe/qwen2.5-3b-instruct-q4_k_m.gguf",
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-3B-Instruct",
