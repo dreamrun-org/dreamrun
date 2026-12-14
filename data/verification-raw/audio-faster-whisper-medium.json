@@ -2,7 +2,7 @@
  "stack": "audio-faster-whisper-medium",
  "repo": "Systran/faster-whisper-medium",
  "revision": "08e178d48790749d25932bbc082711ddcfdfbc4f",
- "fetchedAt": "2026-12-04T11:51:33.200Z",
+ "fetchedAt": "2026-12-14T20:36:38.081Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Systran/faster-whisper-medium/tree/08e178d48790749d25932bbc082711ddcfdfbc4f?recursive=true",
@@ -169,8 +169,8 @@
      "license:mit",
      "region:us"
     ],
-    "downloads": 2513199,
-    "likes": 75,
+    "downloads": 2752247,
+    "likes": 82,
     "modelId": "Systran/faster-whisper-medium",
     "author": "Systran",
     "sha": "08e178d48790749d25932bbc082711ddcfdfbc4f",
@@ -341,7 +341,9 @@
      "RobertasTa/speakdream",
      "ruslanmv/SonicAgent",
      "asadmazari9/vibecutz-engine",
-     "defeatmod1/openvietsub-studio"
+     "defeatmod1/openvietsub-studio",
+     "shubhjn/artemis-backend",
+     "zoltanturo/lovari"
     ],
     "createdAt": "2023-11-23T09:51:42.000Z",
     "usedStorage": 1527906378
@@ -358,18 +360,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: binary file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/Systran/faster-whisper-medium/blob/08e178d48790749d25932bbc082711ddcfdfbc4f/model.bin",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=andere\nfile=https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/model.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=andere\nfile=https://huggingface.co/Systran/faster-whisper-medium/resolve/08e178d48790749d25932bbc082711ddcfdfbc4f/model.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

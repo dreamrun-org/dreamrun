@@ -2,7 +2,7 @@
  "stack": "doc-e5-multilingual-base",
  "repo": "intfloat/multilingual-e5-base",
  "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
- "fetchedAt": "2026-12-04T11:51:50.022Z",
+ "fetchedAt": "2026-12-14T20:36:50.498Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/intfloat/multilingual-e5-base/tree/d128750597153bb5987e10b1c3493a34e5a4502a?recursive=true",
@@ -359,8 +359,8 @@
      "deploy:sagemaker",
      "region:us"
     ],
-    "downloads": 4933855,
-    "likes": 401,
+    "downloads": 5064213,
+    "likes": 404,
     "modelId": "intfloat/multilingual-e5-base",
     "author": "intfloat",
     "sha": "d128750597153bb5987e10b1c3493a34e5a4502a",
@@ -28347,20 +28347,20 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "MTEB-BR/leaderboard",
-     "Dhshshd/Ninqggoai",
-     "embedl/hfviewer",
-     "VAGOsolutions/german-legal-embedding-leaderboard",
-     "VAGOsolutions/german-english-finance-embedding-benchmark",
      "hakari-bench/leaderboard",
+     "LEILA75/chat_pdf_tinyllama_phi2",
+     "embedl/hfviewer",
+     "MTEB-BR/leaderboard",
      "antoinelouis/mtem-pruner",
      "emanforhelp/model-pulse",
      "hotchpotch/wikipedia-japanese-rag-qa",
      "kaengreg/rusBEIR",
      "Daksh0505/Youtube-Chatbot",
+     "Dhshshd/Ninqggoai",
      "tomalex04/Credible",
      "denniscraandijk/mtem-pruner",
      "sergeyzh/rusBEIR-lite",
+     "VAGOsolutions/german-legal-embedding-leaderboard",
      "tecuhtli/Mori_Bot",
      "amryassin/embedding-bench",
      "watagassy/Duema-QA-Search",
@@ -28378,7 +28378,7 @@
      "Hygroskopisch/ifc-kbob-ai-matcher",
      "AREEB-08/youtube_video_analyzer",
      "Hygros-LCA/ifc-kbob-ai-matcher",
-     "mokhlisyacine/neuralx",
+     "OpenWeightsLab/neuralx",
      "mastershlfu/embeddingvector",
      "MobilisAI/mobilis-assistant",
      "Lencho32/regulatordigest",
@@ -28398,6 +28398,7 @@
      "tugtekinalper/embedpick",
      "CoderInfinity/Lexora",
      "Denis6969/qwen-1.5b-chat",
+     "VAGOsolutions/german-english-finance-embedding-benchmark",
      "vasilee/intfloat-multilingual-e5-base",
      "clarin-knext/IR-Demo",
      "chenwl/intfloat-multilingual-e5-base",
@@ -28445,8 +28446,7 @@
      "Zeggai/AgenticRAG",
      "VaxGuide/Simple_RAG",
      "doropiza/rag_evaluator",
-     "melk2025/New_MoodleChatbot",
-     "Zeggai/AgenticRAG_test"
+     "melk2025/New_MoodleChatbot"
     ],
     "createdAt": "2023-05-19T10:26:40.000Z",
     "safetensors": {
@@ -28471,18 +28471,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/intfloat/multilingual-e5-base/blob/d128750597153bb5987e10b1c3493a34e5a4502a/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/intfloat/multilingual-e5-base/resolve/d128750597153bb5987e10b1c3493a34e5a4502a/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/intfloat/multilingual-e5-base/resolve/d128750597153bb5987e10b1c3493a34e5a4502a/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

@@ -2,7 +2,7 @@
  "stack": "bild-sdxl-refiner",
  "repo": "stabilityai/stable-diffusion-xl-refiner-1.0",
  "revision": "5d4cfe854c9a9a87939ff3653551c2b3c99a4356",
- "fetchedAt": "2026-12-04T11:51:32.253Z",
+ "fetchedAt": "2026-12-14T20:36:37.015Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/stabilityai/stable-diffusion-xl-refiner-1.0/tree/5d4cfe854c9a9a87939ff3653551c2b3c99a4356?recursive=true",
@@ -292,8 +292,8 @@
      "diffusers:StableDiffusionXLImg2ImgPipeline",
      "region:us"
     ],
-    "downloads": 112509,
-    "likes": 2076,
+    "downloads": 131406,
+    "likes": 2079,
     "modelId": "stabilityai/stable-diffusion-xl-refiner-1.0",
     "author": "stabilityai",
     "sha": "5d4cfe854c9a9a87939ff3653551c2b3c99a4356",
@@ -398,11 +398,12 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "6chan/Cobra",
+     "hysts/SDXL",
+     "armikaeili/cora",
+     "Gertie2013/dalle-mini-reboot",
      "Funker1515/cpuqwen",
      "gunship999/SexyImages",
      "mrfakename/OpenDalleV1.1-GPU-Demo",
-     "hysts/SDXL",
      "segmind/Segmind-Stable-Diffusion",
      "KingNish/Image-Gen-Pro",
      "llamameta/flux-pro-uncensored",
@@ -423,10 +424,10 @@
      "Vchitect/Vlogger-ShowMaker",
      "dgoot/image-to-image",
      "LTT/DiMeR",
+     "Abinivesh/Multi-models-prompt-to-image-generation",
      "Yntec/Image-Models-Test-2024",
      "Yntec/Image-Models-Test-April-2024",
      "NativeAngels/Compare-6",
-     "Abinivesh/Multi-models-prompt-to-image-generation",
      "theSure/Omnieraser",
      "multimodalart/Cosmos-Predict2-2B",
      "rahul7star/ai-toolkit",
@@ -496,8 +497,7 @@
      "Araeynn/lyre",
      "Araeynn/Luminary-Yarn-of-Robotic-Excellence",
      "Araeynn/saanity",
-     "QualityMinds/Siemens-AI-Card-Generator",
-     "QualityMinds/Osterkarten"
+     "QualityMinds/Siemens-AI-Card-Generator"
     ],
     "createdAt": "2023-07-26T07:38:01.000Z",
     "safetensors": {
@@ -520,18 +520,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/blob/5d4cfe854c9a9a87939ff3653551c2b3c99a4356/sd_xl_refiner_1.0.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/resolve/5d4cfe854c9a9a87939ff3653551c2b3c99a4356/sd_xl_refiner_1.0.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/stabilityai/stable-diffusion-xl-refiner-1.0/resolve/5d4cfe854c9a9a87939ff3653551c2b3c99a4356/sd_xl_refiner_1.0.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

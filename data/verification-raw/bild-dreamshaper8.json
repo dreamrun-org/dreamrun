@@ -2,7 +2,7 @@
  "stack": "bild-dreamshaper8",
  "repo": "Lykon/dreamshaper-8",
  "revision": "a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917",
- "fetchedAt": "2026-12-04T11:51:29.972Z",
+ "fetchedAt": "2026-12-14T20:36:34.947Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Lykon/dreamshaper-8/tree/a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917?recursive=true",
@@ -259,8 +259,8 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 90060,
-    "likes": 159,
+    "downloads": 77962,
+    "likes": 163,
     "modelId": "Lykon/dreamshaper-8",
     "author": "Lykon",
     "sha": "a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917",
@@ -437,7 +437,6 @@
      "casperbankerson/perflow-triposr",
      "SpeakCodesApp/SpeakCodeQR_Invisible_Public",
      "kentuckygurl/clip",
-     "karthikeya1212/admaker",
      "creativequalityaus/SCARLETTMAYFAN",
      "Pallavi1810/AI-Image-Studio",
      "spac333/game-character-generator",
@@ -463,7 +462,8 @@
      "rupesh13r/image-gen-api",
      "Kingoteam/fastsdcpu",
      "asifyt123/paws-roots-engine",
-     "Azeem123456/Ai_Avatar_Generator"
+     "Azeem123456/Ai_Avatar_Generator",
+     "sapthesh/fastsdcpu"
     ],
     "createdAt": "2023-08-26T16:49:06.000Z",
     "safetensors": {
@@ -486,18 +486,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/Lykon/dreamshaper-8/blob/a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917/unet/diffusion_pytorch_model.fp16.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/Lykon/dreamshaper-8/resolve/a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/Lykon/dreamshaper-8/resolve/a7e52b98680b1ba8ff7bce97c7f9f2e2e5337917/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

@@ -2,7 +2,7 @@
  "stack": "bild-ghibli",
  "repo": "nitrosocke/Ghibli-Diffusion",
  "revision": "7600fd7538c9030fb60fa7bca17bf048c86466b3",
- "fetchedAt": "2026-12-04T11:51:30.043Z",
+ "fetchedAt": "2026-12-14T20:36:35.271Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/nitrosocke/Ghibli-Diffusion/tree/7600fd7538c9030fb60fa7bca17bf048c86466b3?recursive=true",
@@ -303,7 +303,7 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 2934,
+    "downloads": 3164,
     "likes": 784,
     "modelId": "nitrosocke/Ghibli-Diffusion",
     "author": "nitrosocke",
@@ -444,10 +444,10 @@
      "mindtube/Diffusion50XX",
      "ennov8ion/stablediffusion-models",
      "IgorSense/Diffusion_Space2",
-     "ennov8ion/semirealistic-models",
      "ennov8ion/Scifi-Models",
-     "ennov8ion/FantasyArt-Models",
+     "ennov8ion/semirealistic-models",
      "ennov8ion/dreamlike-models",
+     "ennov8ion/FantasyArt-Models",
      "noes14155/img_All_models",
      "ennov8ion/500models",
      "AnimeStudio/anime-models",
@@ -493,8 +493,8 @@
      "Manasa1/AI_Comedy_Show",
      "Ankit6396/Ghibli-Studio",
      "kalpana27/menew",
-     "jeevjacobgeorge/ghibli_generator_public",
      "jeevjacobgeorge/ghibli_generatore",
+     "jeevjacobgeorge/ghibli_generator_public",
      "chiefthor/nitrosocke-Ghibli-Diffusion",
      "Sask07/Ghibli-Art",
      "Mannubairos26/ghibli-ai-generator",
@@ -516,8 +516,8 @@
      "a48a48/nitrosocke-Ghibli-Diffusion",
      "Notmodern/nitrosocke-Ghibli-Diffusion",
      "Gedomi/nitrosocke-Ghibli-Diffusion",
-     "PlanetHades361/nitrosocke-Ghibli-Diffusion",
      "PlanetHades361/ghibli-img2img",
+     "PlanetHades361/nitrosocke-Ghibli-Diffusion",
      "ennov8ion/abstractart-models",
      "ennov8ion/Scifiart-Models",
      "ennov8ion/room-interior-models",
@@ -552,18 +552,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/nitrosocke/Ghibli-Diffusion/blob/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/nitrosocke/Ghibli-Diffusion/resolve/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/nitrosocke/Ghibli-Diffusion/resolve/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

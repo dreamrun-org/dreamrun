@@ -2,7 +2,7 @@
  "stack": "doc-msmarco-6",
  "repo": "cross-encoder/ms-marco-MiniLM-L-6-v2",
  "revision": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
- "fetchedAt": "2026-12-04T11:51:51.462Z",
+ "fetchedAt": "2026-12-14T20:36:51.088Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-6-v2/tree/233902d25c440f23af6f7d6e94d2946bac0bee0a?recursive=true",
@@ -276,8 +276,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 51553117,
-    "likes": 328,
+    "downloads": 49812862,
+    "likes": 333,
     "modelId": "cross-encoder/ms-marco-MiniLM-L6-v2",
     "author": "cross-encoder",
     "sha": "233902d25c440f23af6f7d6e94d2946bac0bee0a",
@@ -409,13 +409,14 @@
     },
     "spaces": [
      "mteb/leaderboard",
-     "Dhshshd/Ninqggoai",
+     "LoneWolfgang/Abalone-RAG-Demo",
+     "Shruti02222/ai-investment-analyst",
+     "bhuvikanaulani/deep_research_agent",
      "embedl/hfviewer",
-     "GSMS-B/indian-legal-rag",
      "abhibisht89/neural-search-engine",
      "algomuffin/neural-search-engine",
-     "zamal/DeepGit",
      "hasaniqbal777/OpenFactCheck",
+     "zamal/DeepGit",
      "NCTCMumbai/NCTC_OSINT_AGENT",
      "emanforhelp/model-pulse",
      "ugaray96/neural-search",
@@ -426,6 +427,7 @@
      "khoj/NSE",
      "AkashKhamkar/Job_Search_Engine",
      "RJuro/scifact-semantic-search",
+     "Dhshshd/Ninqggoai",
      "namoopsoo/text-audio-video",
      "TeamSAS/UB_VSA",
      "Hypxr7/legal-aid-rag",
@@ -460,6 +462,7 @@
      "Akashmj22122002/Akash_ai_talks",
      "mhtkmr/professional-clone",
      "kbsss/medical-qa-chatbot",
+     "euracle/agro_homeopathy",
      "debasishdas1985/career_conversation",
      "syedmohaiminulhoque/agentic-doc-sim-streamlit",
      "Nithish-05/axiom",
@@ -469,6 +472,7 @@
      "kbsss/healthcare-qa-api",
      "arushi1092/HindiEnglish_GATEJEE_Tutor",
      "Muras125/carrer_conversation",
+     "GSMS-B/indian-legal-rag",
      "Ahmed167/research_assistant",
      "rajivranjan3961/Rag",
      "Skywalker67/Document-QA-System",
@@ -503,11 +507,7 @@
      "nemheen/biomedicalllm",
      "fisherman611/vietnamese-legal-chatbot",
      "vebaev/BioBot",
-     "entidi2608/juribot-backend",
-     "ArthyP/enhanced-rag-demo",
-     "vinimoreira/RAG_backend",
-     "DeathBlade020/MedicalQAChatBotRAG",
-     "Kisiiuniversity/unibot"
+     "entidi2608/juribot-backend"
     ],
     "createdAt": "2022-03-02T23:29:05.000Z",
     "safetensors": {
@@ -532,18 +532,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/blob/233902d25c440f23af6f7d6e94d2946bac0bee0a/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-6-v2/resolve/233902d25c440f23af6f7d6e94d2946bac0bee0a/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L12-v2",

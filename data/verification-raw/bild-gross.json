@@ -2,7 +2,7 @@
  "stack": "bild-gross",
  "repo": "stabilityai/stable-diffusion-xl-base-1.0",
  "revision": "462165984030d82259a11f4367a4eed129e94a7b",
- "fetchedAt": "2026-12-04T11:51:30.089Z",
+ "fetchedAt": "2026-12-14T20:36:35.129Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/stabilityai/stable-diffusion-xl-base-1.0/tree/462165984030d82259a11f4367a4eed129e94a7b?recursive=true",
@@ -650,8 +650,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 4690031,
-    "likes": 8420,
+    "downloads": 4736650,
+    "likes": 8461,
     "modelId": "stabilityai/stable-diffusion-xl-base-1.0",
     "author": "stabilityai",
     "sha": "462165984030d82259a11f4367a4eed129e94a7b",
@@ -850,41 +850,35 @@
     },
     "spaces": [
      "RioShiina/ImageGen",
-     "Dekonstruktio/Fluxus",
-     "Nymbo/Serverless-ImgGen-Hub",
-     "Dhshshd/Ninqggoai",
-     "yanze/PuLID-FLUX",
+     "fastgpu/vram-and-gpu-cost-calculator",
      "InstantX/InstantID",
-     "yisol/IDM-VTON",
-     "VAST-AI/TripoSG",
-     "radames/Enhance-This-HiDiffusion-SDXL",
-     "tencent/Hunyuan3D-2mv",
      "frogleo/Image-to-3D",
-     "fffiloni/text-guided-image-colorization",
-     "embedl/hfviewer",
-     "hugging-apps/qwen-video-edit",
+     "yanze/PuLID-FLUX",
+     "VAST-AI/TripoSG",
+     "jasperai/LBM_relighting",
+     "Nymbo/Serverless-ImgGen-Hub",
+     "hysts/SDXL",
+     "frogleo/AI-Clothes-Changer",
+     "tonyassi/IP-Adapter-Playground",
      "kandinskylab/Kandinsky-6.0-Pro-distill-5s",
-     "ItNero/ImageGen-32",
-     "primerz/face-to-pixel-art-4K",
-     "6chan/Cobra",
-     "Liyew/diffeval-leaderboard",
-     "BoobyBoobs/Flux_Lustly_AI_Uncensored_NSFW_V1",
-     "AbelNak/flux-img2img-uncensored",
+     "Gertie2013/dalle-mini-reboot",
      "packyyy/ltx-uncensored-studio",
+     "BoobyBoobs/Flux_Lustly_AI_Uncensored_NSFW_V1",
+     "yisol/IDM-VTON",
      "lllyasviel/Omost",
      "radames/Real-Time-Latent-Consistency-Model",
-     "YupengZhou/StoryDiffusion",
      "radames/Real-Time-Text-to-Image-SDXL-Lightning",
+     "YupengZhou/StoryDiffusion",
      "yanze/PuLID",
      "diffusers/stable-diffusion-xl-inpainting",
      "AP123/SDXL-Lightning",
      "okaris/omni-zero",
      "Shopify/background-replacement",
      "InstantX/InstantStyle",
-     "jasperai/LBM_relighting",
+     "radames/Enhance-This-HiDiffusion-SDXL",
      "multimodalart/lora-ease",
-     "hysts/SDXL",
      "fffiloni/InstantIR",
+     "tencent/Hunyuan3D-2mv",
      "jallenjia/Change-Clothes-AI",
      "Nymbo/Virtual-Try-On",
      "ByteDance/SDXL-Lightning",
@@ -900,6 +894,7 @@
      "TencentARC/T2I-Adapter-SDXL-Sketch",
      "tencent/Hunyuan3D-2mini-Turbo",
      "VAST-AI/MV-Adapter-I2MV-SDXL",
+     "fffiloni/text-guided-image-colorization",
      "fantaxy/flx-pulid",
      "fffiloni/ZeST",
      "AP123/Upside-Down-Diffusion",
@@ -910,6 +905,7 @@
      "artificialguybr/artificialguybr-demo-lora",
      "PAIR/StreamingT2V",
      "chansung/co-write-with-llama2",
+     "embedl/hfviewer",
      "jasperai/flash-lora",
      "tonyassi/fashion-try-on",
      "ChenyangSi/FreeU",
@@ -917,7 +913,6 @@
      "ymzhang319/FoleyCrafter",
      "turboedit/turbo_edit",
      "multimodalart/one-step-comparison",
-     "frogleo/AI-Clothes-Changer",
      "xingpng/CSGO",
      "ginipick/time-machine",
      "VAST-AI/MV-Adapter-Img2Texture",
@@ -948,7 +943,12 @@
      "linoyts/scribble-sdxl",
      "multimodalart/Boogu-Image",
      "TIGER-Lab/AnyV2V",
-     "tight-inversion/tight-inversion"
+     "tight-inversion/tight-inversion",
+     "clinteroni/outpainting-with-differential-diffusion-demo",
+     "briaai/BRIA-Eraser-API",
+     "jeasinema/UltraEdit-SD3",
+     "tight-inversion/tight-inversion-pulid-demo",
+     "fffiloni/StyleAligned_Transfer"
     ],
     "createdAt": "2023-07-25T13:25:51.000Z",
     "safetensors": {
@@ -958,7 +958,7 @@
      "total": 2567463684
     },
     "inference": "warm",
-    "usedStorage": 77369456618
+    "usedStorage": 77597919230
    }
   },
   "content": {
@@ -972,18 +972,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-14",
     "evidenceNote": "https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/blob/462165984030d82259a11f4367a4eed129e94a7b/unet/diffusion_pytorch_model.fp16.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-14"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/stabilityai/stable-diffusion-xl-base-1.0/resolve/462165984030d82259a11f4367a4eed129e94a7b/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-14\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-14"
   },
   "baseModel": null
  }

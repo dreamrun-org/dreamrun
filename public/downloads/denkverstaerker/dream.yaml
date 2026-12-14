@@ -55,7 +55,7 @@ spec:
     minVramGB: 0
     diskGB: 2
   verification:
-    checkedAt: 2026-12-04
+    checkedAt: 2026-12-14
     checks: []
   telemetry:
     optInDefault: false
