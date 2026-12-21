@@ -2,7 +2,7 @@
  "stack": "audio-hubert-englisch",
  "repo": "facebook/hubert-large-ls960-ft",
  "revision": "ece5fabbf034c1073acae96d5401b25be96709d8",
- "fetchedAt": "2026-12-04T11:51:34.282Z",
+ "fetchedAt": "2026-12-21T11:38:44.273Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/facebook/hubert-large-ls960-ft/tree/ece5fabbf034c1073acae96d5401b25be96709d8?recursive=true",
@@ -107,8 +107,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 75449,
-    "likes": 81,
+    "downloads": 60508,
+    "likes": 82,
     "modelId": "facebook/hubert-large-ls960-ft",
     "author": "facebook",
     "sha": "ece5fabbf034c1073acae96d5401b25be96709d8",
@@ -297,10 +297,13 @@
      "wangsh0111/leaderboard",
      "kaotd/leaderboard",
      "Pixalesce/VoiceVeil",
-     "Haopeng/OTTC_MDD"
+     "Haopeng/OTTC_MDD",
+     "caii667/echovoice-backend"
     ],
     "createdAt": "2022-03-02T23:29:05.000Z",
-    "usedStorage": 6310510469
+    "usedStorage": 6310510469,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -314,9 +317,9 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own picklescan: no dangerous globals in data.pkl inside the archive",
-    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-04",
+    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-21",
     "evidenceNote": "https://huggingface.co/facebook/hubert-large-ls960-ft/blob/ece5fabbf034c1073acae96d5401b25be96709d8/pytorch_model.bin · data.pkl extracted via HTTP ranges",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
    "raw": "tool=picklescan 1.0.5\nmagic=zip\nfile=https://huggingface.co/facebook/hubert-large-ls960-ft/resolve/ece5fabbf034c1073acae96d5401b25be96709d8/pytorch_model.bin\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0\n"
   },
@@ -325,7 +328,7 @@
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

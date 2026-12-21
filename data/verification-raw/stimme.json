@@ -2,7 +2,7 @@
  "stack": "stimme",
  "repo": "hexgrad/Kokoro-82M",
  "revision": "f3ff3571791e39611d31c381e3a41a3af07b4987",
- "fetchedAt": "2026-12-04T11:51:36.856Z",
+ "fetchedAt": "2026-12-21T11:38:50.465Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/hexgrad/Kokoro-82M/tree/f3ff3571791e39611d31c381e3a41a3af07b4987?recursive=true",
@@ -847,8 +847,8 @@
      "license:apache-2.0",
      "region:us"
     ],
-    "downloads": 13923369,
-    "likes": 7399,
+    "downloads": 13839253,
+    "likes": 7565,
     "modelId": "hexgrad/Kokoro-82M",
     "author": "hexgrad",
     "sha": "f3ff3571791e39611d31c381e3a41a3af07b4987",
@@ -1092,20 +1092,24 @@
     "spaces": [
      "hf-audio/open_tts_leaderboard",
      "hexgrad/Kokoro-TTS",
-     "Dhshshd/Ninqggoai",
+     "fastgpu/vram-and-gpu-cost-calculator",
      "embedl/hfviewer",
-     "KelvinMMXV/explore-zambia-voice",
-     "Pendrokar/TTS-Spaces-Arena",
+     "KoelLabs/TTS-pronunciation-control-EN",
      "remsky/Kokoro-TTS-Zero",
+     "sahilmahendrakar/paradee",
+     "Steveeeeeeen/SpeechLLM-Playbook",
+     "pollen-robotics/reachy-mini-chatbox",
+     "Krudev/elevenlabs-alternative",
+     "ammonsfarm/kokoro-tts-english",
+     "Diana44ckha/accent-coach",
+     "Pendrokar/TTS-Spaces-Arena",
      "ravediamond/baby-reachy-mini-companion",
      "aiqcamp/MCP-kokoro",
      "m-ric/open-notebooklm",
      "ginipick/DeepSeekR1-LIVE",
      "fdaudens/podcast-jobs",
      "Inferless/Open-Source-TTS-Gallary",
-     "sahilmahendrakar/paradee",
      "Nymbo/Tools",
-     "Steveeeeeeen/SpeechLLM-Playbook",
      "mozilla-ai/document-to-podcast",
      "build-small-hackathon/lolaby",
      "NeuralFalcon/KOKORO-TTS-1.0",
@@ -1133,8 +1137,8 @@
      "ysharma/Kokoro-TTS-mcp-test",
      "leonelhs/kokoro-tts-spanish",
      "MCP-1st-Birthday/science-storyteller",
-     "pollen-robotics/reachy-mini-chatbox",
      "remsky/kokoro-inno-clone-tuner-zero",
+     "Dhshshd/Ninqggoai",
      "itbetyar/5-image-to-story",
      "Chunte/Top-Downloaded-Trending-Models",
      "build-small-hackathon/lingo-shadow-daily-language-practice",
@@ -1150,6 +1154,7 @@
      "build-small-hackathon/feelin",
      "build-small-hackathon/6ixPulse",
      "wmr/tts_PTBR",
+     "Sammy-Mohan/kannada-tts",
      "ArtFix0/speech-to-speech-dashboard",
      "buumba641/ZamVoice",
      "remsky/kokoro-clone-tune-generator",
@@ -1170,7 +1175,6 @@
      "build-small-hackathon/openher",
      "build-small-hackathon/NEXUS_Visual_Weaver",
      "Mowdep/kokoro-french",
-     "Sammy-Mohan/kannada-tts",
      "Jamfreak333/nyra-talking-character",
      "vrishv/graphics-studio",
      "mrfakename/kokoro-cloning",
@@ -1185,15 +1189,13 @@
      "Nymbo/TTS-Hub",
      "Fancellu/Kokoro-TTS-Zero-CPU",
      "amurienne/sambot",
-     "dcmyyds/hexgrad-Kokoro-82M",
-     "blio/Kokoro-TTS",
-     "Zulqarnainhub/Kokoro-TTS",
-     "rahul7star/infinitetalk",
-     "mrfakename/Kokoro-API-3"
+     "dcmyyds/hexgrad-Kokoro-82M"
     ],
     "createdAt": "2024-12-26T00:20:08.000Z",
     "inference": "warm",
-    "usedStorage": 1234555949
+    "usedStorage": 1234555949,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -1207,9 +1209,9 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own picklescan: no dangerous globals in data.pkl inside the archive",
-    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-04",
+    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-21",
     "evidenceNote": "https://huggingface.co/hexgrad/Kokoro-82M/blob/f3ff3571791e39611d31c381e3a41a3af07b4987/kokoro-v1_0.pth · data.pkl extracted via HTTP ranges",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
    "raw": "tool=picklescan 1.0.5\nmagic=zip\nfile=https://huggingface.co/hexgrad/Kokoro-82M/resolve/f3ff3571791e39611d31c381e3a41a3af07b4987/kokoro-v1_0.pth\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0\n"
   },
@@ -1218,7 +1220,7 @@
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/yl4579/StyleTTS2-LJSpeech",

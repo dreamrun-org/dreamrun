@@ -2,7 +2,7 @@
  "stack": "bild-kandinsky22",
  "repo": "kandinsky-community/kandinsky-2-2-decoder",
  "revision": "9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3",
- "fetchedAt": "2026-12-04T11:51:30.845Z",
+ "fetchedAt": "2026-12-21T11:38:35.713Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/kandinsky-community/kandinsky-2-2-decoder/tree/9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3?recursive=true",
@@ -132,7 +132,7 @@
      "diffusers:KandinskyV22Pipeline",
      "region:us"
     ],
-    "downloads": 1713,
+    "downloads": 2056,
     "likes": 75,
     "modelId": "kandinsky-community/kandinsky-2-2-decoder",
     "author": "kandinsky-community",
@@ -194,7 +194,6 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "6chan/Cobra",
      "TencentARC/ColorFlow",
      "jeasinema/UltraEdit-SD3",
      "prs-eth/rollingdepth",
@@ -220,6 +219,7 @@
      "FlowChef/RefEdit-SD3",
      "Iralion/Generation_images",
      "surabhic/ai-medical-poster-generator",
+     "6chan/Cobra",
      "jt5d/kandinsky-community-kandinsky-2-2-decoder",
      "Edwardmonteirobr/kandinsky-community-kandinsky-2-2-decoder",
      "lovelife94/kandinsky-community-kandinsky-2-2-decoder",
@@ -239,36 +239,36 @@
      "eftal/Cosmos-Predict2-2BASD",
      "Speedofmastery/or",
      "ballatraore/Text_to_Image",
-     "abdoulayee/Text_to_image",
-     "Dougaya/GENERATION_IMAGE",
-     "thierno3765/Text_to_image",
-     "Djouma224/image_generate",
-     "abdsaldia/Texte_to_image",
-     "amed-beko/Prediction_Image_Son_En_Genaral",
      "AlphaSinthian/sinthian_prediction_text_to_image",
+     "Adracamara94/Generateur_une_Images_a_partir_de_Texte",
+     "moustaphasidibe/text_to_image",
+     "Sandouno2003/Text_to_Image",
+     "diallo62-gs/gs_gernation_images",
      "Le-futur224/text_to_image",
+     "oumarodd/TextImage",
      "doumbouyasekou/image_generation",
      "sy-savane/GenererUneImage",
+     "Djouma224/image_generate",
      "Hamsy/TEXT_TO_IMAGE",
-     "diallo62-gs/gs_gernation_images",
-     "Sandouno2003/Text_to_Image",
-     "oumarodd/TextImage",
-     "moustaphasidibe/text_to_image",
-     "Adracamara94/Generateur_une_Images_a_partir_de_Texte",
-     "greykingreys/generator_images",
      "habajojo/text_image_model",
+     "abdoulayee/Text_to_image",
+     "greykingreys/generator_images",
+     "amed-beko/Prediction_Image_Son_En_Genaral",
+     "abdsaldia/Texte_to_image",
+     "Dougaya/GENERATION_IMAGE",
+     "thierno3765/Text_to_image",
      "Aissatou-0303-barry/texte_image",
      "seawolf2357/eawolf2357-git",
      "rectmedia/Qwen-Qwen-Image-Dock",
      "DDM310/huii",
-     "Speedofmastery/yyhh",
      "Speedofmastery/uhhjj",
+     "Speedofmastery/yyhh",
      "Speedofmastery/hhhhh",
      "Speedofmastery/yyuujhu",
      "Speedofmastery/yyuu-complete-ai",
-     "Speedofmastery/orynxml",
-     "Speedofmastery/orynxml-complete",
      "Speedofmastery/orynxml-ai",
+     "Speedofmastery/orynxml-complete",
+     "Speedofmastery/orynxml",
      "RainZ156/ai-character-avatar",
      "Sivamoorthi/avis_ai",
      "Sivamoorthi/avis-ai",
@@ -278,7 +278,6 @@
      "Nilco991/Cobra",
      "iosca/Omnieraser",
      "David0326/Cobra",
-     "Henley2035/HenAi",
      "Bruce76218/Cobra",
      "sfpaul/Omnieraser",
      "joashsam/henaiv2",
@@ -295,9 +294,12 @@
      "parameters": {
       "F32": 1253057288
      },
-     "total": 1253057288
+     "total": 1253057288,
+     "totalFileSize": 5012309584
     },
-    "usedStorage": 10567684328
+    "usedStorage": 10567684328,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -311,18 +313,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/kandinsky-community/kandinsky-2-2-decoder/blob/9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3/unet/diffusion_pytorch_model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/kandinsky-community/kandinsky-2-2-decoder/resolve/9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/kandinsky-community/kandinsky-2-2-decoder/resolve/9ae140d347fed8ce6e8bb3005dcc1f48543bb8e3/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

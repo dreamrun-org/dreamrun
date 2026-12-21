@@ -2,7 +2,7 @@
  "stack": "doc-msmarco-12",
  "repo": "cross-encoder/ms-marco-MiniLM-L-12-v2",
  "revision": "7b0235231ca2674cb8ca8f022859a6eba2b1c968",
- "fetchedAt": "2026-12-04T11:51:50.889Z",
+ "fetchedAt": "2026-12-21T11:39:18.317Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/cross-encoder/ms-marco-MiniLM-L-12-v2/tree/7b0235231ca2674cb8ca8f022859a6eba2b1c968?recursive=true",
@@ -276,8 +276,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 904866,
-    "likes": 113,
+    "downloads": 1132243,
+    "likes": 114,
     "modelId": "cross-encoder/ms-marco-MiniLM-L12-v2",
     "author": "cross-encoder",
     "sha": "7b0235231ca2674cb8ca8f022859a6eba2b1c968",
@@ -437,6 +437,7 @@
      "maxpar1/leaderboard",
      "Abhii2005/Quiet-Disasters-Ranker",
      "Santhoshkumarp/industrial-agent-ai",
+     "TatsatPathak/rozgar-match",
      "9mark9/rag-compliance-intelligence-demo",
      "IPN/first_space",
      "thisis-it/semantic-search-with-retrieve-and-rerank",
@@ -506,8 +507,7 @@
      "Vadymyseo/passa_analyze_2.0",
      "2001Samir/ewu-rag-chatbot",
      "guramritpal-saggu-12/apollo",
-     "OvenKung/movie-recommender",
-     "ahaahaaha/adaptive_rag"
+     "OvenKung/movie-recommender"
     ],
     "createdAt": "2022-03-02T23:29:05.000Z",
     "safetensors": {
@@ -515,10 +515,13 @@
       "I64": 512,
       "F32": 33360385
      },
-     "total": 33360897
+     "total": 33360897,
+     "totalFileSize": 133469020
     },
     "inference": "warm",
-    "usedStorage": 1505200917
+    "usedStorage": 1505200917,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -532,18 +535,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-12-v2/blob/7b0235231ca2674cb8ca8f022859a6eba2b1c968/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-12-v2/resolve/7b0235231ca2674cb8ca8f022859a6eba2b1c968/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/cross-encoder/ms-marco-MiniLM-L-12-v2/resolve/7b0235231ca2674cb8ca8f022859a6eba2b1c968/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/microsoft/MiniLM-L12-H384-uncased",

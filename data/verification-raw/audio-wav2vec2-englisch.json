@@ -2,7 +2,7 @@
  "stack": "audio-wav2vec2-englisch",
  "repo": "facebook/wav2vec2-large-960h",
  "revision": "bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab",
- "fetchedAt": "2026-12-04T11:51:36.019Z",
+ "fetchedAt": "2026-12-21T11:38:47.756Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/facebook/wav2vec2-large-960h/tree/bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab?recursive=true",
@@ -90,7 +90,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 42054,
+    "downloads": 67277,
     "likes": 35,
     "modelId": "facebook/wav2vec2-large-960h",
     "author": "facebook",
@@ -157,8 +157,7 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "hf-audio/open_asr_leaderboard",
-     "ishiki-labs/weight-space-programming-for-audio-models",
+     "Rizaev1052/weight-space-programming-for-audio-models",
      "Manmay/tortoise-tts",
      "radames/edit-video-by-editing-text",
      "Gyufyjk/Voice-Clone",
@@ -172,6 +171,7 @@
      "redradios/Voice-Clone-Multilingual",
      "sarulab-speech/UTMOSv2",
      "Barbarahit/clone-Voice-multilingual-com-pt-1",
+     "ishiki-labs/weight-space-programming-for-audio-models",
      "AiGuaratuba/Clonar-voz-guaratuba",
      "VoClo/VoClo",
      "peterpeter8585/Voice-Clone-Multilingual",
@@ -235,21 +235,21 @@
      "Shanuka01/Accent_changer_test_02",
      "Shanuka01/Accent_changer",
      "hankzero00001/edit-video-by-editing-text",
-     "CodingBillionaire/tortoise-tts-v2",
      "CodingBillionaire/Voice-TTS-And-Cloning",
+     "CodingBillionaire/tortoise-tts-v2",
      "Pranjal12345/Text_to_Speech22",
      "pencilsout/Manmay-tortoise-tts",
      "AwesomeK/wanderful-voice",
      "juliankoe/tts2jk",
      "MasonCrinr/MySpace",
      "yanzhelee/Voice-Clone",
-     "MasonCrinr/Tortoise",
      "MasonCrinr/TortoiseTTS",
+     "MasonCrinr/Tortoise",
      "fantos/vidvedit",
      "Dprogrammer/tts-attemp",
      "1337ai/skibidi-dub-dub",
-     "harishshankam/tortoise-tts",
      "inemyrovsk/voice-clone",
+     "harishshankam/tortoise-tts",
      "jayesh944/jayesh-tts-duplicate",
      "Seqath/RVC-Conversations",
      "eldavid/sound_music",
@@ -259,7 +259,9 @@
      "soketlabs/Pragna_audio_chatbot"
     ],
     "createdAt": "2022-03-02T23:29:05.000Z",
-    "usedStorage": 3785795433
+    "usedStorage": 3785795433,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -273,9 +275,9 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own picklescan: no dangerous globals in data.pkl inside the archive",
-    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-04",
+    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-21",
     "evidenceNote": "https://huggingface.co/facebook/wav2vec2-large-960h/blob/bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab/pytorch_model.bin · data.pkl extracted via HTTP ranges",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
    "raw": "tool=picklescan 1.0.5\nmagic=zip\nfile=https://huggingface.co/facebook/wav2vec2-large-960h/resolve/bdeaacdf88f7a155f50a2704bc967aa81fbbb2ab/pytorch_model.bin\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0\n"
   },
@@ -284,7 +286,7 @@
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

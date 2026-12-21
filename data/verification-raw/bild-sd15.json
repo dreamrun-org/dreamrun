@@ -2,7 +2,7 @@
  "stack": "bild-sd15",
  "repo": "stable-diffusion-v1-5/stable-diffusion-v1-5",
  "revision": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
- "fetchedAt": "2026-12-04T11:51:32.104Z",
+ "fetchedAt": "2026-12-21T11:38:39.323Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/stable-diffusion-v1-5/stable-diffusion-v1-5/tree/451f4fe16113bff5a5d2269ed5ad43b0592e9a14?recursive=true",
@@ -427,8 +427,8 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 1422714,
-    "likes": 1386,
+    "downloads": 1337943,
+    "likes": 1405,
     "modelId": "stable-diffusion-v1-5/stable-diffusion-v1-5",
     "author": "stable-diffusion-v1-5",
     "sha": "451f4fe16113bff5a5d2269ed5ad43b0592e9a14",
@@ -575,11 +575,10 @@
     },
     "spaces": [
      "RioShiina/ImageGen",
-     "Dekonstruktio/Fluxus",
      "embedl/hfviewer",
      "kandinskylab/Kandinsky-6.0-Pro-distill-5s",
-     "ItNero/ImageGen-32",
-     "Liyew/diffeval-leaderboard",
+     "kandinskylab/kandinsky-6-lite-distill-5s",
+     "Kanameishi/ImageGen",
      "hysts/ControlNet-v1-1",
      "Wuvin/Unique3D",
      "multimodalart/stable-diffusion-inpainting",
@@ -599,11 +598,12 @@
      "JingyeChen22/TextDiffuser-2-Text-Inpainting",
      "theSure/Omnieraser",
      "multimodalart/Cosmos-Predict2-2B",
+     "ItNero/ImageGen-32",
      "hysts/multiresolution-textual-inversion",
      "Yw22/BlobCtrl",
      "Gramlin/ImageGennew",
      "cavargas10/Unico3D-Imagen3D",
-     "hugging-apps/kandinsky-6-lite-distill-5s",
+     "Dekonstruktio/Fluxus",
      "ming0531/FlashReFocus",
      "smartfeed/image2image",
      "gudaochangsheng/WaDi-1.5",
@@ -615,14 +615,15 @@
      "huzey/VibeSpace",
      "Laerins/hentaigenerator",
      "mediasynthesismuseum/stable-diffusion-v1-5",
-     "ouclxy/stablehairv2_demo",
      "Or1290/LP12",
+     "dezzman/diffusion_models",
+     "ouclxy/stablehairv2_demo",
      "vsrinivas/Image_Generation_by_SrinivasV",
      "omni-devel/sdInpaint",
      "lichih/ssd",
      "ItzRoBeerT/pigeon-avatar",
-     "dezzman/diffusion_models",
      "rainbow8182/stable-diffusion-v1-5-stable-diffusion-v1-5",
+     "r3gm/stablediffusion-infinity",
      "buxiangzhiren/GeoRemover",
      "pratik-250620/MultiModal-Coherence-AI",
      "ChBysk/controlnet-v1",
@@ -643,7 +644,6 @@
      "alexeyGod/sdxl_turbo2",
      "LeoNguyen101120/ai-assistance",
      "oleksandr-zakharchuk-dev/stable-diffusion-v1-5",
-     "r3gm/stablediffusion-infinity",
      "Abhinav-hf/SD1.5-Pilot_LoRA",
      "AEUPH/NeuralOS-Hypervisor",
      "medhaflowofficial20/MedhaFlow",
@@ -663,6 +663,7 @@
      "mshayan8401/aeterna",
      "hpiarpuezan/semantic-filter-dashboard",
      "KamranTanin/bLaNdPoTaTo",
+     "arpthef/AI-Generate-Image",
      "OjciecTadeusz/Unique3D",
      "bego68/test",
      "Nymbo/text-to-image",
@@ -672,17 +673,19 @@
      "adi72/anything",
      "KsayFU/stable-diffusion-v1-5-stable-diffusion-v1-5",
      "LouisFH/stable-diffusion-v1-5-stable-diffusion-v1-5",
-     "jganbarov/stable-diffusion-v1-5-stable-diffusion-v1-5",
-     "jganbarov/UpTrendy"
+     "jganbarov/stable-diffusion-v1-5-stable-diffusion-v1-5"
     ],
     "createdAt": "2024-08-30T09:48:48.000Z",
     "safetensors": {
      "parameters": {
       "F32": 859520964
      },
-     "total": 859520964
+     "total": 859520964,
+     "totalFileSize": 3438167540
     },
-    "usedStorage": 49900909164
+    "usedStorage": 49900909164,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -696,18 +699,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/blob/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/v1-5-pruned-emaonly.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/v1-5-pruned-emaonly.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/stable-diffusion-v1-5/stable-diffusion-v1-5/resolve/451f4fe16113bff5a5d2269ed5ad43b0592e9a14/v1-5-pruned-emaonly.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

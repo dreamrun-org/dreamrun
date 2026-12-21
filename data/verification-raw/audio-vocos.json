@@ -2,7 +2,7 @@
  "stack": "audio-vocos",
  "repo": "charactr/vocos-mel-24khz",
  "revision": "0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21",
- "fetchedAt": "2026-12-04T11:51:34.645Z",
+ "fetchedAt": "2026-12-21T11:38:46.038Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/charactr/vocos-mel-24khz/tree/0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21?recursive=true",
@@ -55,8 +55,8 @@
      "license:mit",
      "region:us"
     ],
-    "downloads": 3338275,
-    "likes": 45,
+    "downloads": 3546297,
+    "likes": 55,
     "modelId": "charactr/vocos-mel-24khz",
     "author": "charactr",
     "sha": "0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21",
@@ -87,8 +87,8 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "mrfakename/E2-F5-TTS",
      "embedl/hfviewer",
+     "mrfakename/E2-F5-TTS",
      "kevinwang676/F5-TTS",
      "abidlabs/E2-F5-TTS",
      "hynt/F5-TTS-Vietnamese-100h",
@@ -127,8 +127,8 @@
      "madoc87/E2-F5-TTS",
      "harisprabowo/my-voice-clone",
      "Shamik3/tts",
-     "Mohit8219/voice_clone",
      "BharatYadav00/voice",
+     "Mohit8219/voice_clone",
      "Bantikumar/tts-app",
      "marcosegura34/Spanish-F5",
      "romgomez101/E2-F5-TTS",
@@ -159,7 +159,6 @@
      "zenglian110110/f5-tts-studio",
      "ArthurZ/transformers-triage",
      "Mitechcorporation134/E2-F5-TTS",
-     "Tung3726/vieneu-tts",
      "Andreevai/f5-tts-russian-emotional",
      "brickhousestudiosllc/E2-F5-TTS",
      "Jetetes/E2-F5-TTS",
@@ -172,8 +171,8 @@
      "YetNak/E2-F5-TTS",
      "unity0090/E2-F5-TTS",
      "YetNak/E2-F5-TTSgi",
-     "rainnee/E2-F5-TTS",
      "rainnee0925/E2-F5-TTS",
+     "rainnee/E2-F5-TTS",
      "Masterdqqq/E2-F5-TTSgb",
      "emilalvaro/E2-F5-TTS-EMILIO-LLM",
      "prabaerode/zero-shot-tts",
@@ -186,10 +185,13 @@
      "SpongeBobFan2002/E2-F5-TTSII",
      "M4xjunior/locseed",
      "EronSamez/E2-F5-TTS-portugues",
-     "smjkshp123/F5-TTS"
+     "smjkshp123/F5-TTS",
+     "DefenseIntelligenceAgency/Voice-Cloner"
     ],
     "createdAt": "2023-06-11T16:38:37.000Z",
-    "usedStorage": 163082681
+    "usedStorage": 163082681,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -203,9 +205,9 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own picklescan: no dangerous globals in data.pkl inside the archive",
-    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-04",
+    "evidence": "picklescan 1.0.5 · infected=0 · dangerous=0 · 2026-12-21",
     "evidenceNote": "https://huggingface.co/charactr/vocos-mel-24khz/blob/0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21/pytorch_model.bin · data.pkl extracted via HTTP ranges",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
    "raw": "tool=picklescan 1.0.5\nmagic=zip\nfile=https://huggingface.co/charactr/vocos-mel-24khz/resolve/0feb3fdd929bcd6649e0e7c5a688cf7dd012ef21/pytorch_model.bin\nexit=0\n\n----------- SCAN SUMMARY -----------\nScanned files: 1\nInfected files: 0\nSuspicious globals: 0\nDangerous globals: 0\n"
   },
@@ -214,7 +216,7 @@
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

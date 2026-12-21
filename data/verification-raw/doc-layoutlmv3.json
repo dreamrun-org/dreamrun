@@ -2,7 +2,7 @@
  "stack": "doc-layoutlmv3",
  "repo": "microsoft/layoutlmv3-base",
  "revision": "cfbbbff0762e6aab37086fdd4739ad14fe7d5db4",
- "fetchedAt": "2026-12-04T11:51:50.564Z",
+ "fetchedAt": "2026-12-21T11:39:17.110Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/microsoft/layoutlmv3-base/tree/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4?recursive=true",
@@ -123,8 +123,8 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 610582,
-    "likes": 518,
+    "downloads": 647234,
+    "likes": 520,
     "modelId": "microsoft/layoutlmv3-base",
     "author": "microsoft",
     "sha": "cfbbbff0762e6aab37086fdd4739ad14fe7d5db4",
@@ -348,9 +348,12 @@
       "I64": 514,
       "F32": 125326976
      },
-     "total": 125327490
+     "total": 125327490,
+     "totalFileSize": 501338056
     },
-    "usedStorage": 2005906757
+    "usedStorage": 2005906757,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -364,18 +367,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/microsoft/layoutlmv3-base/blob/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/microsoft/layoutlmv3-base/resolve/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/microsoft/layoutlmv3-base/resolve/cfbbbff0762e6aab37086fdd4739ad14fe7d5db4/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

@@ -2,7 +2,7 @@
  "stack": "code-qwen25-3b",
  "repo": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
  "revision": "f74adce6aa16316c625447af059dbebe4983757c",
- "fetchedAt": "2026-12-04T11:51:47.671Z",
+ "fetchedAt": "2026-12-21T11:39:09.819Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/tree/f74adce6aa16316c625447af059dbebe4983757c?recursive=true",
@@ -166,8 +166,8 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 98271,
-    "likes": 198,
+    "downloads": 131288,
+    "likes": 202,
     "modelId": "Qwen/Qwen2.5-Coder-3B-Instruct-GGUF",
     "author": "Qwen",
     "sha": "f74adce6aa16316c625447af059dbebe4983757c",
@@ -285,10 +285,14 @@
      "DidierHernandez/claire",
      "Artleboss2/AI-Model",
      "frozena94/qwen2.5-coder-3b-gguf",
-     "ay2r/ai-data-analyst"
+     "ay2r/ai-data-analyst",
+     "WFYB/Qwen2.5-Coder-1.5B-Instruct",
+     "dexoncc/vh"
     ],
     "createdAt": "2024-11-09T12:46:15.000Z",
-    "usedStorage": 27341259104
+    "usedStorage": 27341259104,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -302,11 +306,11 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/blob/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q4_k_m.gguf",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/resolve/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q4_k_m.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -314,7 +318,7 @@
    "detail": "GGUF v3: 26 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 26 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/Qwen/Qwen2.5-Coder-3B-Instruct-GGUF/blob/f74adce6aa16316c625447af059dbebe4983757c/qwen2.5-coder-3b-instruct-q4_k_m.gguf",
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/Qwen/Qwen2.5-Coder-3B-Instruct",

@@ -2,7 +2,7 @@
  "stack": "code-starcoder2-15b",
  "repo": "dranger003/starcoder2-15b-GGUF",
  "revision": "652898e2235cd61c5648fefb4e03e66a434f8b4d",
- "fetchedAt": "2026-12-04T11:51:48.320Z",
+ "fetchedAt": "2026-12-21T11:39:11.479Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/dranger003/starcoder2-15b-GGUF/tree/652898e2235cd61c5648fefb4e03e66a434f8b4d?recursive=true",
@@ -100,7 +100,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 1117,
+    "downloads": 1211,
     "likes": 11,
     "modelId": "dranger003/starcoder2-15b-GGUF",
     "author": "dranger003",
@@ -160,13 +160,11 @@
       "rfilename": "ggml-starcoder2-15b-q8_0.gguf"
      }
     ],
-    "securityRepoStatus": {
-     "scansDone": false,
-     "filesWithIssues": []
-    },
     "spaces": [],
     "createdAt": "2024-02-29T13:21:11.000Z",
-    "usedStorage": 115203845024
+    "usedStorage": 115203845024,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -180,11 +178,11 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/dranger003/starcoder2-15b-GGUF/blob/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/dranger003/starcoder2-15b-GGUF/resolve/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/dranger003/starcoder2-15b-GGUF/resolve/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -192,7 +190,7 @@
    "detail": "GGUF v3: 20 metadata entries, no embedded chat template",
    "evidence": "GGUF v3 · 20 metadata entries · template=none",
    "evidenceNote": "https://huggingface.co/dranger003/starcoder2-15b-GGUF/blob/652898e2235cd61c5648fefb4e03e66a434f8b4d/ggml-starcoder2-15b-q4_k.gguf",
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

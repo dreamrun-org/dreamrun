@@ -2,7 +2,7 @@
  "stack": "bild-wuerstchen",
  "repo": "warp-ai/wuerstchen",
  "revision": "c3da41406ddd4d9c48c49aa93981a82354351b83",
- "fetchedAt": "2026-12-04T11:51:32.985Z",
+ "fetchedAt": "2026-12-21T11:38:41.030Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/warp-ai/wuerstchen/tree/c3da41406ddd4d9c48c49aa93981a82354351b83?recursive=true",
@@ -206,7 +206,7 @@
      "diffusers:WuerstchenDecoderPipeline",
      "region:us"
     ],
-    "downloads": 148,
+    "downloads": 178,
     "likes": 177,
     "modelId": "warp-ai/wuerstchen",
     "author": "warp-ai",
@@ -291,7 +291,6 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "6chan/Cobra",
      "warp-ai/Wuerstchen",
      "TencentARC/ColorFlow",
      "jeasinema/UltraEdit-SD3",
@@ -313,6 +312,7 @@
      "JoPmt/Txt2Img_Wrstchn_SD",
      "sm0l/warp-ai-wuerstchen",
      "FlowChef/RefEdit-SD3",
+     "6chan/Cobra",
      "iresolver/Wuerstchen",
      "tmfrisinger/warp-ai-wuerstchen",
      "PhilippWalter/warp-ai-wuerstchen",
@@ -351,7 +351,9 @@
      "freebg/cobra"
     ],
     "createdAt": "2023-07-19T19:10:32.000Z",
-    "usedStorage": 20095386977
+    "usedStorage": 20095386977,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -365,18 +367,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/warp-ai/wuerstchen/blob/c3da41406ddd4d9c48c49aa93981a82354351b83/decoder/diffusion_pytorch_model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/warp-ai/wuerstchen/resolve/c3da41406ddd4d9c48c49aa93981a82354351b83/decoder/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/warp-ai/wuerstchen/resolve/c3da41406ddd4d9c48c49aa93981a82354351b83/decoder/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

@@ -2,7 +2,7 @@
  "stack": "doc-bge-base",
  "repo": "BAAI/bge-base-en-v1.5",
  "revision": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
- "fetchedAt": "2026-12-04T11:51:48.974Z",
+ "fetchedAt": "2026-12-21T11:39:12.793Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/BAAI/bge-base-en-v1.5/tree/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a?recursive=true",
@@ -159,8 +159,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 8635668,
-    "likes": 463,
+    "downloads": 8104643,
+    "likes": 470,
     "modelId": "BAAI/bge-base-en-v1.5",
     "author": "BAAI",
     "sha": "a5beb1e3e68b9ab74eb54cfd186867f64f240e1a",
@@ -12067,23 +12067,22 @@
     },
     "spaces": [
      "mteb/leaderboard",
+     "fastgpu/vram-and-gpu-cost-calculator",
+     "embedl/hfviewer",
      "cfahlgren1/pixel-search",
      "hysts/daily-papers",
-     "embedl/hfviewer",
-     "uv-scripts/run-on-jobs",
-     "GSMS-B/indian-legal-rag",
-     "hammad986/video-qa-rag",
      "HuggingFaceFW/finephrase",
      "cin-model/kotaemon-demo",
      "Ekimetrics/climate-question-answering",
      "nickmuchi/semantic-search-with-retrieve-and-rerank",
      "taprosoft/kotaemon",
      "mteb/leaderboard_legacy",
+     "uv-scripts/run-on-jobs",
      "Skier8402/mistral-PDF-chat",
      "librarian-bots/new-datasets-in-machine-learning",
      "AI-ANK/RAGArch",
-     "emanforhelp/model-pulse",
      "Nocigar/sillytavern",
+     "emanforhelp/model-pulse",
      "huggingchat/hf-docs",
      "derek-thomas/RAGDemo",
      "adi-123/Docosphere",
@@ -12101,6 +12100,7 @@
      "Skier8402/openai-pdf-chat",
      "jxtan/fastapi_ai_endpoints",
      "KanjikaSingh/Datastax_rag",
+     "wb-droid/RetrievalAugmentedGeneration",
      "olamideba/rag-chatbot",
      "Someshfengde/Visualized_BGE_demo",
      "alx-d/PhiRAG",
@@ -12111,6 +12111,7 @@
      "srabanmondal/movie-recommendations",
      "contextpilot/paperbot",
      "amryassin/embedding-bench",
+     "GSMS-B/indian-legal-rag",
      "build-small-hackathon/mycelium",
      "ImtiyazLentra1/VicoXOddyseus",
      "build-small-hackathon/Omniscient-Novel-Reader",
@@ -12128,7 +12129,6 @@
      "Chris4K/reg-BitsAndBytes",
      "Warlord-K/AVA-Ollama",
      "Vasanth/Dummy_Researcher",
-     "wb-droid/RetrievalAugmentedGeneration",
      "jaiganesan/Quik_Querium_AI_Genie",
      "kushagrasharma-13/patent",
      "Pushkar7779/AI-Lawyer-Bot",
@@ -12173,10 +12173,13 @@
       "I64": 512,
       "F32": 109482240
      },
-     "total": 109482752
+     "total": 109482752,
+     "totalFileSize": 437955512
     },
     "inference": "warm",
-    "usedStorage": 3578964022
+    "usedStorage": 3578964022,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -12190,18 +12193,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/BAAI/bge-base-en-v1.5/blob/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-base-en-v1.5/resolve/a5beb1e3e68b9ab74eb54cfd186867f64f240e1a/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }
