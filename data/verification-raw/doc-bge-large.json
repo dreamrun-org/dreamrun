@@ -2,7 +2,7 @@
  "stack": "doc-bge-large",
  "repo": "BAAI/bge-large-en-v1.5",
  "revision": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
- "fetchedAt": "2026-12-04T11:51:49.078Z",
+ "fetchedAt": "2026-12-21T11:39:13.922Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/BAAI/bge-large-en-v1.5/tree/d4aa6901d3a41ba39fb536a557fa166f842b0e09?recursive=true",
@@ -160,8 +160,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 15305062,
-    "likes": 698,
+    "downloads": 17464827,
+    "likes": 708,
     "modelId": "BAAI/bge-large-en-v1.5",
     "author": "BAAI",
     "sha": "d4aa6901d3a41ba39fb536a557fa166f842b0e09",
@@ -12068,20 +12068,20 @@
     },
     "spaces": [
      "mteb/leaderboard",
-     "Dhshshd/Ninqggoai",
-     "cfahlgren1/pixel-search",
+     "fastgpu/vram-and-gpu-cost-calculator",
      "embedl/hfviewer",
-     "sai-Rohan/Legora",
-     "hammad986/video-qa-rag",
+     "cfahlgren1/pixel-search",
+     "uj-checklist-team/checklist-verifier",
      "mteb/arena",
      "mteb/leaderboard_legacy",
      "AI-ANK/RAGArch",
      "eduagarcia/multilingual-tokenizer-leaderboard",
-     "emanforhelp/model-pulse",
      "Nocigar/sillytavern",
+     "emanforhelp/model-pulse",
      "lightmate/llm-chatbot",
      "meraGPT/meraKB",
      "santanavagner/responsible-prompting-demo",
+     "Dhshshd/Ninqggoai",
      "PrabakaranC/kadhalTensor",
      "codelion/safety-copilot",
      "SmileXing/leaderboard",
@@ -12166,7 +12166,7 @@
      "KB0012/uRAG",
      "otakulula/anifinder",
      "ritammondal2004/ET_hackathon_backend",
-     "lateesha-bhatia/TechDocs_Knowledge_Engine"
+     "sai-Rohan/Legora"
     ],
     "createdAt": "2023-09-12T05:20:08.000Z",
     "safetensors": {
@@ -12174,10 +12174,13 @@
       "I64": 512,
       "F32": 335141888
      },
-     "total": 335142400
+     "total": 335142400,
+     "totalFileSize": 1340616616
     },
     "inference": "warm",
-    "usedStorage": 7033733981
+    "usedStorage": 7033733981,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -12191,18 +12194,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/BAAI/bge-large-en-v1.5/blob/d4aa6901d3a41ba39fb536a557fa166f842b0e09/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-large-en-v1.5/resolve/d4aa6901d3a41ba39fb536a557fa166f842b0e09/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-large-en-v1.5/resolve/d4aa6901d3a41ba39fb536a557fa166f842b0e09/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

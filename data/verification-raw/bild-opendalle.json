@@ -2,7 +2,7 @@
  "stack": "bild-opendalle",
  "repo": "dataautogpt3/OpenDalleV1.1",
  "revision": "0156da6857f31bece76ff5a847fe51bce0f81e0a",
- "fetchedAt": "2026-12-04T11:51:31.391Z",
+ "fetchedAt": "2026-12-21T11:38:36.944Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/dataautogpt3/OpenDalleV1.1/tree/0156da6857f31bece76ff5a847fe51bce0f81e0a?recursive=true",
@@ -384,7 +384,7 @@
      "diffusers:StableDiffusionXLPipeline",
      "region:us"
     ],
-    "downloads": 1469,
+    "downloads": 1098,
     "likes": 501,
     "modelId": "dataautogpt3/OpenDalleV1.1",
     "author": "dataautogpt3",
@@ -635,9 +635,9 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "Nymbo/Serverless-ImgGen-Hub",
      "BoobyBoobs/Flux_Lustly_AI_Uncensored_NSFW_V1",
      "mrfakename/OpenDalleV1.1-GPU-Demo",
+     "Nymbo/Serverless-ImgGen-Hub",
      "Yntec/ToyWorldXL",
      "Yntec/blitz_diffusion",
      "Novaciano/Flux_Lustly_AI_Uncensored_NSFW_V1",
@@ -645,9 +645,9 @@
      "PeepDaSlan9/B2BMGMT_Text-to-Image",
      "diffusionai/ImgGenerator",
      "ruslanmv/Text-to-Image",
-     "Marhill/Flux_Lustly_AI_Uncensored_NSFW_V1",
-     "NativeAngels/Compare-6",
      "Abinivesh/Multi-models-prompt-to-image-generation",
+     "NativeAngels/Compare-6",
+     "Marhill/Flux_Lustly_AI_Uncensored_NSFW_V1",
      "miittnnss/play-with-sd-models",
      "awacke1/OpenDalleV1.1-GPU-Demo",
      "Parmist/strangerzonehf-Flux-Super-Realism-LoRA",
@@ -696,19 +696,19 @@
      "peterparker05/dataautogpt3-OpenDalleV1.1",
      "Kvikontent/OpenDalle-V1.1-Docker-App",
      "pedrod8/dataautogpt3-OpenDalleV1.1",
-     "SparshRastogi/ImageGeneration",
      "teum254/dataautogpt3-OpenDalleV1.1",
+     "SparshRastogi/ImageGeneration",
      "didao/dataautogpt3-OpenDalleV1.1",
-     "spacemon/dataautogpt3-OpenDalleV1.1",
      "Jbrous96/dataautogpt3-OpenDalleV1.1",
+     "spacemon/dataautogpt3-OpenDalleV1.1",
      "Rezaiam/dataautogpt3-OpenDalleV1.1",
      "Satyam-Singh/dataautogpt3-OpenDalleV1.1",
      "steff1L/OpenDalleV1.1-GPU-Demo",
      "ATajuddin/dataautogpt3-OpenDalleV1.1",
-     "ehte89/dataautogpt3-OpenDalleV1.1",
      "TheKitten/OpenDalleV1.1-GPU-Demo",
-     "Wakarimashita01/OpenDalleV1.1-GPU-Demo",
+     "ehte89/dataautogpt3-OpenDalleV1.1",
      "Wakarimashita01/dataautogpt3-OpenDalleV1.1",
+     "Wakarimashita01/OpenDalleV1.1-GPU-Demo",
      "Jagadish6213/dataautogpt3-OpenDalleV1.1",
      "adildhkh/dataautogpt3-OpenDalleV1.1",
      "ByHolySamurai/dataautogpt3-OpenDalleV1.1",
@@ -741,9 +741,12 @@
      "parameters": {
       "F32": 2567463684
      },
-     "total": 2567463684
+     "total": 2567463684,
+     "totalFileSize": 10270077736
     },
-    "usedStorage": 34696438746
+    "usedStorage": 34696438746,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -757,18 +760,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/dataautogpt3/OpenDalleV1.1/blob/0156da6857f31bece76ff5a847fe51bce0f81e0a/unet/diffusion_pytorch_model.fp16.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/0156da6857f31bece76ff5a847fe51bce0f81e0a/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/dataautogpt3/OpenDalleV1.1/resolve/0156da6857f31bece76ff5a847fe51bce0f81e0a/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

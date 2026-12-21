@@ -2,7 +2,7 @@
  "stack": "bild-openjourney",
  "repo": "prompthero/openjourney",
  "revision": "f4572661b028c732b2b97c8fbdc32fa5db3afe03",
- "fetchedAt": "2026-12-04T11:51:31.374Z",
+ "fetchedAt": "2026-12-21T11:38:37.215Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/prompthero/openjourney/tree/f4572661b028c732b2b97c8fbdc32fa5db3afe03?recursive=true",
@@ -285,8 +285,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 6459,
-    "likes": 3191,
+    "downloads": 6659,
+    "likes": 3192,
     "modelId": "prompthero/openjourney",
     "author": "prompthero",
     "sha": "f4572661b028c732b2b97c8fbdc32fa5db3afe03",
@@ -389,7 +389,6 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "6chan/Cobra",
      "anzorq/finetuned_diffusion",
      "fantaxy/Sound-AI-SFX",
      "TIGER-Lab/GenAI-Arena",
@@ -414,24 +413,24 @@
      "ruslanmv/Text-to-Image",
      "IAmXenos21/stable-diffusion-webui-VORST2",
      "SUPERSHANKY/Finetuned_Diffusion_Max",
+     "Abinivesh/Multi-models-prompt-to-image-generation",
      "LTT/DiMeR",
      "svjack/AIIDiffusion",
      "Rifd/ngees_doang",
      "NativeAngels/Compare-6",
-     "Abinivesh/Multi-models-prompt-to-image-generation",
      "theSure/Omnieraser",
      "multimodalart/Cosmos-Predict2-2B",
      "Evel/Evel_Space",
-     "luongphamit/DreamShaper-webui",
      "Dao3/Text-To-image-AllModels",
+     "luongphamit/DreamShaper-webui",
      "blanchon/qrcode-diffusion",
      "miittnnss/play-with-sd-models",
-     "sasaro/webui",
      "ConceptArtHouse/webui-gameasset",
      "akhaliq/webui-orangemixs",
      "svjack/Next-Diffusion-SD-Demo",
      "declare-lab/tango2-full",
      "LTT/Kiss3DGen",
+     "sasaro/webui",
      "mindtube/Diffusion50XX",
      "YeOldHermit/StableDiffusion_AnythingV3_ModelCamenduru",
      "zwv9/webui-cpu",
@@ -466,10 +465,10 @@
      "Daniton/midjourney-singular",
      "thestasi/Webui-Cpu-ExtensionV2-Publictest-WithCivitaiHelper",
      "achyuth1344/stable-diffusion-webui",
-     "ennov8ion/Scifi-Models",
      "ennov8ion/semirealistic-models",
-     "ennov8ion/dreamlike-models",
+     "ennov8ion/Scifi-Models",
      "ennov8ion/FantasyArt-Models",
+     "ennov8ion/dreamlike-models",
      "noes14155/img_All_models",
      "ennov8ion/500models",
      "AnimeStudio/anime-models",
@@ -480,15 +479,16 @@
      "deaf1296/finetuned_diffusion",
      "luluneko1/stable-diffusion-webui",
      "pieeetre/stable-diffusion-webui",
-     "Axesys/Private-WebUI",
      "Lyra121/finetuned_diffusion",
+     "Axesys/Private-WebUI",
      "odhier/MGX-Midjourney-v4",
      "umair007/all_in_one_converter_modified",
      "voltcutter/stable-diffusion-webui",
      "Dao3/Top-20-Models",
      "NickKolok/converter",
      "hylee/finetuned_diffusion",
-     "coreml-community/converter"
+     "coreml-community/converter",
+     "Omnibus/game-test"
     ],
     "createdAt": "2022-11-08T09:44:58.000Z",
     "safetensors": {
@@ -496,9 +496,12 @@
       "F32": 123060480,
       "I64": 77
      },
-     "total": 123060557
+     "total": 123060557,
+     "totalFileSize": 492265879
     },
-    "usedStorage": 25133542774
+    "usedStorage": 25133542774,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -512,18 +515,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/prompthero/openjourney/blob/f4572661b028c732b2b97c8fbdc32fa5db3afe03/mdjrny-v4.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/prompthero/openjourney/resolve/f4572661b028c732b2b97c8fbdc32fa5db3afe03/mdjrny-v4.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/prompthero/openjourney/resolve/f4572661b028c732b2b97c8fbdc32fa5db3afe03/mdjrny-v4.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

@@ -2,7 +2,7 @@
  "stack": "doc-bge-reranker-base",
  "repo": "BAAI/bge-reranker-base",
  "revision": "2cfc18c9415c912f9d8155881c133215df768a70",
- "fetchedAt": "2026-12-04T11:51:49.214Z",
+ "fetchedAt": "2026-12-21T11:39:14.011Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/BAAI/bge-reranker-base/tree/2cfc18c9415c912f9d8155881c133215df768a70?recursive=true",
@@ -139,8 +139,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 1491737,
-    "likes": 248,
+    "downloads": 1168498,
+    "likes": 249,
     "modelId": "BAAI/bge-reranker-base",
     "author": "BAAI",
     "sha": "2cfc18c9415c912f9d8155881c133215df768a70",
@@ -431,10 +431,10 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "hysts/daily-papers",
+     "mteb/leaderboard",
      "embedl/hfviewer",
-     "Nagendravarma/Health-Insurance-RAG",
-     "hammad986/video-qa-rag",
+     "uj-checklist-team/checklist-verifier",
+     "hysts/daily-papers",
      "mteb/leaderboard_legacy",
      "emanforhelp/model-pulse",
      "lightmate/llm-chatbot",
@@ -447,6 +447,7 @@
      "InsafDost/InsafDostAI",
      "kbsss/healthcare-qa-api",
      "build-small-hackathon/Omniscient-Novel-Reader",
+     "Nagendravarma/Health-Insurance-RAG",
      "Harshavard21/FinRAG",
      "Warlord-K/AVA-Ollama",
      "malvika2003/openvino_notebooks",
@@ -478,7 +479,9 @@
      "nightKing29/medirag-pro",
      "SachNDev/multimodal-rag",
      "virennsinggh/viren-rag-backend",
+     "hammad986/video-qa-rag",
      "dhwaniv/Anveshan",
+     "GARGSHIVAM/College_Ai_Assistant",
      "scholarly360/contracts_information_retrieval",
      "ALVHB95/TFM_DataScience_APP",
      "kpal002/Epitomea-demo-V2",
@@ -527,10 +530,7 @@
      "gaonkarrs/rag-eval-dashboard",
      "rameshmoorthy/10_science_bot",
      "RAMYASRI-39/10_New_science",
-     "rameshmoorthy/chatbot_cbse_22_lang",
-     "rameshmoorthy/test_bot",
-     "yanciyuyu/1",
-     "Chengyanci/11"
+     "rameshmoorthy/chatbot_cbse_22_lang"
     ],
     "createdAt": "2023-09-11T12:30:04.000Z",
     "safetensors": {
@@ -538,10 +538,13 @@
       "I64": 514,
       "F32": 278044417
      },
-     "total": 278044931
+     "total": 278044931,
+     "totalFileSize": 1112206140
     },
     "inference": "warm",
-    "usedStorage": 4488588226
+    "usedStorage": 4488588226,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -555,18 +558,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/BAAI/bge-reranker-base/blob/2cfc18c9415c912f9d8155881c133215df768a70/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-reranker-base/resolve/2cfc18c9415c912f9d8155881c133215df768a70/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/BAAI/bge-reranker-base/resolve/2cfc18c9415c912f9d8155881c133215df768a70/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

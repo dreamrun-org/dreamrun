@@ -2,7 +2,7 @@
  "stack": "mistral-schreiber",
  "repo": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
  "revision": "61fd4167fff3ab01ee1cfe0da183fa27a944db48",
- "fetchedAt": "2026-12-04T11:51:29.052Z",
+ "fetchedAt": "2026-12-21T11:38:31.156Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/Mistral-7B-Instruct-v0.3-GGUF/tree/61fd4167fff3ab01ee1cfe0da183fa27a944db48?recursive=true",
@@ -328,7 +328,7 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 84741,
+    "downloads": 106825,
     "likes": 53,
     "modelId": "bartowski/Mistral-7B-Instruct-v0.3-GGUF",
     "author": "bartowski",
@@ -460,11 +460,12 @@
      "KingWasHereUC/Ender-GPT",
      "gyawalisanish0/Domain_AI",
      "MHamdan/auralynq-rag",
-     "ahmadafnan/local-ai-chatbot",
-     "nezuhub/ai-agent.txt"
+     "ahmadafnan/local-ai-chatbot"
     ],
     "createdAt": "2024-05-22T18:52:35.000Z",
-    "usedStorage": 107303133193
+    "usedStorage": 107303133193,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -478,11 +479,11 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/blob/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/resolve/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -490,7 +491,7 @@
    "detail": "GGUF v3: 29 metadata entries, chat template checked (470 characters)",
    "evidence": "GGUF v3 · template=470 chars · suspicious=none",
    "evidenceNote": "https://huggingface.co/bartowski/Mistral-7B-Instruct-v0.3-GGUF/blob/61fd4167fff3ab01ee1cfe0da183fa27a944db48/Mistral-7B-Instruct-v0.3-Q4_K_M.gguf",
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

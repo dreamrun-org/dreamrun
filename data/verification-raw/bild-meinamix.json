@@ -2,7 +2,7 @@
  "stack": "bild-meinamix",
  "repo": "Meina/MeinaMix",
  "revision": "ff1db1369784ead73c86d91c7d2b2d66fc5e7361",
- "fetchedAt": "2026-12-04T11:51:31.285Z",
+ "fetchedAt": "2026-12-21T11:38:36.270Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/Meina/MeinaMix/tree/ff1db1369784ead73c86d91c7d2b2d66fc5e7361?recursive=true",
@@ -295,7 +295,7 @@
      "license:creativeml-openrail-m",
      "region:us"
     ],
-    "downloads": 168528,
+    "downloads": 133953,
     "likes": 159,
     "modelId": "Meina/MeinaMix",
     "author": "Meina",
@@ -404,7 +404,9 @@
      "yukee1992/Image_generator"
     ],
     "createdAt": "2023-02-08T08:52:00.000Z",
-    "usedStorage": 68665785641
+    "usedStorage": 68665785641,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -418,18 +420,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/Meina/MeinaMix/blob/ff1db1369784ead73c86d91c7d2b2d66fc5e7361/Meina V9 - baked VAE.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/Meina/MeinaMix/resolve/ff1db1369784ead73c86d91c7d2b2d66fc5e7361/Meina%20V9%20-%20baked%20VAE.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/Meina/MeinaMix/resolve/ff1db1369784ead73c86d91c7d2b2d66fc5e7361/Meina%20V9%20-%20baked%20VAE.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

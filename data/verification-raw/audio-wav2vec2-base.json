@@ -2,7 +2,7 @@
  "stack": "audio-wav2vec2-base",
  "repo": "facebook/wav2vec2-base-960h",
  "revision": "22aad52d435eb6dbaf354bdad9b0da84ce7d6156",
- "fetchedAt": "2026-12-04T11:51:35.487Z",
+ "fetchedAt": "2026-12-21T11:38:45.930Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/facebook/wav2vec2-base-960h/tree/22aad52d435eb6dbaf354bdad9b0da84ce7d6156?recursive=true",
@@ -124,7 +124,7 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 1465678,
+    "downloads": 1248943,
     "likes": 410,
     "modelId": "facebook/wav2vec2-base-960h",
     "author": "facebook",
@@ -327,16 +327,15 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "hf-audio/open_asr_leaderboard",
+     "hugging-apps/vidu-s3-avatar",
      "alexnasa/Wan2.2-Animate-ZEROGPU",
-     "anycoderapps/Z-Image-Turbo",
-     "kulkas2pintu/Video_to_video_WAN",
-     "dhanrajpandya/autoarchitect-ai",
+     "naklecha/caramel-2",
      "gunship999/SexyImages",
      "haiyangliu0/TANGO",
      "alexnasa/OmniAvatar",
      "AIGC-Audio/AudioGPT",
      "radames/edit-video-by-editing-text",
+     "anycoderapps/Z-Image-Turbo",
      "Skywork/skyreels-a1-talking-head",
      "llamameta/flux-pro-uncensored",
      "acvlab/FantasyTalking",
@@ -347,19 +346,20 @@
      "fffiloni/MEMO",
      "Yntec/ToyWorldXL",
      "microsoft/paza-bench",
+     "kulkas2pintu/Video_to_video_WAN",
      "jbilcke-hf/OmniAvatar",
      "Gradio-Blocks/Create_GIFs_from_Video",
-     "llamameta/fast-sd3.5-large",
      "Soul-AILab/SoulX-FlashHead",
+     "llamameta/fast-sd3.5-large",
+     "Abinivesh/Multi-models-prompt-to-image-generation",
      "Yntec/Image-Models-Test-2024",
      "Yntec/Image-Models-Test-April-2024",
      "DemiPoto/TestDifs",
      "KoelLabs/IPA-Transcription-EN",
      "NativeAngels/Compare-6",
-     "Abinivesh/Multi-models-prompt-to-image-generation",
      "herokominato/Wan2.2-Animate-ZEROGPU",
-     "reach-vb/asr-pyctcdecode",
      "hugging-apps/leaptalk-talking-head",
+     "reach-vb/asr-pyctcdecode",
      "kulkas2pintu/Video_to_video_WAN2",
      "Kameswara/TextToVideo",
      "abdualimov/Universal_Video_Translator",
@@ -433,9 +433,12 @@
      "parameters": {
       "F32": 94395552
      },
-     "total": 94395552
+     "total": 94395552,
+     "totalFileSize": 377607901
     },
-    "usedStorage": 2503111080
+    "usedStorage": 2503111080,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -449,18 +452,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/facebook/wav2vec2-base-960h/blob/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/facebook/wav2vec2-base-960h/resolve/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/facebook/wav2vec2-base-960h/resolve/22aad52d435eb6dbaf354bdad9b0da84ce7d6156/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

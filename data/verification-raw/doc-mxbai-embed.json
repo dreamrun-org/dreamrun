@@ -2,7 +2,7 @@
  "stack": "doc-mxbai-embed",
  "repo": "mixedbread-ai/mxbai-embed-large-v1",
  "revision": "b33106f585b9ce46904ad7443a3b52b7a63e231c",
- "fetchedAt": "2026-12-04T11:51:51.384Z",
+ "fetchedAt": "2026-12-21T11:39:18.680Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/mixedbread-ai/mxbai-embed-large-v1/tree/b33106f585b9ce46904ad7443a3b52b7a63e231c?recursive=true",
@@ -232,8 +232,8 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 1858152,
-    "likes": 834,
+    "downloads": 1779094,
+    "likes": 835,
     "modelId": "mixedbread-ai/mxbai-embed-large-v1",
     "author": "mixedbread-ai",
     "sha": "b33106f585b9ce46904ad7443a3b52b7a63e231c",
@@ -12170,9 +12170,10 @@
      "filesWithIssues": []
     },
     "spaces": [
+     "fastgpu/vram-and-gpu-cost-calculator",
      "MTEB-BR/leaderboard",
-     "cfahlgren1/pixel-search",
      "embedl/hfviewer",
+     "cfahlgren1/pixel-search",
      "sentence-transformers/quantized-retrieval",
      "mteb/arena",
      "not-lain/RAG-Chatbot",
@@ -12223,6 +12224,7 @@
      "arjun10g/bankmind",
      "sandy898/resonate-api",
      "bhumilshah/aegis-backend",
+     "lacesseapp/nyota-embeddings-1",
      "whoisterencelee/cubebasis.xyz",
      "Ramendra/QanA_RAG",
      "KANZOO/IBA_Employee_policy_chatbot",
@@ -12262,24 +12264,25 @@
      "Roja13/Llama3",
      "Roy310/ChatBOT",
      "Claimant/POMS-QA-PaperQA",
-     "duythduong/fpt-chat",
      "aka7774/vector_search",
      "gagan3012/FinMax",
      "Almaatla/fastAPI",
      "Nymbo/MTEB-Arena",
      "aisha-partha/RAG-PDF-Chatbot",
-     "kevalkamani/RAG-Based-Chatbot",
-     "aisha-partha/RAG-PDFBot"
+     "kevalkamani/RAG-Based-Chatbot"
     ],
     "createdAt": "2024-03-07T15:45:34.000Z",
     "safetensors": {
      "parameters": {
       "F16": 335141888
      },
-     "total": 335141888
+     "total": 335141888,
+     "totalFileSize": 670328392
     },
     "inference": "warm",
-    "usedStorage": 6692163678
+    "usedStorage": 6692163678,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -12293,18 +12296,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1/blob/b33106f585b9ce46904ad7443a3b52b7a63e231c/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1/resolve/b33106f585b9ce46904ad7443a3b52b7a63e231c/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/mixedbread-ai/mxbai-embed-large-v1/resolve/b33106f585b9ce46904ad7443a3b52b7a63e231c/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

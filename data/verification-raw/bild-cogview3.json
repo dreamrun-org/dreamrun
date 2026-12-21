@@ -2,7 +2,7 @@
  "stack": "bild-cogview3",
  "repo": "THUDM/CogView3-Plus-3B",
  "revision": "5d70e40732ac0efac98524c51a7fa9c82707f1e5",
- "fetchedAt": "2026-12-04T11:51:29.867Z",
+ "fetchedAt": "2026-12-21T11:38:33.057Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/THUDM/CogView3-Plus-3B/tree/5d70e40732ac0efac98524c51a7fa9c82707f1e5?recursive=true",
@@ -243,7 +243,7 @@
      "diffusers:CogView3PlusPipeline",
      "region:us"
     ],
-    "downloads": 106,
+    "downloads": 138,
     "likes": 33,
     "modelId": "zai-org/CogView3-Plus-3B",
     "author": "zai-org",
@@ -351,9 +351,12 @@
      "parameters": {
       "BF16": 2848836672
      },
-     "total": 2848836672
+     "total": 2848836672,
+     "totalFileSize": 5697767279
     },
-    "usedStorage": 25560019078
+    "usedStorage": 25560019078,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -367,18 +370,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/THUDM/CogView3-Plus-3B/blob/5d70e40732ac0efac98524c51a7fa9c82707f1e5/transformer/diffusion_pytorch_model-00001-of-00002.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/THUDM/CogView3-Plus-3B/resolve/5d70e40732ac0efac98524c51a7fa9c82707f1e5/transformer/diffusion_pytorch_model-00001-of-00002.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/THUDM/CogView3-Plus-3B/resolve/5d70e40732ac0efac98524c51a7fa9c82707f1e5/transformer/diffusion_pytorch_model-00001-of-00002.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

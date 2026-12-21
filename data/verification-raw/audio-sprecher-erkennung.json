@@ -2,7 +2,7 @@
  "stack": "audio-sprecher-erkennung",
  "repo": "speechbrain/spkrec-ecapa-voxceleb",
  "revision": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
- "fetchedAt": "2026-12-04T11:51:34.322Z",
+ "fetchedAt": "2026-12-21T11:38:45.473Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/speechbrain/spkrec-ecapa-voxceleb/tree/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286?recursive=true",
@@ -107,8 +107,8 @@
      "license:apache-2.0",
      "region:us"
     ],
-    "downloads": 2603115,
-    "likes": 366,
+    "downloads": 3381797,
+    "likes": 373,
     "modelId": "speechbrain/spkrec-ecapa-voxceleb",
     "author": "speechbrain",
     "sha": "0f99f2d0ebe89ac095bcc5903c4dd8f72b367286",
@@ -200,7 +200,9 @@
     },
     "spaces": [
      "embedl/hfviewer",
+     "eaysu/Voice_Similarity_Checker",
      "pupunpu/Jev-Interaction",
+     "monydochev/bgmasr-demo",
      "Flux9665/MassivelyMultilingualTTS",
      "jan-hq/Llama3.1-s-v0.2",
      "dwarkesh/whisper-speaker-recognition",
@@ -211,7 +213,6 @@
      "Tonic/whisperspeech",
      "Halfzipp/reachy_mini_megan",
      "andyfe/Whisper_speaker_diarization2",
-     "eaysu/Voice_Similarity_Checker",
      "sakasegawa/whisper-speaker-diarization-assign",
      "marccgrau/whisper-asr-diarization",
      "AIDHD/audio-video-transcriber",
@@ -236,6 +237,7 @@
      "Nusri7/voice_comparison",
      "Josejorgem/ECAPA-TDNN_Speaker_Verification",
      "Agents-MCP-Hackathon/MCP-Hackathon-Deepfake-Watchdog",
+     "multimodalart/MassivelyMultilingualTTS",
      "RudraKsh-00/voice-cloning-system",
      "Trelis/tiron-meeting-transcriber",
      "khanguyen/voice-password-app",
@@ -287,8 +289,8 @@
      "remotewith/shravan",
      "peb-peb/speaker-recognition",
      "abhi99555/abhi",
-     "peb-peb/shravan_duplicate",
      "MedSpeech/MedSpeechPro",
+     "peb-peb/shravan_duplicate",
      "Persival123/SpeakerDeriziationRepeat",
      "williserdman/my-first-space-lol",
      "Mohannad/rehab",
@@ -296,12 +298,12 @@
      "imampamuji/speaker_diarization",
      "NicolasDenier/speech-to-speech-translation",
      "andyfe/Whisper_speaker_diarization",
-     "akashkumarbtc/bluetick-sales-call-evaluator",
-     "dexxxed/whisper-speaker-recognition",
-     "irfan989/Audio_Summarization"
+     "akashkumarbtc/bluetick-sales-call-evaluator"
     ],
     "createdAt": "2022-03-02T23:29:05.000Z",
-    "usedStorage": 177636063
+    "usedStorage": 177636063,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -317,7 +319,7 @@
     "detail": "Own scan could not read the pickle payload (ZIP-Ende nicht lesbar)",
     "evidence": null,
     "evidenceNote": "https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb/blob/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286/embedding_model.ckpt",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
    "raw": "tool=picklescan 1.0.5\nmagic=zip\nerror=ZIP-Ende nicht lesbar\nurl=https://huggingface.co/speechbrain/spkrec-ecapa-voxceleb/resolve/0f99f2d0ebe89ac095bcc5903c4dd8f72b367286/embedding_model.ckpt\n"
   },
@@ -326,7 +328,7 @@
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

@@ -2,7 +2,7 @@
  "stack": "chat-smollm2-360m",
  "repo": "bartowski/SmolLM2-360M-Instruct-GGUF",
  "revision": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
- "fetchedAt": "2026-12-04T11:51:27.829Z",
+ "fetchedAt": "2026-12-21T11:38:27.751Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bartowski/SmolLM2-360M-Instruct-GGUF/tree/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec?recursive=true",
@@ -331,8 +331,8 @@
      "region:us",
      "conversational"
     ],
-    "downloads": 30621,
-    "likes": 7,
+    "downloads": 47657,
+    "likes": 8,
     "modelId": "bartowski/SmolLM2-360M-Instruct-GGUF",
     "author": "bartowski",
     "sha": "7be6f65f1db715fe5dc5a4634c0d459b4eed42ec",
@@ -458,20 +458,18 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "forkjoin-ai/glossolalia",
      "alessandroptsn/fastllmapi",
      "sudharsanan-susan/aisheets",
      "eleeter/chatbot",
      "theutkarshjaiswal/openclaw-api",
-     "forkjoin-ai/metacog",
-     "forkjoin-ai/five-bules",
-     "forkjoin-ai/aether",
      "mannuiit/Levi",
      "Ojuoluwa/Dc-Prof",
      "Chimaroke1/Dc-Prof"
     ],
     "createdAt": "2024-10-31T19:25:10.000Z",
-    "usedStorage": 5089704746
+    "usedStorage": 5089704746,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -485,11 +483,11 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: GGUF file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=gguf · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/blob/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/resolve/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=gguf\nfile=https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/resolve/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
@@ -497,7 +495,7 @@
    "detail": "GGUF v3: 37 metadata entries, chat template checked (368 characters)",
    "evidence": "GGUF v3 · template=368 chars · suspicious=none",
    "evidenceNote": "https://huggingface.co/bartowski/SmolLM2-360M-Instruct-GGUF/blob/7be6f65f1db715fe5dc5a4634c0d459b4eed42ec/SmolLM2-360M-Instruct-Q4_K_M.gguf",
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/HuggingFaceTB/SmolLM2-360M-Instruct",

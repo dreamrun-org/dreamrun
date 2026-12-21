@@ -2,7 +2,7 @@
  "stack": "doc-paraphrase-minilm",
  "repo": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
  "revision": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
- "fetchedAt": "2026-12-04T11:51:51.607Z",
+ "fetchedAt": "2026-12-21T11:39:19.436Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/tree/e8f8c211226b894fcb81acc59f3b34ba3efd5f42?recursive=true",
@@ -378,8 +378,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 24048949,
-    "likes": 1399,
+    "downloads": 22959365,
+    "likes": 1408,
     "modelId": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
     "author": "sentence-transformers",
     "sha": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
@@ -576,15 +576,11 @@
     },
     "spaces": [
      "MTEB-BR/leaderboard",
-     "Dhshshd/Ninqggoai",
      "embedl/hfviewer",
-     "uv-scripts/run-on-jobs",
-     "VAGOsolutions/german-legal-embedding-leaderboard",
-     "ArielJoe/Prompt-Builder",
-     "VAGOsolutions/german-english-finance-embedding-benchmark",
      "pollen-robotics/reachy_mini_conversation_app",
      "yenniejun/tokenizers-languages",
      "hakari-bench/leaderboard",
+     "uv-scripts/run-on-jobs",
      "derek-thomas/arabic-RAG",
      "emanforhelp/model-pulse",
      "Waflon/mistral-PDF-chat",
@@ -594,12 +590,14 @@
      "somosnlp-hackathon-2023/learning-assistance",
      "5w4n/burmese-tokenizers",
      "sfha/teacher-reviews-rag-advisor",
+     "Dhshshd/Ninqggoai",
      "jatainkumar/ankur_the_agribot",
      "emmetmayer/Large-Context-Question-and-Answering",
      "hahahafofo/ChatPDF",
      "iscc/iscc-sct",
      "OpenEvals/tokenizers-languages",
      "Peersik/poi_model",
+     "VAGOsolutions/german-legal-embedding-leaderboard",
      "politweet-sh/politweet",
      "syx948/ChatPDF",
      "eminAydin/RAG_CHATBOT",
@@ -620,7 +618,8 @@
      "Naphatbo/prixxy-cafe",
      "tanmoy96/smart-doc-qa",
      "samuelashu/multilingual-healthcare-rag",
-     "leopardyzzj/ai-signals-daily",
+     "AngeloUNIMI/document_exam_trainer",
+     "cpoisson/reachy_mini_santa_factory",
      "Endre/SemanticSearch-HU",
      "twinpiks/tst",
      "sinksmell/ChatPDF",
@@ -674,7 +673,8 @@
      "Vidhiyasb0812/Ponniyin-Selvan-Chatbot",
      "kathagcam/cr-electoral-2026",
      "iamDipanshuK04/Multilingual_Document_Intelligence",
-     "FauzanAriyatmoko/LLM-ChatBot-Document"
+     "FauzanAriyatmoko/LLM-ChatBot-Document",
+     "siddhm11/prompt-engine"
     ],
     "createdAt": "2022-03-02T23:29:05.000Z",
     "safetensors": {
@@ -682,10 +682,13 @@
       "I64": 512,
       "F32": 117653760
      },
-     "total": 117654272
+     "total": 117654272,
+     "totalFileSize": 470641600
     },
     "inference": "warm",
-    "usedStorage": 6650862358
+    "usedStorage": 6650862358,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -699,18 +702,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/blob/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2/resolve/e8f8c211226b894fcb81acc59f3b34ba3efd5f42/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

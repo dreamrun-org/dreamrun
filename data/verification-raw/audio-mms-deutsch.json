@@ -2,7 +2,7 @@
  "stack": "audio-mms-deutsch",
  "repo": "facebook/mms-tts-deu",
  "revision": "5cbe521869fcf9da4b2b3e85d7810e3005a121dc",
- "fetchedAt": "2026-12-04T11:51:33.467Z",
+ "fetchedAt": "2026-12-21T11:38:44.508Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/facebook/mms-tts-deu/tree/5cbe521869fcf9da4b2b3e85d7810e3005a121dc?recursive=true",
@@ -94,7 +94,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 3661,
+    "downloads": 4552,
     "likes": 15,
     "modelId": "facebook/mms-tts-deu",
     "author": "facebook",
@@ -157,9 +157,9 @@
      "filesWithIssues": []
     },
     "spaces": [
+     "r3gm/video_dubbing_sonitr_demo",
      "r3gm/SoniTranslate_translate_audio_of_a_video_content",
      "Daniel9046/SoniTranslate",
-     "r3gm/video_dubbing_sonitr_demo",
      "RO-Rtechs/Translate_Video_language",
      "aikitty/SoniTranslate_translate_audio_of_a_video_content-sandbox",
      "sub314xxl/SoniTranslate_translate_audio_of_a_video_content",
@@ -167,7 +167,6 @@
      "JonnyTran/SoniTranslate",
      "ROGSOL/SoniTranslate_translate_audio_of_a_video_content",
      "MartsoBodziu1994/SoniTranslate_translate_audio_of_a_video_content",
-     "G-Rost/SoniTranslate_2",
      "build-small-hackathon/lingo-shadow-daily-language-practice",
      "RO-Rtechs/Aleph-Weo-Webeta",
      "gnosticdev/SoniTranslate_translate_audio_of_a_video_content",
@@ -175,6 +174,7 @@
      "waloneai/VideoTranslate_translate_audio_of_a_video_content",
      "fLausch/SoniTranslate_translate_audio_of_a_video_content",
      "Speedofmastery/orynxml-backend",
+     "fahim250/strikexo",
      "Mopix/donotmindthis",
      "test-rtechs/ALEPH_WEO-WEBETA",
      "raylcl/translate_text_and_speech",
@@ -184,7 +184,6 @@
      "ferdous31/tp_project2",
      "build-small-hackathon/turntable-time-machine",
      "irulmun/SoniTranslate_translate_audio_of_a_video_content",
-     "bh-ab/Deepmind",
      "flopro/facebook-mms-tts-deu",
      "Shamik/cascaded_speech_to_speech_translation_in_deutsch",
      "jaymanvirk/speech-to-speech-translation",
@@ -210,8 +209,8 @@
      "arcanus/koala2",
      "kel777/SoniTranslate_translate_audio_of_a_video_content",
      "Hehhdjeiehrhdhjf/SoniTranslate_translate_audio_of_a_video_content",
-     "waloneai/SoniTranslate_translate_audio_of_a_video_content",
      "waloneai/SoniTranslate_CPU",
+     "waloneai/SoniTranslate_translate_audio_of_a_video_content",
      "lynnpia/SoniTranslate_translate_audio_of_a_video_content",
      "Diego055/translate_text_and_speech",
      "hp1318/speech-to-speech-translation",
@@ -230,14 +229,14 @@
      "Faisut/Translate_Video_language",
      "DavinGeorge/soni_translate",
      "Anastasia1819/app.py",
-     "Speedofmastery/yyhh",
      "Speedofmastery/uhhjj",
+     "Speedofmastery/yyhh",
      "Speedofmastery/hhhhh",
      "Speedofmastery/yyuujhu",
      "Speedofmastery/yyuu-complete-ai",
-     "Speedofmastery/orynxml",
-     "Speedofmastery/orynxml-complete",
      "Speedofmastery/orynxml-ai",
+     "Speedofmastery/orynxml-complete",
+     "Speedofmastery/orynxml",
      "NehaSoniHire/TextToSpeech_languageTranslator",
      "Nguyen5/chatbot2",
      "Nguyen5/chatbot",
@@ -248,14 +247,15 @@
      "Gregbite/SoniTranslate",
      "Random-Creator-101/SoniTranslate",
      "zauringawng/SoniTranslate_translate_audio_of_a_video_content",
-     "zauringawng/SoniTranslate",
-     "zauringawng/RecapMaker",
-     "zauringawng/RecapAi",
      "zauringawng/SoniRecap",
      "zauringawng/MyMovieRecapAi",
+     "zauringawng/RecapAi",
+     "zauringawng/RecapMaker",
+     "zauringawng/SoniTranslate",
      "GillJatt123/LFG-Translate",
      "nutribody/SoniTranslate",
      "gteryo/video_dubbing_sonitr_demo",
+     "hoangquocviet/video_dubbing_sonitr",
      "jitendra6371/Frozentra_video_dubbing_audio.1.0_version"
     ],
     "createdAt": "2023-09-01T10:25:13.000Z",
@@ -263,9 +263,12 @@
      "parameters": {
       "F32": 36285936
      },
-     "total": 36285936
+     "total": 36285936,
+     "totalFileSize": 145232888
     },
-    "usedStorage": 290626986
+    "usedStorage": 290626986,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -279,18 +282,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/facebook/mms-tts-deu/blob/5cbe521869fcf9da4b2b3e85d7810e3005a121dc/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/facebook/mms-tts-deu/resolve/5cbe521869fcf9da4b2b3e85d7810e3005a121dc/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/facebook/mms-tts-deu/resolve/5cbe521869fcf9da4b2b3e85d7810e3005a121dc/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

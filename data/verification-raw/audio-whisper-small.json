@@ -2,7 +2,7 @@
  "stack": "audio-whisper-small",
  "repo": "openai/whisper-small",
  "revision": "973afd24965f72e36ca33b3055d56a652f456b4d",
- "fetchedAt": "2026-12-04T11:51:35.889Z",
+ "fetchedAt": "2026-12-21T11:38:48.480Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/openai/whisper-small/tree/973afd24965f72e36ca33b3055d56a652f456b4d?recursive=true",
@@ -253,13 +253,14 @@
      "arxiv:2212.04356",
      "license:apache-2.0",
      "model-index",
+     "eval-results",
      "endpoints_compatible",
      "deploy:sagemaker",
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 4279424,
-    "likes": 641,
+    "downloads": 5648803,
+    "likes": 649,
     "modelId": "openai/whisper-small",
     "author": "openai",
     "sha": "973afd24965f72e36ca33b3055d56a652f456b4d",
@@ -666,14 +667,15 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "elmresearchcenter/open_universal_arabic_asr_leaderboard",
      "Plachta/Seed-VC",
      "embedl/hfviewer",
-     "BreezeBlue/breeze-tts-2-demo",
      "treble-technologies/ffasr",
-     "Uniaff/Seed-VC",
-     "ferymade/Sistem-Klasifikasi-Bahasa-Bali",
-     "emoduh/idoma-translator",
+     "Specialgfhdhdh/singing-voice-cloner",
+     "Ashklyrics/AkStudioFreeai-voice",
+     "powerbridge-eng/Kaelo_Ai",
+     "Sai9025/Final_Assignment_Template",
+     "elmresearchcenter/open_universal_arabic_asr_leaderboard",
+     "BreezeBlue/breeze-tts-2-demo",
      "OpenSound/CapSpeech-TTS",
      "Matthijs/whisper_word_timestamps",
      "radames/whisper-word-level-trim",
@@ -686,6 +688,7 @@
      "multimodalart/scenema-audio",
      "multimodalart/khala",
      "ardha27/Youtube-AI-Summarizer",
+     "Uniaff/Seed-VC",
      "RyeAI/danish-asr-leaderboard",
      "abidlabs/whisper",
      "msalhab96/open_universal_arabic_asr_leaderboard_all",
@@ -723,7 +726,6 @@
      "TaiYouWeb/whisper-multi-model",
      "mmwmm/Seed-VC",
      "mengtoa/Seed-VC",
-     "Specialgfhdhdh/singing-voice-cloner",
      "Steveeeeeeen/smallest-s2s",
      "PeachTechAI/COLLEAGUE-AI",
      "ardha27/VideoAnalyzer",
@@ -754,8 +756,8 @@
      "harshit1775/kirana-saathi",
      "build-small-hackathon/meeting-todo-agent",
      "alperiox/prosodia",
-     "rhaiders/clonazepam",
-     "Ashklyrics/AkStudioFreeai-voice",
+     "Maharsh8805/CivicConnect-Classifier",
+     "Rushikesh-11/notestream-ai",
      "eskayML/AUTOMATIC_SPEECH_RECOGNITION",
      "amitkayal/whisper-small-hindi-demo",
      "osanseviero/whisper_demo_builder",
@@ -764,17 +766,19 @@
      "thak123/Whisper-Konkani",
      "reach-vb/whisper_word_timestamps",
      "jamesyoung999/whisper_word_timestamps",
-     "dmatekenya/Chichewa-Automatic-Transcription",
-     "naeemalbustami/voiserec"
+     "dmatekenya/Chichewa-Automatic-Transcription"
     ],
     "createdAt": "2022-09-26T06:51:27.000Z",
     "safetensors": {
      "parameters": {
       "F32": 241734912
      },
-     "total": 241734912
+     "total": 241734912,
+     "totalFileSize": 966995080
     },
-    "usedStorage": 6206629867
+    "usedStorage": 6206629867,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -788,18 +792,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/openai/whisper-small/blob/973afd24965f72e36ca33b3055d56a652f456b4d/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/openai/whisper-small/resolve/973afd24965f72e36ca33b3055d56a652f456b4d/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/openai/whisper-small/resolve/973afd24965f72e36ca33b3055d56a652f456b4d/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

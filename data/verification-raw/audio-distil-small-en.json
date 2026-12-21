@@ -2,7 +2,7 @@
  "stack": "audio-distil-small-en",
  "repo": "distil-whisper/distil-small.en",
  "revision": "9e4a67ca4569c30be43a3fe7fba1621e504f0093",
- "fetchedAt": "2026-12-04T11:51:33.019Z",
+ "fetchedAt": "2026-12-21T11:38:42.474Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/distil-whisper/distil-small.en/tree/9e4a67ca4569c30be43a3fe7fba1621e504f0093?recursive=true",
@@ -338,8 +338,8 @@
      "eval-results",
      "region:us"
     ],
-    "downloads": 18186,
-    "likes": 119,
+    "downloads": 21672,
+    "likes": 120,
     "modelId": "distil-whisper/distil-small.en",
     "author": "distil-whisper",
     "sha": "9e4a67ca4569c30be43a3fe7fba1621e504f0093",
@@ -530,7 +530,6 @@
      "sanikjohn/auto_speech_recognition",
      "NamitSood/justawake",
      "Zappandy/Kirana_AI",
-     "trysem/distil-whisper-web",
      "abcdofbigdata/asrspace",
      "GenAICoder/Audio_Transcript1",
      "GenAICoder/English_To_Hindi_Audio_Translator",
@@ -606,16 +605,20 @@
      "hbenali/Cabinos-ai",
      "MARIAM336/Speech_To_Text",
      "Mariamrafi/speech_to_text",
-     "melvin1117/audio-intel-backend"
+     "melvin1117/audio-intel-backend",
+     "MihaiPopa-1/insanely-fast-whisper-webui"
     ],
     "createdAt": "2023-12-06T11:35:48.000Z",
     "safetensors": {
      "parameters": {
       "F16": 166132224
      },
-     "total": 166132224
+     "total": 166132224,
+     "totalFileSize": 332297344
     },
-    "usedStorage": 5589559467
+    "usedStorage": 5589559467,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -629,18 +632,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: binary file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/distil-whisper/distil-small.en/blob/9e4a67ca4569c30be43a3fe7fba1621e504f0093/ggml-distil-small.en.fp32.bin",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=andere\nfile=https://huggingface.co/distil-whisper/distil-small.en/resolve/9e4a67ca4569c30be43a3fe7fba1621e504f0093/ggml-distil-small.en.fp32.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=andere\nfile=https://huggingface.co/distil-whisper/distil-small.en/resolve/9e4a67ca4569c30be43a3fe7fba1621e504f0093/ggml-distil-small.en.fp32.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

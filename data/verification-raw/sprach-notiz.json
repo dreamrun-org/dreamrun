@@ -2,7 +2,7 @@
  "stack": "sprach-notiz",
  "repo": "ggerganov/whisper.cpp",
  "revision": "5359861c739e955e79d9a303bcbc70fb988958b1",
- "fetchedAt": "2026-12-04T11:51:36.347Z",
+ "fetchedAt": "2026-12-21T11:38:49.590Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/ggerganov/whisper.cpp/tree/5359861c739e955e79d9a303bcbc70fb988958b1?recursive=true",
@@ -578,7 +578,7 @@
      "region:us"
     ],
     "downloads": 0,
-    "likes": 1716,
+    "likes": 1730,
     "modelId": "ggerganov/whisper.cpp",
     "author": "ggerganov",
     "sha": "5359861c739e955e79d9a303bcbc70fb988958b1",
@@ -797,7 +797,9 @@
      "lensetek/lensetek-edge-ai-agent"
     ],
     "createdAt": "2023-03-22T08:01:21.000Z",
-    "usedStorage": 33252975081
+    "usedStorage": 33252975081,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -811,18 +813,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: binary file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=andere · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/ggerganov/whisper.cpp/blob/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=andere\nfile=https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=andere\nfile=https://huggingface.co/ggerganov/whisper.cpp/resolve/5359861c739e955e79d9a303bcbc70fb988958b1/ggml-base.bin\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }

@@ -2,7 +2,7 @@
  "stack": "audio-whisper-base",
  "repo": "openai/whisper-base",
  "revision": "e37978b90ca9030d5170a5c07aadb050351a65bb",
- "fetchedAt": "2026-12-04T11:51:35.668Z",
+ "fetchedAt": "2026-12-21T11:38:47.222Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/openai/whisper-base/tree/e37978b90ca9030d5170a5c07aadb050351a65bb?recursive=true",
@@ -257,8 +257,8 @@
      "deploy:sagemaker",
      "region:us"
     ],
-    "downloads": 5192451,
-    "likes": 304,
+    "downloads": 4872290,
+    "likes": 312,
     "modelId": "openai/whisper-base",
     "author": "openai",
     "sha": "e37978b90ca9030d5170a5c07aadb050351a65bb",
@@ -621,6 +621,7 @@
     "spaces": [
      "microsoft/HuggingGPT",
      "treble-technologies/ffasr",
+     "fffiloni/voice-isolator",
      "Soul-AILab/SoulX-Singer",
      "OpenSound/CapSpeech-TTS",
      "Matthijs/whisper_word_timestamps",
@@ -641,7 +642,6 @@
      "Sandiago21/speech-to-speech-translation-german",
      "thianfoo/GenAI_StoryTeller",
      "damacharlasushma/LangTrans-AI",
-     "fffiloni/voice-isolator",
      "bochen0909/speech-to-speech-translation-audio-course",
      "parthb3/YouTube_Podcast_Summary",
      "TaiYouWeb/whisper-multi-model",
@@ -675,8 +675,8 @@
      "kn14/STT_CNN",
      "giesAIexperiments/coursera-assistant-3d-printing-applications",
      "rohan13/Roar",
-     "fisehara/openai-whisper-base",
      "saurshaz/HuggingGPT",
+     "fisehara/openai-whisper-base",
      "reach-vb/whisper_word_timestamps",
      "jamesyoung999/whisper_word_timestamps",
      "agercas/speech-to-speech-translation",
@@ -716,8 +716,8 @@
      "Schmitz005/Whalesong",
      "kavinraja/Multilingual-Speaker-Diarization-Role-Labeling",
      "IFMedTechdemo/Audio2Text",
-     "Chaiwit/whisper-base-th-en",
      "tilakgupta2005/Wishper",
+     "Chaiwit/whisper-base-th-en",
      "PoojaDinesh99/breath-easy-thesis"
     ],
     "createdAt": "2022-09-26T06:50:46.000Z",
@@ -725,9 +725,12 @@
      "parameters": {
       "F32": 72593920
      },
-     "total": 72593920
+     "total": 72593920,
+     "totalFileSize": 290403936
     },
-    "usedStorage": 1849338719
+    "usedStorage": 1849338719,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -741,18 +744,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-21",
     "evidenceNote": "https://huggingface.co/openai/whisper-base/blob/e37978b90ca9030d5170a5c07aadb050351a65bb/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-21"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/openai/whisper-base/resolve/e37978b90ca9030d5170a5c07aadb050351a65bb/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/openai/whisper-base/resolve/e37978b90ca9030d5170a5c07aadb050351a65bb/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-21\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-21"
   },
   "baseModel": null
  }
