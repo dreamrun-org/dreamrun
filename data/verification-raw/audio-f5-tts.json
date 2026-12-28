@@ -2,7 +2,7 @@
  "stack": "audio-f5-tts",
  "repo": "SWivid/F5-TTS",
  "revision": "84e5a410d9cead4de2f847e7c9369a6440bdfaca",
- "fetchedAt": "2026-12-04T11:51:33.877Z",
+ "fetchedAt": "2026-12-28T12:54:38.629Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/SWivid/F5-TTS/tree/84e5a410d9cead4de2f847e7c9369a6440bdfaca?recursive=true",
@@ -137,8 +137,8 @@
      "license:cc-by-nc-4.0",
      "region:us"
     ],
-    "downloads": 1027659,
-    "likes": 1232,
+    "downloads": 1138541,
+    "likes": 1235,
     "modelId": "SWivid/F5-TTS",
     "author": "SWivid",
     "sha": "84e5a410d9cead4de2f847e7c9369a6440bdfaca",
@@ -190,8 +190,10 @@
     },
     "spaces": [
      "mrfakename/E2-F5-TTS",
-     "Pendrokar/TTS-Spaces-Arena",
      "mrfakename/MegaTTS3-Voice-Cloning",
+     "hugging-apps/hojo-tts-light-v2",
+     "Rahman-03/WILNA-Voice",
+     "Pendrokar/TTS-Spaces-Arena",
      "Soul-AILab/SoulX-Singer",
      "ByteDance/MegaTTS3",
      "kevinwang676/F5-TTS",
@@ -286,12 +288,12 @@
      "mpuche3/SWivid-F5-TTS",
      "TTSmaker12/SWivid-F5-TTS",
      "trieste/SWivid-F5-TTS",
-     "banditsmile/F5-TTS",
-     "tfzxyinhao/SWivid-F5-TTS",
-     "molattam/SWivid-F5-TTS"
+     "banditsmile/F5-TTS"
     ],
     "createdAt": "2024-10-07T14:37:58.000Z",
-    "usedStorage": 14834664139
+    "usedStorage": 14835514936,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -305,18 +307,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-28",
     "evidenceNote": "https://huggingface.co/SWivid/F5-TTS/blob/84e5a410d9cead4de2f847e7c9369a6440bdfaca/F5TTS_Base/model_1200000.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-28"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/SWivid/F5-TTS/resolve/84e5a410d9cead4de2f847e7c9369a6440bdfaca/F5TTS_Base/model_1200000.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/SWivid/F5-TTS/resolve/84e5a410d9cead4de2f847e7c9369a6440bdfaca/F5TTS_Base/model_1200000.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-28\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-28"
   },
   "baseModel": null
  }

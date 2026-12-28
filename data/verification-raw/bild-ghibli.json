@@ -2,7 +2,7 @@
  "stack": "bild-ghibli",
  "repo": "nitrosocke/Ghibli-Diffusion",
  "revision": "7600fd7538c9030fb60fa7bca17bf048c86466b3",
- "fetchedAt": "2026-12-04T11:51:30.043Z",
+ "fetchedAt": "2026-12-28T12:54:36.743Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/nitrosocke/Ghibli-Diffusion/tree/7600fd7538c9030fb60fa7bca17bf048c86466b3?recursive=true",
@@ -303,8 +303,8 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 2934,
-    "likes": 784,
+    "downloads": 3514,
+    "likes": 782,
     "modelId": "nitrosocke/Ghibli-Diffusion",
     "author": "nitrosocke",
     "sha": "7600fd7538c9030fb60fa7bca17bf048c86466b3",
@@ -418,16 +418,7 @@
     ],
     "securityRepoStatus": {
      "scansDone": false,
-     "filesWithIssues": [
-      {
-       "path": "images/ghibli-diffusion-samples-03s.jpg",
-       "level": "error"
-      },
-      {
-       "path": "images/ghibli-diffusion-thumbnail.jpg",
-       "level": "error"
-      }
-     ]
+     "filesWithIssues": []
     },
     "spaces": [
      "radames/Real-Time-Latent-Consistency-Model",
@@ -536,9 +527,12 @@
      "parameters": {
       "F32": 859520964
      },
-     "total": 859520964
+     "total": 859520964,
+     "totalFileSize": 3438167536
     },
-    "usedStorage": 20376154998
+    "usedStorage": 20376154998,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -552,18 +546,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-28",
     "evidenceNote": "https://huggingface.co/nitrosocke/Ghibli-Diffusion/blob/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-28"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/nitrosocke/Ghibli-Diffusion/resolve/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/nitrosocke/Ghibli-Diffusion/resolve/7600fd7538c9030fb60fa7bca17bf048c86466b3/unet/diffusion_pytorch_model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-28\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-28"
   },
   "baseModel": null
  }

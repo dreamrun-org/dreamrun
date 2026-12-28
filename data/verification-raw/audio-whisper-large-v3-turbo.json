@@ -2,7 +2,7 @@
  "stack": "audio-whisper-large-v3-turbo",
  "repo": "openai/whisper-large-v3-turbo",
  "revision": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
- "fetchedAt": "2026-12-04T11:51:35.757Z",
+ "fetchedAt": "2026-12-28T12:54:40.029Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/openai/whisper-large-v3-turbo/tree/41f01f3fe87f28c78e2fbf8b568835947dd65ed9?recursive=true",
@@ -220,8 +220,8 @@
      "deploy:azure",
      "region:us"
     ],
-    "downloads": 4314105,
-    "likes": 3496,
+    "downloads": 4780634,
+    "likes": 3580,
     "modelId": "openai/whisper-large-v3-turbo",
     "author": "openai",
     "sha": "41f01f3fe87f28c78e2fbf8b568835947dd65ed9",
@@ -427,20 +427,23 @@
     "spaces": [
      "k2-fsa/OmniVoice",
      "mrfakename/E2-F5-TTS",
-     "Dhshshd/Ninqggoai",
+     "fastgpu/vram-and-gpu-cost-calculator",
+     "stokemctoke/Voice-Clone-Lab",
      "elmresearchcenter/open_universal_arabic_asr_leaderboard",
-     "embedl/hfviewer",
-     "treble-technologies/ffasr",
-     "CharlesW/Confucius4-TTS",
-     "hugging-apps/fish-audio-drama-3",
-     "anouarvfx/ostadh-voice",
+     "RyeAI/danish-asr-leaderboard",
+     "harmonyshoes/OmniVoice",
+     "PAGAF/BRACE",
+     "kirupika26/voicestudio-test1",
+     "Rahman-03/WILNA-Voice",
      "hf-audio/whisper-large-v3-turbo",
      "smola/higgs_audio_v2",
      "KingNish/Realtime-whisper-large-v3-turbo",
      "CohereLabs/aya_expanse",
+     "embedl/hfviewer",
      "kevinwang676/F5-TTS",
      "gobeldan/insanely-fast-whisper-webui",
      "mrfakename/fast-whisper-turbo",
+     "treble-technologies/ffasr",
      "abidlabs/E2-F5-TTS",
      "fffiloni/Music-To-Lyrics",
      "freddyaboulton/talk-to-ultravox",
@@ -449,23 +452,24 @@
      "ThreadAbort/E2-F5-TTS",
      "Gregniuki/f5-tts_Polish_English_German",
      "khang119966/Vintern-1B-v3.5-Demo",
-     "litagin/anime-whisper-demo",
      "kevinwang676/E2-F5-TTS",
      "mrfakename/DMOSpeech2",
+     "litagin/anime-whisper-demo",
      "build-small-hackathon/tutori",
-     "RyeAI/danish-asr-leaderboard",
      "jairwaal/image",
      "msalhab96/open_universal_arabic_asr_leaderboard_all",
      "MCP-1st-Birthday/MedLLM-Agent",
      "oddadmix/Lahgtna-OmniVoice-Demo",
+     "CharlesW/Confucius4-TTS",
      "mozilla-ai/transcribe",
      "emilalvaro/E2-F5-TTS",
-     "Steveeeeeeen/Llasa-1b-multilingual",
      "yl4579/DMOSpeech2-demo",
-     "emanforhelp/model-pulse",
      "multimodalart/omnivoice-singing",
+     "emanforhelp/model-pulse",
+     "Steveeeeeeen/Llasa-1b-multilingual",
      "hchcsuim/Automatic-Speech-Recognition-Speech-to-Text",
      "ginigen/higgs_audio-Enhanced",
+     "hugging-apps/fish-audio-drama-3",
      "wren11ws/suno_prompt_generator_v6",
      "Dzkaka/whisper-turbo",
      "Steveeeeeeen/Llasagna-1b-tts",
@@ -484,12 +488,12 @@
      "Gapeleon/KaniTTS_Voice_Cloning",
      "yangzhang33/GreekMMLU-Leaderboard",
      "build-small-hackathon/fluentwhisper",
+     "Dhshshd/Ninqggoai",
      "cocktailpeanut/E2-F5-TTS",
      "TaiYouWeb/whisper-multi-model",
      "DataDiva88/AutomatedProblemSolver_Final_Assignment",
      "LEMAS-Project/LEMAS-TTS",
      "build-small-hackathon/bharat_voice_assistant",
-     "harmonyshoes/OmniVoice",
      "capacit-ai/saga2-danish-asr",
      "mrfakename/drama-3",
      "mrfakename/ming-3.0-tts-0.5b",
@@ -505,6 +509,7 @@
      "Yash030/claude-code-proxy",
      "build-small-hackathon/lightloom",
      "saja55/smart-advisor",
+     "tutoukeji/caramel-2",
      "Staticaliza/Transcribe",
      "LVKinyanjui/Whisper3-Turbo",
      "nirajandhakal/Whisper-large-v3-turbo",
@@ -519,22 +524,20 @@
      "pythonlearnreal/F5-TTS-THAI",
      "zameer2662/jam-f5",
      "khoaliamle/WhisperAPI",
-     "hvoss-techfak/F5-TTS-Deutsch",
-     "Secondprinsipal/image",
-     "LEMAS-Project/LEMAS-Edit",
-     "Jchamo/speech-to-speech-translation-50-languages",
-     "D3vShoaib/OmniVoice",
-     "build-small-hackathon/Yui-home-assistant"
+     "hvoss-techfak/F5-TTS-Deutsch"
     ],
     "createdAt": "2024-10-01T07:39:28.000Z",
     "safetensors": {
      "parameters": {
       "F16": 808878080
      },
-     "total": 808878080
+     "total": 808878080,
+     "totalFileSize": 1617824864
     },
     "inference": "warm",
-    "usedStorage": 5096208915
+    "usedStorage": 5096208915,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -548,18 +551,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-28",
     "evidenceNote": "https://huggingface.co/openai/whisper-large-v3-turbo/blob/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-28"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/openai/whisper-large-v3-turbo/resolve/41f01f3fe87f28c78e2fbf8b568835947dd65ed9/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-28\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-28"
   },
   "baseModel": {
    "url": "https://huggingface.co/api/models/openai/whisper-large-v3",

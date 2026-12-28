@@ -2,7 +2,7 @@
  "stack": "doc-mpnet",
  "repo": "sentence-transformers/all-mpnet-base-v2",
  "revision": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
- "fetchedAt": "2026-12-04T11:51:51.688Z",
+ "fetchedAt": "2026-12-28T12:54:49.099Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/sentence-transformers/all-mpnet-base-v2/tree/e8c3b32edf5434bc2275fc9bab85f82640a19130?recursive=true",
@@ -327,11 +327,10 @@
      "license:apache-2.0",
      "eval-results",
      "endpoints_compatible",
-     "deploy:azure",
      "region:us"
     ],
-    "downloads": 17624235,
-    "likes": 1322,
+    "downloads": 14048130,
+    "likes": 1335,
     "modelId": "sentence-transformers/all-mpnet-base-v2",
     "author": "sentence-transformers",
     "sha": "e8c3b32edf5434bc2275fc9bab85f82640a19130",
@@ -497,10 +496,10 @@
      "filesWithIssues": []
     },
     "spaces": [
-     "MTEB-BR/leaderboard",
      "cfahlgren1/pixel-search",
+     "galilai-group/prh_demo",
+     "MTEB-BR/leaderboard",
      "embedl/hfviewer",
-     "uv-scripts/run-on-jobs",
      "sentence-transformers/embeddings-semantic-search",
      "huggingface/data-measurements-tool",
      "nickmuchi/semantic-search-with-retrieve-and-rerank",
@@ -508,20 +507,21 @@
      "garage-lab/MCP_HTML2JSON",
      "fisherman611/gaia-agent",
      "hakari-bench/leaderboard",
-     "galilai-group/prh_demo",
+     "uv-scripts/run-on-jobs",
      "Zenne/chatbot_for_files_langchain",
      "Gradio-Blocks/pubmed-abstract-retriever",
      "antonovmaxim/text-generation-webui-space",
      "emanforhelp/model-pulse",
+     "nickmuchi/Netflix-Semantic-Search-Whisperer",
      "Agents-MCP-Hackathon/MCP_Server_Web2JSON",
      "cropinailab/aksara",
      "luis112/text-generation-webui",
-     "nickmuchi/Netflix-Semantic-Search-Whisperer",
      "pritamdeka/health-article-keyphrase-generator",
      "EuroPython2022/clickbaitonator",
      "nickmuchi/fintweet-GPT-Search",
      "firefighter/TransDis-CreativityAutoAssessment",
      "MarkoVidrih/Chat-With-PDF-document",
+     "avilum/anomaly-detection",
      "samim2024/PDF-RAG",
      "pritamdeka/pubmed-abstract-retriever",
      "ysharma/Blip_PlaygroundAI",
@@ -534,7 +534,6 @@
      "awinml/2-qa-earnings-sentencewise",
      "BIOML-SVM/SVM",
      "captain-awesome/Docuverse-zephyr-beta",
-     "avilum/anomaly-detection",
      "GovindKurapati/dev_docs_chat",
      "Hellisotherpeople/DebateKG",
      "Aabbhishekk/Chat-Pdf-With-Search-Assistant",
@@ -572,6 +571,7 @@
      "ipepe/nomic-embeddings",
      "anu151105/agentic-browser",
      "martintaki/rp-chatbot",
+     "Feranmii/financial-planning-agent",
      "jnalv/embedding-fingerprints",
      "sanket-ai-builder/medical-chatbot",
      "pmikh26/emotion-speech-analyzer",
@@ -595,8 +595,7 @@
      "aiswaryamlds/YoutubeQA",
      "anilkumar-kanasani/cloths_order_bot",
      "zzzzred/extras",
-     "Anew1007/extras",
-     "Anew5128/Anew51"
+     "Anew1007/extras"
     ],
     "createdAt": "2022-03-02T23:29:05.000Z",
     "safetensors": {
@@ -604,10 +603,13 @@
       "I64": 514,
       "F32": 109486464
      },
-     "total": 109486978
+     "total": 109486978,
+     "totalFileSize": 437971872
     },
     "inference": "warm",
-    "usedStorage": 4105073268
+    "usedStorage": 4105073268,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -621,18 +623,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-28",
     "evidenceNote": "https://huggingface.co/sentence-transformers/all-mpnet-base-v2/blob/e8c3b32edf5434bc2275fc9bab85f82640a19130/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-28"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/sentence-transformers/all-mpnet-base-v2/resolve/e8c3b32edf5434bc2275fc9bab85f82640a19130/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-28\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-28"
   },
   "baseModel": null
  }
