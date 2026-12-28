@@ -2,7 +2,7 @@
  "stack": "suchindex",
  "repo": "nomic-ai/nomic-embed-text-v1.5",
  "revision": "e9b6763023c676ca8431644204f50c2b100d9aab",
- "fetchedAt": "2026-12-04T11:51:51.907Z",
+ "fetchedAt": "2026-12-28T12:54:49.526Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/nomic-ai/nomic-embed-text-v1.5/tree/e9b6763023c676ca8431644204f50c2b100d9aab?recursive=true",
@@ -228,8 +228,8 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 10319575,
-    "likes": 913,
+    "downloads": 8317816,
+    "likes": 934,
     "modelId": "nomic-ai/nomic-embed-text-v1.5",
     "author": "nomic-ai",
     "sha": "e9b6763023c676ca8431644204f50c2b100d9aab",
@@ -12174,6 +12174,7 @@
      "filesWithIssues": []
     },
     "spaces": [
+     "aapnakaamkar/FintelRAG",
      "mteb/arena",
      "Xenova/adaptive-retrieval-web",
      "hakari-bench/leaderboard",
@@ -12237,8 +12238,8 @@
      "tuwaiq-allam/Group1-Hotel_Search",
      "tuwaiq-allam/TripleSmart",
      "johannoriel/OlympIA",
-     "NealCaren/writer-app",
      "NealCaren/quote-writer",
+     "NealCaren/writer-app",
      "rrg92/text-embeddings",
      "SHAKAZAMBA/TWIZA-FR",
      "Nasma/embeding_api",
@@ -12272,17 +12273,19 @@
      "Nioooor/CSPC-Agent",
      "cwinkler/bgh_sematisch",
      "cwinkler/bgh",
-     "SiddhJagani/Github",
-     "Dominefor/python_chunker"
+     "SiddhJagani/Github"
     ],
     "createdAt": "2024-02-10T06:32:35.000Z",
     "safetensors": {
      "parameters": {
       "F32": 136731648
      },
-     "total": 136731648
+     "total": 136731648,
+     "totalFileSize": 546938168
     },
-    "usedStorage": 4185527035
+    "usedStorage": 4185527035,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -12296,18 +12299,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-28",
     "evidenceNote": "https://huggingface.co/nomic-ai/nomic-embed-text-v1.5/blob/e9b6763023c676ca8431644204f50c2b100d9aab/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-28"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/nomic-ai/nomic-embed-text-v1.5/resolve/e9b6763023c676ca8431644204f50c2b100d9aab/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/nomic-ai/nomic-embed-text-v1.5/resolve/e9b6763023c676ca8431644204f50c2b100d9aab/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-28\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-28"
   },
   "baseModel": null
  }

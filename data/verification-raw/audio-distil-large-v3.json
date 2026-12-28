@@ -2,7 +2,7 @@
  "stack": "audio-distil-large-v3",
  "repo": "distil-whisper/distil-large-v3",
  "revision": "8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5",
- "fetchedAt": "2026-12-04T11:51:32.895Z",
+ "fetchedAt": "2026-12-28T12:54:38.464Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/distil-whisper/distil-large-v3/tree/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5?recursive=true",
@@ -315,7 +315,7 @@
      "endpoints_compatible",
      "region:us"
     ],
-    "downloads": 575924,
+    "downloads": 427710,
     "likes": 389,
     "modelId": "distil-whisper/distil-large-v3",
     "author": "distil-whisper",
@@ -463,9 +463,11 @@
      "filesWithIssues": []
     },
     "spaces": [
+     "devilent2/whisper-v3-zero",
+     "Speedofmastery/orynxml-backend",
      "distil-whisper/whisper-vs-distil-whisper",
      "gobeldan/insanely-fast-whisper-webui",
-     "devilent2/whisper-v3-zero",
+     "microsoft/paza-bench",
      "ethanchern/Anole",
      "mfielding92/insanely-fast-whisper-webui-zero",
      "aquanode/gpu-vram-calculator",
@@ -481,7 +483,6 @@
      "benjamin-paine/anachrovox-v0.1-emerald",
      "benjamin-paine/anachrovox-v0.1-amber",
      "michon/mrrrme-emotion-ai",
-     "Speedofmastery/orynxml-backend",
      "Eldermind/Ai-Transcript",
      "Eldermind/distil-whisper-distil-large-v3",
      "CristianMongar/Audio_a_texto",
@@ -512,7 +513,6 @@
      "JoPmt/Quantized_Web_RWKV_agents_RAG_tools_1",
      "jjbits/fuse",
      "tensorkelechi/vidtext_distil",
-     "ishaank123/distil-whisper-distil-large-v3",
      "dynstat/test2",
      "dynstat/tgbotAIchat",
      "anonymousatom/Anole",
@@ -569,9 +569,12 @@
      "parameters": {
       "F16": 756405760
      },
-     "total": 756405760
+     "total": 756405760,
+     "totalFileSize": 1512874472
     },
-    "usedStorage": 15472518311
+    "usedStorage": 15472518311,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -585,18 +588,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-28",
     "evidenceNote": "https://huggingface.co/distil-whisper/distil-large-v3/blob/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-28"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/distil-whisper/distil-large-v3/resolve/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/distil-whisper/distil-large-v3/resolve/8d451f7dd78e428d06b6b2f4ee2b2b43f24932f5/model.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-28\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-28"
   },
   "baseModel": null
  }

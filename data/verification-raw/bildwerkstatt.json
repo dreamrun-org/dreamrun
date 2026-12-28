@@ -2,7 +2,7 @@
  "stack": "bildwerkstatt",
  "repo": "CompVis/stable-diffusion-v1-4",
  "revision": "133a221b8aa7292a167afc5127cb63fb5005638b",
- "fetchedAt": "2026-12-04T11:51:32.621Z",
+ "fetchedAt": "2026-12-28T12:54:38.265Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/CompVis/stable-diffusion-v1-4/tree/133a221b8aa7292a167afc5127cb63fb5005638b?recursive=true",
@@ -391,8 +391,8 @@
      "diffusers:StableDiffusionPipeline",
      "region:us"
     ],
-    "downloads": 428464,
-    "likes": 7064,
+    "downloads": 145645,
+    "likes": 7071,
     "modelId": "CompVis/stable-diffusion-v1-4",
     "author": "CompVis",
     "sha": "133a221b8aa7292a167afc5127cb63fb5005638b",
@@ -566,15 +566,16 @@
     },
     "spaces": [
      "microsoft/HuggingGPT",
-     "6chan/Cobra",
+     "fffiloni/LatentSync",
+     "editing-images/leditsplusplus",
+     "baulab/SliderSpace",
+     "daniel-kim/daniel-kim-agents-autonomous",
      "huggingface-projects/diffuse-the-rest",
      "lnyan/stablediffusion-infinity",
-     "fffiloni/LatentSync",
      "sd-concepts-library/stable-diffusion-conceptualizer",
      "jiawei011/dreamgaussian",
      "guoyww/AnimateDiff",
      "flamehaze1115/Wonder3D-demo",
-     "editing-images/leditsplusplus",
      "editing-images/ledits",
      "microsoft/Promptist",
      "Yntec/ToyWorld",
@@ -592,8 +593,8 @@
      "huggingface-projects/stable-diffusion-latent-upscaler",
      "declare-lab/mustango",
      "Shuang59/Composable-Diffusion",
-     "ymzhang319/FoleyCrafter",
      "turboedit/turbo_edit",
+     "ymzhang319/FoleyCrafter",
      "ginipick/time-machine",
      "linoyts/edit_friendly_ddpm_inversion",
      "albarji/mixture-of-diffusers",
@@ -619,9 +620,9 @@
      "baulab/ConceptSliders",
      "haodongli/Lotus_Depth",
      "tight-inversion/tight-inversion",
-     "jeasinema/UltraEdit-SD3",
      "rizavelioglu/vae-comparison",
      "YueMafighting/FollowYourPose",
+     "jeasinema/UltraEdit-SD3",
      "LuChengTHU/dpmsolver_sdm",
      "ID-Animator/ID-Animator",
      "rizavelioglu/tryoffdiff",
@@ -634,7 +635,6 @@
      "naver-ai/VisualStylePrompting",
      "Salesforce/EDICT",
      "openskyml/dreamdrop-stable-diffusion",
-     "baulab/SliderSpace",
      "ennov8ion/3dart-Models",
      "RamAnanth1/photoguard",
      "baulab/Erasing-Concepts-In-Diffusion",
@@ -642,10 +642,10 @@
      "fffiloni/imagic-stable-diffusion",
      "longlian/llm-grounded-diffusion",
      "TencentARC/MasaCtrl",
+     "sanaweb/text-to-image",
      "Yntec/blitz_diffusion",
      "fffiloni/speech-to-image",
      "DamarJati/Remove-watermark",
-     "sanaweb/text-to-image",
      "nvidia/difix",
      "weifeng-chen/Control-A-Video",
      "TIGER-Lab/ConsistI2V",
@@ -671,9 +671,12 @@
      "parameters": {
       "F32": 859520964
      },
-     "total": 859520964
+     "total": 859520964,
+     "totalFileSize": 3438167534
     },
-    "usedStorage": 64990530954
+    "usedStorage": 64990530954,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -687,18 +690,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-28",
     "evidenceNote": "https://huggingface.co/CompVis/stable-diffusion-v1-4/blob/133a221b8aa7292a167afc5127cb63fb5005638b/unet/diffusion_pytorch_model.fp16.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-28"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/CompVis/stable-diffusion-v1-4/resolve/133a221b8aa7292a167afc5127cb63fb5005638b/unet/diffusion_pytorch_model.fp16.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-28\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-28"
   },
   "baseModel": null
  }

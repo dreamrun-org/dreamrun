@@ -2,7 +2,7 @@
  "stack": "code-starcoder2-7b",
  "repo": "bigcode/starcoder2-7b",
  "revision": "bb9afde76d7945da5745592525db122d4d729eb1",
- "fetchedAt": "2026-12-04T11:51:48.264Z",
+ "fetchedAt": "2026-12-28T12:54:47.614Z",
  "requests": {
   "tree": {
    "url": "https://huggingface.co/api/models/bigcode/starcoder2-7b/tree/bb9afde76d7945da5745592525db122d4d729eb1?recursive=true",
@@ -133,11 +133,10 @@
      "model-index",
      "text-generation-inference",
      "endpoints_compatible",
-     "deploy:azure",
      "region:us"
     ],
-    "downloads": 14229,
-    "likes": 227,
+    "downloads": 8120,
+    "likes": 228,
     "modelId": "bigcode/starcoder2-7b",
     "author": "bigcode",
     "sha": "bb9afde76d7945da5745592525db122d4d729eb1",
@@ -444,20 +443,20 @@
     },
     "spaces": [
      "bigcode/bigcode-models-leaderboard",
-     "KBaba7/Quant",
      "FallnAI/Quantize-HF-Models",
+     "Speedofmastery/orynxml-backend",
+     "KBaba7/Quant",
      "openfree/LLM_Quantization",
      "bhaskartripathi/LLM_Quantization",
      "lhs9101/starvector-1b-im2svg",
      "Justinrune/LLaMA-Factory",
      "ruslanmv/convert_to_gguf",
-     "aquanode/gpu-vram-calculator",
      "wzxii/Memorization-or-Generation-of-Big-Code-Models-Leaderboard",
+     "aquanode/gpu-vram-calculator",
      "seawolf2357/LLM_Quantization",
      "atlasas/bigcode-models-leaderboard",
      "totolook/Quant",
      "K00B404/LLM_Quantization",
-     "Speedofmastery/orynxml-backend",
      "Timxjl/text2svg-demo-app",
      "Xlnk/Quantize-HF-Models",
      "exploitz3r0bbd/Quantize-HF-Models",
@@ -511,9 +510,12 @@
      "parameters": {
       "BF16": 7173923840
      },
-     "total": 7173923840
+     "total": 7173923840,
+     "totalFileSize": 14347947153
     },
-    "usedStorage": 14347914754
+    "usedStorage": 14347914754,
+    "hashAlgorithm": "sha1",
+    "storageVersion": 1
    }
   },
   "content": {
@@ -527,18 +529,18 @@
     "id": "dreamrun_scan",
     "status": "passed",
     "detail": "Own scan: Safetensors file, no pickle payload",
-    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-04",
+    "evidence": "dreamrun-scan v1 · magic=safetensors · pickle=false · 2026-12-28",
     "evidenceNote": "https://huggingface.co/bigcode/starcoder2-7b/blob/bb9afde76d7945da5745592525db122d4d729eb1/model-00001-of-00003.safetensors",
-    "checkedAt": "2026-12-04"
+    "checkedAt": "2026-12-28"
    },
-   "raw": "magic=safetensors\nfile=https://huggingface.co/bigcode/starcoder2-7b/resolve/bb9afde76d7945da5745592525db122d4d729eb1/model-00001-of-00003.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-04\n"
+   "raw": "magic=safetensors\nfile=https://huggingface.co/bigcode/starcoder2-7b/resolve/bb9afde76d7945da5745592525db122d4d729eb1/model-00001-of-00003.safetensors\ntool=dreamrun content scan v1\nresult=no pickle payload\ndate=2026-12-28\n"
   },
   "gguf": {
    "id": "gguf_metadata",
    "status": "unavailable",
    "detail": "Not a GGUF file – no embedded chat template to inspect",
    "evidence": null,
-   "checkedAt": "2026-12-04"
+   "checkedAt": "2026-12-28"
   },
   "baseModel": null
  }
